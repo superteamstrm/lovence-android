@@ -1,0 +1,14 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+/captures
+.kotlin/
+.cxx/
+secrets.properties
+
+# Claude working files: stay local, never in the repo
+CLAUDE.md
+docs/superpowers/

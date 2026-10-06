@@ -1,0 +1,814 @@
+<resources>
+    <string name="app_name" translatable="false">Lovence</string>
+
+    <!-- Common -->
+    <string name="common_back">Back</string>
+    <string name="common_close">Close</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_done">Done</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_leave_quietly">Leave quietly</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_explore">Explore</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — I want to text them</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Welcome to Lovence.</string>
+    <string name="welcome_lede">A calm place for the weeks after a breakup: get through tonight, understand the pattern, become yourself again.</string>
+    <string name="welcome_scope">Self-help, not therapy. Private by default. SOS and human help are always free.</string>
+    <string name="welcome_start">Start</string>
+    <string name="welcome_have_account">I already have an account</string>
+
+    <!-- Placeholders (content arrives in later parts) -->
+    <string name="placeholder_home">Your evening check-in and programs arrive in Part 3.</string>
+    <string name="placeholder_explore">Tools and programs arrive in Part 6.</string>
+    <string name="placeholder_profile">Settings, notifications and My data arrive in Part 7.</string>
+    <string name="safety_title">Talk to a human</string>
+    <string name="safety_placeholder">Crisis lines for your country arrive in Part 7.</string>
+
+    <!-- SOS · Pause -->
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pause</string>
+    <string name="sos_pause_h1">Let’s just breathe first.</string>
+    <string name="sos_pause_lede">You don’t have to decide anything right now.</string>
+    <string name="breath_in">Breathe in</string>
+    <string name="breath_hold">Hold</string>
+    <string name="breath_out">Breathe out</string>
+    <string name="sos_pause_round_note">That’s one round. Whatever you feel right now is okay.</string>
+    <string name="sos_pause_pause">Pause</string>
+    <string name="sos_pause_resume">Resume</string>
+    <string name="sos_pause_pause_a11y">Pause breathing</string>
+    <string name="sos_pause_resume_a11y">Resume breathing</string>
+    <string name="sos_pause_skip">Skip breathing</string>
+    <string name="sos_pause_calmer">I feel a little calmer</string>
+    <string name="sos_talk_human_instead">Talk to a human instead</string>
+
+    <!-- SOS · Talk to a human sheet -->
+    <string name="human_title">Talk to a human</string>
+    <string name="human_lede">If tonight feels heavier than a breakup, please reach out. These are free and confidential.</string>
+    <string name="human_988">Call or text 988</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · US, 24/7</string>
+    <string name="human_text">Text HOME to 741741</string>
+    <string name="human_text_sub">Crisis Text Line · US</string>
+    <string name="human_local">Find help where you live</string>
+    <string name="human_local_sub">Local lines for your country</string>
+    <string name="human_friend">Message someone you trust</string>
+    <string name="human_friend_sub">A friend, a sibling, anyone safe</string>
+    <string name="human_footnote">Lovence is self-help, not therapy or emergency care. Resources are shown for your storefront and may change.</string>
+
+    <!-- SOS · Leave sheet -->
+    <string name="leave_title">Your letter is safe</string>
+    <string name="leave_body">It’s saved as a draft. It’ll be here the next time you open Unsent.</string>
+    <string name="leave_leave">Leave</string>
+    <string name="leave_keep_writing">Keep writing</string>
+
+    <!-- SOS · What now -->
+    <string name="sos_options_h1">Still want to text them?</string>
+    <string name="sos_options_lede">Pick whatever helps tonight. Nothing here gets sent.</string>
+    <string name="sos_opt_write">Write it here instead</string>
+    <string name="sos_opt_write_sub">It stays with you. Never sent.</string>
+    <string name="sos_opt_sim">See how it would go</string>
+    <string name="sos_opt_sim_sub">The most likely version of that chat.</string>
+    <string name="sos_opt_reasons">Remind me why it ended</string>
+    <string name="sos_opt_reasons_sub">Your own words, from a clearer day.</string>
+    <string name="sos_opt_breathe">Breathe again</string>
+    <string name="sos_opt_breathe_sub">Another minute, no rush.</string>
+    <string name="sos_opt_human">Talk to a human</string>
+    <string name="sos_opt_human_sub">Free, confidential, right now.</string>
+    <string name="sos_options_footnote">Self-help, not therapy. Nothing you write here is sent.</string>
+
+    <!-- SOS · Unsent -->
+    <string name="sos_vault_title">Unsent</string>
+    <string name="sos_vault_h1">Say it all. Here.</string>
+    <string name="sos_vault_lede">Your message won’t be sent. It simply gets a safe place to exist.</string>
+    <string name="sos_vault_restored">Your letter from %1$s is still here.</string>
+    <string name="sos_vault_start_fresh">Start fresh</string>
+    <string name="sos_vault_field_label">To them — never sent</string>
+    <string name="sos_vault_placeholder">I keep starting this and deleting it…</string>
+    <string name="sos_vault_private">Only you can read it · delete it in Unsent letters</string>
+    <string name="sos_vault_cta_waiting">Write a line to keep it</string>
+    <string name="sos_vault_cta">Keep it here</string>
+    <string-array name="sos_vault_starters">
+        <item>I never told you</item>
+        <item>I miss</item>
+        <item>It still hurts that</item>
+        <item>I wish you knew</item>
+    </string-array>
+
+    <!-- SOS · Kept -->
+    <string name="sos_kept_h1">Good. Now don’t send it.</string>
+    <string name="sos_kept_body">You chose to pause instead of reacting. That takes strength — and it counts, tonight and tomorrow.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">urge held this week</item>
+        <item quantity="other">urges held this week</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">day of no contact</item>
+        <item quantity="other">days of no contact</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Saved to your unsent letters (%1$d) ›</string>
+    <string name="sos_kept_done">I’m done for now</string>
+    <string name="sos_kept_write_another">Write another</string>
+    <string name="sos_kept_write_instead">Write it down instead</string>
+
+    <!-- SOS · Unsent letters -->
+    <string name="sos_letters_title">Unsent letters</string>
+    <string name="sos_letters_h1">Kept, not sent.</string>
+    <string name="sos_letters_lede">Only you can read these. Tap Edit to delete any of them.</string>
+    <string name="sos_letters_empty">Nothing kept yet.</string>
+
+    <!-- SOS · How it would go -->
+    <string name="sos_sim_title">How it would go</string>
+    <string name="sos_sim_lede">One way tonight could go.</string>
+    <string name="sos_sim_frame_label">Simulation · nothing is sent</string>
+    <string name="sos_sim_frame_a11y">Simulated conversation, nothing is sent</string>
+    <string name="sos_sim_q_title">Still want to send it?</string>
+    <string name="sos_sim_q_body">You already know how this ends. You don’t have to relive it tonight.</string>
+    <string name="sos_sim_keep_unsent">No — keep it unsent</string>
+    <string name="sos_sim_talk">I need to talk to someone</string>
+
+    <!-- SOS · Why it ended -->
+    <string name="sos_reasons_title">Why it ended</string>
+    <string name="sos_reasons_empty_h1">Write it down while it’s clear.</string>
+    <string name="sos_reasons_empty_lede">On the harder nights, this is where you’ll find your own reasons.</string>
+    <string name="sos_reasons_h1">You wrote these on a clearer day.</string>
+    <string name="sos_reasons_lede">Not to reopen wounds — to remember you had reasons.</string>
+    <string name="sos_reasons_written">Written %1$s</string>
+    <string name="sos_reasons_add_more">+ Add one for next time</string>
+    <string name="sos_reasons_add_first">Add your first reason</string>
+    <string name="sos_reasons_leave">I remember. I’ll leave it.</string>
+    <string name="sos_reasons_add_title">Add a reason</string>
+    <string name="sos_reasons_add_hint">Write it while it’s clear. You’ll find it here on the harder nights.</string>
+    <string name="sos_reasons_add_label">A reason it ended</string>
+    <string name="sos_reasons_add_placeholder">What I don’t want to forget is…</string>
+
+    <!-- Common additions -->
+    <string name="common_see_more">See more ›</string>
+    <string name="common_see_all">See all ›</string>
+    <string name="common_change">change</string>
+    <string name="stub_line">This screen is laid out in a later batch.</string>
+    <string name="goal_distance">distance</string>
+    <string name="goal_clarity">clarity</string>
+    <string name="goal_unsure">not sure yet</string>
+    <string name="goal_distance_title">I want distance from them</string>
+    <string name="goal_clarity_title">I want clarity about reconnecting</string>
+    <string name="goal_unsure_title">I honestly don’t know yet</string>
+    <string name="goal_distance_detail">Support, no-contact, tonight-first tasks</string>
+    <string name="goal_clarity_detail">A 14-day clarity plan, with a safety check first</string>
+    <string name="goal_unsure_detail">We start with getting through tonight</string>
+
+    <!-- Screen titles used by stubs -->
+    <string name="nocontact_title">No Contact</string>
+    <string name="breathe_title">Breathe</string>
+    <string name="roadmap_title">Roadmap</string>
+    <string name="milestones_title">Milestones</string>
+    <string name="programs_title">Programs</string>
+    <string name="course_title">Course</string>
+    <string name="journal_title">Thought Journal</string>
+    <string name="patterns_title">Patterns</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="mydata_title">My data</string>
+    <string name="clarity_title">Clarity plan</string>
+    <string name="later_portrait">Portrait of Your Future Love</string>
+    <string name="later_findwords">Find the words</string>
+    <string name="later_palm">Love Palm</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Good evening, %1$s</string>
+    <string name="home_sub">Tonight, just get through it.</string>
+    <string name="home_stage">Stage: %1$s</string>
+    <string name="home_programs_active">%1$d programs active</string>
+    <string name="home_roadmap_link">Roadmap ›</string>
+    <string name="home_mood_question">How does your heart feel today?</string>
+    <string name="home_mood_today">Your heart today</string>
+    <string name="home_mood_change">change</string>
+    <string name="mood_hopeful">Hopeful</string>
+    <string name="mood_calm">Calm</string>
+    <string name="mood_uncertain">Uncertain</string>
+    <string name="mood_tired">Tired</string>
+    <string name="mood_sad">Sad</string>
+    <string name="home_tonight">Tonight</string>
+    <string name="home_all_programs">All programs</string>
+    <string name="home_space_for_you">A little space for you</string>
+    <string name="home_here_when">Here when you need us</string>
+    <string name="explore_optional">EXPLORE · OPTIONAL</string>
+    <string name="home_tail">You are enough.</string>
+    <string name="tool_text_your_ex">Text Your Ex</string>
+    <string name="tool_text_your_ex_sub">Pause and find the right words</string>
+    <string name="tool_no_contact">No Contact</string>
+    <string name="tool_no_contact_sub">Take space, with support</string>
+    <string name="tool_no_contact_sub_explore">21 of the last 30 days · take space, with support</string>
+    <string name="tool_journal">Thought Journal</string>
+    <string name="tool_journal_sub">Make space for your thoughts · CBT</string>
+    <string name="tool_breathe">Breathe</string>
+    <string name="tool_breathe_sub">60 seconds, one button</string>
+    <string name="tool_roadmap">Roadmap</string>
+    <string name="tool_roadmap_sub">Stage: Feel · what helps now</string>
+    <string name="tool_portrait">Portrait of Your Future Love</string>
+    <string name="tool_portrait_sub">A little room to dream</string>
+    <string name="tool_portrait_sub_plus">A little room to dream · result is part of Plus</string>
+    <string name="tool_findwords">Find the words</string>
+    <string name="tool_findwords_sub">When you don’t know what to reply</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">A reflection, not a prediction</string>
+
+    <!-- Explore -->
+    <string name="explore_sub">Everything here, at your pace.</string>
+    <string name="explore_goal_prefix">Arranged for your goal:</string>
+    <string name="explore_your_programs">Your programs</string>
+    <string name="explore_tools">Tools</string>
+    <string name="explore_mind_mood">Mind &amp; mood</string>
+    <string name="explore_clarity_hidden">Clarity plan is hidden for your goal. Change your goal in You to see it.</string>
+    <string name="explore_tail">Nothing here is homework.</string>
+    <string name="program_active">Active</string>
+    <string name="program_done_today">Done today</string>
+    <string name="program_tonight">Tonight</string>
+
+    <!-- Profile -->
+    <string name="profile_title">You</string>
+    <string name="profile_since">%1$s · with us since %2$s</string>
+    <string name="profile_stage_line">Feelings lead right now. That’s the hardest stretch, and it passes.</string>
+    <string name="profile_goal">Goal: %1$s</string>
+    <string name="profile_change_goal">change goal</string>
+    <string name="profile_patterns">Your patterns</string>
+    <string name="profile_full_report">Full report ›</string>
+    <string name="profile_patterns_quote">Evenings after 10 pm are the hardest: 4 of your 5 SOS moments this week. Steadier every day since Wednesday.</string>
+    <string name="profile_days_of_30">%1$d contact-free days of the last 30</string>
+    <string name="profile_to_next">%1$d to next</string>
+    <string name="profile_courses">Courses</string>
+    <string name="profile_courses_taken">Courses taken</string>
+    <string name="profile_saved">Saved for later</string>
+    <string name="profile_account">Account</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Active · manage in Google Play</string>
+    <string name="profile_plus_inactive">Not active · see plans</string>
+    <string name="profile_notifications_sub">Quiet hours 22:00–08:00 · one per day</string>
+    <string name="profile_mydata_sub">Export, delete, how long each tool keeps things</string>
+    <string name="profile_safety">Safety resources</string>
+    <string name="profile_safety_sub">Talk to a human · local lines</string>
+    <string name="profile_support">Support</string>
+    <string name="profile_tail">Self-help, not therapy.</string>
+    <string name="profile_sign_out">Sign out</string>
+
+    <!-- Common -->
+    <string name="common_continue">Continue</string>
+    <string name="common_n_of_m">%1$d of %2$d</string>
+
+    <!-- No Contact -->
+    <string name="nocontact_h1">You’re protecting your peace.</string>
+    <string name="nocontact_lede">Days are counted cumulatively. One moment doesn’t erase your progress.</string>
+    <string name="nocontact_of_last_30">of the last 30 days</string>
+    <string name="nocontact_counter_sub">contact-free · longest run %1$d days · since %2$s</string>
+    <string name="nocontact_legend_free">contact-free</string>
+    <string name="nocontact_legend_urge">urge, held</string>
+    <string name="nocontact_legend_contact">contact</string>
+    <string name="nocontact_next">Next: %1$d days</string>
+    <string name="nocontact_to_go">%1$d to go</string>
+    <string name="nocontact_next_body">“%1$s” — counted on the total, not on a streak.</string>
+    <string name="nocontact_something_happened">Something happened?</string>
+    <string name="nocontact_had_urge">I had an urge</string>
+    <string name="nocontact_had_contact">I had contact</string>
+    <string name="nocontact_log_note">Either way: that’s okay. Logging it opens the SOS tools if you want them. Urges you held are counted for you, never against you.</string>
+    <string name="nocontact_what_counts">What counts as contact</string>
+    <string name="nocontact_rule_profile">Checking their profile</string>
+    <string name="nocontact_rule_note">Checking their profile is logged as an urge, not as contact — you chose that on day 1.</string>
+    <string name="nocontact_social_proof">Tonight, %1$s people kept their space too.</string>
+
+    <!-- No Contact · set up -->
+    <string name="ncs_when_h1">When did your space begin?</string>
+    <string name="ncs_when_lede">The last time you were in touch. Roughly is fine — the count is cumulative, not a stopwatch.</string>
+    <string name="ncs_prev_month">Previous month</string>
+    <string name="ncs_next_month">Next month</string>
+    <string name="ncs_today">Today</string>
+    <string name="ncs_yesterday">Yesterday</string>
+    <string name="ncs_week_ago">A week ago</string>
+    <string name="ncs_month_ago">About a month</string>
+    <string name="ncs_dont_remember">Don’t remember</string>
+    <string name="ncs_rule_h1">What counts as contact for you?</string>
+    <string name="ncs_rule_lede">Your rule. Everything unticked is logged as an urge — counted for you, never against you.</string>
+    <string name="rule_messages">Messages</string>
+    <string name="rule_calls">Calls</string>
+    <string name="rule_meeting">Meeting up</string>
+    <string name="rule_reacting">Reacting to their posts</string>
+    <string name="rule_profile">Checking their profile</string>
+    <string name="rule_profile_hint">Most people leave this as an urge</string>
+    <string name="ncs_rule_note">Pre-filled from onboarding. Change it any time from the No Contact screen.</string>
+    <string name="ncs_start_counting">Start counting</string>
+
+    <!-- Breathe -->
+    <string name="breathe_h1">Sixty seconds. One button.</string>
+    <string name="breathe_ready">Ready</string>
+    <string name="breathe_well_done">Well done.</string>
+    <string name="breathe_how_now">How does it feel now?</string>
+    <string name="breathe_left">%1$d s left</string>
+    <string name="breathe_start">Start</string>
+    <string name="breathe_again">Again</string>
+    <string name="breathe_skip">Skip</string>
+    <string name="breathe_static_version">Static version</string>
+    <string name="breathe_animated_version">Animated version</string>
+
+    <!-- Roadmap -->
+    <string name="roadmap_retake">Retake</string>
+    <string name="roadmap_h1">Where you are, in verbs.</string>
+    <string name="roadmap_lede">Five states, not a race. Moving back for a day is normal.</string>
+    <string name="roadmap_here_since">here since %1$s</string>
+    <string name="roadmap_feel_body">Feelings lead right now. Notifications, memories and silence all sound louder than they are. Nothing is wrong with you — this is the hardest stretch, and it passes.</string>
+    <string name="roadmap_what_helps">What helps now</string>
+    <string name="roadmap_tonight_task">Tonight’s task · 30-day action plan ›</string>
+    <string name="roadmap_the_path">The path</string>
+    <string name="roadmap_now">Now</string>
+    <string name="roadmap_next">Next</string>
+    <string name="stage_feel">Feel</string>
+    <string name="stage_feel_sub">Get through the urge. Tonight is the unit of time.</string>
+    <string name="stage_understand">Understand</string>
+    <string name="stage_understand_sub">See the pattern: when it hits, what you tell yourself.</string>
+    <string name="stage_rebuild">Rebuild</string>
+    <string name="stage_rebuild_sub">Your evenings, your places, your people — back one by one.</string>
+    <string name="stage_grow">Grow</string>
+    <string name="stage_grow_sub">Know what you want next time, and what you won’t accept.</string>
+    <string name="stage_open">Open</string>
+    <string name="stage_open_sub">Room for someone new — on your terms.</string>
+    <string name="stage_feel_line">Feelings lead right now. That’s the hardest stretch, and it passes.</string>
+    <string name="stage_understand_line">You’re starting to see the pattern — when it hits, what you tell yourself.</string>
+    <string name="stage_rebuild_line">Your evenings, your places, your people are coming back one by one.</string>
+    <string name="stage_grow_line">You know more about what you want next time — and what you won’t accept.</string>
+    <string name="stage_open_line">There’s room for someone new, on your terms and at your pace.</string>
+    <string name="roadmap_attachment">Attachment lens</string>
+    <string name="roadmap_hypothesis">Hypothesis</string>
+    <string name="roadmap_attachment_body">Your answers lean anxious: reassurance-seeking after silence. That’s a style, not a flaw — and it shapes which tasks we suggest first.</string>
+    <string name="roadmap_how_we_read">How we read this ›</string>
+    <string name="roadmap_talk_human">Talk to a human ›</string>
+
+    <!-- Milestones -->
+    <string name="milestones_h1">Counted on the total.</string>
+    <string name="milestones_lede">%1$d contact-free days so far. A slip pauses the count for a day — it never sends you back to zero.</string>
+    <string name="milestones_next">Next: %1$s</string>
+    <string name="milestones_pace">%1$d of %2$d · about %3$d days at your pace</string>
+    <string name="milestones_tail">No badge is ever taken away.</string>
+    <string name="milestone_days_eyebrow">%1$d contact-free days</string>
+    <string name="milestone_reached_lede">%1$s Counted on the total, so this one is yours for good.</string>
+    <string name="milestone_since_day1">Since day 1</string>
+    <string name="milestone_recap">Two urges held. One slip on 3 Sep — and you came back the next evening. That’s the part that counts.</string>
+    <string name="milestone_next_line">Next: %1$s · %2$d days at your pace.</string>
+    <string name="milestone_keep_going">Keep going</string>
+    <string name="milestone_share">Share (no numbers about them)</string>
+
+    <!-- Programs / Program day / Course / Lesson -->
+    <string name="common_more">More</string>
+    <string name="programs_h1">One small task a day.</string>
+    <string name="programs_lede">Each program gives Home one task. Starting a task happens here, inside the program.</string>
+    <string name="programs_active">Active</string>
+    <string name="programs_slots">%1$d of %2$d slots</string>
+    <string name="programs_today_prefix">Today:</string>
+    <string name="programs_tonight_prefix">Tonight:</string>
+    <string name="programs_paused">Paused</string>
+    <string name="programs_resume">Resume</string>
+    <string name="programs_start">Start a program</string>
+    <string name="programs_tail">Three active at most. Fewer is fine.</string>
+    <string name="pd_why">Why this helps</string>
+    <string name="pd_how">How</string>
+    <string name="pd_start">Start · %1$d min</string>
+    <string name="pd_not_tonight">Not tonight</string>
+    <string name="course_save_later">Save for later</string>
+    <string name="course_about">About</string>
+    <string name="course_steps">Steps</string>
+    <string name="course_continue_step">Continue · Step %1$d</string>
+    <string name="lesson_one_choice">One small choice</string>
+    <string name="lesson_done_next">Done · next step</string>
+
+    <!-- Notifications -->
+    <string name="ntf_h1">One a day, never at night.</string>
+    <string name="ntf_lede">That’s the default. You can have fewer. We never send “you’re about to lose your streak” — there is no streak to lose.</string>
+    <string name="ntf_quiet_hours">Quiet hours</string>
+    <string name="ntf_quiet_sub">Nothing arrives in this window — including the daily task</string>
+    <string name="ntf_from">From</string>
+    <string name="ntf_until">Until</string>
+    <string name="ntf_quiet_note">Your hardest hour is 22:00–23:59 — the window covers it. Peak from your patterns report.</string>
+    <string name="ntf_what_you_get">What you get</string>
+    <string name="ntf_task">Tonight’s task</string>
+    <string name="ntf_task_sub">One line, at 21:30 · from your active programs</string>
+    <string name="ntf_checkin">Check-in nudge</string>
+    <string name="ntf_checkin_sub">Only if you haven’t opened the app by 20:00</string>
+    <string name="ntf_milestones">Milestones</string>
+    <string name="ntf_milestones_sub">When a cumulative milestone is reached</string>
+    <string name="ntf_coach">Coach reflections</string>
+    <string name="ntf_coach_sub">A weekly patterns note, Sunday morning</string>
+    <string name="ntf_offers">Offers</string>
+    <string name="ntf_offers_sub">Plus discounts. Off by default.</string>
+    <string name="ntf_cap_note">Cap: one push per day, whichever comes first. Milestones don’t count toward the cap.</string>
+    <string name="ntf_tail">You can turn everything off and Lovence still works.</string>
+
+    <!-- My data -->
+    <string name="md_h1">What we keep, and for how long.</string>
+    <string name="md_lede">Everything below is yours. Export it, shorten it, or delete it — per tool or all at once.</string>
+    <string name="md_per_tool">Per tool</string>
+    <string name="md_tool_note">Tap a tool to shorten how long it keeps things, or to clear it.</string>
+    <string name="md_coach">The coach</string>
+    <string name="md_coach_body">The coach’s memory comes only from what’s listed above. Nothing is sold. Replies are written by our AI providers, who don’t use your words to train their models.</string>
+    <string name="md_how_ai_works">How the AI works ›</string>
+    <string name="md_actions">Actions</string>
+    <string name="md_export">Export everything</string>
+    <string name="md_export_sub">A readable file, sent to your email in a few minutes</string>
+    <string name="md_reset_memory">Reset the coach’s memory</string>
+    <string name="md_reset_memory_sub">Keeps your entries, forgets what it learned</string>
+    <string name="md_delete_all">Delete all my data</string>
+    <string name="md_delete_all_sub">Account too. Asks twice. Can’t be undone.</string>
+    <string name="md_privacy">Privacy policy · updated %1$s</string>
+    <string name="md_read">Read ›</string>
+
+    <!-- Safety -->
+    <string name="safety_quick_exit">Quick exit</string>
+    <string name="safety_h1">You don’t have to carry this alone tonight.</string>
+    <string name="safety_lede">Lovence is self-help, not therapy. These people are real, free and awake.</string>
+    <string name="safety_right_now">Right now · %1$s</string>
+    <string name="safety_text">Text</string>
+    <string name="safety_call">Call</string>
+    <string name="safety_danger">If you’re in immediate danger, call %1$s.</string>
+    <string name="safety_danger_local">If you’re in immediate danger, call your local emergency number.</string>
+    <string name="safety_right_now_anywhere">Right now</string>
+    <string name="safety_directory">Find a helpline</string>
+    <string name="safety_directory_sub">A worldwide directory of free, confidential lines · findahelpline.com</string>
+    <string name="safety_open">Open</string>
+    <string name="safety_choose_country">Choose a country</string>
+    <string name="safety_other_country">Somewhere else</string>
+    <string name="safety_friend_draft">Hey — tonight’s been hard. Could you call or text me when you can?</string>
+    <string name="safety_change_country">Not here? Change country ›</string>
+    <string name="safety_someone">Someone who knows you</string>
+    <string name="safety_text_friend">Text a friend</string>
+    <string name="safety_text_friend_sub">We’ll draft one honest line — you send it, or not</string>
+    <string name="safety_therapist">Find a therapist</string>
+    <string name="safety_therapist_sub">Directories, sliding-scale options</string>
+    <string name="safety_breathe">Breathe with me for a minute</string>
+
+    <!-- Thought Journal -->
+    <string name="journal_h1">Make space for your thoughts.</string>
+    <string name="journal_lede">Situation → thought → feeling → reframe. About three minutes, and it remembers.</string>
+    <string name="journal_lede_empty">Situation → thought → feeling → reframe. About three minutes.</string>
+    <string name="journal_whats_on_mind">What’s on your mind right now?</string>
+    <string name="journal_new_entry">New entry</string>
+    <string name="journal_coach_note">The coach will link it to what you wrote before — nothing leaves your account.</string>
+    <string name="journal_this_week">This week</string>
+    <string name="journal_n_entries">%1$d entries</string>
+    <string name="journal_entries">Entries</string>
+    <string name="journal_all_n">All %1$d ›</string>
+    <string name="journal_thought_label">Thought:</string>
+    <string name="journal_reframe_label">Reframe:</string>
+    <string name="journal_empty_h">Nothing here yet — that’s the point.</string>
+    <string name="journal_empty_sub">The first entry is usually the loudest thought of the evening. Patterns show up after three or four.</string>
+    <string name="journal_private_lead">Private by default.</string>
+    <string name="journal_private_body">Entries stay in your account; the coach reads them only to reflect back. Delete anything, any time, in My data.</string>
+    <string name="journal_write_first">Write the first one</string>
+    <string name="journal_not_now_breathe">Not now — just breathe</string>
+    <string name="dev_show_empty">Show the empty state (prototype)</string>
+
+    <!-- Journal entry -->
+    <string name="je_step1">1 · Situation</string>
+    <string name="je_step2">2 · Thought</string>
+    <string name="je_step3">3 · Feeling</string>
+    <string name="je_step4">4 · Reframe</string>
+    <string name="je_step5">5 · Reflection</string>
+    <string name="je_saved">Saved</string>
+    <string name="je_t1">What happened?</string>
+    <string name="je_t2">What went through your mind?</string>
+    <string name="je_t3">How did it feel?</string>
+    <string name="je_t4">Let’s look at the thought again.</string>
+    <string name="je_t5">Something you might not have noticed.</string>
+    <string name="je_t6">Kept.</string>
+    <string name="je_s1">One line is enough.</string>
+    <string name="je_s2">The first thought, unedited. It doesn’t have to be fair.</string>
+    <string name="je_s3">Pick what fits. Strength: slide it.</string>
+    <string name="je_s4">The coach names the pattern. You write the truer version.</string>
+    <string name="je_s6">Entry 24. You can find it under Entries any time.</string>
+    <string name="je_or_your_words">Or in your words</string>
+    <string name="je_consent_lead">Stays in your account.</string>
+    <string name="je_consent_body">The coach reads it to reflect back — nothing is shared with anyone, and you can delete any entry in My data.</string>
+    <string name="je_raw_hint">The raw version helps more than the polite one.</string>
+    <string name="je_how_strong">How strong, right now</string>
+    <string name="je_barely">barely</string>
+    <string name="je_n_of_10">%1$d of 10</string>
+    <string name="je_all_of_me">all of me</string>
+    <string name="je_truer_version">A truer, kinder version</string>
+    <string name="je_starter_hint">Starter from your own reframe on %1$s. Edit freely.</string>
+    <string name="je_feeling_now">Feeling now: %1$s · %2$d of 10 (was %3$d)</string>
+    <string name="je_scope">Self-help, not therapy. If tonight is heavier than that — talk to a human.</string>
+    <string name="je_breathe_minute">Breathe for a minute</string>
+    <string name="je_breathe_minute_sub">Before you put the phone down</string>
+    <string name="je_log_urge">Log it as an urge you held</string>
+    <string name="je_log_urge_sub">Counts for you, never against you</string>
+    <string name="je_save_reframe">Save reframe</string>
+    <string name="je_keep_entry">Keep this entry</string>
+    <string name="je_back_to_journal">Back to journal</string>
+    <string name="je_skip_step">Skip this step</string>
+
+    <!-- Patterns -->
+    <string name="pt_seg_week">This week</string>
+    <string name="pt_seg_month">Month</string>
+    <string name="pt_seg_since">Since %1$s</string>
+    <string name="pt_h1">%1$s, in plain words.</string>
+    <string name="pt_lede">Written by the coach from your check-ins, journal and No Contact log. Nothing here is a grade.</string>
+    <string name="pt_when_it_hits">When it hits</string>
+    <string name="pt_sos_journal_by_hour">SOS + journal, by hour</string>
+    <string name="pt_quiet_legend">Quiet hours 22:00–08:00</string>
+    <string name="pt_peak_note">Peak at 22:00–23:59 · a smaller bump at 8 am. Quiet hours already cover the peak; the morning one is new.</string>
+    <string name="pt_how_heart_felt">How your heart felt</string>
+    <string name="pt_checkins">%1$d of %2$d check-ins</string>
+    <string name="pt_thoughts_back">Thoughts that came back</string>
+    <string name="pt_journal_link">Journal ›</string>
+    <string name="pt_space_kept">Space kept</string>
+    <string name="pt_nocontact_link">No Contact ›</string>
+    <string name="pt_contact_free">contact-free</string>
+    <string name="pt_urges_held">urges held</string>
+    <string name="pt_messages_sent">messages sent</string>
+    <string name="pt_one_thing">One thing to try next week</string>
+    <string name="pt_set_it">Set it</string>
+    <string name="pt_not_now">Not now</string>
+    <string name="pt_keep_week">Okay, we’ll keep it for another week.</string>
+    <string name="pt_undo">Undo</string>
+    <string name="pt_signature">— your coach</string>
+    <string name="pt_scope">Part of Plus · self-help, not therapy.</string>
+
+    <!-- Clarity · safety gate -->
+    <string name="cs_title">Before we start</string>
+    <string name="cs_eyebrow">Clarity plan · 14 days</string>
+    <string name="cs_h1">First, one honest minute.</string>
+    <string name="cs_lede">Thinking about reconnecting is allowed. But some relationships shouldn’t be reconsidered, and we’d rather ask now than build a plan around one.</string>
+    <string name="cs_question">In that relationship, did any of these happen — even once?</string>
+    <string name="cs_i1">They hit, kicked, pushed, or physically hurt me</string>
+    <string name="cs_i2">They pressured or forced me into sex</string>
+    <string name="cs_i3">They often insulted, humiliated, or put me down</string>
+    <string name="cs_i4">I was afraid of them, or of what they’d do</string>
+    <string name="cs_i5">They controlled my money, phone, or who I saw</string>
+    <string name="cs_i6">They threatened to hurt me, themselves, or someone I care about</string>
+    <string name="cs_unsure">I’m not sure</string>
+    <string name="cs_none">None of these</string>
+    <string name="cs_warn_h">Then this plan isn’t the right tool.</string>
+    <string name="cs_warn_unsure">If you’re not sure, talk it through first.</string>
+    <string name="cs_warn_body">What you describe is abuse, and clarity about going back isn’t something an app should help with. People who know this well can — for free, tonight, and without judging you.</string>
+    <string name="cs_warn_lines">National Domestic Violence Hotline: call 1-800-799-7233 or text START to 88788. Free, 24/7. In danger right now? Call 911.</string>
+    <string name="cs_scope">This step can’t be skipped and we ask it every time the plan is started. Your answer is not stored.</string>
+    <string name="cs_continue">Continue to the questions</string>
+    <string name="cs_answer_to_continue">Answer above to continue</string>
+
+    <!-- Clarity · quiz -->
+    <string name="cq_eyebrow">Clarity · before the plan</string>
+    <string name="cq_free_placeholder">For example: talking without fighting, rebuilding trust, respecting boundaries…</string>
+    <string name="cq_free_hint">Think about what would have to be different — not what you wish would happen.</string>
+    <string name="cq_see_result">See what this says</string>
+
+    <!-- Clarity · result -->
+    <string name="cr_what_you_told">What you told us</string>
+    <string name="cr_your_focus">Your focus</string>
+    <string name="cr_possible_h">Worth exploring — slowly.</string>
+    <string name="cr_possible_lede">A reason to look, not a reason to rush.</string>
+    <string name="cr_possible_focus">Whether both of you are willing to address what caused it — not whether you still miss each other.</string>
+    <string name="cr_notyet_h">Not yet. Distance first.</string>
+    <string name="cr_notyet_lede">Reconnecting from here usually means more hurt, not more clarity.</string>
+    <string name="cr_notyet_focus">30 days of space, one small task a night. Then decide with a clearer head.</string>
+    <string name="cr_notyet_comfort">You can retake this in 30 days. The answers may look different.</string>
+    <string name="cr_boundary_h">They asked for space. That’s an answer.</string>
+    <string name="cr_boundary_lede">Believing them is the kindest move — for them and for you. This plan can’t help you change their mind, and it shouldn’t try.</string>
+    <string name="cr_boundary_focus">Space for you, not a strategy for them. One small task a night.</string>
+    <string name="cr_boundary_comfort">Missing them is real. We can help with that part, one night at a time.</string>
+    <string name="cr_scope_possible">Not a prediction of what they’ll do. Self-help, not therapy.</string>
+    <string name="cr_scope_other">You don’t have to make a decision right now. Self-help, not therapy.</string>
+    <string name="cr_build_plan">Build my 14-day clarity plan</string>
+    <string name="cr_sit_with_this">Sit with this first</string>
+    <string name="cr_start_nocontact">Start with No Contact</string>
+    <string name="cr_text_anyway">I want to text them anyway → SOS</string>
+
+    <!-- Clarity · plan -->
+    <string name="cp_h1">Find out what you actually want — before you text.</string>
+    <string name="cp_lede">14 days, one task a day. Not a plan to get them back. A plan to decide with a clear head. Either answer is a good one.</string>
+    <string name="cp_how_it_works">How it works</string>
+    <string name="cp_day12_rule">Day 12 = one message, max</string>
+    <string name="cp_the_14_days">The 14 days</string>
+    <string name="cp_scope">Every day pairs with the No Contact counter. Shown because your goal is “clarity”; distance-first tools stay one tap away in SOS. Self-help, not therapy.</string>
+    <string name="cp_start_day1">Start Day 1</string>
+
+    <!-- Clarity · day -->
+    <string name="cd_keep_for_day14">Keep it for Day 14</string>
+    <string name="cd_tonight_want">Tonight, what do you want most?</string>
+    <string name="cd_one_line">In one line. You’ll read it again on Day 14.</string>
+    <string name="cd_done_tonight">Done for tonight</string>
+    <string name="cd_sort_n">Sort %1$d memories</string>
+    <string name="cd_n_left">%1$d left</string>
+    <string name="cd_i_miss_this">I miss this</string>
+    <string name="cd_this_hurt">This hurt</string>
+    <string name="cd_what_you_sorted">What you sorted</string>
+    <string name="cd_sorted_note">Missing someone doesn’t automatically mean it was working.</string>
+    <string name="cd_what_i_miss">What I miss</string>
+    <string name="cd_what_hurt">What hurt</string>
+    <string name="cd_sort_hint">Common ones to start with. Tap a sorted one to put it back.</string>
+    <string name="cd_keep_unsent">Keep it unsent</string>
+    <string name="cd_release_hint">Saved with your unsent letters from SOS. Only you can read it.</string>
+    <string name="cd_never_sent_lead">Never sent, never shared.</string>
+    <string name="cd_never_sent_body">Delete it any time in My data.</string>
+    <string name="cd_what_happened">What happened</string>
+    <string name="cd_instead_of">Instead of</string>
+    <string name="cd_next_time">Next time I would</string>
+    <string name="cd_keep_see_choices">Keep it · see my choices</string>
+    <string name="cd_on_day1_you_wrote">On Day 1, you wrote</string>
+    <string name="cd_example_note">Example — on a real Day 14 this is your own line.</string>
+    <string name="cd_dear_day1">Dear Day‑1 me,</string>
+    <string name="cd_start_anywhere">Start anywhere.</string>
+    <string name="cd_next_choose">Next, you’ll choose: one calm message, more space, or closure — with the plan’s notes beside you.</string>
+    <string name="explore_open_clarity">Open the Clarity plan (prototype) ›</string>
+
+    <!-- No Contact · start state + data -->
+    <string name="nocontact_start_h1">Take space, with support.</string>
+    <string name="nocontact_start_lede">We count the days you kept your space — cumulatively. A slip is logged, not punished.</string>
+    <string name="nocontact_start_counter_sub">Your first contact-free day starts tonight.</string>
+    <string name="nocontact_from_onboarding">from onboarding</string>
+    <string name="nocontact_profile_hint">Logged as an urge instead</string>
+    <string name="nocontact_start_tonight">Start counting tonight</string>
+    <string-array name="contact_rule_names">
+        <item>Messages</item>
+        <item>Calls</item>
+        <item>Meeting up</item>
+        <item>Reacting to their posts</item>
+        <item>Checking their profile</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>First Step</item>
+        <item>One Week Strong</item>
+        <item>Building Momentum</item>
+        <item>One Month Milestone</item>
+        <item>Emotional Balance</item>
+        <item>Inner Growth</item>
+        <item>New Chapter</item>
+        <item>Stronger Than Before</item>
+        <item>Fully Reclaimed</item>
+    </string-array>
+
+    <string name="tool_no_contact_sub_counted">%1$d of the last 30 days · take space, with support</string>
+    <plurals name="milestone_recap_urges"><item quantity="one">%1$d urge held</item><item quantity="other">%1$d urges held</item></plurals>
+    <string name="milestone_recap_counts">%1$d urges held, %2$d slips — and you kept coming back. That’s the part that counts.</string>
+
+    <string name="journal_week_quiet">A quiet week so far. The first entry is usually the loudest thought of the evening.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Once this week the pattern showed up — %2$s — and you wrote a truer version. That’s how it starts.</item>
+        <item quantity="other">%1$d times this week the same pattern showed up — %2$s. Each time you wrote a truer version. It’s becoming yours.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× this week</string>
+    <string name="je_distortion_explainer">“%1$s” is a guess about what’s happening on their side. What you actually know is smaller than that — the rest you filled in.</string>
+    <string name="je_reflection_with_past">%2$s has come up %1$d times this week — and each time you talked yourself out of it within a few lines. Last time you wrote:</string>
+    <string name="je_reflection_close">That’s not a coincidence. That’s a skill forming.</string>
+    <string name="je_reflection_first">First time you named %1$s here. Naming it is most of the work; next time the reframe will come faster.</string>
+    <string name="je_waiting_situation">Pick or write what happened</string>
+    <string name="je_waiting_thought">Write the thought to continue</string>
+
+    <string name="md_export_sub_local">A readable text you can save or send anywhere</string>
+    <string name="md_confirm1_title">Delete everything?</string>
+    <string name="md_confirm1_body">%1$d journal entries, %2$d unsent letters, %3$d reasons, your No Contact count and your settings. This can’t be undone.</string>
+    <string name="md_confirm1_cta">Yes, delete it all</string>
+    <string name="md_confirm2_title">Last check.</string>
+    <string name="md_confirm2_body">Everything goes, including %2$d letters only you could read. You can start again tonight if you want to.</string>
+    <string name="md_confirm2_cta">Delete, I’m sure</string>
+    <string name="md_keep_my_data">Keep my data</string>
+
+    <string name="profile_patterns_none">No check-ins yet this week. The first one is on Home — one tap.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">One check-in this week. The coach reads patterns after three or four.</item>
+        <item quantity="other">%1$d check-ins this week. The coach’s reading of them arrives with the weekly report.</item>
+    </plurals>
+
+    <string name="programs_lede_empty">Pick one program. Home will show its task for tonight; Start happens here.</string>
+    <string name="programs_empty_sub">No programs running. One is plenty to begin with.</string>
+    <string name="programs_for_stage">For the %1$s stage</string>
+    <string name="programs_recommended">Recommended</string>
+    <string name="programs_day1_tonight">Day 1 tonight.</string>
+    <string name="programs_start_30">Start the 30-day plan</string>
+    <string name="programs_next_step">Next step</string>
+    <string name="programs_next_prefix">Next:</string>
+    <string name="programs_steps_done">%1$d of %2$d steps</string>
+    <string name="programs_day_of">Day %1$d of %2$d</string>
+    <string name="programs_ends">Ends %1$s</string>
+    <string name="programs_no_rush">Paused · no rush</string>
+    <string name="programs_pause">Pause program</string>
+    <string name="programs_done_skipped">%1$d done · %2$d skipped</string>
+    <string name="pd_start_plain">Start</string>
+    <string name="pd_done_tonight">Done for tonight</string>
+    <string name="pd_do_it_anyway">Do it anyway</string>
+    <string name="course_n_done">%1$d of %2$d done</string>
+    <string name="course_finished">Finished · back to programs</string>
+    <string name="home_no_programs">No program running. Pick one under All programs — one is plenty.</string>
+    <string name="home_paused_task">Paused — pick up whenever you like.</string>
+    <string name="home_done_today">Done today</string>
+    <string name="explore_no_programs">Nothing running yet. Pick one under All programs.</string>
+
+    <string name="ntf_channel_name">Daily nudge</string>
+    <string name="ntf_channel_desc">One a day at most, never in quiet hours.</string>
+    <string name="ntf_push_checkin_title">How’s your heart today?</string>
+    <string name="ntf_push_checkin_body">One tap. There is no streak to lose.</string>
+    <string name="ntf_push_task_title">Tonight · %1$s</string>
+    <plurals name="ntf_push_milestone_title">
+        <item quantity="one">%1$d contact-free day</item>
+        <item quantity="other">%1$d contact-free days</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Cumulative. Nothing got reset.</string>
+    <string name="ntf_push_coach_title">Your week in patterns</string>
+    <string name="ntf_push_coach_body">Three check-ins or more — the coach has a short note for you.</string>
+    <string name="legal_privacy">Privacy</string>
+    <string name="legal_terms">Terms</string>
+    <string name="legal_refund">Refunds</string>
+    <string name="md_privacy_short">Privacy policy</string>
+    <string name="support_mail_subject">Lovence Android · support</string>
+    <string name="je_coach_reading">Reading your thought…</string>
+    <string name="je_starter_coach">A starter from the coach. Edit freely — your words win.</string>
+    <string name="pd_takeaways">Takeaways</string>
+    <string name="pd_mission">Tonight’s mission</string>
+    <string name="cdf_continue">Continue</string>
+    <string name="cdf_done_tonight">Done for tonight</string>
+    <string name="cdf_insight">Insight break</string>
+    <string name="cdf_pick_up_to">Pick up to %1$d.</string>
+    <string name="cdf_mood_title">How do you feel about the breakup today?</string>
+    <string name="cdf_mood_line">One tap. It joins your check-ins.</string>
+    <string name="cdf_compare_title">Compare yourself.</string>
+    <string name="cdf_compare_day1">On Day 1 I felt</string>
+    <string name="cdf_compare_today">On Day %1$d I feel</string>
+    <string name="cdf_no_mood_yet">No check-in recorded yet.</string>
+    <string name="cdf_seconds_left">%1$d s · stay with it</string>
+    <string name="cdf_timer_done">You stayed with it.</string>
+    <string name="cdf_changes_title">What would you do differently?</string>
+    <string name="cdf_changes_line">Complete the sentences with actions that depend on you. One is enough.</string>
+    <string name="cdf_when">When…</string>
+    <string name="cdf_when_placeholder">they don’t reply for a day</string>
+    <string name="cdf_will">I will…</string>
+    <string name="cdf_will_placeholder">wait, and not send a second message</string>
+    <string name="cdf_save_changes">Save my changes</string>
+    <string name="cdf_my_changes">My changes</string>
+    <string name="cp_finished">Back to the plan</string>
+    <string name="cp_continue_day">Continue · Day %1$d</string>
+    <string name="ob_continue">Continue</string>
+    <string name="ob_see_result">See where I am</string>
+    <string name="ob_your_goal">Your goal</string>
+    <string name="ob_eyebrow_feeling">Right now</string>
+    <string name="ob_eyebrow_loop">The loop</string>
+    <string name="ob_eyebrow_goal">Your goal</string>
+    <string name="ob_eyebrow_time">Time</string>
+    <string name="ob_eyebrow_nocontact">No Contact</string>
+    <string name="ob_eyebrow_quiet">Quiet hours</string>
+    <string name="ob_feeling_title">How are you feeling right now?</string>
+    <string name="ob_feeling_line">No wrong answers. This only shapes where we start.</string>
+    <string name="ob_feeling_cant_accept">I still can’t accept it’s over</string>
+    <string name="ob_feeling_miss_them">I miss them every day</string>
+    <string name="ob_feeling_moving_on">I’m trying to move on</string>
+    <string name="ob_feeling_better">I’m feeling a little better</string>
+    <string name="ob_feeling_new_chapter">I’m ready for a new chapter</string>
+    <string name="ob_loop_title">What happens most on a hard evening?</string>
+    <string name="ob_loop_line">Pick everything that sounds familiar.</string>
+    <string name="ob_loop_text">I want to text them</string>
+    <string name="ob_loop_profile">I check their profile</string>
+    <string name="ob_loop_replay">I replay what went wrong</string>
+    <string name="ob_loop_blame">I blame myself</string>
+    <string name="ob_loop_hurts">Everything just hurts</string>
+    <string name="ob_goal_title">What do you want from the next few weeks?</string>
+    <string name="ob_goal_line">You can change this any time in You. It decides what we show — and what we don’t.</string>
+    <string name="ob_goal_edit_line">This decides what we show — and what we don’t.</string>
+    <string name="ob_time_title">How long since the breakup?</string>
+    <string name="ob_time_line">Roughly is fine.</string>
+    <string name="ob_time_days">Days</string>
+    <string name="ob_time_weeks">A few weeks</string>
+    <string name="ob_time_months">One to three months</string>
+    <string name="ob_time_longer">Longer</string>
+    <string name="ob_rule_title">What counts as contact for you?</string>
+    <string name="ob_rule_line">This is your rule. You can edit it later.</string>
+    <string name="ob_hardest_title">When is it hardest?</string>
+    <string name="ob_hardest_line">We’ll be gentler then — and never send anything at night.</string>
+    <string name="ob_hardest_night">Late at night</string>
+    <string name="ob_hardest_mornings">Mornings</string>
+    <string name="ob_hardest_weekends">Weekends</string>
+    <string name="ob_hardest_post">When they post something</string>
+    <string name="ob_result_from_answers">From your answers</string>
+    <string name="ob_result_title">You’re in the %1$s stage.</string>
+    <string name="ob_result_stage_of">%1$s, stage %2$d of %3$d</string>
+    <string name="ob_result_looks_like">What it looks like</string>
+    <string name="ob_obs_night">You said late evenings are the hardest hour.</string>
+    <string name="ob_obs_mornings">You said mornings are the hardest — the first minutes after waking.</string>
+    <string name="ob_obs_weekends">You said weekends are the hardest, when the days have less shape.</string>
+    <string name="ob_obs_post">You said it’s hardest when they post something. That’s a trigger, not a sign.</string>
+    <string name="ob_obs_text">Wanting to text them is the loudest pull. Wanting isn’t the same as doing.</string>
+    <string name="ob_obs_profile">Checking their profile feels automatic. It’s the reward loop, not weakness.</string>
+    <string name="ob_obs_replay">Replaying what went wrong is your mind looking for an answer — not proof you failed.</string>
+    <string name="ob_obs_blame">You’re blaming yourself a lot right now. That part deserves a gentler voice.</string>
+    <string name="ob_obs_hurts">Everything hurting at once is what this stretch feels like. It doesn’t stay this loud.</string>
+    <string name="ob_obs_stage_feel">The goal for now is small: get through tonight. Understanding comes next.</string>
+    <string name="ob_obs_stage_understand">You’re starting to see the pattern. Next is noticing it when it shows up.</string>
+    <string name="ob_obs_stage_rebuild">There’s room to rebuild your evenings now — one at a time.</string>
+    <string name="ob_obs_stage_grow">You’re ready to think about what you want next — on your terms.</string>
+    <string name="ob_result_tonight">One thing for tonight</string>
+    <string name="ob_result_tonight_line">Everything else can wait.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Put the phone in another room for 30 minutes.</string>
+    <string name="ob_task_write">Write the loudest thought down once, in the Thought Journal.</string>
+    <string name="ob_task_breathe">Breathe for one minute before bed.</string>
+    <string name="ob_result_not_therapy">Self-help, not therapy.</string>
+    <string name="ob_result_start">Start with tonight</string>
+    <string name="ob_result_skip">Skip for now</string>
+</resources>
