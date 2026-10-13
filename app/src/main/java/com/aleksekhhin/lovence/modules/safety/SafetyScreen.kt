@@ -75,7 +75,7 @@ fun SafetyScreen(nav: NavigationManager = koinInject()) {
                     Eyebrow(if (country != null) stringResource(R.string.safety_right_now, country.name) else stringResource(R.string.safety_right_now_anywhere))
                     if (country != null) {
                         country.lines.forEach { line ->
-                            LineCard(line.name, line.detail, stringResource(if (line.isText) R.string.safety_text else R.string.safety_call), if (line.primary) ButtonVariant.Sos else ButtonVariant.Secondary) { open(line.uri) }
+                            LineCard(line.name, stringResource(line.detailRes), stringResource(if (line.isText) R.string.safety_text else R.string.safety_call), if (line.primary) ButtonVariant.Sos else ButtonVariant.Secondary) { open(line.uri) }
                         }
                         Text(stringResource(R.string.safety_danger, country.emergencyNumber), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                     } else {

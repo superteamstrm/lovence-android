@@ -74,7 +74,14 @@ fun ClaritySafetyScreen(nav: NavigationManager = koinInject()) {
                         Column(Modifier.semantics { liveRegion = LiveRegionMode.Polite }, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             Text(stringResource(if (onlyUnsure) R.string.cs_warn_unsure else R.string.cs_warn_h), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
                             Text(stringResource(R.string.cs_warn_body), style = t.callout, color = c.text2)
-                            Text(stringResource(R.string.cs_warn_lines), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.text)
+                            // The country's own line, not a hardcoded US number — the Safety screen already resolves this.
+                            val country = com.aleksekhhin.lovence.domain.safety.SafetyLines.forDevice()
+                            val line = country?.abuseLine
+                            Text(
+                                if (country != null && line != null) stringResource(R.string.cs_warn_lines, line.name, stringResource(line.detailRes), country.emergencyNumber)
+                                else stringResource(R.string.cs_warn_lines_anywhere),
+                                style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.text,
+                            )
                         }
                     }
                 }

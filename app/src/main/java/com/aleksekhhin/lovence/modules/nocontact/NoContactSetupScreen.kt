@@ -100,7 +100,7 @@ fun NoContactSetupScreen(vm: NoContactViewModel = koinViewModel()) {
                         SurfaceCard {
                             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                                    Text(ym.format(DateTimeFormatter.ofPattern("MMMM yyyy", Locale.ENGLISH)), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
+                                    Text(ym.format(DateTimeFormatter.ofPattern("MMMM yyyy", Locale.getDefault())), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
                                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                         listOf(Icons.Default.ChevronLeft to R.string.ncs_prev_month to -1L, Icons.Default.ChevronRight to R.string.ncs_next_month to 1L).forEach { (pair, delta) ->
                                             Box(Modifier.size(36.dp).background(c.surface, CircleShape).border(1.dp, c.divider, CircleShape).clip(CircleShape).clickableWithHaptics { month = ym.plusMonths(delta).toString() }, contentAlignment = Alignment.Center) { Icon(pair.first, stringResource(pair.second), tint = c.text, modifier = Modifier.size(18.dp)) }

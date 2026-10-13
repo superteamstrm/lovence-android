@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Հետ</string>
+    <string name="common_clear">Մաքրել</string>
+    <string name="common_close">Փակել</string>
+    <string name="common_edit">Խմբագրել</string>
+    <string name="common_done">Պատրաստ է</string>
+    <string name="common_delete">Ջնջել</string>
+    <string name="common_cancel">Չեղարկել</string>
+    <string name="common_save">Պահպանել</string>
+    <string name="common_leave_quietly">Հեռանալ լուռ</string>
+    <string name="tab_home">Գլխավոր</string>
+    <string name="tab_explore">Բացահայտել</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — ուզում եմ գրել նրան</string>
+    <string name="tab_profile">Պրոֆիլ</string>
+    <string name="welcome_title">Բարի գալուստ Lovence։</string>
+    <string name="welcome_lede">Հանգիստ տեղ բաժանումից հետո եկող շաբաթների համար՝ անցկացնել այս երեկոն, հասկանալ օրինաչափությունը, նորից դառնալ ինքդ քեզ։</string>
+    <string name="welcome_scope">Ինքնօգնություն, ոչ թերապիա։ Լռելյայն՝ անձնական։ SOS-ը և մարդկային օգնությունը միշտ անվճար են։</string>
+    <string name="welcome_start">Սկսել</string>
+    <string name="welcome_have_account">Արդեն ունեմ հաշիվ</string>
+    <string name="safety_title">Խոսիր մարդու հետ</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Դադար</string>
+    <string name="sos_pause_h1">Սկզբում պարզապես շնչենք։</string>
+    <string name="sos_pause_lede">Հիմա ոչինչ որոշելու կարիք չկա։</string>
+    <string name="breath_in">Ներշնչում</string>
+    <string name="breath_hold">Պահիր</string>
+    <string name="breath_out">Արտաշնչում</string>
+    <string name="sos_pause_round_note">Դա մեկ շրջան էր։ Ինչ էլ հիմա զգաս, դա նորմալ է։</string>
+    <string name="sos_pause_pause">Դադար</string>
+    <string name="sos_pause_resume">Շարունակել</string>
+    <string name="sos_pause_pause_a11y">Դադարեցնել շնչառությունը</string>
+    <string name="sos_pause_resume_a11y">Շարունակել շնչառությունը</string>
+    <string name="sos_pause_skip">Բաց թողնել շնչառությունը</string>
+    <string name="sos_pause_calmer">Մի փոքր ավելի հանգիստ եմ</string>
+    <string name="sos_talk_human_instead">Ավելի լավ է խոսես մարդու հետ</string>
+    <string name="human_title">Խոսիր մարդու հետ</string>
+    <string name="human_lede">Եթե այս երեկոն ավելի ծանր է, քան բուն բաժանումը, դիմիր որևէ մեկին։ Դա անվճար է և գաղտնի։</string>
+    <string name="human_988">Զանգիր կամ գրիր 988</string>
+    <string name="human_988_sub">Ճգնաժամային գիծ · ԱՄՆ, շուրջօրյա</string>
+    <string name="human_text">Ուղարկիր HOME 741741 համարին</string>
+    <string name="human_text_sub">Crisis Text Line · ԱՄՆ</string>
+    <string name="human_local">Գտիր օգնություն այնտեղ, որտեղ ապրում ես</string>
+    <string name="human_local_sub">Տեղական գծերը քո երկրում</string>
+    <string name="human_friend">Գրիր մեկին, ում վստահում ես</string>
+    <string name="human_friend_sub">Ընկերուհուդ, քրոջդ կամ եղբորդ, ցանկացածին, ում կողքին ապահով ես</string>
+    <string name="human_footnote">Lovence-ը ինքնօգնություն է, ոչ թերապիա կամ շտապ օգնություն։ Ցուցադրվող ռեսուրսները կախված են քո խանութի երկրից և կարող են փոխվել։</string>
+    <string name="leave_title">Քո նամակը ապահով է</string>
+    <string name="leave_body">Այն պահպանված է որպես սևագիր և սպասում է քեզ Չուղարկվածներում։</string>
+    <string name="leave_leave">Հեռանալ</string>
+    <string name="leave_keep_writing">Շարունակել գրել</string>
+    <string name="sos_options_h1">Դեռ ուզո՞ւմ ես գրել նրան։</string>
+    <string name="sos_options_lede">Ընտրիր, թե ինչն է այսօր օգնելու։ Այստեղից ոչինչ չի ուղարկվում։</string>
+    <string name="sos_opt_write">Ավելի լավ է գրիր այստեղ</string>
+    <string name="sos_opt_write_sub">Կմնա քեզ մոտ։ Երբեք չի ուղարկվի։</string>
+    <string name="sos_opt_sim">Տես, թե ինչով կավարտվեր</string>
+    <string name="sos_opt_sim_sub">Այդ խոսակցության ամենահավանական տարբերակը։</string>
+    <string name="sos_opt_reasons">Հիշեցրու, թե ինչու ավարտվեց</string>
+    <string name="sos_opt_reasons_sub">Քո սեփական խոսքերը՝ ավելի պարզ օրից։</string>
+    <string name="sos_opt_breathe">Նորից շնչիր</string>
+    <string name="sos_opt_breathe_sub">Եվս մեկ րոպե, առանց շտապելու։</string>
+    <string name="sos_opt_human">Խոսիր մարդու հետ</string>
+    <string name="sos_opt_human_sub">Անվճար, գաղտնի, հենց հիմա։</string>
+    <string name="sos_options_footnote">Ինքնօգնություն, ոչ թերապիա։ Ոչինչ, ինչ այստեղ գրես, չի ուղարկվի։</string>
+    <string name="sos_vault_title">Չուղարկված</string>
+    <string name="sos_vault_h1">Ասա ամեն ինչ։ Այստեղ։</string>
+    <string name="sos_vault_lede">Քո հաղորդագրությունը չի ուղարկվի։ Պարզապես կստանա ապահով տեղ՝ գոյություն ունենալու համար։</string>
+    <string name="sos_vault_restored">%1$s-ի քո նամակը դեռ այստեղ է։</string>
+    <string name="sos_vault_start_fresh">Սկսել նորից</string>
+    <string name="sos_vault_field_label">Նրան — երբեք չի ուղարկվի</string>
+    <string name="sos_vault_placeholder">Անընդհատ սկսում և ջնջում եմ…</string>
+    <string name="sos_vault_private">Միայն դու կարող ես կարդալ · ջնջիր Չուղարկված նամակներում</string>
+    <string name="sos_vault_cta_waiting">Գրիր մեկ տող, որ պահպանվի</string>
+    <string name="sos_vault_cta">Թող այստեղ</string>
+    <string-array name="sos_vault_starters">
+        <item>Ես քեզ երբեք չասացի</item>
+        <item>Ես կարոտում եմ</item>
+        <item>Դեռ ցավում է, որ</item>
+        <item>Ուզում եմ՝ իմանայիր</item>
+    </string-array>
+    <string name="sos_kept_h1">Լավ։ Հիմա մի՛ ուղարկիր։</string>
+    <string name="sos_kept_body">Դու ընտրեցիր դադարը, ոչ թե արձագանքը։ Դա ուժ է պահանջում — և դա կարևոր է, այսօր և վաղը։</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">այս շաբաթ զսպված ազդակ</item>
+        <item quantity="other">այս շաբաթ զսպված ազդակ</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">օր առանց կապի</item>
+        <item quantity="other">օր առանց կապի</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Պահպանվել է քո չուղարկված նամակներում (%1$d) ›</string>
+    <string name="sos_kept_done">Այսօրվա համար բավական է</string>
+    <string name="sos_kept_write_another">Գրիր ևս մեկը</string>
+    <string name="sos_kept_write_instead">Ավելի լավ է գրիր</string>
+    <string name="sos_letters_title">Չուղարկված նամակներ</string>
+    <string name="sos_letters_h1">Պահված, չուղարկված։</string>
+    <string name="sos_letters_lede">Միայն դու կարող ես կարդալ դրանք։ Հպիր Խմբագրել՝ ցանկացածը ջնջելու համար։</string>
+    <string name="sos_letters_empty">Դեռ ոչինչ չի պահվել։</string>
+    <string name="sos_sim_title">Ինչով կավարտվեր</string>
+    <string name="sos_sim_lede">Մեկ ճանապարհ, թե ինչպես կարող էր անցնել այս երեկոն։</string>
+    <string name="sos_sim_frame_label">Սիմուլյացիա · ոչինչ չի ուղարկվում</string>
+    <string name="sos_sim_frame_a11y">Սիմուլացված խոսակցություն, ոչինչ չի ուղարկվում</string>
+    <string name="sos_sim_q_title">Դեռ ուզո՞ւմ ես ուղարկել։</string>
+    <string name="sos_sim_q_body">Դու արդեն գիտես, թե ինչով է ավարտվում։ Պետք չէ այս երեկո նորից ապրել դա։</string>
+    <string name="sos_sim_keep_unsent">Ոչ — թող մնա չուղարկված</string>
+    <string name="sos_sim_talk">Պետք է որևէ մեկի հետ խոսեմ</string>
+    <string name="sos_reasons_title">Ինչու ավարտվեց</string>
+    <string name="sos_reasons_empty_h1">Գրիր, քանի դեռ պարզ է։</string>
+    <string name="sos_reasons_empty_lede">Ավելի ծանր երեկոներին այստեղ կգտնես քո պատճառները։</string>
+    <string name="sos_reasons_h1">Սա գրել ես ավելի պարզ օրվա ընթացքում։</string>
+    <string name="sos_reasons_lede">Ոչ թե վերքեր բացելու համար — որ հիշես, որ պատճառներ ունեիր։</string>
+    <string name="sos_reasons_written">Գրված է %1$s</string>
+    <string name="sos_reasons_add_more">+ Ավելացրու ևս մեկը հաջորդ անգամվա համար</string>
+    <string name="sos_reasons_add_first">Ավելացրու քո առաջին պատճառը</string>
+    <string name="sos_reasons_leave">Հիշում եմ։ Կթողնեմ այսպես։</string>
+    <string name="sos_reasons_add_title">Ավելացնել պատճառ</string>
+    <string name="sos_reasons_add_hint">Գրիր, քանի դեռ պարզ է։ Կգտնես այն այստեղ ավելի ծանր երեկոներին։</string>
+    <string name="sos_reasons_add_label">Պատճառը, թե ինչու ավարտվեց</string>
+    <string name="sos_reasons_add_placeholder">Այն, ինչ չեմ ուզում մոռանալ, այն է, որ…</string>
+    <string name="common_see_more">Տեսնել ավելին ›</string>
+    <string name="common_see_all">Տեսնել բոլորը ›</string>
+    <string name="common_change">փոխել</string>
+    <string name="stub_line">Այս էկրանը կստեղծվի ավելի ուշ։</string>
+    <string name="goal_distance">հեռավորություն</string>
+    <string name="goal_clarity">պարզություն</string>
+    <string name="goal_unsure">դեռ չգիտեմ</string>
+    <string name="goal_distance_title">Ուզում եմ հեռավորություն նրանից</string>
+    <string name="goal_clarity_title">Ուզում եմ պարզություն՝ վերադառնալ թե ոչ</string>
+    <string name="goal_unsure_title">Անկեղծ ասած, դեռ չգիտեմ</string>
+    <string name="goal_distance_detail">Աջակցություն, առանց կապի, առաջադրանքներ այս երեկոյի համար</string>
+    <string name="goal_clarity_detail">Տասնչորսօրյա պարզության պլան, սկզբում անվտանգության ստուգում</string>
+    <string name="goal_unsure_detail">Սկսում ենք նրանից, որ անցկացնես այս երեկոն</string>
+    <string name="nocontact_title">Առանց կապի</string>
+    <string name="breathe_title">Շնչիր</string>
+    <string name="roadmap_title">Ճանապարհ</string>
+    <string name="milestones_title">Հանգրվաններ</string>
+    <string name="programs_title">Ծրագրեր</string>
+    <string name="course_title">Դասընթաց</string>
+    <string name="journal_title">Մտքերի օրագիր</string>
+    <string name="patterns_title">Օրինաչափություններ</string>
+    <string name="notifications_title">Ծանուցումներ</string>
+    <string name="mydata_title">Իմ տվյալները</string>
+    <string name="clarity_title">Պարզության պլան</string>
+    <string name="later_portrait">Քո ապագա սիրո դիմանկարը</string>
+    <string name="later_findwords">Գտիր բառերը</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Բարի երեկո, %1$s</string>
+    <string name="home_sub">Այսօր բավական է պարզապես անցկացնել այն։</string>
+    <string name="home_stage">Փուլ՝ %1$s</string>
+    <string name="home_programs_active">Ակտիվ ծրագրեր՝ %1$d</string>
+    <string name="home_roadmap_link">Ճանապարհ ›</string>
+    <string name="home_mood_question">Ինչպե՞ս է այսօր սիրտդ։</string>
+    <string name="home_mood_today">Քո սիրտը այսօր</string>
+    <string name="home_mood_change">փոխել</string>
+    <string name="mood_hopeful">Հուսով</string>
+    <string name="mood_calm">Հանգիստ</string>
+    <string name="mood_uncertain">Անորոշ</string>
+    <string name="mood_tired">Հոգնած</string>
+    <string name="mood_sad">Տխուր</string>
+    <string name="home_tonight">Այս երեկո</string>
+    <string name="home_all_programs">Բոլոր ծրագրերը</string>
+    <string name="home_space_for_you">Մի փոքր տարածք քեզ համար</string>
+    <string name="home_here_when">Մենք այստեղ ենք, երբ մեզ պետք ունես</string>
+    <string name="explore_optional">ԲԱՑԱՀԱՅՏԵԼ · ԸՍՏ ՑԱՆԿՈՒԹՅԱՆ</string>
+    <string name="home_tail">Դու բավարար ես։</string>
+    <string name="tool_text_your_ex">Գրիր նախկինին</string>
+    <string name="tool_text_your_ex_sub">Կանգ առ և գտիր ճիշտ բառերը</string>
+    <string name="tool_no_contact">Առանց կապի</string>
+    <string name="tool_no_contact_sub">Վերցրու տարածք՝ աջակցությամբ</string>
+    <string name="tool_journal">Մտքերի օրագիր</string>
+    <string name="tool_journal_sub">Տուր մտքերիդ տարածք · ՃՎԹ</string>
+    <string name="tool_breathe">Շնչիր</string>
+    <string name="tool_breathe_sub">60 վայրկյան, մեկ կոճակ</string>
+    <string name="tool_roadmap">Ճանապարհ</string>
+    <string name="tool_roadmap_sub">Փուլ՝ Զգալ · ինչն է հիմա օգնում</string>
+    <string name="tool_portrait">Քո ապագա սիրո դիմանկարը</string>
+    <string name="tool_portrait_sub">Մի փոքր տարածք երազելու համար</string>
+    <string name="tool_portrait_sub_plus">Մի փոքր տարածք երազելու համար · արդյունքը Plus-ի մաս է</string>
+    <string name="tool_findwords">Գտիր բառերը</string>
+    <string name="tool_findwords_sub">Երբ չգիտես ինչ պատասխանել</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Արտացոլում, ոչ կանխատեսում</string>
+    <string name="explore_sub">Ամեն ինչ այստեղ է, քո տեմպով։</string>
+    <string name="explore_goal_prefix">Դասավորված ըստ քո նպատակի՝</string>
+    <string name="explore_your_programs">Քո ծրագրերը</string>
+    <string name="explore_tools">Գործիքներ</string>
+    <string name="explore_mind_mood">Միտք և տրամադրություն</string>
+    <string name="explore_clarity_hidden">Պարզության պլանը թաքնված է քո նպատակի դեպքում։ Փոխիր նպատակը Դու բաժնում՝ այն տեսնելու համար։</string>
+    <string name="explore_tail">Այստեղ ոչինչ տնային աշխատանք չէ։</string>
+    <string name="program_active">Ակտիվ</string>
+    <string name="program_done_today">Այսօր արված</string>
+    <string name="program_tonight">Այս երեկո</string>
+    <string name="profile_title">Դու</string>
+    <string name="profile_since">%1$s · մեզ հետ %2$s-ից</string>
+    <string name="profile_stage_line">Հիմա զգացմունքներն են առաջնորդում։ Սա ամենադժվար հատվածն է և այն կանցնի։</string>
+    <string name="profile_goal">Նպատակ՝ %1$s</string>
+    <string name="profile_change_goal">փոխել նպատակը</string>
+    <string name="profile_patterns">Քո օրինաչափությունները</string>
+    <string name="profile_full_report">Ամբողջական հաշվետվություն ›</string>
+    <string name="profile_days_of_30">Առանց կապի օրեր վերջին 30-ից՝ %1$d</string>
+    <string name="profile_to_next">Մինչև հաջորդը՝ %1$d</string>
+    <string name="profile_courses">Դասընթացներ</string>
+    <string name="profile_courses_taken">Անցած դասընթացներ</string>
+    <string name="profile_saved">Պահպանված ավելի ուշի համար</string>
+    <string name="profile_account">Հաշիվ</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Ակտիվ · կառավարիր Google Play-ում</string>
+    <string name="profile_plus_inactive">Ոչ ակտիվ · տես փաթեթները</string>
+    <string name="profile_notifications_sub">Լուռ ժամեր 22:00–08:00 · օրը մեկ</string>
+    <string name="profile_mydata_sub">Արտահանում, ջնջում և որքան ժամանակ է յուրաքանչյուր գործիք պահում</string>
+    <string name="profile_safety">Օգնության ռեսուրսներ</string>
+    <string name="profile_safety_sub">Խոսիր մարդու հետ · տեղական գծեր</string>
+    <string name="profile_support">Աջակցություն</string>
+    <string name="profile_tail">Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="common_continue">Շարունակել</string>
+    <string name="common_n_of_m">%1$d %2$d-ից</string>
+    <string name="nocontact_h1">Դու պաշտպանում ես քո խաղաղությունը։</string>
+    <string name="nocontact_lede">Օրերը հաշվվում են կուտակային։ Մեկ պահը չի ջնջում քո առաջընթացը։</string>
+    <string name="nocontact_of_last_30">վերջին 30 օրից</string>
+    <string name="nocontact_counter_sub">առանց կապի · ամենաերկար շարքը %1$d օր · %2$s-ից</string>
+    <string name="nocontact_legend_free">առանց կապի</string>
+    <string name="nocontact_legend_urge">ազդակ, զսպված</string>
+    <string name="nocontact_legend_contact">կապ</string>
+    <string name="nocontact_next">Հաջորդը՝ %1$d օր</string>
+    <string name="nocontact_to_go">ևս %1$d</string>
+    <string name="nocontact_next_body">«%1$s» — հաշվվում է ընդհանուր գումարից, ոչ թե անընդմեջ շարքից։</string>
+    <string name="nocontact_something_happened">Ինչ-որ բան պատահե՞ց։</string>
+    <string name="nocontact_had_urge">Ազդակ ունեցա</string>
+    <string name="nocontact_had_contact">Կապ ունեցա</string>
+    <string name="nocontact_log_note">Ինչ էլ լինի, դա նորմալ է։ Նշումը բացում է SOS գործիքները, եթե ուզում ես։ Զսպված ազդակները հաշվվում են հօգուտ քեզ, երբեք ոչ քո դեմ։</string>
+    <string name="nocontact_what_counts">Ինչն է համարվում կապ</string>
+    <string name="nocontact_rule_profile">Նրա պրոֆիլը դիտելը</string>
+    <string name="nocontact_rule_note">Նրա պրոֆիլը դիտելը նշվում է որպես ազդակ, ոչ որպես կապ — այդպես ես ընտրել առաջին օրը։</string>
+    <string name="ncs_when_h1">Ե՞րբ սկսվեց քո հեռավորությունը։</string>
+    <string name="ncs_when_lede">Վերջին անգամ, երբ կապի մեջ եք եղել։ Մոտավորն էլ բավական է — հաշվարկը կուտակային է, ոչ վայրկյանաչափ։</string>
+    <string name="ncs_prev_month">Նախորդ ամիս</string>
+    <string name="ncs_next_month">Հաջորդ ամիս</string>
+    <string name="ncs_today">Այսօր</string>
+    <string name="ncs_yesterday">Երեկ</string>
+    <string name="ncs_week_ago">Մեկ շաբաթ առաջ</string>
+    <string name="ncs_month_ago">Մոտ մեկ ամիս</string>
+    <string name="ncs_dont_remember">Չեմ հիշում</string>
+    <string name="ncs_rule_h1">Ի՞նչն է քեզ համար համարվում կապ։</string>
+    <string name="ncs_rule_lede">Սա քո կանոնն է։ Ամեն չնշվածը գրանցվում է որպես ազդակ — հօգուտ քեզ, երբեք ոչ քո դեմ։</string>
+    <string name="rule_messages">Հաղորդագրություններ</string>
+    <string name="rule_calls">Զանգեր</string>
+    <string name="rule_meeting">Հանդիպում</string>
+    <string name="rule_reacting">Արձագանք նրա գրառումներին</string>
+    <string name="rule_profile">Նրա պրոֆիլը դիտելը</string>
+    <string name="rule_profile_hint">Մեծ մասը թողնում է որպես ազդակ</string>
+    <string name="ncs_rule_note">Վերցված է նախնական հարցերից։ Կարող ես ցանկացած պահի փոխել Առանց կապի էկրանում։</string>
+    <string name="ncs_start_counting">Սկսել հաշվարկը</string>
+    <string name="breathe_h1">Վաթսուն վայրկյան։ Մեկ կոճակ։</string>
+    <string name="breathe_ready">Պատրաստ է</string>
+    <string name="breathe_well_done">Ապրես։</string>
+    <string name="breathe_how_now">Ինչպե՞ս է հիմա։</string>
+    <string name="breathe_left">մնաց %1$d վ</string>
+    <string name="breathe_start">Սկսել</string>
+    <string name="breathe_again">Նորից</string>
+    <string name="breathe_skip">Բաց թողնել</string>
+    <string name="breathe_static_version">Ստատիկ տարբերակ</string>
+    <string name="breathe_animated_version">Անիմացված տարբերակ</string>
+    <string name="roadmap_retake">Անցնել նորից</string>
+    <string name="roadmap_h1">Որտեղ ես՝ բայերով։</string>
+    <string name="roadmap_lede">Հինգ վիճակ, ոչ մրցավազք։ Մեկ օրվա հետքայլը միանգամայն սովորական է։</string>
+    <string name="roadmap_here_since">այստեղ %1$s-ից</string>
+    <string name="roadmap_feel_body">Հիմա զգացմունքներն են առաջնորդում։ Ծանուցումները, հիշողությունները և լռությունը հնչում են ավելի բարձր, քան իրականում են։ Քո հետ ոչինչ այնպես չէ — սա ամենադժվար հատվածն է և այն կանցնի։</string>
+    <string name="roadmap_what_helps">Ինչն է հիմա օգնում</string>
+    <string name="roadmap_tonight_task">Այս երեկոյի առաջադրանքը · 30-օրյա պլան ›</string>
+    <string name="roadmap_the_path">Ճանապարհ</string>
+    <string name="roadmap_now">Հիմա</string>
+    <string name="roadmap_next">Հաջորդը</string>
+    <string name="stage_feel">Զգալ</string>
+    <string name="stage_feel_sub">Անցնել ազդակի միջով։ Ժամանակի միավորը այս երեկոն է։</string>
+    <string name="stage_understand">Հասկանալ</string>
+    <string name="stage_understand_sub">Տեսնել օրինաչափությունը՝ երբ է հարվածում և ինչ ես ասում ինքդ քեզ։</string>
+    <string name="stage_rebuild">Վերակառուցել</string>
+    <string name="stage_rebuild_sub">Քո երեկոները, քո վայրերը, քո մարդիկ — մեկ առ մեկ վերադառնում են։</string>
+    <string name="stage_grow">Աճել</string>
+    <string name="stage_grow_sub">Իմանալ, թե ինչ ես ուզում հաջորդ անգամ և ինչն այլևս չես ընդունի։</string>
+    <string name="stage_open">Բացվել</string>
+    <string name="stage_open_sub">Տարածք մեկ նորի համար՝ քո պայմաններով։</string>
+    <string name="stage_feel_line">Հիմա զգացմունքներն են առաջնորդում։ Սա ամենադժվար հատվածն է և այն կանցնի։</string>
+    <string name="stage_understand_line">Սկսում ես տեսնել օրինաչափությունը՝ երբ է հարվածում և ինչ ես ասում ինքդ քեզ։</string>
+    <string name="stage_rebuild_line">Քո երեկոները, քո վայրերը և քո մարդիկ վերադառնում են մեկ առ մեկ։</string>
+    <string name="stage_grow_line">Ավելի շատ գիտես, թե ինչ ես ուզում հաջորդ անգամ — և ինչը չես ընդունի։</string>
+    <string name="stage_open_line">Տարածք կա մեկ նորի համար՝ քո պայմաններով և քո տեմպով։</string>
+    <string name="roadmap_attachment">Հայացք կապվածության միջոցով</string>
+    <string name="roadmap_hypothesis">Վարկած</string>
+    <string name="roadmap_attachment_body">Քո պատասխանները հակվում են անհանգիստ տեսակին՝ երբ լռություն է իջնում, փնտրում ես հանգստացում։ Սա ոճ է, ոչ սխալ — և որոշում է, թե որ առաջադրանքներն առաջինը կառաջարկենք։</string>
+    <string name="roadmap_how_we_read">Ինչպես ենք սա կարդում ›</string>
+    <string name="roadmap_talk_human">Խոսիր մարդու հետ ›</string>
+    <string name="milestones_h1">Հաշվվում է ընդհանուր գումարից։</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d օր առանց կապի՝ մինչ այժմ։ Սայթաքումը մեկ օրով կանգնեցնում է հաշվարկը — այն երբեք քեզ զրոյի չի վերադարձնում։</item>
+        <item quantity="other">%1$d օր առանց կապի՝ մինչ այժմ։ Սայթաքումը մեկ օրով կանգնեցնում է հաշվարկը — այն երբեք քեզ զրոյի չի վերադարձնում։</item>
+    </plurals>
+    <string name="milestones_next">Հաջորդը՝ %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d %2$d-ից · քո տեմպով՝ մոտ %3$d օր</item>
+        <item quantity="other">%1$d %2$d-ից · քո տեմպով՝ մոտ %3$d օր</item>
+    </plurals>
+    <string name="milestones_tail">Ոչ մի հանգրվան երբեք հետ չի վերցվում։</string>
+    <string-array name="milestone_copy">
+        <item>Ամեն ճանապարհ սկսվում է մեկ ընտրությունից։</item>
+        <item>Մի ամբողջ շաբաթ՝ ընտրելով ինքդ քեզ։</item>
+        <item>Ինքդ քեզ ապացուցում ես, որ կարող ես սա անել։</item>
+        <item>Մի ամբողջ ամիս՝ կենտրոնացած քո ապաքինման վրա։</item>
+        <item>Սովորում ես արձագանքել պարզ գլխով, ոչ թե ազդակով։</item>
+        <item>Ապաքինումը դառնում է քո ամենօրյա կյանքի մասը։</item>
+        <item>Ավելի ամուր հիմք ես դրել քո ապագայի համար։</item>
+        <item>Քո հետևողականությունը վերածվել է կայուն դիմացկունության։</item>
+        <item>Մեկ տարի՝ ընտրելով ինքդ քեզ։ Նայիր, թե որքան ճանապարհ ես անցել։</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d օր</item>
+        <item quantity="other">%1$d օր</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Հաշվվում է ընդհանուր գումարից, այնպես որ սա ընդմիշտ քոնն է։</string>
+    <string name="milestone_since_day1">Առաջին օրվանից</string>
+    <string name="milestone_next_line">Հաջորդը՝ %1$s · %2$d օր քո տեմպով։</string>
+    <string name="milestone_keep_going">Շարունակիր</string>
+    <string name="milestone_share">Կիսվել (առանց նրա մասին թվերի)</string>
+    <string name="programs_h1">Օրը մեկ փոքր առաջադրանք։</string>
+    <string name="programs_lede">Յուրաքանչյուր ծրագիր Գլխավորին տալիս է մեկ առաջադրանք։ Առաջադրանքը սկսվում է այստեղ՝ ծրագրի ներսում։</string>
+    <string name="programs_active">Ակտիվ</string>
+    <string name="programs_slots">%1$d %2$d տեղից</string>
+    <string name="programs_tonight_prefix">Այս երեկո՝</string>
+    <string name="programs_paused">Դադարեցված</string>
+    <string name="programs_resume">Շարունակել</string>
+    <string name="programs_start">Սկսել ծրագիր</string>
+    <string name="programs_tail">Առավելագույնը երեքը։ Ավելի քիչը միանգամայն նորմալ է։</string>
+    <string name="pd_why">Ինչու է սա օգնում</string>
+    <string name="pd_how">Ինչպես</string>
+    <string name="pd_start">Սկսել · %1$d րոպե</string>
+    <string name="pd_not_tonight">Այս երեկո ոչ</string>
+    <string name="course_about">Դասընթացի մասին</string>
+    <string name="course_steps">Քայլեր</string>
+    <string name="course_continue_step">Շարունակել · քայլ %1$d</string>
+    <string name="lesson_done_next">Պատրաստ է · հաջորդ քայլ</string>
+    <string name="ntf_h1">Օրը մեկ, երբեք գիշերը։</string>
+    <string name="ntf_lede">Սա լռելյայն է։ Կարող ես ավելի քիչ ունենալ։ Մենք երբեք չենք ուղարկում «շարքդ կկորցնես» — կորցնելու շարք չկա։</string>
+    <string name="ntf_quiet_hours">Լուռ ժամեր</string>
+    <string name="ntf_quiet_sub">Այս միջակայքում ոչինչ չի գալիս — ներառյալ օրվա առաջադրանքը</string>
+    <string name="ntf_from">Սկսած</string>
+    <string name="ntf_until">Մինչև</string>
+    <string name="ntf_quiet_note">Քո ամենածանր ժամը 22:00–23:59-ն է — միջակայքը ծածկում է այն։ Գագաթնակետը՝ քո օրինաչափությունների հաշվետվությունից։</string>
+    <string name="ntf_what_you_get">Ինչ ես ստանալու</string>
+    <string name="ntf_task">Այս երեկոյի առաջադրանքը</string>
+    <string name="ntf_task_sub">Մեկ տող 21:30-ին · քո ակտիվ ծրագրերից</string>
+    <string name="ntf_checkin">Հիշեցում նշման մասին</string>
+    <string name="ntf_checkin_sub">Միայն եթե մինչև 20:00 հավելվածը չես բացել</string>
+    <string name="ntf_milestones">Հանգրվաններ</string>
+    <string name="ntf_milestones_sub">Երբ հասնում ես կուտակային հանգրվանի</string>
+    <string name="ntf_coach">Մարզչի մտորումներ</string>
+    <string name="ntf_coach_sub">Շաբաթական նշում օրինաչափությունների մասին, կիրակի առավոտյան</string>
+    <string name="ntf_offers">Առաջարկներ</string>
+    <string name="ntf_offers_sub">Plus-ի զեղչեր։ Լռելյայն անջատված։</string>
+    <string name="ntf_cap_note">Սահմանափակում՝ օրը մեկ ծանուցում, որն առաջինը գա։ Հանգրվանները սահմանի մեջ չեն հաշվվում։</string>
+    <string name="ntf_tail">Կարող ես ամեն ինչ անջատել, և Lovence-ը դեռ կաշխատի։</string>
+    <string name="md_h1">Ինչ ենք պահում և որքան ժամանակ։</string>
+    <string name="md_lede">Ամեն ինչ ներքևում քոնն է։ Արտահանիր, կրճատիր կամ ջնջիր՝ ըստ գործիքի կամ ամենը միանգամից։</string>
+    <string name="md_per_tool">Ըստ գործիքի</string>
+    <string name="md_tool_note">Հպիր գործիքին՝ կրճատելու համար, թե որքան է այն պահում, կամ դատարկելու համար։</string>
+    <string name="md_tool_journal">Մտքերի օրագիր</string>
+    <string name="md_tool_journal_sub">%1$d գրառում · պահվում է, մինչև ջնջես</string>
+    <string name="md_tool_letters">Չուղարկված նամակներ (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d նամակ · ոչ մեկին երբեք չի ուղարկվել</string>
+    <string name="md_tool_letters_sub_draft">%1$d նամակ, 1 սևագիր · ոչ մեկին երբեք չի ուղարկվել</string>
+    <string name="md_tool_reasons">Պատճառներ (Ինչու ավարտվեց)</string>
+    <string name="md_tool_reasons_sub">%1$d պատճառ · ցուցադրվում է ծանր երեկոներին</string>
+    <string name="md_tool_screenshots">Զրույցի սքրինշոթներ (Գտիր բառերը)</string>
+    <string name="md_tool_screenshots_sub">Մշակվում են, հետո ջնջվում</string>
+    <string name="md_tool_palm">Ափի լուսանկարներ</string>
+    <string name="md_tool_palm_sub">Ջնջվում են ընթերցումից հետո. մնում է միայն տեքստը</string>
+    <string name="md_tool_mood">Տրամադրություն և նշումներ</string>
+    <string name="md_tool_mood_sub">Սնուցում է քո օրինաչափությունների հաշվետվությունը</string>
+    <string name="md_tool_nocontact">Առանց կապի գրանցամատյան</string>
+    <string name="md_tool_nocontact_sub">Օրեր, ազդակներ, կապ — միայն թվեր</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d օր, %2$d ազդակ, %3$d կապ — միայն թվեր</string>
+    <string name="md_kept_forever">Ընդմիշտ</string>
+    <string name="md_kept_not">Չի պահվում</string>
+    <string name="md_kept_text_only">Միայն տեքստ</string>
+    <string name="md_kept_12_months">12 ամիս</string>
+    <string name="md_export_subject">Lovence-ի արտահանում</string>
+    <string name="cd_d1_title">Ինչո՞ւ է գրելու ազդակն այսքան ուժեղ։</string>
+    <string name="cd_d1_sub">Ըմբռնման դադար · 2 րոպե</string>
+    <string name="cd_d1_p1">Բաժանումից — կամ անորոշ հարաբերության ավարտից — հետո ուղեղդ շարունակում է սպասել այն ուշադրությանը, հաղորդագրություններին ու փոքր պարգևներին, որոնց սովոր էր։ Երբ դրանք անհետանում են, հակադրությունը զգացվում է որպես անկում։</string>
+    <string name="cd_d1_p2">Դա պատճառներից մեկն է, որ նրա էջը ստուգելը կամ գրելու ցանկությունը կարող է գրեթե ավտոմատ թվալ։</string>
+    <string name="cd_d1_p3">Պետք չէ գործել զգացումի թելադրանքով, որ այն անցնի։</string>
+    <string-array name="cd_d1_tags">
+        <item>Իմանալ՝ կարոտո՞ւմ է</item>
+        <item>Դադարել ստուգելը</item>
+        <item>Լավ զգալ</item>
+    </string-array>
+    <string name="cd_d2_title">Դասավորիր հիշողությունները։</string>
+    <string name="cd_d2_sub">Իրականության ստուգում · մեկ հիշողություն միանգամից</string>
+    <string name="cd_d2_lede">Միտքդ նորից ու նորից խաղարկում է լավ մասերը և կտրում այն, ինչ ցավեցրել է։ Դիր ամեն հիշողություն այնտեղ, որտեղ այն իրոք պատկանում է։</string>
+    <string-array name="cd_memories">
+        <item>Կիրակնօրյա առավոտներ</item>
+        <item>Ինչպես էր ծիծաղում իմ կատակներին</item>
+        <item>Մեկի ամենամոտ մարդը լինելը</item>
+        <item>Ժամերով սպասել պատասխանի</item>
+        <item>Լսել, որ «չափից շատ» եմ</item>
+    </string-array>
+    <string name="cd_d3_title">Գրիր այն ամենը, ինչ կուզենայիր ասել։</string>
+    <string name="cd_d3_sub">Ազատող հաղորդագրություն · այն չի ուղարկվի։ Այն զգացումին ապահով տեղ է տալիս։</string>
+    <string name="cd_d4_title">Մի պահ, որը կուզենայիր նորից ապրել այլ կերպ։</string>
+    <string name="cd_d4_sub">Ոչ թե ինքդ քեզ մեղադրելու։ Տեսնելու, թե ինչ կանեիր այլ կերպ։</string>
+    <string name="cd_d4_ph1">Այն գիշերը, երբ անընդմեջ վեց հաղորդագրություն ուղարկեցի…</string>
+    <string name="cd_d4_ph2">Պահանջել պատասխան մինչև կեսգիշեր</string>
+    <string name="cd_d4_ph3">Ասել, որ ցավում եմ, մեկ անգամ — և հեռախոսը մի կողմ դնել</string>
+    <string name="cd_d14_title">Նամակ քո 1-ին օրվա ես-ին։</string>
+    <string name="cd_d14_sub">Ի՞նչ ես ուզում, որ 1-ին օրվա դու իմանա։</string>
+    <string name="cd_d14_example">Իմանալ՝ դեռ մտածո՞ւմ է իմ մասին</string>
+    <string name="common_tonight">Այս երեկո</string>
+    <string name="common_today">Այսօր</string>
+    <string name="cr_line_respond">Ինչպես է նա հիմա արձագանքում</string>
+    <string name="cr_line_accept_no">Եթե նա ասեր ոչ</string>
+    <string name="cr_line_reason">Հիմնական պատճառը</string>
+    <string name="cr_note_respect">Դա հարգելը բաց թողնելու մասն է։</string>
+    <string name="cr_note_reaching_out">Դու ես առաջինը դիմողը։</string>
+    <string name="cr_note_loop">Հենց այդ շրջանից է պետք սկզբում դուրս գալ։</string>
+    <string name="cr_note_four_days">Պլանի չորս օրը սկզբում հենց սրան է գնում։</string>
+    <string name="cq_q1">Որքա՞ն ժամանակ առաջ եք բաժանվել։</string>
+    <string-array name="cq_q1_options">
+        <item>Մեկ շաբաթից քիչ առաջ</item>
+        <item>1–4 շաբաթ առաջ</item>
+        <item>1–3 ամիս առաջ</item>
+        <item>3 ամսից ավելի առաջ</item>
+    </string-array>
+    <string name="cq_q2">Ո՞վ ավարտեց։</string>
+    <string-array name="cq_q2_options">
+        <item>Նա</item>
+        <item>Ես</item>
+        <item>Միասին որոշեցինք</item>
+        <item>Բարդ է</item>
+    </string-array>
+    <string name="cq_q3">Ո՞րն էր հիմնական պատճառը։</string>
+    <string name="cq_q3_sub">Այն, որ առաջինն է գալիս մտքիդ։</string>
+    <string-array name="cq_q3_options">
+        <item>Խնդիրները մեզ ճնշել էին</item>
+        <item>Մեզանից մեկը դադարեց մտերմություն զգալ</item>
+        <item>Վստահությունը կոտրվեց</item>
+        <item>Տարբեր բաներ էինք ուզում</item>
+        <item>Ավարտվեց պահի թեժության մեջ</item>
+        <item>Այլևս վստահ չեմ</item>
+        <item>Այլ բան</item>
+    </string-array>
+    <string name="cq_q4">Ի՞նչ է փոխվել քեզ համար այդ ժամանակից ի վեր։</string>
+    <string name="cq_q4_sub">Նշիր այն ամենը, ինչ ճիշտ է։</string>
+    <string-array name="cq_q4_options">
+        <item>Հասկացա, որ դեռ ուզում եմ այս հարաբերությունը</item>
+        <item>Կարոտում եմ նրան, բայց վստահ չեմ՝ ուզո՞ւմ եմ վերադառնալ</item>
+        <item>Հիմա այլ կերպ եմ տեսնում մեր խնդիրները</item>
+        <item>Մեղավոր եմ զգում</item>
+        <item>Հիմնականում միայնակ եմ զգում</item>
+        <item>Կասկածում եմ՝ ճի՞շտ ընտրություն էր</item>
+    </string-array>
+    <string name="cq_q5">Ի՞նչ է եղել բաժանումից հետո։</string>
+    <string-array name="cq_q5_options">
+        <item>Բազմիցս գրել կամ զանգել եմ նրան</item>
+        <item>Եվս մեկ հնարավորություն եմ խնդրել</item>
+        <item>Հաշտվեցինք և նորից բաժանվեցինք</item>
+        <item>Հանդիպել ենք կամ քնել միասին</item>
+        <item>Նա առաջինն է կապվել</item>
+        <item>Հանգիստ զրույցներ ենք ունեցել</item>
+        <item>Երկուսս էլ որոշ հեռավորություն ենք պահել</item>
+        <item>Ոչինչ — կապի մեջ չենք եղել</item>
+    </string-array>
+    <string name="cq_q6">Ինչպե՞ս է նա հիմա արձագանքում քեզ։</string>
+    <string-array name="cq_q6_options">
+        <item>Ջերմ և անկեղծ հետաքրքրությամբ</item>
+        <item>Սովորական — երբեմն ինքն է սկսում</item>
+        <item>Պատասխանում է, բայց դիմողը ես եմ</item>
+        <item>Սառը կամ հեռու</item>
+        <item>Անտեսում է ինձ</item>
+        <item>Խնդրել է հանգիստ թողնել իրեն</item>
+        <item>Դադարել է պատասխանել</item>
+        <item>Ես եմ ընտրել կապի մեջ չլինել</item>
+    </string-array>
+    <string name="cq_q7">Ի՞նչ ես հենց հիմա հուսում։</string>
+    <string-array name="cq_q7_options">
+        <item>Հարաբերությունը հետ</item>
+        <item>Մեկ հանգիստ զրույց</item>
+        <item>Ներողություն խնդրել</item>
+        <item>Իմանալ՝ դեռ հնարավորություն կա՞</item>
+        <item>Փակել այս էջը</item>
+        <item>Դադարել մտածել նրա մասին</item>
+    </string-array>
+    <string name="cq_q8">Եթե նա ասեր, որ չի ուզում վերադառնալ — կկարողանայի՞ր ընդունել։</string>
+    <string name="cq_q8_sub">Անկեղծ պատասխանիր։ Դա փոխում է մեր առաջարկը։</string>
+    <string-array name="cq_q8_options">
+        <item>Այո, թեև ցավ կպատճառեր</item>
+        <item>Կարծում եմ՝ այո, բայց դժվար կլիներ</item>
+        <item>Վստահ չեմ</item>
+        <item>Ոչ, կշարունակեի փորձել</item>
+    </string-array>
+    <string name="cq_q9">Ի՞նչը պետք է փոխվեր, որ սա առողջ լիներ։</string>
+    <string name="cq_q9_sub">Քո բառերով։</string>
+    <string name="cdf_day_eyebrow">Օր %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Երբ %1$s, իմ քայլը՝ %2$s։</string>
+    <string-array name="cp_phase_heads">
+        <item>Օրեր 1–4 · Կոտրիր շրջանը։</item>
+        <item>Օրեր 5–9 · Տես պարզ։</item>
+        <item>Օրեր 10–14 · Ընտրիր։</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Առանց կապի, քանի դեռ նայում ես։ Դիմավորիր իրական բաժանումը, ընդունիր քո մասնաբաժինը։</item>
+        <item>Իրականության ստուգումներ, փոխադարձություն, քո մտադրությունները։</item>
+        <item>Դիմացիր լռությանը, մեկ հաղորդագրություն՝ եթե դեռ ուզում ես, մի հետապնդիր պատասխանը։</item>
+    </string-array>
+    <string name="cl_phase_break">Կոտրիր շրջանը։</string>
+    <string name="cl_phase_see">Տես պարզ։</string>
+    <string name="cl_phase_choose">Ընտրիր։</string>
+    <string-array name="cl_yes_no">
+        <item>Այո</item>
+        <item>Ոչ</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Այո</item>
+        <item>Վստահ չեմ</item>
+        <item>Ոչ</item>
+    </string-array>
+    <string name="cl_d1_title">Կոտրիր կապի շրջանը</string>
+    <string name="cl_d1_sub">Ինչո՞ւ է գրելու ազդակն այսքան ուժեղ</string>
+    <string name="cl_d2_title">Դիմավորիր իրական բաժանումը</string>
+    <string name="cl_d3_title">Սե՞ր, թե՞ վախ</string>
+    <string name="cl_d4_title">Ընդունիր քո մասնաբաժինը</string>
+    <string name="cl_d5_title">Հարգիր սահմանը</string>
+    <string name="cl_d5_q1">Նախկինդ խնդրե՞լ է տարածք տալ կամ դադարել կապվելուց։</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Այո</item>
+        <item>Ոչ</item>
+        <item>Վստահ չեմ</item>
+    </string-array>
+    <string name="cl_d5_q2">Հիմա արգելափակվա՞ծ ես։</string>
+    <string name="cl_d5_q3">Նա հստակ ասե՞լ է, որ հարաբերությունն ավարտված է։</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Այո</item>
+        <item>Ոչ</item>
+        <item>Պարզ չէր</item>
+    </string-array>
+    <string name="cl_d5_insight">Տագնապը որոշակիություն է ուզում։</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Մերժումն ու անորոշությունը կարող են սրել մերժման զգայունությունը, և պատասխանը սկսում է թվալ հրատապ անհրաժեշտ։</item>
+        <item>Ուղեղդ կարող է ասել՝ «Եթե միայն կարողանայի ևս մեկ բան բացատրել…»</item>
+        <item>Բայց ևս մեկ հաղորդագրությունը փոխադարձ հետաքրքրություն չի ստեղծում։ Սահմանը խնդիր չէ, որ պետք է լուծես։</item>
+    </string-array>
+    <string name="cl_d5_done">5-րդ օրն ավարտված է</string>
+    <string name="cl_d5_done_body">Իմանալը, թե որտեղ է սահմանը, առաջին քայլն է այն հարգելու ճանապարհին։</string>
+    <string name="cl_d6_title">Դարձրու փոփոխությունն իրական</string>
+    <string name="cl_d6_insight">«Ես կփոխվեմ»-ը պլան չէ։</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Իրական փոփոխությունը կոնկրետ է։</item>
+        <item>Բոլորովին այլ մարդ դառնալը խոստանալու փոխարեն որոշիր, թե իրականում ինչ կանես, երբ նույն իրավիճակները կրկնվեն։</item>
+    </string-array>
+    <string name="cl_d6_done">6-րդ օրն ավարտված է</string>
+    <string name="cl_d6_done_body">«Ես կփոխվեմ»-ը վերածեցիր մի բանի, որ իրականում կարող ես այլ կերպ անել։</string>
+    <string name="cl_d7_title">Քո առաջին իրականության ստուգումը</string>
+    <string name="cl_d7_q1">Դեռ ուզո՞ւմ ես հետ բերել հենց այս հարաբերությունը։</string>
+    <string name="cl_d7_q2">Կկարողանայի՞ր ընդունել «ոչ»-ը՝ առանց նրա կարծիքը փոխելու փորձի։</string>
+    <string name="cl_d7_insight">Հեռավորությունը հնարք չէ՝ ստիպելու, որ քեզ կարոտեն։</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Առանց կապի ժամանակը թույլ է տալիս հուզական համակարգիդ հանդարտվել, որ հարաբերությունն ավելի պարզ տեսնես։</item>
+        <item>Նպատակը այն չէ՝ «Ինչպե՞ս ստիպեմ, որ վերադառնա»։</item>
+        <item>Այլ՝ «Կարո՞ղ եմ հաջորդ որոշումս կայացնել առանց խուճապի»։</item>
+    </string-array>
+    <string name="cl_d7_done">7-րդ օրն ավարտված է</string>
+    <string name="cl_d7_done_body">Մեկ շաբաթ անց — տեսնում ես, թե իրականում ինչ է փոխվել, ոչ թե այն, ինչի հույսն ունես։</string>
+    <string name="cl_d8_title">Փնտրիր փոխադարձություն</string>
+    <string name="cl_d8_q1">Բաժանումից հետո նա…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Առաջինն է կապվել ինձ հետ</item>
+        <item>Հարցրել է իմ կյանքի մասին</item>
+        <item>Շարունակել է զրույցը</item>
+        <item>Առաջարկել է հանդիպել</item>
+        <item>Ջերմ է պատասխանել</item>
+        <item>Կարճ է պատասխանել</item>
+        <item>Անտեսել է ինձ</item>
+        <item>Խնդրել է չկապվել իր հետ</item>
+    </string-array>
+    <string name="cl_d8_insight">Հույսը զգացում է։ Փոխադարձությունը՝ վարքագիծ։</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Սա հատկապես կարևոր է անորոշ հարաբերությունից հետո, որտեղ հենց անորոշությունն է կապը դարձնում անսովոր ուժեղ։</item>
+        <item>«Արդյո՞ք նա գաղտնի դեռ սիրում է ինձ» հարցնելու փոխարեն\nնայիր՝ ո՞վ է սկսում։ Ո՞վ է հարցեր տալիս։ Ո՞վ է պլաններ անում։ Ո՞վ է կապը կենդանի պահում։</item>
+        <item>Փոխադարձ հետաքրքրությունը վաղ թե ուշ երևում է վարքագծում։</item>
+    </string-array>
+    <string name="cl_d8_done">8-րդ օրն ավարտված է</string>
+    <string name="cl_d8_done_body">Սովորում ես կարդալ վարքագիծը՝ պատասխանը հույսով լրացնելու փոխարեն։</string>
+    <string name="cl_d9_title">Ստուգիր քո մտադրությունները</string>
+    <string name="cl_d9_q1">Ինչո՞ւ ես ուզում կապվել։</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Ուզում եմ վերականգնել կապը</item>
+        <item>Ուզում եմ ներողություն խնդրել</item>
+        <item>Ինձ պետք է փակել այս էջը</item>
+        <item>Ուզում եմ իմանալ՝ կարոտո՞ւմ է</item>
+        <item>Ուզում եմ ևս մեկ հնարավորություն</item>
+        <item>Նա առաջինն է կապվել</item>
+    </string-array>
+    <string name="cl_d9_q2">Ի՞նչ ես ուզում, որ նա զգա քո հաղորդագրությունը կարդալուց հետո։</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Ապահով՝ պատասխանելու համար</item>
+        <item>Հետաքրքրված</item>
+        <item>Սիրված</item>
+        <item>Մեղավոր</item>
+        <item>Վախ՝ ինձ կորցնելու</item>
+        <item>Հասկացված</item>
+    </string-array>
+    <string name="cl_d9_q3">Նորմա՞լ կլիներ, եթե նա կարդար և երբեք չպատասխաներ։</string>
+    <string name="cl_d9_insight">Հաղորդագրությունը կարող է հանգիստ թվալ և այնուամենայնիվ ճնշում կրել։</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Ճնշումը կարող է գալ մեղքի զգացումի, հուզական սակարկության կամ նրան քո զգացածի համար պատասխանատու դարձնելու միջոցով։</item>
+        <item>Վերակապվելու ապահով փորձը տեղ է թողնում մեկ հնարավորության համար՝ նա կարող է ընտրել չվերականգնել կապը։</item>
+    </string-array>
+    <string name="cl_d9_done">9-րդ օրն ավարտված է</string>
+    <string name="cl_d9_done_body">Մտադրություններդ հիմա ստուգելը նշանակում է ավելի քիչ ափսոսանք այն բանի համար, ինչ հետո կուղարկես։</string>
+    <string name="cl_d10_title">Դիմացիր լռությանը</string>
+    <string name="cl_d10_timer">90 վայրկյան ոչինչ մի արա։</string>
+    <string name="cl_d10_timer_sub">Թող անհարմարությունը լինի՝ առանց այն ուղղելու փորձի։</string>
+    <string name="cl_d10_q1">Որտե՞ղ ես ամենաշատը զգում անհարմարությունը։</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Կրծքավանդակ</item>
+        <item>Ստամոքս</item>
+        <item>Կոկորդ</item>
+        <item>Ամենուր</item>
+        <item>Վստահ չեմ</item>
+    </string-array>
+    <string name="cl_d10_q2">Ի՞նչը կօգնի անցնել ազդակը՝ առանց կապվելու։</string>
+    <string name="cl_d10_q2_sub">Ընտրիր այն, ինչ իրականում կանես։</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Հեռախոսը մի կողմ դնել</item>
+        <item>Զբոսանքի գնալ</item>
+        <item>Երաժշտություն լսել</item>
+        <item>Փոխարենը ընկերոջը գրել</item>
+        <item>Գրել Չուղարկված հաղորդագրություններում</item>
+        <item>Օգտվել SOS-ից</item>
+        <item>Ցնցուղ ընդունել</item>
+        <item>Քնել՝ առանց նորից ստուգելու</item>
+    </string-array>
+    <string name="cl_d10_insight">Լռությունը տեղեկատվական բաց է ստեղծում։ Իսկ ուղեղդ ատում է տեղեկատվական բացերը։</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Երբ հուզականորեն կարևոր մարդը չի պատասխանում, անորոշությունը կարող է գործարկել մտորումների շրջան՝ անվերջ ստուգում, վերլուծություն և բացատրությունների երևակայում։</item>
+        <item>Եվս մեկ պատասխան ստանալու փորձը կարող է ժամանակավորապես հանդարտեցնել այդ տագնապը։</item>
+        <item>Չիմանալուն դիմանալ սովորելը քեզ հետ է բերում վերահսկողությունը։</item>
+    </string-array>
+    <string name="cl_d10_done">10-րդ օրն ավարտված է</string>
+    <string name="cl_d10_done_body">Անցար լռության միջով՝ առանց ևս մեկ պատասխանի կարիքի, որ լավ զգաս։</string>
+    <string name="cl_d11_title">Պատրա՞ստ ես։</string>
+    <string name="cl_d11_q1">Նա խնդրե՞լ է չկապվել իր հետ։</string>
+    <string name="cl_d11_q2">Արգելափակվա՞ծ ես։</string>
+    <string name="cl_d11_q3">Կկարողանայի՞ր ընդունել պատասխանի բացակայությունը։</string>
+    <string name="cl_d11_q4">Կկարողանայի՞ր ընդունել ուղիղ «ոչ»-ը։</string>
+    <string name="cl_d11_q5">Կկարողանայի՞ր կանգ առնել մեկ հաղորդագրությունից հետո։</string>
+    <string name="cl_d11_q6">Կապվում ես մերձենալո՞ւ, թե՞ տագնապդ հանգստացնելու համար։</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Մերձենալու</item>
+        <item>Հիմնականում՝ լավ զգալու</item>
+        <item>Վստահ չեմ</item>
+    </string-array>
+    <string name="cl_d11_insight">Կապվելու պատրաստ լինելը անվախ լինել չի նշանակում։</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Դա նշանակում է, որ կարող ես կապվել՝ առանց որոշակի պատասխանի կարիքի, որ լավ զգաս։</item>
+        <item>Կապի վերականգնման համար պետք են երկու մարդ, որոնք երկուսն էլ ազատ են դա ընտրելու։</item>
+    </string-array>
+    <string name="cl_d11_done">11-րդ օրն ավարտված է</string>
+    <string name="cl_d11_done_body">Հիմա անկեղծորեն գիտես՝ պատրա՞ստ ես կապվելու։</string>
+    <string name="cl_d12_title">Մեկ հաղորդագրություն։ Վերջ։</string>
+    <string name="cl_d12_sub">Միայն եթե 1–11 օրերը դեռ այո են ասում</string>
+    <string name="cl_d12_done">12-րդ օրն ավարտված է</string>
+    <string name="cl_d12_done_body">Ինչ ուղի էլ ընտրած լինի այս օրը, քո մասն արված է։</string>
+    <string name="cl_d13_title">Մի հետապնդիր պատասխանը</string>
+    <string name="cl_d13_q1">Ի՞նչ եղավ։</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Ջերմ պատասխանեց</item>
+        <item>Չեզոք պատասխանեց</item>
+        <item>Սառը պատասխանեց</item>
+        <item>Ասաց, որ կապ չի ուզում</item>
+        <item>Չի պատասխանել</item>
+    </string-array>
+    <string name="cl_d13_insight">Ուղեղդ կուզենա ակնարկները վերածել պատասխանների։</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Բաժանումից հետո — հատկապես անորոշ հարաբերությունից հետո — փոքր ազդանշանները կարող են շատ ավելի մեծ թվալ, քան իրականում են։</item>
+        <item>Ինչո՞ւ այսքան ուշացավ։ Ինչո՞ւ հենց այդ էմոջին օգտագործեց։ Ինչո՞ւ ինձ ոչինչ չհարցրեց։</item>
+        <item>Սա ուղեղիդ փորձն է՝ փակել անորոշությունը։ Փնտրիր օրինաչափություններ, ոչ թե ակնարկներ։</item>
+    </string-array>
+    <string name="cl_d13_done">13-րդ օրն ավարտված է</string>
+    <string name="cl_d13_done_body">Կարդացիր իրավիճակը՝ ավելի պարզ պատասխան հետապնդելու փոխարեն։</string>
+    <string name="cl_d14_title">Ընտրիր, թե ինչ է լինելու հետո</string>
+    <string name="clr_d3_fear_title">Կորստի վախ</string>
+    <string name="clr_d3_fear_p1">Այն, ինչ քեզ հետ է քաշում, ավելի քիչ է նման նրան սիրելուն և ավելի շատ՝ բաց թողնելու վախին — մենակ մնալու, նորից սկսելու կամ երևակայած ապագան կորցնելու։</string>
+    <string name="clr_d3_love_title">Հուզական կապվածություն</string>
+    <string name="clr_d3_love_p1">Այն, ինչու ուզում ես սա հետ բերել, իրական սեր և կապ ունի իր մեջ — բայց կապվածությունն ամենաուժեղն է դառնում հենց այն ժամանակ, երբ սպառնալիքի տակ է, այնպես որ արժե ստուգել՝ աշխատում էր հենց հարաբերությունը, ոչ միայն կապվածությունը։</string>
+    <string name="clr_d3_mixed_title">Սերն ու վախը խառնված են</string>
+    <string name="clr_d3_mixed_p1">Հենց հիմա երկուսն էլ մոտավորապես հավասար են քաշում — իսկական սեր նրա հանդեպ և վախ՝ նրան կորցնելու։ Հաջորդ օրերը հենց այդ երկուսը իրարից զատելու համար են։</string>
+    <string name="clr_d5_clear_title">Նրա սահմանը պարզ է։</string>
+    <string name="clr_d5_clear_p1">Նորից կապվելը վերամիավորում չի ստեղծի։ Հենց հիմա հարգալից հաջորդ քայլը նրան տարածք տալն է։</string>
+    <string name="clr_d5_open_title">Կապ չպահելու հստակ սահման չկա։</string>
+    <string name="clr_d5_open_p1">Դա չի նշանակում, որ արդեն պետք է կապվես։ Դեռ ժամանակ ունես որոշելու՝ կապը առողջ կլինի՞ երկուսիդ համար։</string>
+    <string name="clr_d8_strong_title">Փոխադարձության ուժեղ նշաններ</string>
+    <string name="clr_d8_strong_p1">Նա երևում է վարքով, ոչ միայն խոսքերով — սկսում է, հարցնում, ներգրավվում։</string>
+    <string name="clr_d8_low_title">Փոխադարձությունը հիմա քիչ է</string>
+    <string name="clr_d8_low_p1">Այն, ինչ հիմա տեսնում ես, փոխադարձ հետաքրքրության նման չէ — դա տեղեկություն է, ոչ թե դատավճիռ քո մասին։</string>
+    <string name="clr_d8_mixed_title">Հակասական ազդանշաններ</string>
+    <string name="clr_d8_mixed_p1">Որոշ ներգրավվածություն կա, բայց դեռ բավական հետևողական չէ, որ պարզ փոխադարձություն համարվի։</string>
+    <string name="clr_d9_pressure_title">Հնարավոր է՝ հույս ունես, որ հաղորդագրությունը կփոխի նրա որոշումը։</string>
+    <string name="clr_d9_pressure_p1">Արժե դա նկատել նախքան որևէ բան գրելը — կարծիք փոխելու համար գրված հաղորդագրությունը հազվադեպ է ապահով թվում մյուսին։</string>
+    <string name="clr_d9_connection_title">Դու կապ ես փնտրում։</string>
+    <string name="clr_d9_connection_p1">Դա կապվելու ավելի առողջ ելակետ է, քան շատերինը։</string>
+    <string name="clr_d9_reassurance_title">Հնարավոր է՝ դեռ հանգստացում ես փնտրում։</string>
+    <string name="clr_d9_reassurance_p1">Բաժանումից հետո դա նորմալ է — պարզապես անկեղծ եղիր ինքդ քեզ հետ այն մասին, թե ինչն է քեզ իրականում պետք հենց հիմա։</string>
+    <string name="clr_d11_ready_title">Հնարավոր է՝ պատրաստ ես մեկ հարգալից փորձի։</string>
+    <string name="clr_d11_ready_p1">Պատրաստ լինելը անվախ լինել չի նշանակում — նշանակում է, որ կարող ես կապվել՝ առանց որոշակի պատասխանի կարիքի, որ լավ զգաս։</string>
+    <string name="clr_d11_notready_title">Դեռ պատրաստ չես կապվելու։</string>
+    <string name="clr_d11_notready_boundary">Նա տարածք է խնդրել, կամ արգելափակված ես — դա պարզ ազդանշան է, ոչ թե բան, որը պետք է շրջանցել։</string>
+    <string name="clr_d11_notready_silence">Լռությունը դեռ զգացվում է որպես մի բան, որը պետք է ուղղես։</string>
+    <string name="clr_d12_hold_title">Չուղարկելը նույնպես ընտրություն է</string>
+    <string name="clr_d12_hold_boundary">Հենց հիմա պարզ ազդանշան կա, որ կապը ցանկալի չէ։ Հաղորդագրություն ուղարկելը վերամիավորում չէր լինի — այն կանտեսեր նրա արդեն դրած սահմանը։</string>
+    <string name="clr_d12_hold_notready">Դեռ լիովին պատրաստ չես ցանկացած պատասխանի։ Մինչ այդ պատրաստվածությունը գալը ուղարկված հաղորդագրությունը սովորաբար ավելի շատ տագնապ է բերում, ոչ թե ավելի շատ պարզություն։</string>
+    <string name="clr_d12_hold_p2">Ճիշտ պահին սպասելը խուսափում չէ։ Սեփական տագնապը մեղմելու համար ուղարկված հաղորդագրությունը հազվադեպ է մյուսին հանգիստ թվում։</string>
+    <string name="clr_d12_send_title">Մեկ հաղորդագրություն։ Վերջ։</string>
+    <string name="clr_d12_send_p1">Ուղարկիր մեկ հաղորդագրություն։ Անմիջապես հետո մի զանգիր։ Մի ուղարկիր ևս մեկ բացատրություն։ Մի հարցրու, թե ինչու չի պատասխանել։ Տուր նրան տարածք՝ որոշելու համար։</string>
+    <string name="clr_d12_msg_apology">Բարև, [Անուն]։ Մտածել եմ կատարվածի մասին և հասկանում եմ, որ ցավ եմ պատճառել քեզ։ Պատասխան չեմ ակնկալում և չեմ ուզում ճնշել։ Պարզապես ուզում էի անկեղծորեն ներողություն խնդրել և պատասխանատվություն վերցնել իմ մասի համար։</string>
+    <string name="clr_d12_msg_they_first">Բարև։ Շնորհակալ եմ, որ գրեցիր։ Ուրախ եմ քեզնից լսել։ Ես էլ ժամանակ ունեցա մտածելու և պատրաստ կլինեի հանգիստ խոսել՝ առանց ճնշման և շտապելու։</string>
+    <string name="clr_d12_msg_default">Բարև, [Անուն]։ Ժամանակ վերցրի՝ մտածելու կատարվածի և դրանում իմ մասի մասին։ Չեմ ուզում ճնշել քեզ կամ փոխել կարծիքդ։ Եթե երբևէ պատրաստ լինես խոսել, ես էլ պատրաստ կլինեմ։ Եթե ոչ — հասկանում եմ և կհարգեմ դա։</string>
+    <string name="clr_d12_send_p3">Հաղորդագրությունն ուղարկելը նշանակում է հրաժարվել հետագայի վերահսկողությունից։ Քո մասն ավարտվում է, երբ հաղորդագրությունը գնում է։</string>
+    <string name="clr_d13_warm_title">Նա ներգրավվում է կապի մեջ։</string>
+    <string name="clr_d13_warm_p1">Մի շտապիր անմիջապես հարաբերության մասին խոսել։</string>
+    <string name="clr_d13_neutral_title">Նա պատասխանեց, բայց մտադրությունները դեռ պարզ չեն։</string>
+    <string name="clr_d13_neutral_p1">Հետևիր նրա տեմպին՝ ավելի մտերմություն ստեղծելու փոխարեն։</string>
+    <string name="clr_d13_cold_title">Նրա պատասխանը հուշում է, որ նրան ավելի շատ հեռավորություն է պետք։</string>
+    <string name="clr_d13_cold_p1">Մի փորձիր սառը պատասխանը ջերմ դարձնել։</string>
+    <string name="clr_d13_no_title">Նա քեզ պարզ պատասխան է տվել։</string>
+    <string name="clr_d13_no_p1">Այն հարգելը հաջորդ քայլն է։</string>
+    <string name="clr_d13_silence_title">Լռությունը նույնպես տեղեկություն է։</string>
+    <string name="clr_d13_silence_p1">Մի ուղարկիր ևս մեկ հաղորդագրություն՝ պարզությունը ստիպելու համար։</string>
+    <string name="clr_d14_warm_title">Դանդաղ առաջ</string>
+    <string name="clr_d14_warm_p1">Փոխադարձ հետաքրքրության նշաններ կան։ Մի շտապիր վերադառնալ հին հարաբերությանը։ Թող երկուսդ էլ գործով ցույց տաք՝ կարո՞ղ է ավելի առողջ բան աճել։</string>
+    <string name="clr_d14_warm_cta">Շարունակել զգույշ</string>
+    <string name="clr_d14_neutral_title">Թող նրա գործերը պարզություն բերեն</string>
+    <string name="clr_d14_neutral_p1">Կապը դեռ անորոշ է։ Հետևիր նրա տեմպին և մի պնդիր անմիջապես հարաբերության մասին խոսելը։</string>
+    <string name="clr_d14_neutral_cta">Ժամանակ տալ</string>
+    <string name="clr_d14_cold_title">Ստեղծիր տարածք</string>
+    <string name="clr_d14_cold_p1">Նրա պատասխանն ասում է, որ հենց հիմա վերամիավորման ուղղությամբ չի շարժվում։ Պետք չէ նրան համոզել։</string>
+    <string name="clr_d14_cold_cta">Հետ քայլել</string>
+    <string name="clr_d14_no_title">Հարգիր պատասխանը</string>
+    <string name="clr_d14_no_p1">Պարզություն ստացար, նույնիսկ եթե դա այն պատասխանը չէր, որին հույս ունեիր։ Նորից մի սկսիր կապը։</string>
+    <string name="clr_d14_no_cta">Առաջ գնալ</string>
+    <string name="clr_d14_silence_title">Մի ուղարկիր 2-րդ հաղորդագրությունը</string>
+    <string name="clr_d14_silence_p1">Պատասխանի բացակայությունը նույնպես տեղեկություն է։ Եվս մեկ պատասխան ստանալու փոխարեն վերադարձիր այն պլանին, որ կազմել ես 10-րդ օրը։</string>
+    <string name="clr_d14_silence_cta">Օգտվել իմ պլանից</string>
+    <string-array name="je_triggers">
+        <item>Տեսա նրան</item>
+        <item>Նա գրեց ինձ</item>
+        <item>Միայնակ զգացի</item>
+        <item>Նրա էջը ստուգեցի</item>
+        <item>Այլ բան</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Միայնակ</item>
+        <item>Տագնապած</item>
+        <item>Տխուր</item>
+        <item>Զայրացած</item>
+        <item>Հուսադրված</item>
+        <item>Սրտակոտոր</item>
+    </string-array>
+    <string name="je_situation_placeholder">Տեսա, որ կեսգիշերին առցանց էր…</string>
+    <string name="je_thought_placeholder">Նա նոր մեկի հետ է խոսում։</string>
+    <string name="safety_detail_us_988">Զանգիր կամ գրիր 988 · շուրջօրյա · անգլերեն և իսպաներեն</string>
+    <string name="safety_detail_us_ctl">Ուղարկիր HOME 741741 համարին · պատասխանում է պատրաստված խորհրդատու</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · ուղարկիր START 88788 համարին · եթե նրա կողքին անվտանգ չես զգում</string>
+    <string name="safety_detail_ca_988">Զանգիր կամ գրիր 988 · շուրջօրյա · անգլերեն և ֆրանսերեն</string>
+    <string name="safety_detail_gb_samaritans">Զանգիր 116 123 · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_gb_shout">Ուղարկիր SHOUT 85258 համարին · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_ie_samaritans">Զանգիր 116 123 · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_ie_text">Ուղարկիր HELLO 50808 համարին · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_au_lifeline">Զանգիր 13 11 14 · շուրջօրյա</string>
+    <string name="safety_detail_au_respect">1800 737 732 · ընտանեկան և սեռական բռնություն</string>
+    <string name="safety_detail_nz_1737">Զանգիր կամ գրիր 1737 · անվճար, շուրջօրյա</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · անվճար, շուրջօրյա</string>
+    <string name="md_coach">Մարզիչը</string>
+    <string name="md_coach_body">Մարզչի հիշողությունը գալիս է միայն վերևում թվարկվածից։ Ոչինչ չի վաճառվում։ Պատասխանները գրում են մեր AI մատակարարները, ովքեր քո խոսքերը չեն օգտագործում իրենց մոդելները սովորեցնելու համար։</string>
+    <string name="md_how_ai_works">Ինչպես է աշխատում AI-ն ›</string>
+    <string name="md_actions">Գործողություններ</string>
+    <string name="md_export">Արտահանել ամեն ինչ</string>
+    <string name="md_export_sub">Ընթեռնելի ֆայլ, մի քանի րոպեից՝ քո էլ. փոստին</string>
+    <string name="md_delete_all">Ջնջել իմ բոլոր տվյալները</string>
+    <string name="md_delete_all_sub">Նաև հաշիվը։ Հարցնում է երկու անգամ։ Չի կարելի հետարկել։</string>
+    <string name="md_privacy">Գաղտնիության քաղաքականություն · թարմացվել է %1$s</string>
+    <string name="md_read">Կարդալ ›</string>
+    <string name="safety_quick_exit">Արագ ելք</string>
+    <string name="safety_h1">Այս երեկո պետք չէ սա միայնակ կրել։</string>
+    <string name="safety_lede">Lovence-ը ինքնօգնություն է, ոչ թերապիա։ Այս մարդիկ իրական են, անվճար և արթուն։</string>
+    <string name="safety_right_now">Հենց հիմա · %1$s</string>
+    <string name="safety_text">Գրել</string>
+    <string name="safety_call">Զանգել</string>
+    <string name="safety_danger">Եթե անմիջական վտանգի մեջ ես, զանգիր %1$s։</string>
+    <string name="safety_danger_local">Եթե անմիջական վտանգի մեջ ես, զանգիր տեղական շտապ օգնության համարին։</string>
+    <string name="safety_right_now_anywhere">Հենց հիմա</string>
+    <string name="safety_directory">Գտիր օգնության գիծ</string>
+    <string name="safety_directory_sub">Անվճար, գաղտնի գծերի համաշխարհային ցանկ · findahelpline.com</string>
+    <string name="safety_open">Բացել</string>
+    <string name="safety_choose_country">Ընտրիր երկիր</string>
+    <string name="safety_other_country">Մեկ այլ տեղ</string>
+    <string name="safety_friend_draft">Բարև — այս երեկոն ծանր է։ Կկարողանա՞ս զանգել կամ գրել, երբ հնարավորություն ունենաս։</string>
+    <string name="safety_change_country">Այստեղ չե՞ս։ Փոխիր երկիրը ›</string>
+    <string name="safety_someone">Մեկը, ով քեզ ճանաչում է</string>
+    <string name="safety_text_friend">Գրիր ընկերուհուդ</string>
+    <string name="safety_text_friend_sub">Կպատրաստենք մեկ անկեղծ տող — դու ես ուղարկում, կամ ոչ</string>
+    <string name="safety_therapist">Գտիր թերապևտ</string>
+    <string name="safety_therapist_sub">Ցանկեր, ճկուն վճարով տարբերակներ</string>
+    <string name="safety_breathe">Շնչիր ինձ հետ մեկ րոպե</string>
+    <string name="journal_h1">Տուր մտքերիդ տարածք։</string>
+    <string name="journal_lede">Իրավիճակ → միտք → զգացում → վերաձևակերպում։ Մոտ երեք րոպե, և այն հիշում է։</string>
+    <string name="journal_lede_empty">Իրավիճակ → միտք → զգացում → վերաձևակերպում։ Մոտ երեք րոպե։</string>
+    <string name="journal_whats_on_mind">Ի՞նչ կա հիմա մտքիդ մեջ։</string>
+    <string name="journal_new_entry">Նոր գրառում</string>
+    <string name="journal_coach_note">Մարզիչը դա կկապի նրա հետ, ինչ գրել ես ավելի վաղ — ոչինչ չի դուրս գալիս քո հաշվից։</string>
+    <string name="journal_this_week">Այս շաբաթ</string>
+    <string name="journal_n_entries">Գրառումներ՝ %1$d</string>
+    <string name="journal_entries">Գրառումներ</string>
+    <string name="journal_all_n">Բոլոր %1$d ›</string>
+    <string name="journal_thought_label">Միտք՝</string>
+    <string name="journal_reframe_label">Վերաձևակերպում՝</string>
+    <string name="journal_empty_h">Այստեղ դեռ ոչինչ չկա — հենց դա է իմաստը։</string>
+    <string name="journal_empty_sub">Առաջին գրառումը սովորաբար երեկոյի ամենաբարձր միտքն է։ Օրինաչափությունները հայտնվում են երեք-չորսից հետո։</string>
+    <string name="journal_private_lead">Լռելյայն՝ անձնական։</string>
+    <string name="journal_private_body">Գրառումները մնում են քո հաշվում. մարզիչը դրանք կարդում է միայն արտացոլելու համար։ Ջնջիր ցանկացած բան, ցանկացած պահի՝ Իմ տվյալներում։</string>
+    <string name="journal_write_first">Գրիր առաջինը</string>
+    <string name="journal_not_now_breathe">Հիմա ոչ — պարզապես շնչիր</string>
+    <string name="je_step1">1 · Իրավիճակ</string>
+    <string name="je_step2">2 · Միտք</string>
+    <string name="je_step3">3 · Զգացում</string>
+    <string name="je_step4">4 · Վերաձևակերպում</string>
+    <string name="je_step5">5 · Մտորում</string>
+    <string name="je_saved">Պահպանված է</string>
+    <string name="je_t1">Ի՞նչ պատահեց։</string>
+    <string name="je_t2">Ի՞նչ անցավ մտքովդ։</string>
+    <string name="je_t3">Ի՞նչ զգացողություն էր։</string>
+    <string name="je_t4">Եկ նորից նայենք այդ մտքին։</string>
+    <string name="je_t5">Մի բան, որ գուցե չես նկատել։</string>
+    <string name="je_t6">Պահված է։</string>
+    <string name="je_s1">Մեկ տողը բավական է։</string>
+    <string name="je_s2">Առաջին միտքը՝ առանց խմբագրման։ Պարտադիր չէ արդարացի լինի։</string>
+    <string name="je_s3">Ընտրիր այն, ինչ համապատասխանում է։ Ուժգնությունը՝ սահիչով։</string>
+    <string name="je_s4">Մարզիչը անվանում է օրինաչափությունը։ Դու գրում ես ավելի ճշմարիտ տարբերակը։</string>
+    <string name="je_s6">Գրառում 24։ Կգտնես այն Գրառումներ բաժնում ցանկացած պահի։</string>
+    <string name="je_or_your_words">Կամ քո բառերով</string>
+    <string name="je_consent_lead">Մնում է քո հաշվում։</string>
+    <string name="je_consent_body">Մարզիչը կարդում է այն արտացոլելու համար — ոչինչ ոչ ոքի հետ չի կիսվում, և ցանկացած գրառում կարող ես ջնջել Իմ տվյալներում։</string>
+    <string name="je_raw_hint">Չմշակված տարբերակն ավելի է օգնում, քան քաղաքավարին։</string>
+    <string name="je_how_strong">Որքան ուժեղ՝ հենց հիմա</string>
+    <string name="je_barely">հազիվ</string>
+    <string name="je_n_of_10">%1$d 10-ից</string>
+    <string name="je_all_of_me">ամբողջ ես</string>
+    <string name="je_truer_version">Ավելի ճշմարիտ, ավելի բարի տարբերակ</string>
+    <string name="je_starter_hint">Սկիզբ՝ %1$s-ի քո սեփական վերաձևակերպումից։ Ազատ խմբագրիր։</string>
+    <string name="je_feeling_now">Զգացումը հիմա՝ %1$s · %2$d 10-ից (էր %3$d)</string>
+    <string name="je_scope">Ինքնօգնություն, ոչ թերապիա։ Եթե այս երեկոն սրանից ծանր է — խոսիր մարդու հետ։</string>
+    <string name="je_breathe_minute">Շնչիր մեկ րոպե</string>
+    <string name="je_breathe_minute_sub">Նախքան հեռախոսը մի կողմ դնելը</string>
+    <string name="je_log_urge">Նշիր սա որպես զսպված ազդակ</string>
+    <string name="je_log_urge_sub">Հաշվվում է հօգուտ քեզ, երբեք ոչ քո դեմ</string>
+    <string name="je_save_reframe">Պահպանել վերաձևակերպումը</string>
+    <string name="je_keep_entry">Պահել այս գրառումը</string>
+    <string name="je_back_to_journal">Վերադառնալ օրագիր</string>
+    <string name="je_skip_step">Բաց թողնել այս քայլը</string>
+    <string name="pt_seg_week">Այս շաբաթ</string>
+    <string name="pt_seg_month">Ամիս</string>
+    <string name="pt_seg_since">%1$s-ից</string>
+    <string name="pt_h1">%1$s՝ պարզ բառերով։</string>
+    <string name="pt_lede">Կազմված է այս սարքում՝ քո նշումներից, օրագրից, SOS-ից և Առանց կապի գրանցամատյանից։ Այստեղ ոչինչ գնահատական չէ։</string>
+    <string name="pt_lead_up">Ավելի հանգիստ ժամանակահատված, քան թվում էր։</string>
+    <string name="pt_lead_down">Ավելի ծանր ժամանակահատված — և դու շարունակեցիր գալ։</string>
+    <string name="pt_lead_even">Բավական կայուն ես մնում։</string>
+    <string name="pt_lead_unknown">Առաջին հայացք քո օրինաչափություններին։</string>
+    <string name="pt_lead_empty">Դեռ շատ բան չկա կարդալու։</string>
+    <string name="pt_story_sos_one">Մեկ SOS պահ, և դու զսպեցիր այն։</string>
+    <string name="pt_story_sos">SOS պահեր՝ %1$d, յուրաքանչյուրը զսպված։</string>
+    <string name="pt_story_sos_late">SOS պահեր՝ %1$d, մեծ մասը ժամը 22-ից հետո — և յուրաքանչյուրը զսպված։</string>
+    <string name="pt_story_letter_one">Մեկ նամակ գրված և պահված, չուղարկված։</string>
+    <string name="pt_story_letters">Գրված և պահված, չուղարկված նամակներ՝ %1$d։</string>
+    <string name="pt_story_mood_up">Տրամադրությունը բարձրացավ վերջում։</string>
+    <string name="pt_story_mood_down">Տրամադրությունը իջավ վերջում։</string>
+    <string name="pt_story_mood_even">Տրամադրությունը մնաց բավական հավասար։</string>
+    <string name="pt_story_thought">%1$s վերադարձավ %2$d անգամ։</string>
+    <string name="pt_story_eased">Ամեն անգամ վերաձևակերպումից հետո թեթևանում էր։</string>
+    <string name="pt_story_empty">Նշիր Գլխավորում կամ գրիր օրագրի գրառում, և սա կլցվի քո սեփական բառերով ու թվերով։</string>
+    <string name="pt_when_it_hits">Երբ է հարվածում</string>
+    <string name="pt_sos_journal_by_hour">SOS + օրագիր, ըստ ժամերի</string>
+    <string name="pt_quiet_legend">Լուռ ժամեր %1$s–%2$s</string>
+    <string name="pt_peak">Պահերի մեծ մասն ընկնում է %1$s միջակայքում։</string>
+    <string name="pt_when_few">Առայժմ միայն մի քանի պահ — ձևը պարզվում է ավելի շատի դեպքում։</string>
+    <string name="pt_how_heart_felt">Ինչպես էր քո սիրտը</string>
+    <string name="pt_checkins">%1$d %2$d օրից</string>
+    <string name="pt_mood_empty">Այս ժամանակահատվածում դեռ նշումներ չկան։</string>
+    <string name="pt_thoughts_back">Մտքեր, որոնք վերադարձան</string>
+    <string name="pt_journal_link">Օրագիր ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">ամեն անգամ թեթևանում էր</string>
+    <string name="pt_space_kept">Պահված տարածք</string>
+    <string name="pt_nocontact_link">Առանց կապի ›</string>
+    <string name="pt_contact_free">առանց կապի</string>
+    <string name="pt_urges_held">զսպված ազդակ</string>
+    <string name="pt_letters_kept">նամակ պահված, չուղարկված</string>
+    <string name="pt_one_thing">Մեկ բան, որ փորձես հաջորդը</string>
+    <string name="pt_try_breathe">Պահերի մեծ մասը գալիս է մոտ %1$s։ Փորձիր մեկ րոպե շնչել %2$s-ին — գագաթնակետից առաջ, ոչ թե ընթացքում։</string>
+    <string name="pt_try_journal">Հաջորդ անգամ, երբ %1$s հայտնվի, գրիր այն նախքան պատասխանելը։</string>
+    <string name="pt_try_checkin">Նշիր Գլխավորում օրը մեկ անգամ։ Հաշվետվությունը ավելի ճշգրիտ է դառնում յուրաքանչյուր նշված օրվա հետ։</string>
+    <string name="pt_breathe_now">Շնչիր հիմա</string>
+    <string name="pt_new_entry">Նոր գրառում</string>
+    <string name="pt_check_in">Նշել</string>
+    <string name="pt_not_now">Հիմա ոչ</string>
+    <string name="pt_keep_week">Լավ, կսպասի մեկ այլ անգամվա։</string>
+    <string name="pt_undo">Հետարկել</string>
+    <string name="pt_closing">Նշել ես %1$d օր %2$d-ից։ Դա ավելի շատ բան է նշանակում, քան այստեղի ցանկացած թիվ։</string>
+    <string name="pt_closing_hard">Նշել ես %1$d օր %2$d-ից՝ ներառյալ դժվարները։ Դա ավելի շատ բան է նշանակում, քան այստեղի ցանկացած թիվ։</string>
+    <string name="pt_closing_none">Նույնիսկ այն, որ վերադարձար նայելու, կարևոր է։</string>
+    <string name="pt_signature">— քո մարզիչը</string>
+    <string name="pt_scope">Plus-ի մաս · ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="cs_title">Նախքան սկսելը</string>
+    <string name="cs_eyebrow">Պարզության պլան · 14 օր</string>
+    <string name="cs_h1">Սկզբում՝ մեկ անկեղծ րոպե։</string>
+    <string name="cs_lede">Վերամիավորման մասին մտածելը թույլատրելի է։ Բայց որոշ հարաբերություններ չպետք է վերանայվեն, և մենք նախընտրում ենք հարցնել հիմա, քան պլան կառուցել այդպիսի մեկի շուրջ։</string>
+    <string name="cs_question">Այդ հարաբերություններում պատահե՞լ է սրանցից որևէ մեկը, թեկուզ մեկ անգամ։</string>
+    <string name="cs_i1">Նա խփեց, հարվածեց, հրեց կամ ֆիզիկապես վնասեց ինձ</string>
+    <string name="cs_i2">Նա ստիպեց կամ հարկադրեց ինձ սեքսի</string>
+    <string name="cs_i3">Նա հաճախ վիրավորում, նվաստացնում կամ նսեմացնում էր ինձ</string>
+    <string name="cs_i4">Ես վախենում էի նրանից կամ նրանից, թե ինչ կաներ</string>
+    <string name="cs_i5">Նա վերահսկում էր իմ փողը, հեռախոսը կամ այն, թե ում հետ եմ հանդիպում</string>
+    <string name="cs_i6">Նա սպառնաց վնասել ինձ, իրեն կամ ինձ համար թանկ մեկին</string>
+    <string name="cs_unsure">Վստահ չեմ</string>
+    <string name="cs_none">Սրանցից ոչ մեկը</string>
+    <string name="cs_warn_h">Ուրեմն այս պլանը ճիշտ գործիքը չէ։</string>
+    <string name="cs_warn_unsure">Եթե վստահ չես, սկզբում խոսիր այդ մասին։</string>
+    <string name="cs_warn_body">Այն, ինչ նկարագրում ես, բռնություն է, և վերադառնալու հարցում պարզությանը հավելվածը չպետք է օգնի։ Այն մարդիկ, ովքեր լավ գիտեն սա, կարող են — անվճար, այս երեկո և առանց քեզ դատելու։</string>
+    <string name="cs_warn_lines">%1$s՝ %2$s։ Հենց հիմա վտանգի՞ մեջ ես։ Զանգիր %3$s։</string>
+    <string name="cs_warn_lines_anywhere">Գտիր անվճար, գաղտնի գիծ քո մոտակայքում՝ findahelpline.com։ Հենց հիմա վտանգի՞ մեջ ես։ Զանգիր տեղական շտապ օգնության համարին։</string>
+    <string name="cs_scope">Այս քայլը հնարավոր չէ բաց թողնել, և մենք հարցնում ենք այն ամեն անգամ, երբ պլանը սկսվում է։ Քո պատասխանը չի պահպանվում։</string>
+    <string name="cs_continue">Անցնել հարցերին</string>
+    <string name="cs_answer_to_continue">Շարունակելու համար պատասխանիր վերևում</string>
+    <string name="cq_eyebrow">Պարզություն · նախքան պլանը</string>
+    <string name="cq_free_placeholder">Օրինակ՝ խոսել առանց վիճելու, վերակառուցել վստահությունը, հարգել սահմանները…</string>
+    <string name="cq_free_hint">Մտածիր, թե ինչը պետք է այլ լիներ — ոչ այն, ինչ ուզում ես, որ պատահի։</string>
+    <string name="cq_see_result">Տես, թե ինչ է սա ասում</string>
+    <string name="cr_what_you_told">Ինչ ես մեզ ասել</string>
+    <string name="cr_your_focus">Քո ուշադրության կենտրոնը</string>
+    <string name="cr_possible_h">Արժե ուսումնասիրել՝ դանդաղ։</string>
+    <string name="cr_possible_lede">Պատճառ նայելու, ոչ պատճառ շտապելու։</string>
+    <string name="cr_possible_focus">Արդյոք երկուսդ էլ պատրաստ եք անդրադառնալ պատճառին — ոչ թե այն, արդյոք դեռ կարոտում եք միմյանց։</string>
+    <string name="cr_notyet_h">Դեռ ոչ։ Սկզբում՝ հեռավորություն։</string>
+    <string name="cr_notyet_lede">Այստեղից վերամիավորումը սովորաբար նշանակում է ավելի շատ ցավ, ոչ ավելի շատ պարզություն։</string>
+    <string name="cr_notyet_focus">30 օր տարածք, մեկ փոքր առաջադրանք ամեն երեկո։ Հետո որոշիր ավելի պարզ գլխով։</string>
+    <string name="cr_notyet_comfort">Կարող ես սա կրկնել 30 օր հետո։ Պատասխանները կարող են այլ լինել։</string>
+    <string name="cr_boundary_h">Նա տարածք խնդրեց։ Դա պատասխան է։</string>
+    <string name="cr_boundary_lede">Նրան հավատալը ամենաբարի քայլն է՝ նրա և քո համար։ Այս պլանը չի կարող օգնել փոխել նրա կարծիքը, և չպետք է էլ փորձի։</string>
+    <string name="cr_boundary_focus">Տարածք քեզ համար, ոչ ռազմավարություն նրա համար։ Մեկ փոքր առաջադրանք ամեն երեկո։</string>
+    <string name="cr_boundary_comfort">Այն, որ կարոտում ես նրան, իրական է։ Այդ մասում կարող ենք օգնել՝ երեկո առ երեկո։</string>
+    <string name="cr_scope_possible">Սա կանխատեսում չէ, թե ինչ կանի նա։ Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="cr_scope_other">Պետք չէ հենց հիմա որոշել։ Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="cr_build_plan">Կառուցիր իմ 14-օրյա պարզության պլանը</string>
+    <string name="cr_sit_with_this">Սկզբում թող սա նստի</string>
+    <string name="cr_start_nocontact">Սկսել Առանց կապից</string>
+    <string name="cr_text_anyway">Այնուամենայնիվ ուզում եմ գրել նրան → SOS</string>
+    <string name="cp_h1">Պարզիր, թե իրականում ինչ ես ուզում — նախքան գրելը։</string>
+    <string name="cp_lede">14 օր, օրը մեկ առաջադրանք։ Ոչ թե պլան՝ նրան հետ բերելու։ Պլան՝ պարզ գլխով որոշելու։ Երկու պատասխանն էլ լավն են։</string>
+    <string name="cp_how_it_works">Ինչպես է աշխատում</string>
+    <string name="cp_day12_rule">Օր 12 = առավելագույնը մեկ հաղորդագրություն</string>
+    <string name="cp_the_14_days">Այդ 14 օրը</string>
+    <string name="cp_scope">Յուրաքանչյուր օր զուգորդվում է Առանց կապի հաշվիչի հետ։ Ցուցադրվում է, քանի որ քո նպատակը «պարզությունն» է. հեռավորության գործիքները մեկ հպման հեռավորության վրա են SOS-ում։ Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="cp_start_day1">Սկսել 1-ին օրը</string>
+    <string name="cd_keep_for_day14">Պահիր սա 14-րդ օրվա համար</string>
+    <string name="cd_tonight_want">Այս երեկո ի՞նչ ես ամենից շատ ուզում։</string>
+    <string name="cd_one_line">Մեկ տողով։ Կկարդաս այն նորից 14-րդ օրը։</string>
+    <string name="cd_done_tonight">Այս երեկոյի համար պատրաստ է</string>
+    <string name="cd_sort_n">Դասավորիր հիշողությունները (%1$d)</string>
+    <string name="cd_n_left">մնաց %1$d</string>
+    <string name="cd_i_miss_this">Սա կարոտում եմ</string>
+    <string name="cd_this_hurt">Սա ցավեցրեց</string>
+    <string name="cd_what_you_sorted">Ինչ ես դասավորել</string>
+    <string name="cd_sorted_note">Մեկին կարոտելը ավտոմատ չի նշանակում, որ հարաբերությունը ստացվում էր։</string>
+    <string name="cd_what_i_miss">Ինչ եմ կարոտում</string>
+    <string name="cd_what_hurt">Ինչն էր ցավեցնում</string>
+    <string name="cd_sort_hint">Սովորականները՝ սկսելու համար։ Հպիր դասավորվածին՝ այն հետ դնելու։</string>
+    <string name="cd_keep_unsent">Թող մնա չուղարկված</string>
+    <string name="cd_release_hint">Պահպանվել է SOS-ի քո չուղարկված նամակների հետ։ Միայն դու կարող ես կարդալ։</string>
+    <string name="cd_never_sent_lead">Երբեք չուղարկված, երբեք չկիսված։</string>
+    <string name="cd_never_sent_body">Ջնջիր այն ցանկացած պահի Իմ տվյալներում։</string>
+    <string name="cd_what_happened">Ինչ պատահեց</string>
+    <string name="cd_instead_of">Փոխարենը</string>
+    <string name="cd_next_time">Հաջորդ անգամ ես</string>
+    <string name="cd_keep_see_choices">Պահել · տեսնել իմ ընտրությունները</string>
+    <string name="cd_on_day1_you_wrote">1-ին օրը գրել ես</string>
+    <string name="cd_example_note">Օրինակ — իրական 14-րդ օրը այստեղ քո սեփական տողն է։</string>
+    <string name="cd_dear_day1">Սիրելի 1-ին օրվա ես,</string>
+    <string name="cd_start_anywhere">Սկսիր ցանկացած տեղից։</string>
+    <string name="cd_next_choose">Հաջորդը կընտրես՝ մեկ հանգիստ հաղորդագրություն, ավելի շատ տարածք կամ ավարտ — պլանի նշումները քո կողքին։</string>
+    <string name="explore_open_clarity">Բացել պարզության պլանը (նախատիպ) ›</string>
+    <string name="nocontact_start_h1">Վերցրու տարածք՝ աջակցությամբ։</string>
+    <string name="nocontact_start_lede">Հաշվում ենք այն օրերը, երբ պահել ես քո տարածքը՝ կուտակային։ Սայթաքումը գրանցվում է, չի պատժվում։</string>
+    <string name="nocontact_start_counter_sub">Քո առաջին առանց կապի օրը սկսվում է այս երեկո։</string>
+    <string name="nocontact_from_onboarding">նախնական հարցերից</string>
+    <string name="nocontact_profile_hint">Գրանցվում է որպես ազդակ</string>
+    <string name="nocontact_start_tonight">Սկսել հաշվարկը այս երեկո</string>
+    <string-array name="contact_rule_names">
+        <item>Հաղորդագրություններ</item>
+        <item>Զանգեր</item>
+        <item>Հանդիպումներ</item>
+        <item>Արձագանք նրա գրառումներին</item>
+        <item>Նրա էջը դիտելը</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Առաջին քայլ</item>
+        <item>Մեկ շաբաթ ամուր</item>
+        <item>Թափ եմ հավաքում</item>
+        <item>Մեկ ամսվա սահմանագիծ</item>
+        <item>Հուզական հավասարակշռություն</item>
+        <item>Ներքին աճ</item>
+        <item>Նոր գլուխ</item>
+        <item>Ավելի ուժեղ, քան առաջ</item>
+        <item>Լիովին վերադարձած ինքս ինձ</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d վերջին 30 օրից · վերցրու տարածք՝ աջակցությամբ</string>
+    <string name="milestone_recap_counts">Զսպված ազդակներ՝ %1$d, սայթաքումներ՝ %2$d — և դու շարունակեցիր վերադառնալ։ Հենց դա է կարևորը։</string>
+    <string name="journal_week_quiet">Առայժմ հանգիստ շաբաթ։ Առաջին գրառումը սովորաբար երեկոյի ամենաբարձր միտքն է։</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Այս շաբաթ այդ միտքը եկավ մեկ անգամ — %2$s — և դու գրեցիր ավելի ճշմարիտ տարբերակը։ Այսպես է սկսվում։</item>
+        <item quantity="other">Այս շաբաթ նույն միտքը եկավ %1$d անգամ — %2$s։ Ամեն անգամ գրեցիր ավելի ճշմարիտ տարբերակը։ Այն դառնում է քոնը։</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× այս շաբաթ</string>
+    <string name="je_distortion_explainer">«%1$s»-ը ենթադրություն է այն մասին, ինչ կատարվում է նրա կողմում։ Այն, ինչ իրականում գիտես, ավելի քիչ է — մնացածը դու ես լրացրել։</string>
+    <string name="je_reflection_with_past">%2$s-ը այս շաբաթ հայտնվել է %1$d անգամ — և ամեն անգամ մի քանի տողում ինքդ քեզ հետ ես պահել։ Վերջին անգամ գրել ես՝</string>
+    <string name="je_reflection_close">Դա պատահականություն չէ։ Դա հմտություն է, որը ձևավորվում է։</string>
+    <string name="je_reflection_first">Առաջին անգամ այստեղ անվանեցիր %1$s։ Անվանելը աշխատանքի մեծ մասն է. հաջորդ անգամ վերաձևակերպումն ավելի արագ կգա։</string>
+    <string name="je_waiting_situation">Ընտրիր կամ գրիր, թե ինչ պատահեց</string>
+    <string name="je_waiting_thought">Շարունակելու համար գրիր միտքը</string>
+    <string name="md_export_sub_local">Ընթեռնելի տեքստ, որը կարող ես պահպանել կամ ուղարկել ցանկացած տեղ</string>
+    <string name="md_confirm1_title">Ջնջե՞լ ամեն ինչ։</string>
+    <string name="md_confirm1_body">Օրագրի գրառումներ՝ %1$d, չուղարկված նամակներ՝ %2$d, պատճառներ՝ %3$d, քո Առանց կապի հաշվարկը և կարգավորումները։ Սա հնարավոր չէ հետարկել։</string>
+    <string name="md_confirm1_cta">Այո, ջնջիր ամեն ինչ</string>
+    <string name="md_confirm2_title">Վերջին ստուգում։</string>
+    <string name="md_confirm2_body">Ամեն ինչ կգնա, ներառյալ %2$d նամակ, որոնք միայն դու կարող էիր կարդալ։ Եթե ուզում ես, կարող ես այս երեկո նորից սկսել։</string>
+    <string name="md_confirm2_cta">Ջնջիր, վստահ եմ</string>
+    <string name="md_keep_my_data">Պահել իմ տվյալները</string>
+    <string name="profile_patterns_none">Այս շաբաթ դեռ նշումներ չկան։ Առաջինը Գլխավորում է — մեկ հպում։</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Այս շաբաթ մեկ նշում։ Օրինաչափությունները մարզիչը կարդում է երեք-չորսից հետո։</item>
+        <item quantity="other">Այս շաբաթ %1$d նշում։ Այն, ինչ մարզիչը կկարդա դրանցում, կգա շաբաթական հաշվետվության հետ։</item>
+    </plurals>
+    <string name="programs_lede_empty">Ընտրիր մեկ ծրագիր։ Գլխավորը կցուցադրի նրա այս երեկոյի առաջադրանքը. սկիզբը այստեղ է։</string>
+    <string name="programs_empty_sub">Ոչ մի ծրագիր չի աշխատում։ Սկսելու համար մեկը միանգամայն բավական է։</string>
+    <string name="programs_for_stage">%1$s փուլի համար</string>
+    <string name="programs_recommended">Առաջարկվող</string>
+    <string name="programs_day1_tonight">Այս երեկո 1-ին օրը։</string>
+    <string name="programs_start_30">Սկսել 30-օրյա պլանը</string>
+    <string name="programs_next_step">Հաջորդ քայլ</string>
+    <string name="programs_next_prefix">Հաջորդը՝</string>
+    <string name="programs_steps_done">%1$d %2$d քայլից</string>
+    <string name="programs_day_of">Օր %1$d %2$d-ից</string>
+    <string name="programs_ends">Ավարտվում է %1$s</string>
+    <string name="programs_no_rush">Դադարեցված · շտապելու կարիք չկա</string>
+    <string name="programs_pause">Դադարեցնել ծրագիրը</string>
+    <string name="programs_done_skipped">%1$d կատարված · %2$d բաց թողնված</string>
+    <string name="pd_start_plain">Սկսել</string>
+    <string name="pd_done_tonight">Այս երեկոյի համար պատրաստ է</string>
+    <string name="pd_do_it_anyway">Այնուամենայնիվ արա</string>
+    <string name="course_n_done">%1$d %2$d-ից կատարված</string>
+    <string name="course_finished">Ավարտված · վերադառնալ ծրագրերին</string>
+    <string name="cl_taken_line">Յուրաքանչյուր դասընթաց, որի գոնե մեկ քայլը բացել ես։ Շարունակիր այնտեղից, որտեղ կանգ առար։</string>
+    <string name="cl_saved_line">Պահված է ավելի հանգիստ երեկոյի համար։ Ոչինչ չի ժամկետանց դառնում։</string>
+    <string name="cl_taken_empty_h">Դեռ ոչ մի դասընթաց չես սկսել։</string>
+    <string name="cl_taken_empty_line">Յուրաքանչյուրը մի քանի կարճ՝ երկու րոպեանոց քայլ է։ Սկսելու համար մեկը բավական է։</string>
+    <string name="cl_saved_empty_h">Դեռ ոչինչ պահված չէ։</string>
+    <string name="cl_saved_empty_line">Հպիր դասընթացի էջանիշին, որ այն մնա այստեղ հետո։</string>
+    <string name="cl_browse">Դիտել դասընթացները</string>
+    <string name="cl_finished">Ավարտված</string>
+    <string name="cl_save">Պահել հետոյի համար</string>
+    <string name="cl_unsave">Հեռացնել պահվածներից</string>
+    <string name="si_nav">Մուտք</string>
+    <string name="si_title">Lovence-ը կայքից ես գնե՞լ։</string>
+    <string name="si_note">Այս հասցեին ուղարկում ենք վեցանիշ կոդ։ Այն պետք է միայն քո բաժանորդագրությունը գտնելու համար։</string>
+    <string name="si_email_hint">Էլ. փոստ</string>
+    <string name="si_code_title">Ստուգիր փոստդ։</string>
+    <string name="si_code_sub">Վեցանիշ կոդ ուղարկեցինք %1$s հասցեին</string>
+    <string name="si_code_hint">Նամակ չկա՞։ Կարող է մեկ րոպե տևել — նայիր նաև սպամը։</string>
+    <string name="si_verify">Հաստատել</string>
+    <string name="si_resend">Ուղարկել կոդը նորից</string>
+    <string name="si_resend_in">Նոր կոդ %1$d վրկ հետո</string>
+    <string name="si_err_code">Կոդը չի համընկնում։ Փորձիր նորից։</string>
+    <string name="si_err_attempts">Չափազանց շատ փորձ։ Պահանջիր նոր կոդ։</string>
+    <string name="si_err_network">Կապն ընդհատվեց։ Ստուգիր և փորձիր նորից։</string>
+    <string name="si_found">Բաժանորդագրությունդ վերադարձավ։</string>
+    <string name="si_found_line">Էլ. փոստը կապված է այս սարքում։</string>
+    <string name="si_no_plan_h">Մուտք գործեցիր։</string>
+    <string name="si_no_plan_line">Այս էլ. փոստին բաժանորդագրություն կապված չէ։ Lovence-ում ամեն ինչ այնուամենայնիվ անվճար է։</string>
+    <string name="home_no_programs">Ոչ մի ծրագիր չի աշխատում։ Ընտրիր մեկը Բոլոր ծրագրերում — մեկը բավական է։</string>
+    <string name="home_paused_task">Դադարեցված — շարունակիր, երբ ուզենաս։</string>
+    <string name="home_done_today">Այսօր արված</string>
+    <string name="explore_no_programs">Դեռ ոչինչ չի աշխատում։ Ընտրիր մեկը Բոլոր ծրագրերում։</string>
+    <string name="ntf_channel_name">Ամենօրյա հիշեցում</string>
+    <string name="ntf_channel_desc">Առավելագույնը օրը մեկ, երբեք լուռ ժամերին։</string>
+    <string name="ntf_push_checkin_title">Ինչպե՞ս է այսօր սիրտդ։</string>
+    <string name="ntf_push_checkin_body">Մեկ հպում։ Կորցնելու շարք չկա։</string>
+    <string name="ntf_push_task_title">Այս երեկո · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d օր առանց կապի</item>
+        <item quantity="other">%1$d օր առանց կապի</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Կուտակային։ Ոչինչ չի զրոյացվել։</string>
+    <string name="ntf_push_coach_title">Քո շաբաթը օրինաչափություններում</string>
+    <string name="ntf_push_coach_body">Երեք կամ ավելի նշում — մարզիչը քեզ համար կարճ նշում ունի։</string>
+    <string name="legal_privacy">Գաղտնիություն</string>
+    <string name="legal_terms">Պայմաններ</string>
+    <string name="legal_refund">Վերադարձներ</string>
+    <string name="md_privacy_short">Գաղտնիության քաղաքականություն</string>
+    <string name="support_mail_subject">Lovence Android · աջակցություն</string>
+    <string name="je_coach_reading">Կարդում եմ քո միտքը…</string>
+    <string name="je_starter_coach">Սկիզբ մարզչից։ Ազատ խմբագրիր — քո բառերն են գերակա։</string>
+    <string name="pd_takeaways">Ինչ տանել հետդ</string>
+    <string name="pd_mission">Այս երեկոյի առաքելությունը</string>
+    <string name="cdf_continue">Շարունակել</string>
+    <string name="cdf_done_tonight">Այս երեկոյի համար պատրաստ է</string>
+    <string name="cdf_insight">Դադար՝ գիտակցելու համար</string>
+    <string name="cdf_pick_up_to">Ընտրիր մինչև %1$d։</string>
+    <string name="cdf_mood_title">Ինչպե՞ս ես այսօր զգում բաժանման վերաբերյալ։</string>
+    <string name="cdf_mood_line">Մեկ հպում։ Այն միանում է քո նշումներին։</string>
+    <string name="cdf_compare_title">Համեմատիր ինքդ քեզ։</string>
+    <string name="cdf_compare_day1">1-ին օրը ես զգում էի</string>
+    <string name="cdf_compare_today">%1$d-րդ օրը ես զգում եմ</string>
+    <string name="cdf_no_mood_yet">Դեռ գրանցված նշում չկա։</string>
+    <string name="cdf_seconds_left">%1$d վ · մնա դրա հետ</string>
+    <string name="cdf_timer_done">Դու մնացիր դրա հետ։</string>
+    <string name="cdf_changes_title">Ի՞նչ կանեիր այլ կերպ։</string>
+    <string name="cdf_changes_line">Լրացրու նախադասությունները քեզանից կախված գործողություններով։ Մեկը բավական է։</string>
+    <string name="cdf_when">Երբ…</string>
+    <string name="cdf_when_placeholder">մի ամբողջ օր չի պատասխանում</string>
+    <string name="cdf_will">ես…</string>
+    <string name="cdf_will_placeholder">կսպասեմ և երկրորդ հաղորդագրություն չեմ ուղարկի</string>
+    <string name="cdf_save_changes">Պահպանել իմ փոփոխությունները</string>
+    <string name="cdf_my_changes">Իմ փոփոխությունները</string>
+    <string name="cp_finished">Վերադառնալ պլանին</string>
+    <string name="cp_continue_day">Շարունակել · օր %1$d</string>
+    <string name="ob_continue">Շարունակել</string>
+    <string name="ob_see_result">Տեսնել, որտեղ եմ</string>
+    <string name="ob_your_goal">Քո նպատակը</string>
+    <string name="ob_eyebrow_feeling">Հենց հիմա</string>
+    <string name="ob_eyebrow_loop">Շրջապտույտ</string>
+    <string name="ob_eyebrow_goal">Քո նպատակը</string>
+    <string name="ob_eyebrow_time">Ժամանակ</string>
+    <string name="ob_eyebrow_nocontact">Առանց կապի</string>
+    <string name="ob_eyebrow_quiet">Լուռ ժամեր</string>
+    <string name="ob_feeling_title">Ինչպե՞ս ես զգում հենց հիմա։</string>
+    <string name="ob_feeling_line">Սխալ պատասխաններ չկան։ Սա միայն որոշում է, թե որտեղից ենք սկսում։</string>
+    <string name="ob_feeling_cant_accept">Դեռ չեմ կարողանում ընդունել, որ ավարտվել է</string>
+    <string name="ob_feeling_miss_them">Ամեն օր կարոտում եմ նրան</string>
+    <string name="ob_feeling_moving_on">Փորձում եմ առաջ գնալ</string>
+    <string name="ob_feeling_better">Մի փոքր ավելի լավ եմ զգում</string>
+    <string name="ob_feeling_new_chapter">Պատրաստ եմ նոր գլխի</string>
+    <string name="ob_loop_title">Ի՞նչն է ամենից հաճախ պատահում դժվար երեկոյին։</string>
+    <string name="ob_loop_line">Ընտրիր ամեն ինչ, որ ծանոթ է թվում։</string>
+    <string name="ob_loop_text">Ուզում եմ գրել նրան</string>
+    <string name="ob_loop_profile">Նայում եմ նրա պրոֆիլը</string>
+    <string name="ob_loop_replay">Նորից ու նորից մտածում եմ, թե ինչը սխալ գնաց</string>
+    <string name="ob_loop_blame">Մեղադրում եմ ինքս ինձ</string>
+    <string name="ob_loop_hurts">Պարզապես ամեն ինչ ցավում է</string>
+    <string name="ob_goal_title">Ի՞նչ ես ուզում առաջիկա մի քանի շաբաթից։</string>
+    <string name="ob_goal_line">Կարող ես ցանկացած պահի փոխել Դու բաժնում։ Սա որոշում է, թե ինչ ցույց տանք — և ինչը ոչ։</string>
+    <string name="ob_goal_edit_line">Սա որոշում է, թե ինչ ցույց տանք — և ինչը ոչ։</string>
+    <string name="ob_time_title">Որքա՞ն ժամանակ է անցել բաժանումից։</string>
+    <string name="ob_time_line">Մոտավորն էլ բավական է։</string>
+    <string name="ob_time_days">Օրեր</string>
+    <string name="ob_time_weeks">Մի քանի շաբաթ</string>
+    <string name="ob_time_months">Մեկից երեք ամիս</string>
+    <string name="ob_time_longer">Ավելի երկար</string>
+    <string name="ob_rule_title">Ի՞նչն է քեզ համար համարվում կապ։</string>
+    <string name="ob_rule_line">Սա քո կանոնն է։ Կարող ես հետո խմբագրել։</string>
+    <string name="ob_hardest_title">Ե՞րբ է ամենադժվարը։</string>
+    <string name="ob_hardest_line">Այդ ժամանակ ավելի մեղմ կլինենք — և գիշերը երբեք ոչինչ չենք ուղարկում։</string>
+    <string name="ob_hardest_night">Ուշ գիշերը</string>
+    <string name="ob_hardest_mornings">Առավոտները</string>
+    <string name="ob_hardest_weekends">Հանգստյան օրերին</string>
+    <string name="ob_hardest_post">Երբ նա ինչ-որ բան է հրապարակում</string>
+    <string name="ob_result_from_answers">Քո պատասխաններից</string>
+    <string name="ob_result_title">Դու %1$s փուլում ես։</string>
+    <string name="ob_result_stage_of">%1$s, փուլ %2$d %3$d-ից</string>
+    <string name="ob_result_looks_like">Ինչպիսին է դա</string>
+    <string name="ob_obs_night">Դու ասացիր, որ ուշ երեկոներն են ամենադժվար ժամը։</string>
+    <string name="ob_obs_mornings">Դու ասացիր, որ առավոտներն են ամենադժվարը — արթնանալուց հետո առաջին րոպեները։</string>
+    <string name="ob_obs_weekends">Դու ասացիր, որ հանգստյան օրերն են ամենադժվարը, երբ օրերն ավելի քիչ ձև ունեն։</string>
+    <string name="ob_obs_post">Դու ասացիր, որ ամենադժվարն այն է, երբ նա ինչ-որ բան է հրապարակում։ Դա հրահրիչ է, ոչ նշան։</string>
+    <string name="ob_obs_text">Նրան գրելու ցանկությունն ամենաուժեղ ձգողությունն է։ Ուզելը նույնը չէ, ինչ անելը։</string>
+    <string name="ob_obs_profile">Նրա պրոֆիլը նայելն ավտոմատ է թվում։ Դա պարգևի շրջապտույտն է, ոչ թուլություն։</string>
+    <string name="ob_obs_replay">Այն, որ նորից ու նորից մտածում ես, թե ինչը սխալ գնաց, քո մտքի պատասխան փնտրելն է — ոչ ապացույց, որ ձախողվել ես։</string>
+    <string name="ob_obs_blame">Հիմա շատ ես մեղադրում ինքդ քեզ։ Այդ մասն ավելի մեղմ ձայն է արժանի։</string>
+    <string name="ob_obs_hurts">Երբ ամեն ինչ միաժամանակ է ցավում — հենց այդպես է զգացվում այս շրջանը։ Այն այսքան բարձր չի մնա։</string>
+    <string name="ob_obs_stage_feel">Նպատակն առայժմ փոքր է՝ անցկացնել այս երեկոն։ Հասկացողությունը գալիս է հետո։</string>
+    <string name="ob_obs_stage_understand">Սկսում ես տեսնել օրինաչափությունը։ Հաջորդը՝ նկատել այն, երբ հայտնվում է։</string>
+    <string name="ob_obs_stage_rebuild">Հիմա տեղ կա վերակառուցելու քո երեկոները՝ մեկ առ մեկ։</string>
+    <string name="ob_obs_stage_grow">Պատրաստ ես մտածելու, թե ինչ ես ուզում հետո՝ քո պայմաններով։</string>
+    <string name="ob_result_tonight">Մեկ բան այս երեկոյի համար</string>
+    <string name="ob_result_tonight_line">Մնացած ամեն ինչը կարող է սպասել։</string>
+    <string name="ob_result_minutes">%1$d րոպե</string>
+    <string name="ob_task_phone">Դիր հեռախոսը մեկ այլ սենյակ 30 րոպեով։</string>
+    <string name="ob_task_write">Գրիր ամենաբարձր միտքը մեկ անգամ՝ Մտքերի օրագրում։</string>
+    <string name="ob_task_breathe">Շնչիր մեկ րոպե քնելուց առաջ։</string>
+    <string name="ob_result_not_therapy">Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="ob_result_start">Սկսիր այս երեկոյից</string>
+    <string name="ob_result_skip">Առայժմ բաց թողնել</string>
+    <string name="portrait_nav">Ապագա սեր</string>
+    <string name="portrait_lead">Քեզ սազող սիրո դիմանկարը։</string>
+    <string name="portrait_body">Յոթ հարց այն մասին, թե ինչպես ես ուզում, որ քեզ հետ վարվեն — ոչ նրա մասին։</string>
+    <string name="portrait_duration">Մոտ 3 րոպե։</string>
+    <string name="portrait_what_you_get">Սիրելու չորս եղանակներից մեկի գրավոր դիմանկար և ինչին ուշադրություն դարձնել։ Ոչ դեմքեր, ոչ ենթադրություններ սեռի մասին։</string>
+    <string name="portrait_plus_note_b">Անվճար՝ վերնագիրը և առաջին պարբերությունը։</string>
+    <string name="portrait_plus_note">Ամբողջական դիմանկարը Plus-ի մաս է։</string>
+    <string name="portrait_scope">Մտորման վարժություն, ոչ կանխատեսում։ Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="portrait_start">Սկսել հարցերը</string>
+    <string name="portrait_step_of">%1$d %2$d-ից</string>
+    <string name="portrait_pick_closest">Ընտրիր ամենամոտը։</string>
+    <string name="portrait_waiting">Շարունակելու համար ընտրիր մեկը</string>
+    <string name="portrait_write">Գրիր իմ դիմանկարը</string>
+    <string name="portrait_loading_title">Գրում եմ քո դիմանկարը</string>
+    <string name="portrait_loading_sub">Յոթ պատասխանը վերածում եմ սիրելու մեկ եղանակի…</string>
+    <string name="portrait_stage1">Հասկանում եմ, թե ինչ է քեզ պետք</string>
+    <string name="portrait_stage2">Ձևավորում եմ քո հարաբերությունների պրոֆիլը</string>
+    <string name="portrait_stage3">Գտնում եմ բառերը</string>
+    <string name="portrait_match_type">ՍԻՐԵԼՈՒ ՉՈՐՍ ԵՂԱՆԱԿՆԵՐԻՑ ՄԵԿԸ</string>
+    <string name="portrait_sec_qualities">Ինչին ուշադրություն դարձնել</string>
+    <string name="portrait_sec_healthy">Ինչպիսին կզգացվի առողջ սերը</string>
+    <string name="portrait_sec_red_flags">Ինչը այլևս երբեք չես ուզում</string>
+    <string name="portrait_unlock_cap">Սա ասացինք թեստից առաջ։ Վերևի դիմանկարը այսպես թե այնպես քոնն է։</string>
+    <string name="portrait_result_footer">Մտորման վարժություն՝ կառուցված քո պատասխաններից։ Ոչ թեստ, ոչ կանխատեսում։ Կրկնիր ցանկացած պահի։</string>
+    <string name="portrait_finish">Ավարտել</string>
+    <string name="portrait_share">Կիսվել դիմանկարով</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Արտացոլում, ոչ կանխատեսում։</string>
+    <string name="palm_body">Ափի ընթերցումը հին պատմություն է, ոչ կանխատեսում։ Մենք օգտագործում ենք այն որպես հայելի. գծերը խթաններ են այն մասին, թե ինչպես ես կապվում և վստահում։</string>
+    <string name="palm_lines_caption">1 · Սրտի գիծ — ինչպես ես սիրում։\n2 · Գլխի գիծ — ինչպես ես որոշում։\n3 · Կյանքի գիծ — ինչն է քեզ կայունացնում։\nԸնթերցումից հետո հպիր ցանկացած գծի։</string>
+    <string name="palm_consent_b">Նախքան լուսանկարը վերբեռնելը՝</string>
+    <string name="palm_consent">այն օգտագործվում է մեկ անգամ՝ գծերը գտնելու համար, և անմիջապես հետո ջնջվում է։ Պահվում է միայն գրավոր մտորումը։ Ոչ մի երրորդ կողմ չի պահում այն։</string>
+    <string name="palm_plus_note_b">Անվճար՝ ինչ է արտացոլում երեք գծերից յուրաքանչյուրը։</string>
+    <string name="palm_plus_note">Ինչպես են դրանք կարդացվում միասին՝ Plus-ի մաս է։</string>
+    <string name="palm_start">Հասկանում եմ — լուսանկարիր</string>
+    <string name="palm_maybe_later">Միգուցե ավելի ուշ</string>
+    <string name="palm_capture_lead">Տեղադրիր մեկ ափը շրջանակի մեջ։</string>
+    <string name="palm_capture_body">Փափուկ, հավասար լույս։ Գծերի վրա ստվեր չլինի։</string>
+    <string name="palm_capture_hint">Մատները՝ հանգիստ, ափը՝ հարթ</string>
+    <string name="palm_left">Ձախ ափ</string>
+    <string name="palm_right">Աջ ափ</string>
+    <string name="palm_either">Ցանկացածը</string>
+    <string name="palm_take_photo">Լուսանկարել</string>
+    <string name="palm_choose_photo">Ընտրել պատկերասրահից</string>
+    <string name="palm_used_once">Օգտագործվում է մեկ անգամ՝ գծերը գծելու համար, հետո ջնջվում է։ Պահվում է միայն գրավոր մտորումը։</string>
+    <string name="palm_review_title">Ստուգիր լուսանկարը</string>
+    <string name="palm_review_sub">Համոզվիր, որ ամբողջ ափը երևում է։</string>
+    <string name="palm_use_photo">Օգտագործել այս լուսանկարը</string>
+    <string name="palm_retake">Լուսանկարել նորից</string>
+    <string name="palm_loading_title">Կարդում եմ քո գծերը…</string>
+    <string name="palm_loading_sub">Սա մի քանի պահ է տևում։ Սա արտացոլում է, ոչ կանխատեսում։</string>
+    <string name="palm_cancel_delete">Չեղարկել — ջնջել լուսանկարը</string>
+    <string name="palm_stage_heart">Սրտի գիծ</string>
+    <string name="palm_stage_heart_done">Սրտի գիծը գտնվեց</string>
+    <string name="palm_stage_head">Գլխի գիծ</string>
+    <string name="palm_stage_head_sub">Քարտեզագրում եմ, թե ինչպես ես որոշում</string>
+    <string name="palm_stage_life">Կյանքի գիծ</string>
+    <string name="palm_stage_deleted">Լուսանկարը ջնջվեց</string>
+    <string name="palm_stage_deleted_sub">Տեղի է ունենում նախքան ընթերցումը բացվելը</string>
+    <string name="palm_result_lead">Երեք գիծ, երեք հարց այն մասին, թե ինչպես ես սիրում։</string>
+    <string name="palm_result_sub">Լուսանկարը ջնջվեց։ Հպիր գծին՝ կարդալու, թե ինչ է այն արտացոլում։</string>
+    <string name="palm_line_heart">Սրտի գիծ — ինչպես ես սիրում</string>
+    <string name="palm_line_head">Գլխի գիծ — ինչպես ես որոշում</string>
+    <string name="palm_line_life">Կյանքի գիծ — ինչն է քեզ կայունացնում</string>
+    <string name="palm_part_of_plus">Plus-ի մաս</string>
+    <string name="palm_plus_together">Ինչպես են այս երեք գծերը խոսում միմյանց հետ</string>
+    <string name="palm_plus_question">Մեկ հարց այս շաբաթվա համար</string>
+    <string name="palm_unlock">Բացել 3 օր անվճար</string>
+    <string name="palm_unlock_cap">Սա ասացինք լուսանկարից առաջ։ Վերևի գծերի ընթերցումները այսպես թե այնպես քոնն են։</string>
+    <string name="palm_scope">Ձեռագուշակությունը պատմություն է, ոչ գիտություն։ Մենք օգտագործում ենք այն որպես խթանների շարք։ Ինքնօգնություն, ոչ թերապիա։</string>
+    <string name="palm_error_refused">Չկարողացանք կարդալ այս լուսանկարը։</string>
+    <string name="palm_error_refused_body">Փորձիր բաց ափի ավելի պարզ լուսանկար։ Ոչինչ չի պահվել։</string>
+    <string name="palm_error_network">Կապը ընդհատվեց։</string>
+    <string name="palm_error_network_body">Ոչինչ չի պահվել։ Ստուգիր կապը և փորձիր նորից։</string>
+    <string name="common_try_again">Փորձել նորից</string>
+    <string name="fw_title">Գտիր բառերը</string>
+    <string name="fw_history">Պատմություն</string>
+    <string name="fw_start_h1">Ինչի՞ համար են քեզ պետք բառերը։</string>
+    <string name="fw_start_lede">Մեկ պատասխան և դրա հետևում եղած տարբերակները։ Համապատասխանեցված քո նպատակին — հենց հիմա՝ %1$s։</string>
+    <string name="fw_mode_reply">Օգնիր ինձ պատասխանել</string>
+    <string name="fw_mode_reply_sub">Նա գրեց։ Մի՛ սկսիր շրջապտույտը նորից։</string>
+    <string name="fw_mode_sayno">Ասա ոչ՝ բարեհամբույր</string>
+    <string name="fw_mode_sayno_sub">Հրավեր կամ «կարո՞ղ ենք խոսել»։</string>
+    <string name="fw_mode_close">Ավարտիր խոսակցությունը</string>
+    <string name="fw_mode_close_sub">Ավարտիր այն՝ առանց վեճի, առանց բաց դռան։</string>
+    <string name="fw_mode_start">Սկսել խոսակցություն</string>
+    <string name="fw_mode_start_sub">Դու ես առաջինը գրում։ Մեկ հաղորդագրություն, առանց ճնշման։</string>
+    <string name="fw_tone_title">Ինչպես ես ուզում հնչել</string>
+    <string name="fw_tone_warm">Ջերմ</string>
+    <string name="fw_tone_plain">Պարզ</string>
+    <string name="fw_tone_firm">Հաստատակամ</string>
+    <string name="fw_tone_note">Քանի դեռ նպատակդ հեռավորությունն է, «սիրախաղ» չկա — մարզիչը խայծ չի գրի։</string>
+    <string name="fw_add_message">Ավելացրու հաղորդագրությունը</string>
+    <string name="fw_input_h1">Ի՞նչ ասաց նա։</string>
+    <string name="fw_input_lede">Խոսակցության սքրինշոթ։ Ավելացրու այն ամենը, ինչ կօգնի պատասխանը ճիշտ տեղ հասնի։</string>
+    <string name="fw_add_screenshot">Ավելացնել սքրինշոթ</string>
+    <string name="fw_screenshot_note">Կարդացվում է մեկ անգամ, հետո ջնջվում</string>
+    <string name="fw_screenshots_added">Ավելացված սքրինշոթներ՝ %1$d · կարդացվում են մեկ անգամ, հետո ջնջվում</string>
+    <string name="fw_add_another">Ավելացնել ևս մեկը</string>
+    <string name="fw_their_message">Նրա վերջին հաղորդագրությունը՝ տեքստով (ըստ ցանկության)</string>
+    <string name="fw_their_placeholder">երբեմն կարոտում եմ սա</string>
+    <string name="fw_context">Համատեքստ (ըստ ցանկության)</string>
+    <string name="fw_context_placeholder">Ով է նա, ինչ է կատարվում, ինչի ես ուզում հասնել։</string>
+    <string name="fw_kept_note">Պահվում են միայն քո հարցումը և պատասխանը՝ Պատմությունում։</string>
+    <string name="fw_cta_waiting">Ավելացրու նրա հաղորդագրությունը</string>
+    <string name="fw_cta">Գտիր բառերը</string>
+    <string name="fw_loading_title">Կարդում եմ հաղորդագրությունը…</string>
+    <string name="fw_loading_sub">Սովորաբար մի քանի վայրկյան։ Գրում եմ պատասխաններ, որոնք հնչում են քո պես։</string>
+    <string name="fw_error_unreadable">Չկարողացանք կարդալ այս սքրինշոթը։</string>
+    <string name="fw_error_unreadable_body">Փորձիր ավելի պարզ պատկեր կամ նկարագրիր հաղորդագրությունը տեքստով։ Ոչինչ չի պահվել։</string>
+    <string name="fw_error_network">Կապը ընդհատվեց։</string>
+    <string name="fw_error_network_body">Քո հաղորդագրությունը և համատեքստը ապահով են այս հեռախոսում։ Ստուգիր կապը և փորձիր նորից։</string>
+    <string name="fw_result_h1">Մեկ ձև պատասխանելու · չուղարկված</string>
+    <string name="fw_result_sub">Այստեղից ոչինչ չի ուղարկվում։ Ընտրիր այն, ինչը քո պես է հնչում։</string>
+    <string name="fw_see_more">Տեսնել ևս %1$d</string>
+    <string name="fw_copy">Պատճենել պատասխանը</string>
+    <string name="fw_copied">Պատճենվեց։ Տեղադրիր քո զրույցում։</string>
+    <string name="fw_dont_reply">Չպատասխանել · նշել որպես զսպված ազդակ</string>
+    <string name="fw_history_lede">Ինչ ես խնդրել, ինչ ես ուղարկել։</string>
+    <string name="fw_history_sub">Միայն հարցումներ և պատասխաններ։ Սքրինշոթերը երբեք չեն պահվել։</string>
+    <string name="fw_history_empty">Դեռ հարցումներ չկան։</string>
+    <string name="fw_history_empty_body">Պատասխանը այստեղ կհայտնվի քո առաջին հարցումից հետո։ Սքրինշոթերը՝ երբեք։</string>
+    <string name="fw_history_clear">Մաքրել…</string>
+    <string name="fw_history_clear_title">Մաքրե՞լ պատմությունը։</string>
+    <string name="fw_history_clear_body">Սա կջնջի այս հեռախոսից յուրաքանչյուր հարցում և պատասխան։</string>
+    <string name="fw_history_clear_confirm">Մաքրել պատմությունը</string>
+    <string name="fw_history_keep">Պահել</string>
+    <string name="fw_outcome_copied">Պատճենված</string>
+    <string name="fw_outcome_not_copied">Չպատճենված</string>
+    <string name="fw_outcome_no_reply">Չպատասխանեց · նշվել է որպես զսպված ազդակ</string>
+    <string name="fw_find_something">Գտիր բառեր ինչ-որ բանի համար</string>
+    <string name="pt_share_line">Մեկ շաբաթ օրինաչափություններ՝ պահված։ Lovence — ինքնօգնություն բաժանումից հետո։</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d օր առանց կապի՝ հաշվված ընդհանուրի մեջ։ Lovence։</item>
+        <item quantity="other">%1$d օր առանց կապի՝ հաշվված ընդհանուրի մեջ։ Lovence։</item>
+    </plurals>
+    <string name="md_how_ai_title">Ինչպես է աշխատում մարզիչը</string>
+    <string name="md_how_ai_body">Երբ ավարտում ես օրագրի գրառումը, օրինաչափությունը անվանող մոդելին ուղարկվում են միայն իրավիճակը, միտքը և զգացումները։ Ուրիշ ոչինչ հեռախոսից դուրս չի գալիս, և ոչ մի սքրինշոթ կամ լուսանկար երբեք չի պահվում։ Գտիր բառերը և Love Palm-ը պատկերը ուղարկում են մեկ անգամ և պահում միայն վերադարձած տեքստը։ Մարզիչը սերվերում քո մասին հիշողություն չի պահում։</string>
+    <string name="roadmap_lens_sheet_body">Սա գալիս է միայն նրանից, ինչ ընտրել ես «Ի՞նչն է ամենից հաճախ պատահում դժվար երեկոյին» հարցում — նրան գրելու ցանկությունը կամ նրա պրոֆիլը նայելը։ Երկուսն էլ ցույց են տալիս կապ փնտրելու հակումը, երբ լռություն է իջնում։</string>
+    <string name="roadmap_lens_sheet_note">Կապվածության ոճերը մտերմության օրինաչափություններին նայելու ձև են, ոչ պիտակ։ Թերապևտը կարող է սա քեզ հետ պատշաճ ուսումնասիրել։</string>
+    <string name="cat_recovery_name">30-օրյա գործողությունների պլան</string>
+    <string name="cat_recovery_caption">30 օր · մեկ առաջադրանք ամեն երեկո</string>
+    <string name="cat_recovery_about">Երեսուն կարճ դաս այն մասին, թե ինչից է բաղկացած նախկինի հանդեպ ձգողությունը, յուրաքանչյուրը՝ երեկոյի մեկ փոքր առաքելությամբ։</string>
+    <string name="cat_recovery_tagline">Ամեն երեկո մեկ 3–10 րոպեանոց առաջադրանք՝ հեռախոսը մի կողմ, մեկ լավ բան, մեկ իրականության ստուգում։</string>
+    <string name="cat_ready_name">Երբ պատրաստ լինես</string>
+    <string name="cat_ready_caption">30 օր · օրը մեկ կարճ առաքելություն</string>
+    <string name="cat_ready_about">Այն ժամանակի համար, երբ ժամադրությունները կրկին հնարավոր են՝ երեսուն փոքր առաքելություն այն մասին, թե ինչպես իմանալ, ինչ ես ուզում, և ասել այն։</string>
+    <string name="cat_quest">Մարտահրավեր</string>
+    <string name="cat_day_n">Օր %1$d</string>
+    <string name="cat_minutes">%1$d րոպե</string>
+    <string name="cat_steps_minutes">%1$d քայլ · %2$d րոպե</string>
+    <string name="cat_level_stabilise">Կայունանալ</string>
+    <string name="cat_level_understand">Հասկանալ ինքդ քեզ</string>
+    <string name="cat_level_rebuild">Վերակառուցել ինքդ քեզ</string>
+    <string name="cat_level_forward">Առաջ շարժվել</string>
+</resources>

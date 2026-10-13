@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Orqaga</string>
+    <string name="common_clear">Tozalash</string>
+    <string name="common_close">Yopish</string>
+    <string name="common_edit">Tahrirlash</string>
+    <string name="common_done">Tayyor</string>
+    <string name="common_delete">O‘chirish</string>
+    <string name="common_cancel">Bekor qilish</string>
+    <string name="common_save">Saqlash</string>
+    <string name="common_leave_quietly">Jimgina chiqish</string>
+    <string name="tab_home">Bosh sahifa</string>
+    <string name="tab_explore">Kashf et</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — unga yozmoqchiman</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Lovence’ga xush kelibsiz.</string>
+    <string name="welcome_lede">Ajralishdan keyingi haftalar uchun tinch joy: bu kechani o‘tkazish, qolipni tushunish, yana o‘zing bo‘lish.</string>
+    <string name="welcome_scope">O‘z-o‘ziga yordam, terapiya emas. Sukut bo‘yicha maxfiy. SOS va inson yordami doim bepul.</string>
+    <string name="welcome_start">Boshlash</string>
+    <string name="welcome_have_account">Hisobim bor</string>
+    <string name="safety_title">Inson bilan gaplash</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pauza</string>
+    <string name="sos_pause_h1">Avval shunchaki nafas olaylik.</string>
+    <string name="sos_pause_lede">Hozir hech narsani hal qilishing shart emas.</string>
+    <string name="breath_in">Nafas ol</string>
+    <string name="breath_hold">Ushlab tur</string>
+    <string name="breath_out">Nafas chiqar</string>
+    <string name="sos_pause_round_note">Bu bir aylanma edi. Hozir nimani his qilsang ham, bu normal.</string>
+    <string name="sos_pause_pause">Pauza</string>
+    <string name="sos_pause_resume">Davom etish</string>
+    <string name="sos_pause_pause_a11y">Nafas olishni to‘xtatish</string>
+    <string name="sos_pause_resume_a11y">Nafas olishni davom ettirish</string>
+    <string name="sos_pause_skip">Nafas olishni o‘tkazib yuborish</string>
+    <string name="sos_pause_calmer">O‘zimni birmuncha tinchroq his qilyapman</string>
+    <string name="sos_talk_human_instead">Yaxshisi, inson bilan gaplash</string>
+    <string name="human_title">Inson bilan gaplash</string>
+    <string name="human_lede">Agar bu kecha ajralishning o‘zidan ham og‘ir bo‘lsa, kimgadir murojaat qil. Bu bepul va maxfiy.</string>
+    <string name="human_988">988 raqamiga qo‘ng‘iroq qil yoki yoz</string>
+    <string name="human_988_sub">Inqiroz liniyasi · AQSh, kecha-kunduz</string>
+    <string name="human_text">741741 raqamiga HOME yubor</string>
+    <string name="human_text_sub">Crisis Text Line · AQSh</string>
+    <string name="human_local">Yashayotgan joyingda yordam top</string>
+    <string name="human_local_sub">Mamlakatingdagi mahalliy liniyalar</string>
+    <string name="human_friend">Ishonadigan odamingga yoz</string>
+    <string name="human_friend_sub">Dugonangga, aka-singlingga, yoningda o‘zingni xavfsiz his qiladigan har kimga</string>
+    <string name="human_footnote">Lovence — o‘z-o‘ziga yordam vositasi, terapiya yoki tez yordam emas. Ko‘rsatilgan manbalar do‘koning mamlakatiga bog‘liq va o‘zgarishi mumkin.</string>
+    <string name="leave_title">Xating xavfsiz</string>
+    <string name="leave_body">U qoralama sifatida saqlangan va Yuborilmaganlar bo‘limida seni kutyapti.</string>
+    <string name="leave_leave">Chiqish</string>
+    <string name="leave_keep_writing">Yozishda davom etish</string>
+    <string name="sos_options_h1">Hali ham unga yozmoqchimisan?</string>
+    <string name="sos_options_lede">Bugun nima yordam berishini tanla. Bu yerdan hech narsa yuborilmaydi.</string>
+    <string name="sos_opt_write">Yaxshisi, shu yerga yoz</string>
+    <string name="sos_opt_write_sub">Senda qoladi. Hech qachon yuborilmaydi.</string>
+    <string name="sos_opt_sim">Qanday tugashini ko‘r</string>
+    <string name="sos_opt_sim_sub">O‘sha suhbatning eng ehtimolli varianti.</string>
+    <string name="sos_opt_reasons">Nega tugaganini eslat</string>
+    <string name="sos_opt_reasons_sub">O‘z so‘zlaring, tiniqroq kundan.</string>
+    <string name="sos_opt_breathe">Yana nafas ol</string>
+    <string name="sos_opt_breathe_sub">Yana bir daqiqa, shoshilmasdan.</string>
+    <string name="sos_opt_human">Inson bilan gaplash</string>
+    <string name="sos_opt_human_sub">Bepul, maxfiy, hozirning o‘zida.</string>
+    <string name="sos_options_footnote">O‘z-o‘ziga yordam, terapiya emas. Bu yerga yozganing hech narsa yuborilmaydi.</string>
+    <string name="sos_vault_title">Yuborilmagan</string>
+    <string name="sos_vault_h1">Hammasini ayt. Shu yerda.</string>
+    <string name="sos_vault_lede">Xabaring yuborilmaydi. U shunchaki mavjud bo‘la oladigan xavfsiz joy oladi.</string>
+    <string name="sos_vault_restored">%1$s sanasidagi xating hali ham shu yerda.</string>
+    <string name="sos_vault_start_fresh">Qaytadan boshlash</string>
+    <string name="sos_vault_field_label">Unga — hech qachon yuborilmaydi</string>
+    <string name="sos_vault_placeholder">Doim boshlab, keyin o‘chiraman…</string>
+    <string name="sos_vault_private">Faqat sen o‘qiy olasan · Yuborilmagan xatlarda o‘chir</string>
+    <string name="sos_vault_cta_waiting">Saqlanishi uchun bir qator yoz</string>
+    <string name="sos_vault_cta">Shu yerda qoldir</string>
+    <string-array name="sos_vault_starters">
+        <item>Senga hech qachon aytmadim</item>
+        <item>Sog‘inaman</item>
+        <item>Hamon og‘riydi, chunki</item>
+        <item>Bilishingni xohlardim</item>
+    </string-array>
+    <string name="sos_kept_h1">Yaxshi. Hozir uni yuborma.</string>
+    <string name="sos_kept_body">Reaksiya o‘rniga pauzani tanlading. Bu kuch talab qiladi — va bu bugun ham, ertaga ham ahamiyatli.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">shu hafta tiyilgan istak</item>
+        <item quantity="other">shu hafta tiyilgan istak</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">aloqasiz kun</item>
+        <item quantity="other">aloqasiz kun</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Yuborilmagan xatlaringga saqlandi (%1$d) ›</string>
+    <string name="sos_kept_done">Bugunga yetadi</string>
+    <string name="sos_kept_write_another">Yana bittasini yoz</string>
+    <string name="sos_kept_write_instead">Yaxshisi, yozib qo‘y</string>
+    <string name="sos_letters_title">Yuborilmagan xatlar</string>
+    <string name="sos_letters_h1">Saqlangan, yuborilmagan.</string>
+    <string name="sos_letters_lede">Faqat sen o‘qiy olasan. Birortasini o‘chirish uchun Tahrirlash tugmasini bos.</string>
+    <string name="sos_letters_empty">Hali hech narsa saqlanmagan.</string>
+    <string name="sos_sim_title">Qanday tugardi</string>
+    <string name="sos_sim_lede">Bu kecha qanday kechishi mumkin bo‘lgan yo‘llardan biri.</string>
+    <string name="sos_sim_frame_label">Simulyatsiya · hech narsa yuborilmaydi</string>
+    <string name="sos_sim_frame_a11y">Simulyatsiya qilingan suhbat, hech narsa yuborilmaydi</string>
+    <string name="sos_sim_q_title">Hali ham yubormoqchimisan?</string>
+    <string name="sos_sim_q_body">Qanday tugashini allaqachon bilasan. Buni bugun kechasi yana boshdan kechirishing shart emas.</string>
+    <string name="sos_sim_keep_unsent">Yo‘q — yuborilmagan qolsin</string>
+    <string name="sos_sim_talk">Kimdir bilan gaplashishim kerak</string>
+    <string name="sos_reasons_title">Nega tugadi</string>
+    <string name="sos_reasons_empty_h1">Tiniq ekan, yozib qo‘y.</string>
+    <string name="sos_reasons_empty_lede">Og‘irroq kechalarda o‘z sabablaringni shu yerdan topasan.</string>
+    <string name="sos_reasons_h1">Buni tiniqroq kunda yozgansan.</string>
+    <string name="sos_reasons_lede">Yaralarni ochish uchun emas — sabablaring bo‘lganini eslashing uchun.</string>
+    <string name="sos_reasons_written">Yozilgan %1$s</string>
+    <string name="sos_reasons_add_more">+ Keyingi safar uchun yana bittasini qo‘sh</string>
+    <string name="sos_reasons_add_first">Birinchi sababingni qo‘sh</string>
+    <string name="sos_reasons_leave">Eslayman. Shundayligicha qoldiraman.</string>
+    <string name="sos_reasons_add_title">Sabab qo‘shish</string>
+    <string name="sos_reasons_add_hint">Tiniq ekan, yozib qo‘y. Og‘irroq kechalarda buni shu yerdan topasan.</string>
+    <string name="sos_reasons_add_label">Nega tugaganining sababi</string>
+    <string name="sos_reasons_add_placeholder">Unutmaslikni istagan narsam…</string>
+    <string name="common_see_more">Ko‘proq ko‘rish ›</string>
+    <string name="common_see_all">Hammasini ko‘rish ›</string>
+    <string name="common_change">o‘zgartirish</string>
+    <string name="stub_line">Bu ekran keyinroq tayyorlanadi.</string>
+    <string name="goal_distance">masofa</string>
+    <string name="goal_clarity">tiniqlik</string>
+    <string name="goal_unsure">hali bilmayman</string>
+    <string name="goal_distance_title">Undan masofa istayman</string>
+    <string name="goal_clarity_title">Qaytish kerakmi degan tiniqlikni istayman</string>
+    <string name="goal_unsure_title">Rostini aytsam, hali bilmayman</string>
+    <string name="goal_distance_detail">Qo‘llab-quvvatlash, aloqasiz, bu kecha uchun topshiriqlar</string>
+    <string name="goal_clarity_detail">O‘n to‘rt kunlik tiniqlik rejasi, avval xavfsizlik tekshiruvi</string>
+    <string name="goal_unsure_detail">Bu kechani o‘tkazishdan boshlaymiz</string>
+    <string name="nocontact_title">Aloqasiz</string>
+    <string name="breathe_title">Nafas ol</string>
+    <string name="roadmap_title">Yo‘l</string>
+    <string name="milestones_title">Bosqichlar</string>
+    <string name="programs_title">Dasturlar</string>
+    <string name="course_title">Kurs</string>
+    <string name="journal_title">Fikrlar kundaligi</string>
+    <string name="patterns_title">Qoliplar</string>
+    <string name="notifications_title">Bildirishnomalar</string>
+    <string name="mydata_title">Mening ma’lumotlarim</string>
+    <string name="clarity_title">Tiniqlik rejasi</string>
+    <string name="later_portrait">Kelajakdagi sevging portreti</string>
+    <string name="later_findwords">So‘zlarni top</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Xayrli kech, %1$s</string>
+    <string name="home_sub">Bugun shunchaki o‘tkazishning o‘zi yetarli.</string>
+    <string name="home_stage">Bosqich: %1$s</string>
+    <string name="home_programs_active">Faol dasturlar: %1$d</string>
+    <string name="home_roadmap_link">Yo‘l ›</string>
+    <string name="home_mood_question">Bugun yuraging qanday?</string>
+    <string name="home_mood_today">Bugun yuraging</string>
+    <string name="home_mood_change">o‘zgartirish</string>
+    <string name="mood_hopeful">Umidvor</string>
+    <string name="mood_calm">Tinch</string>
+    <string name="mood_uncertain">Shubha</string>
+    <string name="mood_tired">Charchoq</string>
+    <string name="mood_sad">G‘amgin</string>
+    <string name="home_tonight">Bugun kechqurun</string>
+    <string name="home_all_programs">Barcha dasturlar</string>
+    <string name="home_space_for_you">Sen uchun biroz makon</string>
+    <string name="home_here_when">Kerak bo‘lganda shu yerdamiz</string>
+    <string name="explore_optional">KASHF ET · IXTIYORIY</string>
+    <string name="home_tail">Sen yetarlisan.</string>
+    <string name="tool_text_your_ex">Sobiq yoringga yoz</string>
+    <string name="tool_text_your_ex_sub">To‘xta va to‘g‘ri so‘zlarni top</string>
+    <string name="tool_no_contact">Aloqasiz</string>
+    <string name="tool_no_contact_sub">O‘zingga makon ol, qo‘llab-quvvatlash bilan</string>
+    <string name="tool_journal">Fikrlar kundaligi</string>
+    <string name="tool_journal_sub">Fikrlarga joy ber · KXT</string>
+    <string name="tool_breathe">Nafas ol</string>
+    <string name="tool_breathe_sub">60 soniya, bitta tugma</string>
+    <string name="tool_roadmap">Yo‘l</string>
+    <string name="tool_roadmap_sub">Bosqich: His qilish · hozir nima yordam beradi</string>
+    <string name="tool_portrait">Kelajakdagi sevging portreti</string>
+    <string name="tool_portrait_sub">Orzular uchun biroz makon</string>
+    <string name="tool_portrait_sub_plus">Orzular uchun biroz makon · natija Plus tarkibida</string>
+    <string name="tool_findwords">So‘zlarni top</string>
+    <string name="tool_findwords_sub">Nima javob berishni bilmaganingda</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Aks, bashorat emas</string>
+    <string name="explore_sub">Hammasi shu yerda, o‘z suratingda.</string>
+    <string name="explore_goal_prefix">Maqsading bo‘yicha tartiblangan:</string>
+    <string name="explore_your_programs">Sening dasturlaring</string>
+    <string name="explore_tools">Vositalar</string>
+    <string name="explore_mind_mood">Ong va kayfiyat</string>
+    <string name="explore_clarity_hidden">Tiniqlik rejasi sening maqsadingda yashirilgan. Uni ko‘rish uchun Sen bo‘limida maqsadni o‘zgartir.</string>
+    <string name="explore_tail">Bu yerda hech narsa uy vazifasi emas.</string>
+    <string name="program_active">Faol</string>
+    <string name="program_done_today">Bugun bajarilgan</string>
+    <string name="program_tonight">Bugun kechqurun</string>
+    <string name="profile_title">Sen</string>
+    <string name="profile_since">%1$s · %2$s dan beri biz bilan</string>
+    <string name="profile_stage_line">Hozir his-tuyg‘ular yetakchi. Bu eng og‘ir qism va u o‘tib ketadi.</string>
+    <string name="profile_goal">Maqsad: %1$s</string>
+    <string name="profile_change_goal">maqsadni o‘zgartirish</string>
+    <string name="profile_patterns">Sening qoliplaring</string>
+    <string name="profile_full_report">To‘liq hisobot ›</string>
+    <string name="profile_days_of_30">Oxirgi 30 kundan aloqasiz kunlar: %1$d</string>
+    <string name="profile_to_next">Keyingisigacha: %1$d</string>
+    <string name="profile_courses">Kurslar</string>
+    <string name="profile_courses_taken">Tugatilgan kurslar</string>
+    <string name="profile_saved">Keyinroq uchun saqlangan</string>
+    <string name="profile_account">Hisob</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Faol · Google Play’da boshqar</string>
+    <string name="profile_plus_inactive">Faol emas · paketlarni ko‘r</string>
+    <string name="profile_notifications_sub">Jim soatlar 22:00–08:00 · kuniga bitta</string>
+    <string name="profile_mydata_sub">Eksport, o‘chirish va har bir vosita nimani qancha saqlashi</string>
+    <string name="profile_safety">Yordam manbalari</string>
+    <string name="profile_safety_sub">Inson bilan gaplash · mahalliy liniyalar</string>
+    <string name="profile_support">Qo‘llab-quvvatlash</string>
+    <string name="profile_tail">O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="common_continue">Davom etish</string>
+    <string name="common_n_of_m">%2$d dan %1$d</string>
+    <string name="nocontact_h1">Sen o‘z tinchligingni himoya qilyapsan.</string>
+    <string name="nocontact_lede">Kunlar jamlab sanaladi. Bir lahza sening taraqqiyotingni o‘chirmaydi.</string>
+    <string name="nocontact_of_last_30">oxirgi 30 kundan</string>
+    <string name="nocontact_counter_sub">aloqasiz · eng uzun ketma-ketlik %1$d kun · %2$s dan beri</string>
+    <string name="nocontact_legend_free">aloqasiz</string>
+    <string name="nocontact_legend_urge">istak, tiyilgan</string>
+    <string name="nocontact_legend_contact">aloqa</string>
+    <string name="nocontact_next">Keyingisi: %1$d kun</string>
+    <string name="nocontact_to_go">yana %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — ketma-ketlikdan emas, umumiy yig‘indidan sanaladi.</string>
+    <string name="nocontact_something_happened">Nimadir bo‘ldimi?</string>
+    <string name="nocontact_had_urge">Istak bo‘ldi</string>
+    <string name="nocontact_had_contact">Aloqa bo‘ldi</string>
+    <string name="nocontact_log_note">Qanday bo‘lmasin, bu normal. Belgilash istasang SOS vositalarini ochadi. Tiyilgan istaklar sening foydangga sanaladi, hech qachon qarshingga emas.</string>
+    <string name="nocontact_what_counts">Nima aloqa hisoblanadi</string>
+    <string name="nocontact_rule_profile">Uning profiliga qarash</string>
+    <string name="nocontact_rule_note">Uning profiliga qarash aloqa emas, istak sifatida belgilanadi — birinchi kuni shunday tanlagansan.</string>
+    <string name="ncs_when_h1">Masofang qachon boshlangan?</string>
+    <string name="ncs_when_lede">Oxirgi marta qachon aloqada bo‘lgansizlar. Taxminan yetarli — hisob jamlanma, sekundomer emas.</string>
+    <string name="ncs_prev_month">Oldingi oy</string>
+    <string name="ncs_next_month">Keyingi oy</string>
+    <string name="ncs_today">Bugun</string>
+    <string name="ncs_yesterday">Kecha</string>
+    <string name="ncs_week_ago">Bir hafta oldin</string>
+    <string name="ncs_month_ago">Taxminan bir oy</string>
+    <string name="ncs_dont_remember">Eslay olmayman</string>
+    <string name="ncs_rule_h1">Sen uchun nima aloqa hisoblanadi?</string>
+    <string name="ncs_rule_lede">Bu sening qoiding. Belgilanmagan hamma narsa istak sifatida yoziladi — foydangga, hech qachon qarshingga emas.</string>
+    <string name="rule_messages">Xabarlar</string>
+    <string name="rule_calls">Qo‘ng‘iroqlar</string>
+    <string name="rule_meeting">Uchrashuv</string>
+    <string name="rule_reacting">Uning postlariga munosabat</string>
+    <string name="rule_profile">Uning profiliga qarash</string>
+    <string name="rule_profile_hint">Ko‘pchilik buni istak sifatida qoldiradi</string>
+    <string name="ncs_rule_note">Kirish savollaridan olingan. Istalgan vaqtda Aloqasiz ekranida o‘zgartirishing mumkin.</string>
+    <string name="ncs_start_counting">Sanashni boshlash</string>
+    <string name="breathe_h1">Oltmish soniya. Bitta tugma.</string>
+    <string name="breathe_ready">Tayyor</string>
+    <string name="breathe_well_done">Barakalla.</string>
+    <string name="breathe_how_now">Hozir qanday?</string>
+    <string name="breathe_left">%1$d s qoldi</string>
+    <string name="breathe_start">Boshlash</string>
+    <string name="breathe_again">Yana</string>
+    <string name="breathe_skip">O‘tkazib yuborish</string>
+    <string name="breathe_static_version">Statik versiya</string>
+    <string name="breathe_animated_version">Animatsiyali versiya</string>
+    <string name="roadmap_retake">Qaytadan o‘tish</string>
+    <string name="roadmap_h1">Qayerdasan, fe’llar bilan.</string>
+    <string name="roadmap_lede">Besh holat, poyga emas. Bir kunlik orqaga qadam butunlay odatiy.</string>
+    <string name="roadmap_here_since">%1$s dan beri shu yerda</string>
+    <string name="roadmap_feel_body">Hozir his-tuyg‘ular yetakchi. Bildirishnomalar, xotiralar va sukunat aslidagidan balandroq yangraydi. Sen bilan hech narsa noto‘g‘ri emas — bu eng og‘ir qism va u o‘tib ketadi.</string>
+    <string name="roadmap_what_helps">Hozir nima yordam beradi</string>
+    <string name="roadmap_tonight_task">Bu kechaning topshirig‘i · 30 kunlik reja ›</string>
+    <string name="roadmap_the_path">Yo‘l</string>
+    <string name="roadmap_now">Hozir</string>
+    <string name="roadmap_next">Keyingisi</string>
+    <string name="stage_feel">His qilish</string>
+    <string name="stage_feel_sub">Istakdan o‘tish. Vaqt birligi — bu kecha.</string>
+    <string name="stage_understand">Tushunish</string>
+    <string name="stage_understand_sub">Qolipni ko‘rish: qachon uradi va o‘zingga nima deysan.</string>
+    <string name="stage_rebuild">Qayta qurish</string>
+    <string name="stage_rebuild_sub">Kechalaring, joylaring, odamlaring — birin-ketin qaytadi.</string>
+    <string name="stage_grow">O‘sish</string>
+    <string name="stage_grow_sub">Keyingi safar nimani xohlashingni va endi nimani qabul qilmasligingni bilish.</string>
+    <string name="stage_open">Ochilish</string>
+    <string name="stage_open_sub">Yangi kimdir uchun makon — o‘z shartlaring bilan.</string>
+    <string name="stage_feel_line">Hozir his-tuyg‘ular yetakchi. Bu eng og‘ir qism va u o‘tib ketadi.</string>
+    <string name="stage_understand_line">Qolipni ko‘ra boshlayapsan — qachon uradi va o‘zingga nima deysan.</string>
+    <string name="stage_rebuild_line">Kechalaring, joylaring va odamlaring birin-ketin qaytmoqda.</string>
+    <string name="stage_grow_line">Keyingi safar nimani xohlashingni — va nimani qabul qilmasligingni ko‘proq bilasan.</string>
+    <string name="stage_open_line">Yangi kimdir uchun makon bor, o‘z shartlaring va o‘z surating bilan.</string>
+    <string name="roadmap_attachment">Bog‘lanish orqali qarash</string>
+    <string name="roadmap_hypothesis">Faraz</string>
+    <string name="roadmap_attachment_body">Javoblaring xavotirli turga moyil: sukunat tushganda ishonch qidirasan. Bu uslub, xato emas — va qaysi topshiriqlarni birinchi taklif qilishimizni belgilaydi.</string>
+    <string name="roadmap_how_we_read">Buni qanday o‘qiymiz ›</string>
+    <string name="roadmap_talk_human">Inson bilan gaplash ›</string>
+    <string name="milestones_h1">Umumiy yig‘indidan sanaladi.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Hozirgacha %1$d kun aloqasiz o\'tdi. Bir marta yiqilish hisobni bir kunga to\'xtatadi — seni hech qachon noldan boshlatmaydi.</item>
+        <item quantity="other">Hozirgacha %1$d kun aloqasiz o\'tdi. Bir marta yiqilish hisobni bir kunga to\'xtatadi — seni hech qachon noldan boshlatmaydi.</item>
+    </plurals>
+    <string name="milestones_next">Keyingisi: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d / %2$d · o\'z sur\'atingda taxminan %3$d kun</item>
+        <item quantity="other">%1$d / %2$d · o\'z sur\'atingda taxminan %3$d kun</item>
+    </plurals>
+    <string name="milestones_tail">Hech bir bosqich hech qachon qaytarib olinmaydi.</string>
+    <string-array name="milestone_copy">
+        <item>Har qanday yo\'l bitta tanlovdan boshlanadi.</item>
+        <item>To\'liq bir hafta o\'zingni tanlading.</item>
+        <item>Buni uddalay olishingni o\'zingga isbotlayapsan.</item>
+        <item>To\'liq bir oy tuzalishingga qaratildi.</item>
+        <item>Hissiyotga emas, tiniq fikrga tayanib javob berishni o\'rganyapsan.</item>
+        <item>Tuzalish kundalik hayotingning bir qismiga aylanmoqda.</item>
+        <item>Kelajaging uchun mustahkamroq poydevor qurding.</item>
+        <item>Izchilliging qat\'iy chidamga aylandi.</item>
+        <item>Bir yil o\'zingni tanlading. Qancha yo\'l bosganingga qara.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d kun</item>
+        <item quantity="other">%1$d kun</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Umumiy yig‘indidan sanaladi, demak bu abadiy sening.</string>
+    <string name="milestone_since_day1">Birinchi kundan</string>
+    <string name="milestone_next_line">Keyingisi: %1$s · o‘z suratingda %2$d kun.</string>
+    <string name="milestone_keep_going">Davom et</string>
+    <string name="milestone_share">Ulashish (u haqidagi raqamlarsiz)</string>
+    <string name="programs_h1">Kuniga bitta kichik topshiriq.</string>
+    <string name="programs_lede">Har bir dastur Bosh sahifaga bitta topshiriq beradi. Topshiriq shu yerda, dastur ichida boshlanadi.</string>
+    <string name="programs_active">Faol</string>
+    <string name="programs_slots">%2$d o‘rindan %1$d</string>
+    <string name="programs_tonight_prefix">Bugun kechqurun:</string>
+    <string name="programs_paused">To‘xtatilgan</string>
+    <string name="programs_resume">Davom etish</string>
+    <string name="programs_start">Dasturni boshlash</string>
+    <string name="programs_tail">Ko‘pi bilan uchtasi. Kamroq bo‘lgani ham butunlay yaxshi.</string>
+    <string name="pd_why">Bu nega yordam beradi</string>
+    <string name="pd_how">Qanday</string>
+    <string name="pd_start">Boshlash · %1$d daq</string>
+    <string name="pd_not_tonight">Bugun emas</string>
+    <string name="course_about">Kurs haqida</string>
+    <string name="course_steps">Qadamlar</string>
+    <string name="course_continue_step">Davom etish · %1$d-qadam</string>
+    <string name="lesson_done_next">Tayyor · keyingi qadam</string>
+    <string name="ntf_h1">Kuniga bitta, hech qachon tunda emas.</string>
+    <string name="ntf_lede">Bu sukut bo‘yicha. Kamroq ham bo‘lishi mumkin. „Seriyangni yo‘qotayapsan“ degan xabarni hech qachon yubormaymiz — yo‘qotadigan seriya yo‘q.</string>
+    <string name="ntf_quiet_hours">Jim soatlar</string>
+    <string name="ntf_quiet_sub">Bu oraliqda hech narsa kelmaydi — kunlik topshiriq ham</string>
+    <string name="ntf_from">Dan</string>
+    <string name="ntf_until">Gacha</string>
+    <string name="ntf_quiet_note">Sening eng og‘ir soating 22:00–23:59 — oraliq uni qamrab oladi. Cho‘qqi qoliplar hisobotingdan.</string>
+    <string name="ntf_what_you_get">Nima olasan</string>
+    <string name="ntf_task">Bu kechaning topshirig‘i</string>
+    <string name="ntf_task_sub">Soat 21:30 da bitta qator · faol dasturlaringdan</string>
+    <string name="ntf_checkin">Belgilanish eslatmasi</string>
+    <string name="ntf_checkin_sub">Faqat soat 20:00 gacha ilovani ochmagan bo‘lsang</string>
+    <string name="ntf_milestones">Bosqichlar</string>
+    <string name="ntf_milestones_sub">Jamlanma bosqichga yetganda</string>
+    <string name="ntf_coach">Murabbiy mulohazalari</string>
+    <string name="ntf_coach_sub">Qoliplar haqida haftalik eslatma, yakshanba ertalab</string>
+    <string name="ntf_offers">Takliflar</string>
+    <string name="ntf_offers_sub">Plus chegirmalari. Sukut bo‘yicha o‘chirilgan.</string>
+    <string name="ntf_cap_note">Chegara: kuniga bitta bildirishnoma, qaysi biri avval kelsa. Bosqichlar chegaraga kirmaydi.</string>
+    <string name="ntf_tail">Hammasini o‘chirib qo‘yishing mumkin va Lovence baribir ishlaydi.</string>
+    <string name="md_h1">Nimani va qancha vaqt saqlaymiz.</string>
+    <string name="md_lede">Quyidagilarning hammasi sening. Eksport qil, qisqartir yoki o‘chir — vosita bo‘yicha yoki hammasini birdaniga.</string>
+    <string name="md_per_tool">Vosita bo‘yicha</string>
+    <string name="md_tool_note">Vositaning narsalarni qancha vaqt saqlashini qisqartirish yoki uni bo‘shatish uchun unga bos.</string>
+    <string name="md_tool_journal">Fikrlar kundaligi</string>
+    <string name="md_tool_journal_sub">%1$d yozuv · o\'chirmaguningcha saqlanadi</string>
+    <string name="md_tool_letters">Jo\'natilmagan xatlar (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d xat · hech kimga jo\'natilmaydi</string>
+    <string name="md_tool_letters_sub_draft">%1$d xat, 1 qoralama · hech kimga jo\'natilmaydi</string>
+    <string name="md_tool_reasons">Sabablar (Nega tugadi)</string>
+    <string name="md_tool_reasons_sub">%1$d sabab · eng og\'ir kechalarda ko\'rsatiladi</string>
+    <string name="md_tool_screenshots">Yozishma skrinshotlari (So\'zlarni top)</string>
+    <string name="md_tool_screenshots_sub">Qayta ishlanadi, so\'ng o\'chiriladi</string>
+    <string name="md_tool_palm">Kaft suratlari</string>
+    <string name="md_tool_palm_sub">O\'qishdan keyin o\'chiriladi; faqat matn qoladi</string>
+    <string name="md_tool_mood">Kayfiyat va kundalik belgilar</string>
+    <string name="md_tool_mood_sub">Xulq hisobotingni shakllantiradi</string>
+    <string name="md_tool_nocontact">Aloqasizlik jurnali</string>
+    <string name="md_tool_nocontact_sub">Kunlar, istaklar, aloqalar — faqat sonlar</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d kun, %2$d istak, %3$d aloqa — faqat sonlar</string>
+    <string name="md_kept_forever">Abadiy</string>
+    <string name="md_kept_not">Saqlanmaydi</string>
+    <string name="md_kept_text_only">Faqat matn</string>
+    <string name="md_kept_12_months">12 oy</string>
+    <string name="md_export_subject">Lovence eksporti</string>
+    <string name="cd_d1_title">Nega yozish istagi shunchalik kuchli.</string>
+    <string name="cd_d1_sub">Anglash tanaffusi · 2 daq</string>
+    <string name="cd_d1_p1">Ajralishdan — yoki noaniq munosabat tugaganidan — keyin miya o\'rgangan e\'tibor, xabarlar va kichik mukofotlarni kutishda davom etadi. Ular yo\'qolganda bu farq qulagandek tuyuladi.</string>
+    <string name="cd_d1_p2">Shuning uchun uning profiliga qarash yoki yozgisi kelish deyarli avtomatik tuyulishi mumkin.</string>
+    <string name="cd_d1_p3">Bu tuyg\'u o\'tib ketishi uchun unga ergashishing shart emas.</string>
+    <string-array name="cd_d1_tags">
+        <item>U meni sog\'inyaptimi, bilish</item>
+        <item>Qarashni to\'xtatish</item>
+        <item>O\'zimni yaxshi his qilish</item>
+    </string-array>
+    <string name="cd_d2_title">Xotiralarni ajrat.</string>
+    <string name="cd_d2_sub">Haqiqat sinovi · bir vaqtda bitta xotira</string>
+    <string name="cd_d2_lede">Ong yaxshi lahzalarni qayta o\'ynatadi, og\'ritganini esa qirqib tashlaydi. Har bir xotirani o\'z joyiga qo\'y.</string>
+    <string-array name="cd_memories">
+        <item>Yakshanba tonglari</item>
+        <item>Hazillarimga qanday kulgani</item>
+        <item>Kimningdir odami bo\'lish</item>
+        <item>Javobni soatlab kutish</item>
+        <item>«Haddan tashqarisan» degan gaplar</item>
+    </string-array>
+    <string name="cd_d3_title">Ayta olmagan hamma narsani yoz.</string>
+    <string name="cd_d3_sub">Qo\'yib yuborish xabari · u jo\'natilmaydi. Bu tuyg\'uga mavjud bo\'lish uchun xavfsiz joy beradi.</string>
+    <string name="cd_d4_title">Qaytadan qilgisi keladigan bir lahza.</string>
+    <string name="cd_d4_sub">O\'zingni ayblash uchun emas. Nimani boshqacha qilishingni ko\'rish uchun.</string>
+    <string name="cd_d4_ph1">Ketma-ket oltita xabar yuborgan kechamda…</string>
+    <string name="cd_d4_ph2">Yarim tungacha javob talab qilish</string>
+    <string name="cd_d4_ph3">Bir marta xafa bo\'lganimni aytay — va telefonni qo\'yay</string>
+    <string name="cd_d14_title">1-kundagi o\'zingga xat.</string>
+    <string name="cd_d14_sub">1-kundagi o\'zing nimani bilishini xohlaysan?</string>
+    <string name="cd_d14_example">U hali ham meni o\'ylaydimi, bilish</string>
+    <string name="common_tonight">Bugun kechqurun</string>
+    <string name="common_today">Bugun</string>
+    <string name="cr_line_respond">Hozir qanday javob beradi</string>
+    <string name="cr_line_accept_no">Agar yo\'q desa</string>
+    <string name="cr_line_reason">Asosiy sabab</string>
+    <string name="cr_note_respect">Buni hurmat qilish qo\'yib yuborishning bir qismi.</string>
+    <string name="cr_note_reaching_out">Aloqani sen boshlayapsan.</string>
+    <string name="cr_note_loop">Avvalo shu doiradan chiqish kerak.</string>
+    <string name="cr_note_four_days">Rejaning dastlabki to\'rt kuni shunga ketadi.</string>
+    <string name="cq_q1">Qachon ajrashdingiz?</string>
+    <string-array name="cq_q1_options">
+        <item>Bir haftadan kam vaqt oldin</item>
+        <item>1–4 hafta oldin</item>
+        <item>1–3 oy oldin</item>
+        <item>3 oydan ko\'proq vaqt oldin</item>
+    </string-array>
+    <string name="cq_q2">Kim tugatdi?</string>
+    <string-array name="cq_q2_options">
+        <item>U</item>
+        <item>Men</item>
+        <item>Birgalikda qaror qildik</item>
+        <item>Murakkab</item>
+    </string-array>
+    <string name="cq_q3">Asosiy sabab nima edi?</string>
+    <string name="cq_q3_sub">Birinchi xayolga kelgani.</string>
+    <string-array name="cq_q3_options">
+        <item>Muammolarimiz bizni bosib ketdi</item>
+        <item>Birimiz yaqinlikni his qilmay qo\'ydi</item>
+        <item>Ishonch buzildi</item>
+        <item>Biz boshqa-boshqa narsani xohlardik</item>
+        <item>Jahl ustida tugadi</item>
+        <item>Endi ishonchim yo\'q</item>
+        <item>Boshqa narsa</item>
+    </string-array>
+    <string name="cq_q4">O\'shandan beri sen uchun nima o\'zgardi?</string>
+    <string name="cq_q4_sub">To\'g\'ri bo\'lganlarning barini tanla.</string>
+    <string-array name="cq_q4_options">
+        <item>Bu munosabatni hali ham xohlashimni angladim</item>
+        <item>Sog\'inaman, lekin qaytish haqida ikkilanaman</item>
+        <item>Muammolarimizga endi boshqacha qarayman</item>
+        <item>O\'zimni aybdor his qilaman</item>
+        <item>Ko\'pincha yolg\'izlikni his qilaman</item>
+        <item>To\'g\'ri tanlov bo\'ldimi deb o\'ylayapman</item>
+    </string-array>
+    <string name="cq_q5">Ajralishdan keyin nima bo\'ldi?</string>
+    <string-array name="cq_q5_options">
+        <item>Qayta-qayta yozdim yoki qo\'ng\'iroq qildim</item>
+        <item>Yana bir imkon so\'radim</item>
+        <item>Yarashdik va yana ajrashdik</item>
+        <item>Uchrashdik yoki yaqinlik qildik</item>
+        <item>U birinchi bo\'lib yozdi</item>
+        <item>Xotirjam suhbatlarimiz bo\'ldi</item>
+        <item>Ikkalamiz ham biroz masofa saqladik</item>
+        <item>Hech narsa — aloqa qilmadik</item>
+    </string-array>
+    <string name="cq_q6">Hozir senga qanday munosabatda?</string>
+    <string-array name="cq_q6_options">
+        <item>Iliq va chin qiziqish bilan</item>
+        <item>Oddiy — ba\'zan o\'zi yozadi</item>
+        <item>Javob beradi, lekin aloqani men boshlayman</item>
+        <item>Sovuq yoki uzoq</item>
+        <item>Meni e\'tiborsiz qoldiradi</item>
+        <item>Tinch qo\'yishimni so\'radi</item>
+        <item>Javob berishni to\'xtatdi</item>
+        <item>Aloqa qilmaslikni o\'zim tanladim</item>
+    </string-array>
+    <string name="cq_q7">Hozir nimaga umid qilyapsan?</string>
+    <string-array name="cq_q7_options">
+        <item>Munosabat qaytishiga</item>
+        <item>Bitta xotirjam suhbatga</item>
+        <item>Uzr so\'rashga</item>
+        <item>Imkon bormi-yo\'qmi, bilishga</item>
+        <item>Nuqta qo\'yishga</item>
+        <item>Uni o\'ylashni to\'xtatishga</item>
+    </string-array>
+    <string name="cq_q8">Agar u qaytishni xohlamasligini aytsa — buni qabul qila olarmiding?</string>
+    <string name="cq_q8_sub">Rostini ayt. Bu bizning tavsiyamizni o\'zgartiradi.</string>
+    <string-array name="cq_q8_options">
+        <item>Ha, og\'ir bo\'lsa ham</item>
+        <item>O\'ylaymanki ha, lekin qiyin bo\'lardi</item>
+        <item>Ishonchim yo\'q</item>
+        <item>Yo\'q, urinishda davom etardim</item>
+    </string-array>
+    <string name="cq_q9">Buning sog\'lom bo\'lishi uchun nima o\'zgarishi kerak?</string>
+    <string name="cq_q9_sub">O\'z so\'zlaring bilan.</string>
+    <string name="cdf_day_eyebrow">%1$d-kun · %2$s</string>
+    <string name="cdf_commitment_line">%1$s bo\'lsa, men %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1–4-kunlar · Doirani uz.</item>
+        <item>5–9-kunlar · Tiniq ko\'r.</item>
+        <item>10–14-kunlar · Tanla.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Qarab turganingda aloqa yo\'q. Haqiqiy ajralishga yuzlash, o\'z hissangni tan ol.</item>
+        <item>Haqiqat sinovlari, o\'zaro javob, niyatlaring.</item>
+        <item>Sukunatdan omon chiq, hali ham xohlasang bitta xabar, javob ortidan quvma.</item>
+    </string-array>
+    <string name="cl_phase_break">Doirani uz.</string>
+    <string name="cl_phase_see">Tiniq ko\'r.</string>
+    <string name="cl_phase_choose">Tanla.</string>
+    <string-array name="cl_yes_no">
+        <item>Ha</item>
+        <item>Yo\'q</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Ha</item>
+        <item>Ishonchim yo\'q</item>
+        <item>Yo\'q</item>
+    </string-array>
+    <string name="cl_d1_title">Aloqa doirasini uz</string>
+    <string name="cl_d1_sub">Nega yozish istagi shunchalik kuchli</string>
+    <string name="cl_d2_title">Haqiqiy ajralishga yuzlash</string>
+    <string name="cl_d3_title">Sevgimi yoki qo\'rquvmi?</string>
+    <string name="cl_d4_title">O\'z hissangni tan ol</string>
+    <string name="cl_d5_title">Chegarani hurmat qil</string>
+    <string name="cl_d5_q1">Sobiq sheriging sendan tinch qo\'yishni yoki yozmaslikni so\'radimi?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Ha</item>
+        <item>Yo\'q</item>
+        <item>Ishonchim yo\'q</item>
+    </string-array>
+    <string name="cl_d5_q2">Hozir bloklanganmisan?</string>
+    <string name="cl_d5_q3">Munosabat tugaganini senga ochiq aytdimi?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Ha</item>
+        <item>Yo\'q</item>
+        <item>Aniq emas edi</item>
+    </string-array>
+    <string name="cl_d5_insight">Xavotir aniqlik talab qiladi.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Rad etilish va noaniqlik rad etilishga sezgirlikni uyg\'otishi mumkin, shunda javob zudlik bilan kerakdek tuyuladi.</item>
+        <item>Miya senga shunday deyishi mumkin: «Yana bir narsani tushuntira olsam edi…»</item>
+        <item>Lekin navbatdagi xabar o\'zaro qiziqish yarata olmaydi. Chegara — sen hal qilishing kerak bo\'lgan masala emas.</item>
+    </string-array>
+    <string name="cl_d5_done">5-kun yakunlandi</string>
+    <string name="cl_d5_done_body">Chegara qayerdaligini bilish — uni hurmat qilish sari birinchi qadam.</string>
+    <string name="cl_d6_title">O\'zgarishni haqiqiy qil</string>
+    <string name="cl_d6_insight">«O\'zgaraman» — bu reja emas.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Haqiqiy o\'zgarish aniq bo\'ladi.</item>
+        <item>Butunlay boshqa odam bo\'lishga va\'da berish o\'rniga, o\'sha holatlar qaytarilganda aslida nima qilishingni hal qil.</item>
+    </string-array>
+    <string name="cl_d6_done">6-kun yakunlandi</string>
+    <string name="cl_d6_done_body">«O\'zgaraman» degan gapni haqiqatan boshqacha qila oladigan narsaga aylantirding.</string>
+    <string name="cl_d7_title">Birinchi haqiqat sinoving</string>
+    <string name="cl_d7_q1">Aynan shu munosabatni hali ham qaytarishni xohlaysanmi?</string>
+    <string name="cl_d7_q2">Fikrini o\'zgartirishga urinmay «yo\'q» javobini qabul qila olarmiding?</string>
+    <string name="cl_d7_insight">Masofa — kimnidir sog\'intirish uchun hiyla emas.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Aloqasizlik hissiy tizimingga tinchlanish uchun vaqt beradi, shunda munosabatni tiniqroq ko\'rasan.</item>
+        <item>Maqsad bu emas: «Uni qanday qaytaraman?»</item>
+        <item>Maqsad bu: «Keyingi qarorimni vahimasiz qabul qila olamanmi?»</item>
+    </string-array>
+    <string name="cl_d7_done">7-kun yakunlandi</string>
+    <string name="cl_d7_done_body">Bir hafta o\'tdi — umid qilganingni emas, aslida nima o\'zgarganini ko\'ryapsan.</string>
+    <string name="cl_d8_title">O\'zaro javobni izla</string>
+    <string name="cl_d8_q1">Ajralishdan beri u…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Menga birinchi yozdi</item>
+        <item>Hayotim haqida so\'radi</item>
+        <item>Suhbatni davom ettirdi</item>
+        <item>Uchrashishni taklif qildi</item>
+        <item>Iliq javob berdi</item>
+        <item>Qisqa javob berdi</item>
+        <item>Meni e\'tiborsiz qoldirdi</item>
+        <item>Yozmasligimni so\'radi</item>
+    </string-array>
+    <string name="cl_d8_insight">Umid — bu tuyg\'u. O\'zaro javob — bu xatti-harakat.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Bu ayniqsa noaniq munosabatdan keyin muhim: u yerda noaniqlikning o\'zi bog\'lanishni g\'ayrioddiy kuchli his qildiradi.</item>
+        <item>«U ichida hali ham meni sevadimi?» deb so\'rash o\'rniga\nshunga qara: Kim boshlaydi? Kim savol beradi? Kim reja tuzadi? Aloqani kim tirik saqlaydi?</item>
+        <item>O\'zaro qiziqish oxir-oqibat xatti-harakatda ko\'rinadi.</item>
+    </string-array>
+    <string name="cl_d8_done">8-kun yakunlandi</string>
+    <string name="cl_d8_done_body">Javobni umid bilan o\'ylab topish o\'rniga xatti-harakatni o\'qishni o\'rganyapsan.</string>
+    <string name="cl_d9_title">Niyatlaringni tekshir</string>
+    <string name="cl_d9_q1">Nega aloqa qilmoqchisan?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Yana yaqinlashmoqchiman</item>
+        <item>Uzr so\'ramoqchiman</item>
+        <item>Nuqta qo\'yishim kerak</item>
+        <item>Meni sog\'inyaptimi, bilmoqchiman</item>
+        <item>Yana bir imkon xohlayman</item>
+        <item>U menga birinchi yozdi</item>
+    </string-array>
+    <string name="cl_d9_q2">Xabaringni o\'qigach, u nima his qilishini xohlaysan?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Javob berish xavfsizligini</item>
+        <item>Qiziqishni</item>
+        <item>Sevilayotganini</item>
+        <item>Aybdorlikni</item>
+        <item>Meni yo\'qotish qo\'rquvini</item>
+        <item>Tushunilganini</item>
+    </string-array>
+    <string name="cl_d9_q3">O\'qib, hech qachon javob bermasa, ko\'nikarmiding?</string>
+    <string name="cl_d9_insight">Xabar xotirjam ko\'rinib, baribir bosim o\'tkazishi mumkin.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Bosim aybdorlik hissi, hissiy savdolashuv yoki o\'z kayfiyating uchun boshqa odamni javobgar qilish orqali paydo bo\'ladi.</item>
+        <item>Xavfsiz yaqinlashuv urinishi bitta ehtimolga joy qoldiradi: u yaqinlashmaslikni tanlashi mumkin.</item>
+    </string-array>
+    <string name="cl_d9_done">9-kun yakunlandi</string>
+    <string name="cl_d9_done_body">Niyatlaringni hozir tekshirish — keyin yuborganing uchun kamroq afsuslanish demak.</string>
+    <string name="cl_d10_title">Sukunatdan omon chiq</string>
+    <string name="cl_d10_timer">90 soniya davomida hech narsa qilma.</string>
+    <string name="cl_d10_timer_sub">Noqulaylikni tuzatishga urinmay, shunchaki bo\'lishiga ruxsat ber.</string>
+    <string name="cl_d10_q1">Noqulaylikni eng ko\'p qayerda his qilyapsan?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Ko\'krak</item>
+        <item>Qorin</item>
+        <item>Tomoq</item>
+        <item>Hamma joyda</item>
+        <item>Ishonchim yo\'q</item>
+    </string-array>
+    <string name="cl_d10_q2">Yozmasdan bu istakni o\'tkazishga senga nima yordam beradi?</string>
+    <string name="cl_d10_q2_sub">Haqiqatan qiladiganingni tanla.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Telefonni olib qo\'yish</item>
+        <item>Sayrga chiqish</item>
+        <item>Musiqa tinglash</item>
+        <item>O\'rniga do\'stga yozish</item>
+        <item>Jo\'natilmagan xabarlarga yozish</item>
+        <item>SOS dan foydalanish</item>
+        <item>Dush qabul qilish</item>
+        <item>Yana qaramay uxlash</item>
+    </string-array>
+    <string name="cl_d10_insight">Sukunat axborot bo\'shlig\'ini yaratadi. Miya esa axborot bo\'shliqlarini yomon ko\'radi.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Hissiy jihatdan muhim odam javob bermaganda, noaniqlik qayta-qayta o\'ylashni qo\'zg\'atadi — tinmay tekshirish, tahlil qilish, tushuntirish o\'ylab topish.</item>
+        <item>Yana bir javob olishga urinish bu xavotirni vaqtincha tinchlantirishi mumkin.</item>
+        <item>Bilmaslikka chidashni o\'rganish nazoratni senga qaytaradi.</item>
+    </string-array>
+    <string name="cl_d10_done">10-kun yakunlandi</string>
+    <string name="cl_d10_done_body">O\'zingni yaxshi his qilish uchun yana bir javobga muhtoj bo\'lmay sukunatdan o\'tding.</string>
+    <string name="cl_d11_title">Tayyormisan?</string>
+    <string name="cl_d11_q1">U sendan yozmaslikni so\'radimi?</string>
+    <string name="cl_d11_q2">Bloklanganmisan?</string>
+    <string name="cl_d11_q3">Javob bo\'lmasligini qabul qila olarmiding?</string>
+    <string name="cl_d11_q4">To\'g\'ridan-to\'g\'ri «yo\'q» javobini qabul qila olarmiding?</string>
+    <string name="cl_d11_q5">Bitta xabardan keyin to\'xtay olarmiding?</string>
+    <string name="cl_d11_q6">Yaqinlik uchun yozyapsanmi — yoki xavotiringni bosish uchunmi?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Yaqinlik uchun</item>
+        <item>Ko\'proq o\'zimni yaxshi his qilish uchun</item>
+        <item>Ishonchim yo\'q</item>
+    </string-array>
+    <string name="cl_d11_insight">Aloqaga tayyor bo\'lish qo\'rqmaslik degani emas.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Bu shuni anglatadi: o\'zingni yaxshi his qilish uchun ma\'lum bir javobga muhtoj bo\'lmay aloqa qila olasan.</item>
+        <item>Qayta yaqinlashish buni erkin tanlay oladigan ikki odamni talab qiladi.</item>
+    </string-array>
+    <string name="cl_d11_done">11-kun yakunlandi</string>
+    <string name="cl_d11_done_body">Endi rostini bilasan: aloqa qilishga tayyormisan yoki yo\'q.</string>
+    <string name="cl_d12_title">Bitta xabar. Tamom.</string>
+    <string name="cl_d12_sub">Faqat 1–11-kunlar hali ham ha desa</string>
+    <string name="cl_d12_done">12-kun yakunlandi</string>
+    <string name="cl_d12_done_body">Bu kun qay yo\'ldan ketmasin, sening hissang tugadi.</string>
+    <string name="cl_d13_title">Javob ortidan quvma</string>
+    <string name="cl_d13_q1">Nima bo\'ldi?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Iliq javob berdi</item>
+        <item>Betaraf javob berdi</item>
+        <item>Sovuq javob berdi</item>
+        <item>Aloqa xohlamasligini aytdi</item>
+        <item>Javob bermadi</item>
+    </string-array>
+    <string name="cl_d13_insight">Miya ishoralarni javobga aylantirmoqchi bo\'ladi.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Ajralishdan keyin — ayniqsa noaniq munosabatdan so\'ng — kichik signallar aslidan ancha kattaroq tuyuladi.</item>
+        <item>Nega bunchalik kech javob berdi? Nega o\'sha emojini qo\'ydi? Nega mendan hech narsa so\'ramadi?</item>
+        <item>Bu — miyaning noaniqlikni hal qilishga urinishi. Ishoralarni emas, takrorlanadigan xatti-harakatni izla.</item>
+    </string-array>
+    <string name="cl_d13_done">13-kun yakunlandi</string>
+    <string name="cl_d13_done_body">Tiniqroq javob ortidan quvish o\'rniga vaziyatni o\'qiding.</string>
+    <string name="cl_d14_title">Keyin nima bo\'lishini tanla</string>
+    <string name="clr_d3_fear_title">Yo\'qotish qo\'rquvi</string>
+    <string name="clr_d3_fear_p1">Seni ortga tortayotgan narsa uning o\'ziga bo\'lgan sevgidan ko\'ra, qo\'yib yuborish nimani anglatishidan qo\'rquvga o\'xshaydi — yolg\'iz qolish, qaytadan boshlash yoki tasavvur qilgan kelajagingni yo\'qotish.</string>
+    <string name="clr_d3_love_title">Hissiy bog\'lanish</string>
+    <string name="clr_d3_love_p1">Buni qaytarishni xohlashingda haqiqiy sevgi va haqiqiy bog\'lanish bor — lekin bog\'lanish ko\'pincha aynan xavf ostida qolganda kuchayadi, shuning uchun faqat bog\'lanish emas, munosabatning o\'zi ishlaganmi, shuni tekshirib ko\'rishga arziydi.</string>
+    <string name="clr_d3_mixed_title">Sevgi va qo\'rquv aralash</string>
+    <string name="clr_d3_mixed_p1">Hozir ikkalasi ham deyarli bir xil kuch bilan tortmoqda — unga bo\'lgan chin sevgi va uni yo\'qotish nimani anglatishidan qo\'rquv. Keyingi bir necha kun aynan shu ikkisini ajratish uchun.</string>
+    <string name="clr_d5_clear_title">Uning chegarasi aniq.</string>
+    <string name="clr_d5_clear_p1">Yana yozish yaqinlik yaratmaydi. Hozir hurmatli qadam — unga joy berish.</string>
+    <string name="clr_d5_open_title">Ochiq aytilgan aloqa taqiqi yo\'q.</string>
+    <string name="clr_d5_open_p1">Bu hozir yozishing kerak degani emas. Aloqa ikkingiz uchun ham sog\'lom bo\'ladimi, buni o\'ylab ko\'rishga hali vaqting bor.</string>
+    <string name="clr_d8_strong_title">O\'zaro javobning kuchli belgilari</string>
+    <string name="clr_d8_strong_p1">U faqat so\'zda emas, xatti-harakatda ham ko\'rinyapti — o\'zi boshlaydi, so\'raydi, suhbatga qo\'shiladi.</string>
+    <string name="clr_d8_low_title">Hozircha o\'zaro javob kam</string>
+    <string name="clr_d8_low_p1">Hozir ko\'rayotganing o\'zaro qiziqishga o\'xshamaydi — bu ma\'lumot, sen haqingdagi hukm emas.</string>
+    <string name="clr_d8_mixed_title">Aralash signallar</string>
+    <string name="clr_d8_mixed_p1">Qandaydir qiziqish bor, lekin aniq o\'zaro javob deb o\'qish uchun hali yetarlicha izchil emas.</string>
+    <string name="clr_d9_pressure_title">Xabaring uning qarorini o\'zgartiradi deb umid qilyapsan, shekilli.</string>
+    <string name="clr_d9_pressure_p1">Biror narsa yozishdan oldin buni payqash kerak — kimningdir fikrini o\'zgartirish uchun yozilgan xabar unga kamdan-kam xavfsiz tuyuladi.</string>
+    <string name="clr_d9_connection_title">Sen yaqinlik izlayapsan.</string>
+    <string name="clr_d9_connection_p1">Bu aloqa qilish uchun ko\'pchilikdagidan sog\'lomroq nuqta.</string>
+    <string name="clr_d9_reassurance_title">Hali ham tasalli izlayotganga o\'xshaysan.</string>
+    <string name="clr_d9_reassurance_p1">Ajralishdan keyin bu tabiiy — faqat hozir senga aslida nima kerakligi haqida o\'zingga rost gapir.</string>
+    <string name="clr_d11_ready_title">Bitta hurmatli urinishga tayyor bo\'lishing mumkin.</string>
+    <string name="clr_d11_ready_p1">Tayyor bo\'lish qo\'rqmaslik degani emas — o\'zingni yaxshi his qilish uchun ma\'lum javobga muhtoj bo\'lmay yoza olish degani.</string>
+    <string name="clr_d11_notready_title">Hali aloqa qilishga tayyor emassan.</string>
+    <string name="clr_d11_notready_boundary">U joy so\'ragan yoki sen bloklangansan — bu aniq signal, aylanib o\'tiladigan narsa emas.</string>
+    <string name="clr_d11_notready_silence">Sukunat hali ham tuzatishing kerak bo\'lgan narsadek tuyulyapti.</string>
+    <string name="clr_d12_hold_title">Yubormaslik ham tanlov</string>
+    <string name="clr_d12_hold_boundary">Hozir aloqa kutilmayotgani haqida aniq signal bor. Xabar yuborish yaqinlashuv bo\'lmaydi — bu u qo\'ygan chegarani buzish bo\'ladi.</string>
+    <string name="clr_d12_hold_notready">Qanday javob kelsa ham, unga hali to\'liq tayyor emassan. Bu tayyorlik yetmasdan yuborilgan xabar odatda ko\'proq tiniqlik emas, ko\'proq xavotir keltiradi.</string>
+    <string name="clr_d12_hold_p2">To\'g\'ri lahzani kutish — qochish emas. O\'z xavotiringni bosish uchun yuborilgan xabar boshqa odamga kamdan-kam xotirjam tuyuladi.</string>
+    <string name="clr_d12_send_title">Bitta xabar. Tamom.</string>
+    <string name="clr_d12_send_p1">Bitta xabar yubor. Darrov keyin qo\'ng\'iroq qilma. Yana tushuntirish yuborma. Nega javob bermaganini so\'rama. Qaror qilishi uchun unga joy ber.</string>
+    <string name="clr_d12_msg_apology">Salom, [Ism]. Bo\'lgan voqea haqida o\'yladim va seni ranjitganimni tushunaman. Javob kutmayman va senga bosim o\'tkazmoqchi emasman. Shunchaki chin dildan uzr so\'ramoqchi va o\'z hissam uchun javobgarlikni olmoqchi edim.</string>
+    <string name="clr_d12_msg_they_first">Salom. Yozganing uchun rahmat. Sendan xabar olish yoqimli. Men ham o\'ylashga vaqt topdim va bosimsiz, shoshmasdan xotirjam gaplashishga tayyorman.</string>
+    <string name="clr_d12_msg_default">Salom, [Ism]. Bo\'lgan voqea va undagi o\'z hissam haqida o\'ylashga vaqt ajratdim. Senga bosim o\'tkazmoqchi emasman va fikringni o\'zgartirmoqchi emasman. Qachondir gaplashishga tayyor bo\'lsang, men ham tayyorman. Bo\'lmasa, tushunaman va buni hurmat qilaman.</string>
+    <string name="clr_d12_send_p3">Xabarni yuborish — keyin nima bo\'lishi ustidan nazoratdan voz kechish demak. Sening hissang xabar ketgan payt tugaydi.</string>
+    <string name="clr_d13_warm_title">U aloqaga javob beryapti.</string>
+    <string name="clr_d13_warm_p1">Darrov munosabat haqida gaplashishga shoshilma.</string>
+    <string name="clr_d13_neutral_title">Javob berdi, lekin niyatlari hali noaniq.</string>
+    <string name="clr_d13_neutral_p1">Ko\'proq yaqinlik yaratishga urinish o\'rniga uning sur\'atiga mos harakat qil.</string>
+    <string name="clr_d13_cold_title">Javobi unga ko\'proq masofa kerakligini bildiradi.</string>
+    <string name="clr_d13_cold_p1">Sovuq javobni iliq javobga aylantirishga urinma.</string>
+    <string name="clr_d13_no_title">U senga aniq javob berdi.</string>
+    <string name="clr_d13_no_p1">Keyingi qadam — buni hurmat qilish.</string>
+    <string name="clr_d13_silence_title">Sukunat ham ma\'lumot.</string>
+    <string name="clr_d13_silence_p1">Aniqlik olish uchun yana bir xabar yuborma.</string>
+    <string name="clr_d14_warm_title">Shoshilmay bor</string>
+    <string name="clr_d14_warm_p1">O\'zaro qiziqish belgilari bor. Eski munosabatga shoshib qaytma. Sog\'lomroq narsa o\'sa oladimi — buni ikkingiz ham harakatlar bilan ko\'rsatinglar.</string>
+    <string name="clr_d14_warm_cta">Ehtiyotkorlik bilan davom et</string>
+    <string name="clr_d14_neutral_title">Aniqlikni uning harakatlari keltirsin</string>
+    <string name="clr_d14_neutral_p1">Aloqa hali noaniq. Uning sur\'atiga mos harakat qil va munosabat haqidagi suhbatni darrov majburlama.</string>
+    <string name="clr_d14_neutral_cta">Vaqt ber</string>
+    <string name="clr_d14_cold_title">Joy ochib ber</string>
+    <string name="clr_d14_cold_p1">Javobi senga aytyapti: u hozir yaqinlashuv tomon bormayapti. Uni ishontirishing shart emas.</string>
+    <string name="clr_d14_cold_cta">Orqaga chekin</string>
+    <string name="clr_d14_no_title">Javobni hurmat qil</string>
+    <string name="clr_d14_no_p1">Umid qilgan javobing bo\'lmasa ham, aniqlikka erishding. Boshqa o\'zing aloqaga chiqma.</string>
+    <string name="clr_d14_no_cta">Oldinga yur</string>
+    <string name="clr_d14_silence_title">2-xabarni yuborma</string>
+    <string name="clr_d14_silence_p1">Javob yo\'qligi ham ma\'lumot. Boshqa javob olishga urinish o\'rniga 10-kuni tuzgan rejangga qayt.</string>
+    <string name="clr_d14_silence_cta">Rejamni ishlat</string>
+    <string-array name="je_triggers">
+        <item>Uni ko\'rdim</item>
+        <item>U menga yozdi</item>
+        <item>O\'zimni yolg\'iz his qildim</item>
+        <item>Profiliga qaradim</item>
+        <item>Boshqa narsa</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Yolg\'iz</item>
+        <item>Xavotirli</item>
+        <item>G\'amgin</item>
+        <item>G\'azabli</item>
+        <item>Umidli</item>
+        <item>Ezilgan</item>
+    </string-array>
+    <string name="je_situation_placeholder">Yarim tunda onlayn ekanini ko\'rdim…</string>
+    <string name="je_thought_placeholder">U yangi kimdir bilan gaplashyapti.</string>
+    <string name="safety_detail_us_988">988 ga qo\'ng\'iroq qil yoki yoz · 24/7 · ingliz va ispan tillarida</string>
+    <string name="safety_detail_us_ctl">741741 raqamiga HOME deb yoz · tayyorlangan maslahatchi javob beradi</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 88788 raqamiga START deb yoz · u bilan o\'zingni xavfsiz his qilmasang</string>
+    <string name="safety_detail_ca_988">988 ga qo\'ng\'iroq qil yoki yoz · 24/7 · ingliz va fransuz tillarida</string>
+    <string name="safety_detail_gb_samaritans">116 123 ga qo\'ng\'iroq qil · bepul, 24/7</string>
+    <string name="safety_detail_gb_shout">85258 raqamiga SHOUT deb yoz · bepul, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · bepul, 24/7</string>
+    <string name="safety_detail_ie_samaritans">116 123 ga qo\'ng\'iroq qil · bepul, 24/7</string>
+    <string name="safety_detail_ie_text">50808 raqamiga HELLO deb yoz · bepul, 24/7</string>
+    <string name="safety_detail_au_lifeline">13 11 14 ga qo\'ng\'iroq qil · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · maishiy, oilaviy va jinsiy zo\'ravonlik</string>
+    <string name="safety_detail_nz_1737">1737 ga qo\'ng\'iroq qil yoki yoz · bepul, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · bepul, 24/7</string>
+    <string name="md_coach">Murabbiy</string>
+    <string name="md_coach_body">Murabbiyning xotirasi faqat yuqorida sanab o‘tilganlardan iborat. Hech narsa sotilmaydi. Javoblarni bizning sun’iy intellekt provayderlarimiz yozadi, ular sening so‘zlaringni o‘z modellarini o‘qitish uchun ishlatmaydi.</string>
+    <string name="md_how_ai_works">Sun’iy intellekt qanday ishlaydi ›</string>
+    <string name="md_actions">Amallar</string>
+    <string name="md_export">Hammasini eksport qilish</string>
+    <string name="md_export_sub">O‘qiladigan fayl, bir necha daqiqada e-pochtangga</string>
+    <string name="md_delete_all">Barcha ma’lumotlarimni o‘chirish</string>
+    <string name="md_delete_all_sub">Hisob ham. Ikki marta so‘raydi. Qaytarib bo‘lmaydi.</string>
+    <string name="md_privacy">Maxfiylik siyosati · %1$s da yangilangan</string>
+    <string name="md_read">O‘qish ›</string>
+    <string name="safety_quick_exit">Tez chiqish</string>
+    <string name="safety_h1">Bugun kechasi buni yolg‘iz ko‘tarishing shart emas.</string>
+    <string name="safety_lede">Lovence — o‘z-o‘ziga yordam vositasi, terapiya emas. Bu odamlar haqiqiy, bepul va uyg‘oq.</string>
+    <string name="safety_right_now">Hozirning o‘zida · %1$s</string>
+    <string name="safety_text">Yoz</string>
+    <string name="safety_call">Qo‘ng‘iroq qil</string>
+    <string name="safety_danger">Agar bevosita xavf ostida bo‘lsang, %1$s raqamiga qo‘ng‘iroq qil.</string>
+    <string name="safety_danger_local">Agar bevosita xavf ostida bo‘lsang, mahalliy favqulodda raqamga qo‘ng‘iroq qil.</string>
+    <string name="safety_right_now_anywhere">Hozirning o‘zida</string>
+    <string name="safety_directory">Yordam liniyasini top</string>
+    <string name="safety_directory_sub">Bepul, maxfiy liniyalarning jahon katalogi · findahelpline.com</string>
+    <string name="safety_open">Ochish</string>
+    <string name="safety_choose_country">Mamlakatni tanla</string>
+    <string name="safety_other_country">Boshqa joyda</string>
+    <string name="safety_friend_draft">Salom — bugun kechasi og‘ir kechyapti. Imkoning bo‘lganda qo‘ng‘iroq qila olasanmi yoki yoza olasanmi?</string>
+    <string name="safety_change_country">Bu yerda emasmisan? Mamlakatni o‘zgartir ›</string>
+    <string name="safety_someone">Seni biladigan kimdir</string>
+    <string name="safety_text_friend">Dugonangga yoz</string>
+    <string name="safety_text_friend_sub">Bitta samimiy qator tayyorlaymiz — uni sen yuborasan yoki yo‘q</string>
+    <string name="safety_therapist">Terapevt top</string>
+    <string name="safety_therapist_sub">Kataloglar, moslashuvchan narx variantlari</string>
+    <string name="safety_breathe">Bir daqiqa men bilan nafas ol</string>
+    <string name="journal_h1">Fikrlaringga joy ochib ber.</string>
+    <string name="journal_lede">Vaziyat → fikr → his → qayta ifodalash. Taxminan uch daqiqa, va u eslab qoladi.</string>
+    <string name="journal_lede_empty">Vaziyat → fikr → his → qayta ifodalash. Taxminan uch daqiqa.</string>
+    <string name="journal_whats_on_mind">Hozir xayolingda nima bor?</string>
+    <string name="journal_new_entry">Yangi yozuv</string>
+    <string name="journal_coach_note">Murabbiy buni avval yozganlaring bilan bog‘laydi — hech narsa hisobingdan chiqmaydi.</string>
+    <string name="journal_this_week">Shu hafta</string>
+    <string name="journal_n_entries">Yozuvlar: %1$d</string>
+    <string name="journal_entries">Yozuvlar</string>
+    <string name="journal_all_n">Barcha %1$d ›</string>
+    <string name="journal_thought_label">Fikr:</string>
+    <string name="journal_reframe_label">Qayta ifodalash:</string>
+    <string name="journal_empty_h">Bu yerda hali hech narsa yo‘q — gap ham shunda.</string>
+    <string name="journal_empty_sub">Birinchi yozuv odatda kechaning eng baland fikri bo‘ladi. Qoliplar uch-to‘rttadan keyin ko‘rinadi.</string>
+    <string name="journal_private_lead">Sukut bo‘yicha maxfiy.</string>
+    <string name="journal_private_body">Yozuvlar hisobingda qoladi; murabbiy ularni faqat aks ettirish uchun o‘qiydi. Istalgan vaqtda Mening ma’lumotlarim bo‘limida istaganingni o‘chir.</string>
+    <string name="journal_write_first">Birinchisini yoz</string>
+    <string name="journal_not_now_breathe">Hozir emas — shunchaki nafas ol</string>
+    <string name="je_step1">1 · Vaziyat</string>
+    <string name="je_step2">2 · Fikr</string>
+    <string name="je_step3">3 · His</string>
+    <string name="je_step4">4 · Qayta ifodalash</string>
+    <string name="je_step5">5 · Mulohaza</string>
+    <string name="je_saved">Saqlandi</string>
+    <string name="je_t1">Nima bo‘ldi?</string>
+    <string name="je_t2">Xayolingdan nima o‘tdi?</string>
+    <string name="je_t3">Qanday his bo‘ldi?</string>
+    <string name="je_t4">Kel, o‘sha fikrga yana qaraylik.</string>
+    <string name="je_t5">Sen sezmagan bo‘lishing mumkin bo‘lgan narsa.</string>
+    <string name="je_t6">Saqlandi.</string>
+    <string name="je_s1">Bitta qator yetarli.</string>
+    <string name="je_s2">Birinchi fikr, tahrirsiz. Uning adolatli bo‘lishi shart emas.</string>
+    <string name="je_s3">Mos keladiganini tanla. Kuchini slayder bilan belgila.</string>
+    <string name="je_s4">Murabbiy qolipni nomlaydi. Sen haqiqatga yaqinroq variantni yozasan.</string>
+    <string name="je_s6">24-yozuv. Uni istalgan vaqtda Yozuvlar bo‘limidan topasan.</string>
+    <string name="je_or_your_words">Yoki o‘z so‘zlaring bilan</string>
+    <string name="je_consent_lead">Hisobingda qoladi.</string>
+    <string name="je_consent_body">Murabbiy buni aks ettirish uchun o‘qiydi — hech kim bilan bo‘lishilmaydi va har bir yozuvni Mening ma’lumotlarim bo‘limida o‘chirishing mumkin.</string>
+    <string name="je_raw_hint">Xom variant odobli variantdan ko‘ra ko‘proq yordam beradi.</string>
+    <string name="je_how_strong">Qanchalik kuchli, hozirning o‘zida</string>
+    <string name="je_barely">arang</string>
+    <string name="je_n_of_10">10 dan %1$d</string>
+    <string name="je_all_of_me">butun borlig‘im bilan</string>
+    <string name="je_truer_version">Haqiqatga yaqinroq, mehribonroq variant</string>
+    <string name="je_starter_hint">%1$s dagi o‘z qayta ifodalashingdan boshlang‘ich. Erkin tahrirla.</string>
+    <string name="je_feeling_now">Hozirgi his: %1$s · 10 dan %2$d (%3$d edi)</string>
+    <string name="je_scope">O‘z-o‘ziga yordam, terapiya emas. Agar bu kecha bundan og‘irroq bo‘lsa — inson bilan gaplash.</string>
+    <string name="je_breathe_minute">Bir daqiqa nafas ol</string>
+    <string name="je_breathe_minute_sub">Telefonni qo‘yishdan oldin</string>
+    <string name="je_log_urge">Buni tiyilgan istak sifatida belgila</string>
+    <string name="je_log_urge_sub">Foydangga sanaladi, hech qachon qarshingga emas</string>
+    <string name="je_save_reframe">Qayta ifodalashni saqlash</string>
+    <string name="je_keep_entry">Bu yozuvni saqlash</string>
+    <string name="je_back_to_journal">Kundalikka qaytish</string>
+    <string name="je_skip_step">Bu qadamni o‘tkazib yuborish</string>
+    <string name="pt_seg_week">Shu hafta</string>
+    <string name="pt_seg_month">Oy</string>
+    <string name="pt_seg_since">%1$s dan beri</string>
+    <string name="pt_h1">%1$s, oddiy so‘zlar bilan.</string>
+    <string name="pt_lede">Bu qurilmada sening belgilanishlaring, kundaliging, SOS va Aloqasiz jurnalidan yig‘ilgan. Bu yerda hech narsa baho emas.</string>
+    <string name="pt_lead_up">Ko‘ringanidan tinchroq davr.</string>
+    <string name="pt_lead_down">Og‘irroq davr — va sen baribir kelishda davom etding.</string>
+    <string name="pt_lead_even">Ancha barqaror turibsan.</string>
+    <string name="pt_lead_unknown">Qoliplaringga birinchi nazar.</string>
+    <string name="pt_lead_empty">O‘qish uchun hali ko‘p narsa yo‘q.</string>
+    <string name="pt_story_sos_one">Bitta SOS lahzasi va sen unga bardosh berding.</string>
+    <string name="pt_story_sos">SOS lahzalari: %1$d, har biriga bardosh berding.</string>
+    <string name="pt_story_sos_late">SOS lahzalari: %1$d, ko‘pchiligi soat 22 dan keyin — va har biriga bardosh berding.</string>
+    <string name="pt_story_letter_one">Bitta xat yozilgan va saqlangan, yuborilmagan.</string>
+    <string name="pt_story_letters">Yozilgan va saqlangan, yuborilmagan xatlar: %1$d.</string>
+    <string name="pt_story_mood_up">Kayfiyat oxiriga borib ko‘tarildi.</string>
+    <string name="pt_story_mood_down">Kayfiyat oxiriga borib pasaydi.</string>
+    <string name="pt_story_mood_even">Kayfiyat ancha tekis turdi.</string>
+    <string name="pt_story_thought">%1$s %2$d marta qaytdi.</string>
+    <string name="pt_story_eased">Har safar qayta ifodalashdan keyin yengillashdi.</string>
+    <string name="pt_story_empty">Bosh sahifada belgilanib qo‘y yoki kundalikka yozuv yoz, va bu sening o‘z so‘zlaring va raqamlaring bilan to‘ladi.</string>
+    <string name="pt_when_it_hits">Qachon uradi</string>
+    <string name="pt_sos_journal_by_hour">SOS + kundalik, soatlar bo‘yicha</string>
+    <string name="pt_quiet_legend">Jim soatlar %1$s–%2$s</string>
+    <string name="pt_peak">Lahzalarning ko‘pchiligi %1$s oralig‘iga to‘g‘ri keladi.</string>
+    <string name="pt_when_few">Hozircha faqat bir nechta lahza — ko‘proq bo‘lgan sari shakli aniqroq bo‘ladi.</string>
+    <string name="pt_how_heart_felt">Yuraging o‘zini qanday his qildi</string>
+    <string name="pt_checkins">%2$d kundan %1$d</string>
+    <string name="pt_mood_empty">Bu davrda hali belgilanishlar yo‘q.</string>
+    <string name="pt_thoughts_back">Qaytib kelgan fikrlar</string>
+    <string name="pt_journal_link">Kundalik ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">har safar yengillashdi</string>
+    <string name="pt_space_kept">Saqlangan makon</string>
+    <string name="pt_nocontact_link">Aloqasiz ›</string>
+    <string name="pt_contact_free">aloqasiz</string>
+    <string name="pt_urges_held">tiyilgan istak</string>
+    <string name="pt_letters_kept">saqlangan, yuborilmagan xat</string>
+    <string name="pt_one_thing">Keyingi safar sinab ko‘rish uchun bitta narsa</string>
+    <string name="pt_try_breathe">Lahzalarning ko‘pchiligi taxminan %1$s atrofida keladi. %2$s da bir daqiqa nafas olishni sinab ko‘r — cho‘qqidan oldin, uning o‘rtasida emas.</string>
+    <string name="pt_try_journal">Keyingi safar %1$s paydo bo‘lganda, javob berishdan oldin uni yozib qo‘y.</string>
+    <string name="pt_try_checkin">Bosh sahifada kuniga bir marta belgilanib qo‘y. Hisobot har bir belgilangan kun bilan aniqroq bo‘ladi.</string>
+    <string name="pt_breathe_now">Hozir nafas ol</string>
+    <string name="pt_new_entry">Yangi yozuv</string>
+    <string name="pt_check_in">Belgilanish</string>
+    <string name="pt_not_now">Hozir emas</string>
+    <string name="pt_keep_week">Mayli, boshqa safarga qolsin.</string>
+    <string name="pt_undo">Qaytarish</string>
+    <string name="pt_closing">%2$d kundan %1$d kun belgilanding. Bu bu yerdagi har qanday raqamdan ko‘ra ko‘proq narsani anglatadi.</string>
+    <string name="pt_closing_hard">%2$d kundan %1$d kun, og‘irlari ham, belgilanding. Bu bu yerdagi har qanday raqamdan ko‘ra ko‘proq narsani anglatadi.</string>
+    <string name="pt_closing_none">Buni ko‘rish uchun qaytganing ham ahamiyatli.</string>
+    <string name="pt_signature">— murabbiying</string>
+    <string name="pt_scope">Plus tarkibida · o‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="cs_title">Boshlashdan oldin</string>
+    <string name="cs_eyebrow">Tiniqlik rejasi · 14 kun</string>
+    <string name="cs_h1">Avval bitta samimiy daqiqa.</string>
+    <string name="cs_lede">Qayta yaqinlashish haqida o‘ylash mumkin. Ammo ba’zi munosabatlarni qayta ko‘rib chiqmaslik kerak, va biz shunday munosabat atrofida reja qurgandan ko‘ra hozir so‘raganimiz ma’qul.</string>
+    <string name="cs_question">O‘sha munosabatda shulardan birortasi sodir bo‘lganmi — hatto bir marta bo‘lsa ham?</string>
+    <string name="cs_i1">U meni urdi, tepdi, itardi yoki jismoniy jarohat yetkazdi</string>
+    <string name="cs_i2">U meni jinsiy aloqaga majburladi yoki bosim o‘tkazdi</string>
+    <string name="cs_i3">U meni tez-tez haqoratladi, kamsitdi yoki pastga urdi</string>
+    <string name="cs_i4">Men undan yoki u nima qilishidan qo‘rqardim</string>
+    <string name="cs_i5">U mening pulim, telefonim yoki kim bilan ko‘rishishimni nazorat qilardi</string>
+    <string name="cs_i6">U menga, o‘ziga yoki men qadrlaydigan birovga zarar yetkazish bilan qo‘rqitdi</string>
+    <string name="cs_unsure">Ishonchim komil emas</string>
+    <string name="cs_none">Bulardan hech biri</string>
+    <string name="cs_warn_h">Unda bu reja to‘g‘ri vosita emas.</string>
+    <string name="cs_warn_unsure">Agar ishonching komil bo‘lmasa, avval bu haqda gaplash.</string>
+    <string name="cs_warn_body">Sen tasvirlayotgan narsa zo‘ravonlik, va qaytish haqidagi tiniqlikka ilova yordam bermasligi kerak. Buni yaxshi biladigan odamlar yordam bera oladi — bepul, bugun kechasi va seni ayblamasdan.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Hozirning o‘zida xavf ostidamisan? %3$s raqamiga qo‘ng‘iroq qil.</string>
+    <string name="cs_warn_lines_anywhere">findahelpline.com saytidan yaqiningdagi bepul, maxfiy liniyani top. Hozirning o‘zida xavf ostidamisan? Mahalliy favqulodda raqamga qo‘ng‘iroq qil.</string>
+    <string name="cs_scope">Bu qadamni o‘tkazib bo‘lmaydi va reja har safar boshlanganda buni so‘raymiz. Javobing saqlanmaydi.</string>
+    <string name="cs_continue">Savollarga o‘tish</string>
+    <string name="cs_answer_to_continue">Davom etish uchun yuqorida javob ber</string>
+    <string name="cq_eyebrow">Tiniqlik · rejadan oldin</string>
+    <string name="cq_free_placeholder">Masalan: janjalsiz gaplashish, ishonchni qayta qurish, chegaralarni hurmat qilish…</string>
+    <string name="cq_free_hint">Nima boshqacha bo‘lishi kerakligi haqida o‘yla — nima bo‘lishini orzu qilganing haqida emas.</string>
+    <string name="cq_see_result">Bu nima deyishini ko‘r</string>
+    <string name="cr_what_you_told">Bizga nima deding</string>
+    <string name="cr_your_focus">Sening diqqat markazing</string>
+    <string name="cr_possible_h">O‘rganishga arziydi — sekin.</string>
+    <string name="cr_possible_lede">Qarash uchun sabab, shoshilish uchun emas.</string>
+    <string name="cr_possible_focus">Ikkovingiz ham buning sababini hal qilishga tayyormisizlar — bir-biringizni hali ham sog‘inayotganingiz emas.</string>
+    <string name="cr_notyet_h">Hali emas. Avval masofa.</string>
+    <string name="cr_notyet_lede">Bu yerdan qayta yaqinlashish odatda ko‘proq tiniqlik emas, ko‘proq og‘riq degani.</string>
+    <string name="cr_notyet_focus">30 kun makon, har kecha bitta kichik topshiriq. Keyin tiniqroq bosh bilan qaror qil.</string>
+    <string name="cr_notyet_comfort">30 kundan keyin buni qayta o‘tishing mumkin. Javoblar boshqacha ko‘rinishi mumkin.</string>
+    <string name="cr_boundary_h">U makon so‘radi. Bu javob.</string>
+    <string name="cr_boundary_lede">Unga ishonish eng mehribon qadam — u uchun ham, sen uchun ham. Bu reja uning fikrini o‘zgartirishga yordam bera olmaydi va urinmasligi ham kerak.</string>
+    <string name="cr_boundary_focus">Sen uchun makon, u uchun strategiya emas. Har kecha bitta kichik topshiriq.</string>
+    <string name="cr_boundary_comfort">Uni sog‘inishing haqiqiy. Shu qismda yordam bera olamiz, kecha ortidan kecha.</string>
+    <string name="cr_scope_possible">Bu u nima qilishining bashorati emas. O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="cr_scope_other">Hozirning o‘zida qaror qilishing shart emas. O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="cr_build_plan">14 kunlik tiniqlik rejamni tuz</string>
+    <string name="cr_sit_with_this">Avval buning joyiga tushishiga imkon ber</string>
+    <string name="cr_start_nocontact">Aloqasizdan boshlash</string>
+    <string name="cr_text_anyway">Baribir unga yozmoqchiman → SOS</string>
+    <string name="cp_h1">Haqiqatda nima xohlayotganingni bil — yozishdan oldin.</string>
+    <string name="cp_lede">14 kun, kuniga bitta topshiriq. Uni qaytarish rejasi emas. Tiniq bosh bilan qaror qilish rejasi. Ikkala javob ham yaxshi.</string>
+    <string name="cp_how_it_works">Qanday ishlaydi</string>
+    <string name="cp_day12_rule">12-kun = ko‘pi bilan bitta xabar</string>
+    <string name="cp_the_14_days">O‘sha 14 kun</string>
+    <string name="cp_scope">Har bir kun Aloqasiz hisoblagichi bilan birga boradi. Maqsading „tiniqlik“ bo‘lgani uchun ko‘rsatilmoqda; masofa vositalari SOS da bir teginish masofasida qoladi. O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="cp_start_day1">1-kunni boshlash</string>
+    <string name="cd_keep_for_day14">Buni 14-kunga saqlab qo‘y</string>
+    <string name="cd_tonight_want">Bugun kechasi eng ko‘p nimani xohlaysan?</string>
+    <string name="cd_one_line">Bitta qatorda. Uni 14-kuni yana o‘qiysan.</string>
+    <string name="cd_done_tonight">Bugun kechaga tayyor</string>
+    <string name="cd_sort_n">Xotiralarni saralash (%1$d)</string>
+    <string name="cd_n_left">%1$d qoldi</string>
+    <string name="cd_i_miss_this">Buni sog‘inaman</string>
+    <string name="cd_this_hurt">Bu og‘ritdi</string>
+    <string name="cd_what_you_sorted">Nimani saralading</string>
+    <string name="cd_sorted_note">Kimnidir sog‘inish avtomatik ravishda u ishlaganini anglatmaydi.</string>
+    <string name="cd_what_i_miss">Nimani sog‘inaman</string>
+    <string name="cd_what_hurt">Nima og‘ritdi</string>
+    <string name="cd_sort_hint">Boshlash uchun odatdagilar. Saralanganiga bosib, uni orqaga qaytar.</string>
+    <string name="cd_keep_unsent">Yuborilmagan qoldir</string>
+    <string name="cd_release_hint">SOS dagi yuborilmagan xatlaring bilan saqlangan. Faqat sen o‘qiy olasan.</string>
+    <string name="cd_never_sent_lead">Hech qachon yuborilmagan, hech qachon bo‘lishilmagan.</string>
+    <string name="cd_never_sent_body">Istalgan vaqtda Mening ma’lumotlarim bo‘limida o‘chir.</string>
+    <string name="cd_what_happened">Nima bo‘ldi</string>
+    <string name="cd_instead_of">O‘rniga</string>
+    <string name="cd_next_time">Keyingi safar men</string>
+    <string name="cd_keep_see_choices">Saqlash · tanlovlarimni ko‘rish</string>
+    <string name="cd_on_day1_you_wrote">1-kuni sen yozgansan</string>
+    <string name="cd_example_note">Misol — haqiqiy 14-kunda bu yerda sening o‘z qatoring bo‘ladi.</string>
+    <string name="cd_dear_day1">Aziz 1-kundagi men,</string>
+    <string name="cd_start_anywhere">Istalgan joydan boshla.</string>
+    <string name="cd_next_choose">Keyin tanlaysan: bitta tinch xabar, ko‘proq makon yoki yakun — reja yozuvlari yoningda.</string>
+    <string name="explore_open_clarity">Tiniqlik rejasini ochish (prototip) ›</string>
+    <string name="nocontact_start_h1">O‘zingga makon ol, qo‘llab-quvvatlash bilan.</string>
+    <string name="nocontact_start_lede">Makoningni saqlagan kunlaringni sanaymiz — jamlab. Qoqilish belgilanadi, jazolanmaydi.</string>
+    <string name="nocontact_start_counter_sub">Birinchi aloqasiz kuning bugun kechqurun boshlanadi.</string>
+    <string name="nocontact_from_onboarding">kirish savollaridan</string>
+    <string name="nocontact_profile_hint">Buning o‘rniga istak sifatida belgilanadi</string>
+    <string name="nocontact_start_tonight">Bugun kechqurun sanashni boshlash</string>
+    <string-array name="contact_rule_names">
+        <item>Xabarlar</item>
+        <item>Qo‘ng‘iroqlar</item>
+        <item>Uchrashuvlar</item>
+        <item>Uning postlariga munosabat</item>
+        <item>Uning profiliga qarash</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Birinchi qadam</item>
+        <item>Bir hafta mustahkam</item>
+        <item>Sur’at olmoqda</item>
+        <item>Bir oylik bosqich</item>
+        <item>Hissiy muvozanat</item>
+        <item>Ichki o‘sish</item>
+        <item>Yangi bob</item>
+        <item>Avvalgidan kuchliroq</item>
+        <item>To‘liq o‘zimga qaytdim</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">Oxirgi 30 kundan %1$d · o‘zingga makon ol, qo‘llab-quvvatlash bilan</string>
+    <string name="milestone_recap_counts">Tiyilgan istaklar: %1$d, qoqilishlar: %2$d — va sen qaytishda davom etding. Ahamiyatlisi ham shu.</string>
+    <string name="journal_week_quiet">Hozircha tinch hafta. Birinchi yozuv odatda kechaning eng baland fikri bo‘ladi.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Shu hafta bu fikr bir marta keldi — %2$s — va siz haqiqatga yaqinroq variantini yozdingiz. Boshlanishi shunday.</item>
+        <item quantity="other">Shu hafta xuddi shu fikr %1$d marta keldi — %2$s. Har safar haqiqatga yaqinroq variantini yozdingiz. U sizniki bo‘lib bormoqda.</item>
+    </plurals>
+    <string name="je_nth_time">Shu hafta %1$d×</string>
+    <string name="je_distortion_explainer">„%1$s“ — uning tomonida nima bo‘layotgani haqidagi taxmin. Haqiqatan bilganing bundan kamroq — qolganini o‘zing to‘ldirgansan.</string>
+    <string name="je_reflection_with_past">%2$s shu hafta %1$d marta paydo bo‘ldi — va har safar bir necha qatorda o‘zingni undan qaytarding. Oxirgi marta yozgansan:</string>
+    <string name="je_reflection_close">Bu tasodif emas. Bu shakllanayotgan ko‘nikma.</string>
+    <string name="je_reflection_first">Bu yerda birinchi marta %1$s deb nomlading. Uni nomlash ishning katta qismi; keyingi safar qayta ifodalash tezroq keladi.</string>
+    <string name="je_waiting_situation">Nima bo‘lganini tanla yoki yoz</string>
+    <string name="je_waiting_thought">Davom etish uchun fikrni yoz</string>
+    <string name="md_export_sub_local">Saqlashing yoki istalgan joyga yuborishing mumkin bo‘lgan o‘qiladigan matn</string>
+    <string name="md_confirm1_title">Hammasi o‘chirilsinmi?</string>
+    <string name="md_confirm1_body">Kundalik yozuvlari: %1$d, yuborilmagan xatlar: %2$d, sabablar: %3$d, Aloqasiz hisobing va sozlamalaring. Buni qaytarib bo‘lmaydi.</string>
+    <string name="md_confirm1_cta">Ha, hammasini o‘chir</string>
+    <string name="md_confirm2_title">Oxirgi tekshiruv.</string>
+    <string name="md_confirm2_body">Faqat sen o‘qiy olgan %2$d ta xat ham, hammasi ketadi. Istasang, bugun kechqurun qaytadan boshlashing mumkin.</string>
+    <string name="md_confirm2_cta">O‘chir, ishonchim komil</string>
+    <string name="md_keep_my_data">Ma’lumotlarimni saqlash</string>
+    <string name="profile_patterns_none">Shu hafta hali belgilanishlar yo‘q. Birinchisi Bosh sahifada — bitta teginish.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Shu hafta bitta belgilanish. Naqshlarni murabbiy uch-to‘rttadan keyin o‘qiydi.</item>
+        <item quantity="other">Shu hafta %1$d belgilanish. Murabbiy ulardan o‘qigan narsa haftalik hisobot bilan keladi.</item>
+    </plurals>
+    <string name="programs_lede_empty">Bitta dastur tanla. Bosh sahifa uning bugungi topshirig‘ini ko‘rsatadi; boshlash shu yerda bo‘ladi.</string>
+    <string name="programs_empty_sub">Hech qanday dastur ishlamayapti. Boshlash uchun bittasi yetarli.</string>
+    <string name="programs_for_stage">%1$s bosqichi uchun</string>
+    <string name="programs_recommended">Tavsiya etiladi</string>
+    <string name="programs_day1_tonight">Bugun kechqurun 1-kun.</string>
+    <string name="programs_start_30">30 kunlik rejani boshlash</string>
+    <string name="programs_next_step">Keyingi qadam</string>
+    <string name="programs_next_prefix">Keyingisi:</string>
+    <string name="programs_steps_done">%2$d qadamdan %1$d</string>
+    <string name="programs_day_of">%2$d kundan %1$d-kun</string>
+    <string name="programs_ends">%1$s da tugaydi</string>
+    <string name="programs_no_rush">To‘xtatilgan · shoshilish yo‘q</string>
+    <string name="programs_pause">Dasturni to‘xtatish</string>
+    <string name="programs_done_skipped">%1$d bajarilgan · %2$d o‘tkazilgan</string>
+    <string name="pd_start_plain">Boshlash</string>
+    <string name="pd_done_tonight">Bugun kechaga tayyor</string>
+    <string name="pd_do_it_anyway">Baribir bajar</string>
+    <string name="course_n_done">%2$d dan %1$d bajarilgan</string>
+    <string name="course_finished">Tugatildi · dasturlarga qaytish</string>
+    <string name="cl_taken_line">Hech bo\'lmasa bitta qadamini ochgan har bir kurs. Qolgan joyingdan davom et.</string>
+    <string name="cl_saved_line">Tinchroq oqshom uchun saqlandi. Hech narsa muddati tugamaydi.</string>
+    <string name="cl_taken_empty_h">Hali birorta kurs boshlanmagan.</string>
+    <string name="cl_taken_empty_line">Har biri bir necha daqiqalik qisqa qadamlardan iborat. Boshlash uchun bittasi yetadi.</string>
+    <string name="cl_saved_empty_h">Hali hech narsa saqlanmagan.</string>
+    <string name="cl_saved_empty_line">Kursdagi xatcho\'pga teging, u keyinga shu yerda qoladi.</string>
+    <string name="cl_browse">Kurslarni ko\'rish</string>
+    <string name="cl_finished">Tugatilgan</string>
+    <string name="cl_save">Keyinga saqlash</string>
+    <string name="cl_unsave">Saqlanganlardan olib tashlash</string>
+    <string name="si_nav">Kirish</string>
+    <string name="si_title">Lovence\'ni saytdan sotib oldingmi?</string>
+    <string name="si_note">Bu manzilga olti xonali kod yuboramiz. U faqat rejangni topish uchun kerak.</string>
+    <string name="si_email_hint">Elektron pochta</string>
+    <string name="si_code_title">Pochtangni tekshir.</string>
+    <string name="si_code_sub">%1$s manziliga olti xonali kod yubordik</string>
+    <string name="si_code_hint">Xat kelmadimi? Bir daqiqa ketishi mumkin — spamni ham ko\'r.</string>
+    <string name="si_verify">Tasdiqlash</string>
+    <string name="si_resend">Kodni qayta yuborish</string>
+    <string name="si_resend_in">Yangi kod %1$d s dan keyin</string>
+    <string name="si_err_code">Kod mos kelmadi. Yana urin.</string>
+    <string name="si_err_attempts">Juda ko\'p urinish. Yangi kod so\'ra.</string>
+    <string name="si_err_network">Aloqa uzildi. Tekshirib, yana urin.</string>
+    <string name="si_found">Rejang qaytdi.</string>
+    <string name="si_found_line">Pochta shu qurilmada bog\'landi.</string>
+    <string name="si_no_plan_h">Kirding.</string>
+    <string name="si_no_plan_line">Bu pochtaga bog\'langan reja yo\'q. Lovence\'da baribir hammasi bepul.</string>
+    <string name="home_no_programs">Hech qanday dastur ishlamayapti. Barcha dasturlar bo‘limidan bittasini tanla — bittasi yetarli.</string>
+    <string name="home_paused_task">To‘xtatilgan — xohlagan vaqtingda davom ettir.</string>
+    <string name="home_done_today">Bugun bajarilgan</string>
+    <string name="explore_no_programs">Hali hech narsa ishlamayapti. Barcha dasturlar bo‘limidan bittasini tanla.</string>
+    <string name="ntf_channel_name">Kunlik eslatma</string>
+    <string name="ntf_channel_desc">Ko‘pi bilan kuniga bitta, hech qachon jim soatlarda emas.</string>
+    <string name="ntf_push_checkin_title">Bugun yuraging qanday?</string>
+    <string name="ntf_push_checkin_body">Bitta teginish. Yo‘qotadigan seriya yo‘q.</string>
+    <string name="ntf_push_task_title">Bugun kechqurun · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d kun aloqasiz</item>
+        <item quantity="other">%1$d kun aloqasiz</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Jamlanma. Hech narsa nolga tushmadi.</string>
+    <string name="ntf_push_coach_title">Qoliplardagi haftang</string>
+    <string name="ntf_push_coach_body">Uch yoki undan ko‘p belgilanish — murabbiyning sen uchun qisqa eslatmasi bor.</string>
+    <string name="legal_privacy">Maxfiylik</string>
+    <string name="legal_terms">Shartlar</string>
+    <string name="legal_refund">Qaytarishlar</string>
+    <string name="md_privacy_short">Maxfiylik siyosati</string>
+    <string name="support_mail_subject">Lovence Android · qo‘llab-quvvatlash</string>
+    <string name="je_coach_reading">Fikringni o‘qiyapman…</string>
+    <string name="je_starter_coach">Murabbiydan boshlang‘ich. Erkin tahrirla — sening so‘zlaring ustun.</string>
+    <string name="pd_takeaways">Nimani olib ketasan</string>
+    <string name="pd_mission">Bu kechaning missiyasi</string>
+    <string name="cdf_continue">Davom etish</string>
+    <string name="cdf_done_tonight">Bugun kechaga tayyor</string>
+    <string name="cdf_insight">Anglash tanaffusi</string>
+    <string name="cdf_pick_up_to">Ko‘pi bilan %1$d ta tanla.</string>
+    <string name="cdf_mood_title">Bugun ajralish haqida nimani his qilyapsan?</string>
+    <string name="cdf_mood_line">Bitta teginish. U belgilanishlaringga qo‘shiladi.</string>
+    <string name="cdf_compare_title">O‘zingni solishtir.</string>
+    <string name="cdf_compare_day1">1-kuni o‘zimni shunday his qilardim</string>
+    <string name="cdf_compare_today">%1$d-kuni o‘zimni shunday his qilyapman</string>
+    <string name="cdf_no_mood_yet">Hali qayd etilgan belgilanish yo‘q.</string>
+    <string name="cdf_seconds_left">%1$d s · shu bilan qol</string>
+    <string name="cdf_timer_done">Shu bilan qolding.</string>
+    <string name="cdf_changes_title">Nimani boshqacha qilgan bo‘larding?</string>
+    <string name="cdf_changes_line">Gaplarni o‘zingga bog‘liq harakatlar bilan to‘ldir. Bittasi yetarli.</string>
+    <string name="cdf_when">Qachonki…</string>
+    <string name="cdf_when_placeholder">bir kun javob bermasa</string>
+    <string name="cdf_will">men…</string>
+    <string name="cdf_will_placeholder">kutaman va ikkinchi xabar yubormayman</string>
+    <string name="cdf_save_changes">O‘zgarishlarimni saqlash</string>
+    <string name="cdf_my_changes">Mening o‘zgarishlarim</string>
+    <string name="cp_finished">Rejaga qaytish</string>
+    <string name="cp_continue_day">Davom etish · %1$d-kun</string>
+    <string name="ob_continue">Davom etish</string>
+    <string name="ob_see_result">Qayerdaligimni ko‘rish</string>
+    <string name="ob_your_goal">Sening maqsading</string>
+    <string name="ob_eyebrow_feeling">Hozirning o‘zida</string>
+    <string name="ob_eyebrow_loop">Aylanma</string>
+    <string name="ob_eyebrow_goal">Sening maqsading</string>
+    <string name="ob_eyebrow_time">Vaqt</string>
+    <string name="ob_eyebrow_nocontact">Aloqasiz</string>
+    <string name="ob_eyebrow_quiet">Jim soatlar</string>
+    <string name="ob_feeling_title">Hozirning o‘zida o‘zingni qanday his qilyapsan?</string>
+    <string name="ob_feeling_line">Noto‘g‘ri javob yo‘q. Bu faqat qayerdan boshlashimizni belgilaydi.</string>
+    <string name="ob_feeling_cant_accept">Tugaganini hali ham qabul qila olmayapman</string>
+    <string name="ob_feeling_miss_them">Uni har kuni sog‘inaman</string>
+    <string name="ob_feeling_moving_on">Oldinga siljishga harakat qilyapman</string>
+    <string name="ob_feeling_better">O‘zimni birmuncha yaxshiroq his qilyapman</string>
+    <string name="ob_feeling_new_chapter">Yangi bobga tayyorman</string>
+    <string name="ob_loop_title">Og‘ir kechada eng ko‘p nima sodir bo‘ladi?</string>
+    <string name="ob_loop_line">Tanish tuyulgan hamma narsani tanla.</string>
+    <string name="ob_loop_text">Unga yozmoqchiman</string>
+    <string name="ob_loop_profile">Uning profilini ko‘raman</string>
+    <string name="ob_loop_replay">Nima noto‘g‘ri ketganini qayta-qayta o‘ylayman</string>
+    <string name="ob_loop_blame">O‘zimni ayblayman</string>
+    <string name="ob_loop_hurts">Shunchaki hamma narsa og‘riydi</string>
+    <string name="ob_goal_title">Keyingi bir necha haftadan nima istaysan?</string>
+    <string name="ob_goal_line">Buni istalgan vaqtda Sen bo‘limida o‘zgartirishing mumkin. U senga nimani ko‘rsatishimizni — va nimani ko‘rsatmasligimizni belgilaydi.</string>
+    <string name="ob_goal_edit_line">U senga nimani ko‘rsatishimizni — va nimani ko‘rsatmasligimizni belgilaydi.</string>
+    <string name="ob_time_title">Ajralishdan qancha vaqt o‘tdi?</string>
+    <string name="ob_time_line">Taxminan yetarli.</string>
+    <string name="ob_time_days">Kunlar</string>
+    <string name="ob_time_weeks">Bir necha hafta</string>
+    <string name="ob_time_months">Bir–uch oy</string>
+    <string name="ob_time_longer">Uzoqroq</string>
+    <string name="ob_rule_title">Sen uchun nima aloqa hisoblanadi?</string>
+    <string name="ob_rule_line">Bu sening qoiding. Keyinroq tahrirlashing mumkin.</string>
+    <string name="ob_hardest_title">Qachon eng og‘ir?</string>
+    <string name="ob_hardest_line">O‘shanda yumshoqroq bo‘lamiz — va tunda hech qachon hech narsa yubormaymiz.</string>
+    <string name="ob_hardest_night">Kech tunda</string>
+    <string name="ob_hardest_mornings">Ertalab</string>
+    <string name="ob_hardest_weekends">Dam olish kunlari</string>
+    <string name="ob_hardest_post">U nimadir joylaganda</string>
+    <string name="ob_result_from_answers">Javoblaringdan</string>
+    <string name="ob_result_title">Sen %1$s bosqichidasan.</string>
+    <string name="ob_result_stage_of">%1$s, %3$d bosqichdan %2$d-si</string>
+    <string name="ob_result_looks_like">Bu qanday ko‘rinadi</string>
+    <string name="ob_obs_night">Kech oqshomlar eng og‘ir soat deding.</string>
+    <string name="ob_obs_mornings">Ertalablar eng og‘ir deding — uyg‘ongandan keyingi birinchi daqiqalar.</string>
+    <string name="ob_obs_weekends">Kunlar shakli kamayganda dam olish kunlari eng og‘ir deding.</string>
+    <string name="ob_obs_post">U nimadir joylaganda eng og‘ir deding. Bu turtki, belgi emas.</string>
+    <string name="ob_obs_text">Unga yozish istagi eng kuchli tortishuv. Xohlash qilish bilan bir xil emas.</string>
+    <string name="ob_obs_profile">Uning profilini ko‘rish avtomatik tuyuladi. Bu mukofot aylanmasi, zaiflik emas.</string>
+    <string name="ob_obs_replay">Nima noto‘g‘ri ketganini qayta o‘ylash — bu ongingning javob izlashi, mag‘lub bo‘lganingning isboti emas.</string>
+    <string name="ob_obs_blame">Hozir o‘zingni ko‘p ayblayapsan. Bu qism yumshoqroq ovozga loyiq.</string>
+    <string name="ob_obs_hurts">Hamma narsa birdaniga og‘rishi — bu davr aynan shunday tuyuladi. U shu qadar baland qolmaydi.</string>
+    <string name="ob_obs_stage_feel">Hozircha maqsad kichik: bu kechani o‘tkazish. Tushunish keyin keladi.</string>
+    <string name="ob_obs_stage_understand">Qolipni ko‘ra boshlayapsan. Keyingisi — u paydo bo‘lganda uni sezish.</string>
+    <string name="ob_obs_stage_rebuild">Endi kechalaringni qayta qurish uchun joy bor — birin-ketin.</string>
+    <string name="ob_obs_stage_grow">Keyingi safar nimani xohlashing haqida o‘ylashga tayyorsan — o‘z shartlaring bilan.</string>
+    <string name="ob_result_tonight">Bu kecha uchun bitta narsa</string>
+    <string name="ob_result_tonight_line">Qolgan hamma narsa kutishi mumkin.</string>
+    <string name="ob_result_minutes">%1$d daq</string>
+    <string name="ob_task_phone">Telefonni 30 daqiqaga boshqa xonaga qo‘y.</string>
+    <string name="ob_task_write">Eng baland fikrni bir marta Fikrlar kundaligiga yoz.</string>
+    <string name="ob_task_breathe">Uxlashdan oldin bir daqiqa nafas ol.</string>
+    <string name="ob_result_not_therapy">O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="ob_result_start">Bu kechadan boshla</string>
+    <string name="ob_result_skip">Hozircha o‘tkazib yuborish</string>
+    <string name="portrait_nav">Kelajakdagi sevgi</string>
+    <string name="portrait_lead">Senga mos keladigan sevgi portreti.</string>
+    <string name="portrait_body">Senga qanday munosabatda bo‘lishlarini xohlashing haqida yettita savol — u haqida emas.</string>
+    <string name="portrait_duration">Taxminan 3 daqiqa.</string>
+    <string name="portrait_what_you_get">To‘rt sevish tarzidan birining yozma portreti va nimaga e’tibor berish kerakligi. Yuzlar yo‘q, jins haqida taxminlar yo‘q.</string>
+    <string name="portrait_plus_note_b">Bepul: sarlavha va birinchi xatboshi.</string>
+    <string name="portrait_plus_note">To‘liq portret Plus tarkibida.</string>
+    <string name="portrait_scope">Mulohaza mashqi, bashorat emas. O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="portrait_start">Savollarni boshlash</string>
+    <string name="portrait_step_of">%2$d dan %1$d</string>
+    <string name="portrait_pick_closest">Eng yaqinini tanla.</string>
+    <string name="portrait_waiting">Davom etish uchun bittasini tanla</string>
+    <string name="portrait_write">Portretimni yoz</string>
+    <string name="portrait_loading_title">Portretingni yozyapman</string>
+    <string name="portrait_loading_sub">Yettita javobni bitta sevish tarziga aylantiryapman…</string>
+    <string name="portrait_stage1">Nimaga ehtiyojing borligini tushunyapman</string>
+    <string name="portrait_stage2">Munosabat profilingni shakllantiryapman</string>
+    <string name="portrait_stage3">So‘zlarni topyapman</string>
+    <string name="portrait_match_type">TO‘RT SEVISH TARZIDAN BIRI</string>
+    <string name="portrait_sec_qualities">Nimaga e’tibor berish kerak</string>
+    <string name="portrait_sec_healthy">Sog‘lom sevgi qanday tuyuladi</string>
+    <string name="portrait_sec_red_flags">Boshqa hech qachon xohlamaydiganlaring</string>
+    <string name="portrait_unlock_cap">Buni testdan oldin aytgandik. Yuqoridagi portret baribir sening.</string>
+    <string name="portrait_result_footer">Javoblaringdan tuzilgan mulohaza mashqi — test emas, bashorat emas. Istalgan vaqtda qayta o‘t.</string>
+    <string name="portrait_finish">Tugatish</string>
+    <string name="portrait_share">Portretni ulashish</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Aks, bashorat emas.</string>
+    <string name="palm_body">Kaftdan o‘qish — qadimiy hikoya, bashorat emas. Biz uni ko‘zgu sifatida ishlatamiz: chiziqlar sening qanday yaqinlashishing va ishonishing haqidagi mulohaza turtkilari.</string>
+    <string name="palm_lines_caption">1 · Yurak chizig‘i — qanday sevasan.\n2 · Bosh chizig‘i — qanday qaror qilasan.\n3 · Hayot chizig‘i — nima seni tinchlantiradi.\nO‘qishdan keyin istalgan chiziqqa bos.</string>
+    <string name="palm_consent_b">Suratni yuklashdan oldin:</string>
+    <string name="palm_consent">u chiziqlarni topish uchun bir marta ishlatiladi va darhol o‘chiriladi. Faqat yozma mulohaza saqlanadi. Hech qanday uchinchi tomon uni saqlamaydi.</string>
+    <string name="palm_plus_note_b">Bepul: uchta chiziqning har biri nimani aks ettirishi.</string>
+    <string name="palm_plus_note">Ular birgalikda qanday o‘qilishi Plus tarkibida.</string>
+    <string name="palm_start">Tushundim — suratga ol</string>
+    <string name="palm_maybe_later">Balki keyinroq</string>
+    <string name="palm_capture_lead">Bitta kaftingni ramka ichiga qo‘y.</string>
+    <string name="palm_capture_body">Yumshoq, bir tekis yorug‘lik. Chiziqlar ustida soya bo‘lmasin.</string>
+    <string name="palm_capture_hint">Barmoqlar bo‘sh, kaft tekis</string>
+    <string name="palm_left">Chap kaft</string>
+    <string name="palm_right">O‘ng kaft</string>
+    <string name="palm_either">Istalgani</string>
+    <string name="palm_take_photo">Suratga olish</string>
+    <string name="palm_choose_photo">Galereyadan tanlash</string>
+    <string name="palm_used_once">Chiziqlarni chizib olish uchun bir marta ishlatiladi, keyin o‘chiriladi. Faqat yozma mulohaza saqlanadi.</string>
+    <string name="palm_review_title">Suratni tekshir</string>
+    <string name="palm_review_sub">Butun kaft ko‘rinib turganiga ishonch hosil qil.</string>
+    <string name="palm_use_photo">Shu suratdan foydalanish</string>
+    <string name="palm_retake">Qayta suratga olish</string>
+    <string name="palm_loading_title">Chiziqlaringni o‘qiyapman…</string>
+    <string name="palm_loading_sub">Bu bir necha lahza oladi. Bu aks, bashorat emas.</string>
+    <string name="palm_cancel_delete">Bekor qilish — suratni o‘chirish</string>
+    <string name="palm_stage_heart">Yurak chizig‘i</string>
+    <string name="palm_stage_heart_done">Yurak chizig‘i topildi</string>
+    <string name="palm_stage_head">Bosh chizig‘i</string>
+    <string name="palm_stage_head_sub">Qanday qaror qilishingni chizyapman</string>
+    <string name="palm_stage_life">Hayot chizig‘i</string>
+    <string name="palm_stage_deleted">Surat o‘chirildi</string>
+    <string name="palm_stage_deleted_sub">O‘qish ochilishidan oldin sodir bo‘ladi</string>
+    <string name="palm_result_lead">Uch chiziq, qanday sevishing haqida uch savol.</string>
+    <string name="palm_result_sub">Surat o‘chirildi. Nimani aks ettirishini o‘qish uchun chiziqqa bos.</string>
+    <string name="palm_line_heart">Yurak chizig‘i — qanday sevasan</string>
+    <string name="palm_line_head">Bosh chizig‘i — qanday qaror qilasan</string>
+    <string name="palm_line_life">Hayot chizig‘i — nima seni tinchlantiradi</string>
+    <string name="palm_part_of_plus">Plus tarkibida</string>
+    <string name="palm_plus_together">Bu uch chiziq o‘zaro qanday gaplashadi</string>
+    <string name="palm_plus_question">Shu hafta uchun bitta savol</string>
+    <string name="palm_unlock">3 kun bepul bilan ochish</string>
+    <string name="palm_unlock_cap">Buni suratdan oldin aytgandik. Yuqoridagi chiziq o‘qishlari baribir sening.</string>
+    <string name="palm_scope">Xiromantiya — hikoya, fan emas. Biz undan mulohaza turtkilari to‘plami sifatida foydalanamiz. O‘z-o‘ziga yordam, terapiya emas.</string>
+    <string name="palm_error_refused">Bu suratni o‘qiy olmadik.</string>
+    <string name="palm_error_refused_body">Ochiq kaftning tiniqroq suratini sinab ko‘r. Hech narsa saqlanmadi.</string>
+    <string name="palm_error_network">Aloqa uzildi.</string>
+    <string name="palm_error_network_body">Hech narsa saqlanmadi. Aloqani tekshir va qayta urinib ko‘r.</string>
+    <string name="common_try_again">Qayta urinish</string>
+    <string name="fw_title">So‘zlarni top</string>
+    <string name="fw_history">Tarix</string>
+    <string name="fw_start_h1">So‘zlar nima uchun kerak?</string>
+    <string name="fw_start_lede">Bitta javob va uning ortidagi variantlar. Maqsadingga moslangan — hozirning o‘zida %1$s.</string>
+    <string name="fw_mode_reply">Javob berishga yordam ber</string>
+    <string name="fw_mode_reply_sub">U yozdi. Aylanmani qaytadan boshlama.</string>
+    <string name="fw_mode_sayno">Yo‘q de, mehribonlik bilan</string>
+    <string name="fw_mode_sayno_sub">Taklif yoki „gaplashsak bo‘ladimi“.</string>
+    <string name="fw_mode_close">Suhbatni yakunla</string>
+    <string name="fw_mode_close_sub">Uni tugat, janjalsiz, ochiq eshiksiz.</string>
+    <string name="fw_mode_start">Suhbat boshlash</string>
+    <string name="fw_mode_start_sub">Birinchi siz yozasiz. Bitta xabar, bosimsiz.</string>
+    <string name="fw_tone_title">Qanday yangrashni xohlaysan</string>
+    <string name="fw_tone_warm">Iliq</string>
+    <string name="fw_tone_plain">Oddiy</string>
+    <string name="fw_tone_firm">Qat’iy</string>
+    <string name="fw_tone_note">Maqsading masofa ekan, „noz“ yo‘q — murabbiy xomtama yozmaydi.</string>
+    <string name="fw_add_message">Xabarni qo‘sh</string>
+    <string name="fw_input_h1">U nima dedi?</string>
+    <string name="fw_input_lede">Suhbatning skrinshoti. Javobning joyiga tushishiga yordam beradigan hamma narsani qo‘sh.</string>
+    <string name="fw_add_screenshot">Skrinshot qo‘shish</string>
+    <string name="fw_screenshot_note">Bir marta o‘qiladi, keyin o‘chiriladi</string>
+    <string name="fw_screenshots_added">Qo‘shilgan skrinshotlar: %1$d · bir marta o‘qiladi, keyin o‘chiriladi</string>
+    <string name="fw_add_another">Yana bittasini qo‘shish</string>
+    <string name="fw_their_message">Uning oxirgi xabari, matn shaklida (ixtiyoriy)</string>
+    <string name="fw_their_placeholder">ba’zan buni sog‘inaman</string>
+    <string name="fw_context">Kontekst (ixtiyoriy)</string>
+    <string name="fw_context_placeholder">U kim, nima bo‘layapti, nimaga erishmoqchisan.</string>
+    <string name="fw_kept_note">Faqat so‘roving va javob saqlanadi, Tarixda.</string>
+    <string name="fw_cta_waiting">Uning xabarini qo‘sh</string>
+    <string name="fw_cta">So‘zlarni top</string>
+    <string name="fw_loading_title">Xabarni o‘qiyapman…</string>
+    <string name="fw_loading_sub">Odatda bir necha soniya. Senga o‘xshagan javoblar yozyapman.</string>
+    <string name="fw_error_unreadable">Bu skrinshotni o‘qiy olmadik.</string>
+    <string name="fw_error_unreadable_body">Tiniqroq rasmni sinab ko‘r yoki xabarni matn bilan tasvirla. Hech narsa saqlanmadi.</string>
+    <string name="fw_error_network">Aloqa uzildi.</string>
+    <string name="fw_error_network_body">Xabaring va kontekstingning bu telefonda xavfsiz. Aloqani tekshir va qayta urinib ko‘r.</string>
+    <string name="fw_result_h1">Javob berishning bir yo‘li · yuborilmagan</string>
+    <string name="fw_result_sub">Bu yerdan hech narsa yuborilmaydi. Senga o‘xshaganini tanla.</string>
+    <string name="fw_see_more">Yana %1$d tasini ko‘rish</string>
+    <string name="fw_copy">Javobni nusxalash</string>
+    <string name="fw_copied">Nusxalandi. Uni suhbatingga joylashtir.</string>
+    <string name="fw_dont_reply">Javob berma · tiyilgan istak sifatida belgila</string>
+    <string name="fw_history_lede">Nima so‘raganing, nima yuborganing.</string>
+    <string name="fw_history_sub">Faqat so‘rovlar va javoblar. Skrinshotlar hech qachon saqlanmagan.</string>
+    <string name="fw_history_empty">Hali so‘rovlar yo‘q.</string>
+    <string name="fw_history_empty_body">Javob birinchi so‘rovingdan keyin shu yerda paydo bo‘ladi. Skrinshotlar esa hech qachon.</string>
+    <string name="fw_history_clear">Tozalash…</string>
+    <string name="fw_history_clear_title">Tarix tozalansinmi?</string>
+    <string name="fw_history_clear_body">Bu har bir so‘rov va javobni shu telefondan o‘chiradi.</string>
+    <string name="fw_history_clear_confirm">Tarixni tozalash</string>
+    <string name="fw_history_keep">Saqlash</string>
+    <string name="fw_outcome_copied">Nusxalandi</string>
+    <string name="fw_outcome_not_copied">Nusxalanmadi</string>
+    <string name="fw_outcome_no_reply">Javob bermadi · tiyilgan istak sifatida belgilandi</string>
+    <string name="fw_find_something">Nimadir uchun so‘zlarni top</string>
+    <string name="pt_share_line">Bir haftalik qoliplar, saqlandi. Lovence — ajralishdan keyin o‘z-o‘ziga yordam.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d kun aloqasiz, umumiy hisobga qo\'shildi. Lovence.</item>
+        <item quantity="other">%1$d kun aloqasiz, umumiy hisobga qo\'shildi. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Murabbiy qanday ishlaydi</string>
+    <string name="md_how_ai_body">Kundalik yozuvini tugatganingda qolipni nomlaydigan modelga faqat vaziyat, fikr va his-tuyg‘ular yuboriladi. Boshqa hech narsa telefondan chiqmaydi va hech qanday skrinshot yoki surat saqlanmaydi. So‘zlarni top va Love Palm rasmni bir marta yuboradi va faqat qaytgan matnni saqlaydi. Murabbiy serverda sen haqingda hech qanday xotira saqlamaydi.</string>
+    <string name="roadmap_lens_sheet_body">Bu faqat „Og‘ir kechada eng ko‘p nima sodir bo‘ladi?“ savolida tanlaganlaringdan kelib chiqadi — unga yozish istagi yoki uning profilini ko‘rish. Ikkovi ham sukunat tushganda aloqa izlashga ishora qiladi.</string>
+    <string name="roadmap_lens_sheet_note">Bog‘lanish uslublari — yaqinlik qoliplariga qarash usuli, yorliq emas. Terapevt buni sen bilan tegishlicha o‘rganishi mumkin.</string>
+    <string name="cat_recovery_name">30 kunlik harakat rejasi</string>
+    <string name="cat_recovery_caption">30 kun · har kecha bitta topshiriq</string>
+    <string name="cat_recovery_about">Eski yoringga tortilish nimadan iboratligi haqida o‘ttizta qisqa dars, har birida kechaga bitta kichik missiya.</string>
+    <string name="cat_recovery_tagline">Har kecha 3–10 daqiqalik bitta topshiriq: telefon chetga, bitta yaxshi narsa, bitta haqiqat tekshiruvi.</string>
+    <string name="cat_ready_name">Tayyor bo‘lganingda</string>
+    <string name="cat_ready_caption">30 kun · kuniga bitta qisqa missiya</string>
+    <string name="cat_ready_about">Uchrashuvlar yana kun tartibiga qaytgan payt uchun: nimani xohlashingni bilish va buni aytish haqida o‘ttizta kichik missiya.</string>
+    <string name="cat_quest">Sinov</string>
+    <string name="cat_day_n">%1$d-kun</string>
+    <string name="cat_minutes">%1$d daq</string>
+    <string name="cat_steps_minutes">%1$d qadam · %2$d daq</string>
+    <string name="cat_level_stabilise">Barqarorlash</string>
+    <string name="cat_level_understand">O‘zingni tushun</string>
+    <string name="cat_level_rebuild">O‘zingni qayta qur</string>
+    <string name="cat_level_forward">Oldinga siljish</string>
+</resources>

@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -34,11 +35,35 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) =
 
 /** `.group-hdr`: serif title left, optional text link right, 10 px below. */
 @Composable
-fun SectionHeader(title: String, link: String? = null, onLink: () -> Unit = {}, modifier: Modifier = Modifier) {
-    Row(modifier.fillMaxWidth().padding(bottom = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
-        SectionTitle(title, Modifier.weight(1f, fill = false))
+fun SectionHeader(
+    title: String,
+    link: String? = null,
+    onLink: () -> Unit = {},
+    modifier: Modifier = Modifier,
+    trailing: @Composable () -> Unit = {},
+) {
+    // FlowRow for the same reason as `Tail`: a long title and a long trailing label cannot both fit
+    // on one line in every language, and in a Row one of them gets squeezed to a few dp wide.
+    FlowRow(
+        modifier.fillMaxWidth().padding(bottom = 8.dp),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+        itemVerticalAlignment = Alignment.CenterVertically,
+    ) {
+        SectionTitle(title)
         if (link != null) TextLink(link, onLink)
+        trailing()
     }
+}
+
+/** The muted label some section headers carry on the right ("1 of 7 days", "from onboarding"). */
+@Composable
+fun SectionNote(text: String) {
+    Text(
+        text,
+        style = LovenceTheme.type.footnote.copy(fontWeight = FontWeight.Medium),
+        color = LovenceTheme.colors.textMuted,
+    )
 }
 
 /** `.link`: accent text, 44 dp hit area, optional chevron. */
@@ -71,13 +96,25 @@ fun SurfaceCard(modifier: Modifier = Modifier, kind: SurfaceKind = SurfaceKind.P
     )
 }
 
-/** `.tag`: 13/18 semibold pill; blush and sage variants. */
-enum class TagTone { Neutral, Blush, Sage }
+/**
+ * `.tag`: 13/18 semibold pill; blush and sage variants.
+ *
+ * [SageAction] is the denser sage Figma puts on the chip that names what to do now — "Tonight",
+ * "Next step", the Roadmap tools — as against [Sage] for a state already reached ("Done today",
+ * "Finished"). Figma draws it #D6DBCA, which is in no token; `sageStrong` (#D2D3BC) is within
+ * 4/8/14 of it and is a real token, so it is reused rather than a fourth sage invented.
+ */
+enum class TagTone { Neutral, Blush, Sage, SageAction }
 
 @Composable
 fun Tag(text: String, tone: TagTone = TagTone.Neutral, modifier: Modifier = Modifier, strike: Boolean = false, onClick: (() -> Unit)? = null) {
     val c = LovenceTheme.colors
-    val (bg, fg) = when (tone) { TagTone.Neutral -> c.surface2 to c.text2; TagTone.Blush -> c.tint to c.accentText; TagTone.Sage -> c.sageSoft to c.sageText }
+    val (bg, fg) = when (tone) {
+        TagTone.Neutral -> c.surface2 to c.text2
+        TagTone.Blush -> c.tint to c.accentText
+        TagTone.Sage -> c.sageSoft to c.sageText
+        TagTone.SageAction -> c.sageStrong to c.sageText
+    }
     Box(
         modifier.background(bg, AppShapes.pill).clip(AppShapes.pill)
             .then(if (onClick != null) Modifier.clickableWithHaptics(onClick = onClick) else Modifier)
@@ -93,8 +130,16 @@ fun Tag(text: String, tone: TagTone = TagTone.Neutral, modifier: Modifier = Modi
 /** `.tail`: closing line of a tab page, optional sprig or link on the right. */
 @Composable
 fun Tail(text: String, modifier: Modifier = Modifier, trailing: @Composable () -> Unit = {}) {
-    Row(modifier.fillMaxWidth().padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
-        Text(text, style = LovenceTheme.type.subhead.copy(fontWeight = FontWeight.Normal), color = LovenceTheme.colors.textMuted, modifier = Modifier.weight(1f))
+    // FlowRow, not Row: the trailing links are measured before a weighted text, so in locales
+    // where they are long (de: Datenschutz · Nutzungsbedingungen · Rückerstattungen) they took the
+    // whole width and the line was left one character wide. Here they drop to the next line instead.
+    FlowRow(
+        modifier.fillMaxWidth().padding(horizontal = 4.dp),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+        itemVerticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(text, style = LovenceTheme.type.subhead.copy(fontWeight = FontWeight.Normal), color = LovenceTheme.colors.textMuted)
         trailing()
     }
 }

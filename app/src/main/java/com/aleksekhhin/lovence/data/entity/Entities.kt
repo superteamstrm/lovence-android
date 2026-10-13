@@ -33,3 +33,15 @@ data class ProgramProgressEntity(val programId: String, val unit: Int, val statu
 /** Which programs are active/paused and since when. */
 @Entity(tableName = "program_state")
 data class ProgramStateEntity(@PrimaryKey val programId: String, val status: String, val startedAt: Long, val changedAt: Long)
+
+/** Find the words history: the request and the one reply; never the screenshot. */
+@Entity(tableName = "find_words_requests")
+data class FindWordsRequestEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val createdAt: Long,
+    val mode: String,
+    val tone: String,
+    val theirMessage: String,
+    val reply: String,
+    val outcome: String,
+)

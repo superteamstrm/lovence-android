@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Назад</string>
+    <string name="common_clear">Очистити</string>
+    <string name="common_close">Закрити</string>
+    <string name="common_edit">Змінити</string>
+    <string name="common_done">Готово</string>
+    <string name="common_delete">Видалити</string>
+    <string name="common_cancel">Скасувати</string>
+    <string name="common_save">Зберегти</string>
+    <string name="common_leave_quietly">Вийти тихо</string>
+    <string name="tab_home">Головна</string>
+    <string name="tab_explore">Огляд</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — хочу йому написати</string>
+    <string name="tab_profile">Профіль</string>
+    <string name="welcome_title">Ласкаво просимо до Lovence.</string>
+    <string name="welcome_lede">Спокійне місце на тижні після розставання: пережити сьогоднішній вечір, зрозуміти, що відбувається, знову стати собою.</string>
+    <string name="welcome_scope">Самодопомога, не терапія. За замовчуванням приватно. SOS і допомога живих людей завжди безкоштовні.</string>
+    <string name="welcome_start">Почати</string>
+    <string name="welcome_have_account">У мене вже є обліковий запис</string>
+    <string name="safety_title">Поговорити з людиною</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Пауза</string>
+    <string name="sos_pause_h1">Спершу просто подихаємо.</string>
+    <string name="sos_pause_lede">Просто зараз нічого вирішувати не треба.</string>
+    <string name="breath_in">Вдих</string>
+    <string name="breath_hold">Затримка</string>
+    <string name="breath_out">Видих</string>
+    <string name="sos_pause_round_note">Це одне коло. Що б ви зараз не відчували — це нормально.</string>
+    <string name="sos_pause_pause">Пауза</string>
+    <string name="sos_pause_resume">Продовжити</string>
+    <string name="sos_pause_pause_a11y">Поставити дихання на паузу</string>
+    <string name="sos_pause_resume_a11y">Продовжити дихання</string>
+    <string name="sos_pause_skip">Пропустити дихання</string>
+    <string name="sos_pause_calmer">Стало трохи спокійніше</string>
+    <string name="sos_talk_human_instead">Краще поговорити з людиною</string>
+    <string name="human_title">Поговорити з людиною</string>
+    <string name="human_lede">Якщо сьогодні важче, ніж просто розставання, будь ласка, зверніться по допомогу. Це безкоштовно й конфіденційно.</string>
+    <string name="human_988">Зателефонувати або написати на 988</string>
+    <string name="human_988_sub">Лінія допомоги при кризі · США, цілодобово</string>
+    <string name="human_text">Надішліть HOME на 741741</string>
+    <string name="human_text_sub">Crisis Text Line · США</string>
+    <string name="human_local">Знайти допомогу там, де ви живете</string>
+    <string name="human_local_sub">Місцеві лінії вашої країни</string>
+    <string name="human_friend">Написати тому, кому довіряєте</string>
+    <string name="human_friend_sub">Подрузі, брату, будь-кому, з ким безпечно</string>
+    <string name="human_footnote">Lovence — це самодопомога, не терапія і не екстрена служба. Перелік ресурсів залежить від країни вашого магазину застосунків і може змінюватися.</string>
+    <string name="leave_title">Ваш лист у безпеці</string>
+    <string name="leave_body">Він збережений як чернетка й чекатиме на вас у «Невідправленому».</string>
+    <string name="leave_leave">Вийти</string>
+    <string name="leave_keep_writing">Продовжити писати</string>
+    <string name="sos_options_h1">Усе ще хочеться написати?</string>
+    <string name="sos_options_lede">Оберіть те, що допоможе сьогодні. Звідси нічого не надсилається.</string>
+    <string name="sos_opt_write">Написати натомість тут</string>
+    <string name="sos_opt_write_sub">Залишиться у вас. Ніколи не відправиться.</string>
+    <string name="sos_opt_sim">Подивитися, як це мине</string>
+    <string name="sos_opt_sim_sub">Найімовірніший варіант такої розмови.</string>
+    <string name="sos_opt_reasons">Нагадати, чому все закінчилося</string>
+    <string name="sos_opt_reasons_sub">Ваші слова, написані в ясніший день.</string>
+    <string name="sos_opt_breathe">Подихати ще</string>
+    <string name="sos_opt_breathe_sub">Ще хвилина, поспішати нікуди.</string>
+    <string name="sos_opt_human">Поговорити з людиною</string>
+    <string name="sos_opt_human_sub">Безкоштовно, конфіденційно, просто зараз.</string>
+    <string name="sos_options_footnote">Самодопомога, не терапія. Нічого з написаного тут не надсилається.</string>
+    <string name="sos_vault_title">Невідправлене</string>
+    <string name="sos_vault_h1">Скажіть усе. Тут.</string>
+    <string name="sos_vault_lede">Ваше повідомлення не піде. У нього просто з’явиться безпечне місце.</string>
+    <string name="sos_vault_restored">Ваш лист від %1$s усе ще тут.</string>
+    <string name="sos_vault_start_fresh">Почати заново</string>
+    <string name="sos_vault_field_label">Йому — ніколи не відправиться</string>
+    <string name="sos_vault_placeholder">Я весь час починаю це й стираю…</string>
+    <string name="sos_vault_private">Прочитати можете лише ви · видалити в «Невідправлених листах»</string>
+    <string name="sos_vault_cta_waiting">Напишіть рядок, щоб зберегти</string>
+    <string name="sos_vault_cta">Залишити тут</string>
+    <string-array name="sos_vault_starters">
+        <item>Я так і не сказала тобі</item>
+        <item>Я сумую за</item>
+        <item>Мені досі боляче, що</item>
+        <item>Хочу, щоб ти знав</item>
+    </string-array>
+    <string name="sos_kept_h1">Добре. А тепер не надсилайте.</string>
+    <string name="sos_kept_body">Ви обрали паузу замість реакції. На це потрібні сили — і це зараховується, сьогодні й завтра.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">порив утримано цього тижня</item>
+        <item quantity="few">пориви утримано цього тижня</item>
+        <item quantity="many">поривів утримано цього тижня</item>
+        <item quantity="other">порива утримано цього тижня</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">день без контакту</item>
+        <item quantity="few">дні без контакту</item>
+        <item quantity="many">днів без контакту</item>
+        <item quantity="other">дня без контакту</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Збережено у ваші невідправлені листи (%1$d) ›</string>
+    <string name="sos_kept_done">На сьогодні досить</string>
+    <string name="sos_kept_write_another">Написати ще</string>
+    <string name="sos_kept_write_instead">Краще записати</string>
+    <string name="sos_letters_title">Невідправлені листи</string>
+    <string name="sos_letters_h1">Збережено, не надіслано.</string>
+    <string name="sos_letters_lede">Прочитати це можете лише ви. Натисніть «Змінити», щоб видалити будь-який.</string>
+    <string name="sos_letters_empty">Поки нічого не збережено.</string>
+    <string name="sos_sim_title">Як це мине</string>
+    <string name="sos_sim_lede">Один із варіантів сьогоднішнього вечора.</string>
+    <string name="sos_sim_frame_label">Симуляція · нічого не надсилається</string>
+    <string name="sos_sim_frame_a11y">Змодельована розмова, нічого не надсилається</string>
+    <string name="sos_sim_q_title">Усе ще хочете надіслати?</string>
+    <string name="sos_sim_q_body">Ви вже знаєте, чим це скінчиться. Необов’язково переживати це знову сьогодні.</string>
+    <string name="sos_sim_keep_unsent">Ні — залишити невідправленим</string>
+    <string name="sos_sim_talk">Мені треба з кимось поговорити</string>
+    <string name="sos_reasons_title">Чому все закінчилося</string>
+    <string name="sos_reasons_empty_h1">Запишіть, поки все ясно.</string>
+    <string name="sos_reasons_empty_lede">У важкі вечори саме тут ви знайдете власні причини.</string>
+    <string name="sos_reasons_h1">Ви написали це в ясніший день.</string>
+    <string name="sos_reasons_lede">Не щоб роз’ятрити рани — щоб пам’ятати, що причини були.</string>
+    <string name="sos_reasons_written">Написано %1$s</string>
+    <string name="sos_reasons_add_more">+ Додати ще одну на наступний раз</string>
+    <string name="sos_reasons_add_first">Додати першу причину</string>
+    <string name="sos_reasons_leave">Я пам’ятаю. Залишу як є.</string>
+    <string name="sos_reasons_add_title">Додати причину</string>
+    <string name="sos_reasons_add_hint">Напишіть, поки все ясно. У важкий вечір ви знайдете це тут.</string>
+    <string name="sos_reasons_add_label">Причина, через яку все закінчилося</string>
+    <string name="sos_reasons_add_placeholder">Я не хочу забути, що…</string>
+    <string name="common_see_more">Ще ›</string>
+    <string name="common_see_all">Усі ›</string>
+    <string name="common_change">змінити</string>
+    <string name="stub_line">Цей екран зробимо пізніше.</string>
+    <string name="goal_distance">дистанція</string>
+    <string name="goal_clarity">ясність</string>
+    <string name="goal_unsure">поки не знаю</string>
+    <string name="goal_distance_title">Хочу дистанції від нього</string>
+    <string name="goal_clarity_title">Хочу ясності щодо повернення</string>
+    <string name="goal_unsure_title">Чесно, поки не знаю</string>
+    <string name="goal_distance_detail">Підтримка, відсутність контакту, завдання на сьогодні</string>
+    <string name="goal_clarity_detail">14-денний план ясності, спершу перевірка безпеки</string>
+    <string name="goal_unsure_detail">Почнемо з того, щоб пережити сьогоднішній вечір</string>
+    <string name="nocontact_title">Без контакту</string>
+    <string name="breathe_title">Дихання</string>
+    <string name="roadmap_title">Маршрут</string>
+    <string name="milestones_title">Віхи</string>
+    <string name="programs_title">Програми</string>
+    <string name="course_title">Курс</string>
+    <string name="journal_title">Щоденник думок</string>
+    <string name="patterns_title">Закономірності</string>
+    <string name="notifications_title">Сповіщення</string>
+    <string name="mydata_title">Мої дані</string>
+    <string name="clarity_title">План ясності</string>
+    <string name="later_portrait">Портрет вашого майбутнього кохання</string>
+    <string name="later_findwords">Знайти слова</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Доброго вечора, %1$s</string>
+    <string name="home_sub">Сьогодні досить просто дожити до ранку.</string>
+    <string name="home_stage">Етап: %1$s</string>
+    <string name="home_programs_active">Активних програм: %1$d</string>
+    <string name="home_roadmap_link">Маршрут ›</string>
+    <string name="home_mood_question">Що сьогодні на серці?</string>
+    <string name="home_mood_today">Ваше серце сьогодні</string>
+    <string name="home_mood_change">змінити</string>
+    <string name="mood_hopeful">Надія</string>
+    <string name="mood_calm">Спокійно</string>
+    <string name="mood_uncertain">Непевно</string>
+    <string name="mood_tired">Втомлена</string>
+    <string name="mood_sad">Сумно</string>
+    <string name="home_tonight">Сьогодні ввечері</string>
+    <string name="home_all_programs">Усі програми</string>
+    <string name="home_space_for_you">Трохи місця для вас</string>
+    <string name="home_here_when">Ми поруч, коли потрібно</string>
+    <string name="explore_optional">ОГЛЯД · ЗА БАЖАННЯМ</string>
+    <string name="home_tail">Вас достатньо.</string>
+    <string name="tool_text_your_ex">Написати колишньому</string>
+    <string name="tool_text_your_ex_sub">Зробити паузу й знайти потрібні слова</string>
+    <string name="tool_no_contact">Без контакту</string>
+    <string name="tool_no_contact_sub">Тримати дистанцію, з підтримкою</string>
+    <string name="tool_journal">Щоденник думок</string>
+    <string name="tool_journal_sub">Дати думкам місце · КПТ</string>
+    <string name="tool_breathe">Дихання</string>
+    <string name="tool_breathe_sub">60 секунд, одна кнопка</string>
+    <string name="tool_roadmap">Маршрут</string>
+    <string name="tool_roadmap_sub">Етап: Відчувати · що допомагає зараз</string>
+    <string name="tool_portrait">Портрет вашого майбутнього кохання</string>
+    <string name="tool_portrait_sub">Трохи місця помріяти</string>
+    <string name="tool_portrait_sub_plus">Трохи місця помріяти · результат входить до Plus</string>
+    <string name="tool_findwords">Знайти слова</string>
+    <string name="tool_findwords_sub">Коли не знаєте, що відповісти</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Відображення, а не передбачення</string>
+    <string name="explore_sub">Усе тут, у вашому темпі.</string>
+    <string name="explore_goal_prefix">Зібрано під вашу мету:</string>
+    <string name="explore_your_programs">Ваші програми</string>
+    <string name="explore_tools">Інструменти</string>
+    <string name="explore_mind_mood">Розум і настрій</string>
+    <string name="explore_clarity_hidden">За вашої мети план ясності приховано. Змініть мету в розділі «Ви», щоб побачити його.</string>
+    <string name="explore_tail">Тут немає домашніх завдань.</string>
+    <string name="program_active">Активна</string>
+    <string name="program_done_today">Сьогодні виконано</string>
+    <string name="program_tonight">Сьогодні ввечері</string>
+    <string name="profile_title">Ви</string>
+    <string name="profile_since">%1$s · з нами від %2$s</string>
+    <string name="profile_stage_line">Зараз ведуть почуття. Це найважчий відрізок, і він минає.</string>
+    <string name="profile_goal">Мета: %1$s</string>
+    <string name="profile_change_goal">змінити мету</string>
+    <string name="profile_patterns">Ваші закономірності</string>
+    <string name="profile_full_report">Повний звіт ›</string>
+    <string name="profile_days_of_30">Днів без контакту за останні 30: %1$d</string>
+    <string name="profile_to_next">До наступної: %1$d</string>
+    <string name="profile_courses">Курси</string>
+    <string name="profile_courses_taken">Пройдені курси</string>
+    <string name="profile_saved">Збережено на потім</string>
+    <string name="profile_account">Обліковий запис</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Активна · керування в Google Play</string>
+    <string name="profile_plus_inactive">Не активна · переглянути тарифи</string>
+    <string name="profile_notifications_sub">Тихі години 22:00–08:00 · одне на день</string>
+    <string name="profile_mydata_sub">Експорт, видалення та скільки кожен інструмент зберігає дані</string>
+    <string name="profile_safety">Ресурси допомоги</string>
+    <string name="profile_safety_sub">Поговорити з людиною · місцеві лінії</string>
+    <string name="profile_support">Підтримка</string>
+    <string name="profile_tail">Самодопомога, не терапія.</string>
+    <string name="common_continue">Продовжити</string>
+    <string name="common_n_of_m">%1$d з %2$d</string>
+    <string name="nocontact_h1">Ви бережете свій спокій.</string>
+    <string name="nocontact_lede">Дні рахуються накопичувально. Один момент не стирає ваш шлях.</string>
+    <string name="nocontact_of_last_30">з останніх 30 днів</string>
+    <string name="nocontact_counter_sub">без контакту · найдовший відрізок %1$d днів · від %2$s</string>
+    <string name="nocontact_legend_free">без контакту</string>
+    <string name="nocontact_legend_urge">порив, утриманий</string>
+    <string name="nocontact_legend_contact">контакт</string>
+    <string name="nocontact_next">Далі: %1$d днів</string>
+    <string name="nocontact_to_go">залишилося %1$d</string>
+    <string name="nocontact_next_body">«%1$s» — рахується від загальної суми, а не від серії поспіль.</string>
+    <string name="nocontact_something_happened">Щось сталося?</string>
+    <string name="nocontact_had_urge">У мене був порив</string>
+    <string name="nocontact_had_contact">У мене був контакт</string>
+    <string name="nocontact_log_note">У будь-якому разі це нормально. Позначка відкриває інструменти SOS, якщо вони потрібні. Утримані пориви рахуються на вашу користь, ніколи проти вас.</string>
+    <string name="nocontact_what_counts">Що вважається контактом</string>
+    <string name="nocontact_rule_profile">Заходити до нього в профіль</string>
+    <string name="nocontact_rule_note">Захід у його профіль позначається як порив, а не як контакт — ви обрали це першого дня.</string>
+    <string name="ncs_when_h1">Коли почалася ваша дистанція?</string>
+    <string name="ncs_when_lede">Останній раз, коли ви спілкувалися. Приблизно — нормально: лік накопичувальний, а не секундомір.</string>
+    <string name="ncs_prev_month">Попередній місяць</string>
+    <string name="ncs_next_month">Наступний місяць</string>
+    <string name="ncs_today">Сьогодні</string>
+    <string name="ncs_yesterday">Учора</string>
+    <string name="ncs_week_ago">Тиждень тому</string>
+    <string name="ncs_month_ago">Близько місяця</string>
+    <string name="ncs_dont_remember">Не пам’ятаю</string>
+    <string name="ncs_rule_h1">Що вважається контактом для вас?</string>
+    <string name="ncs_rule_lede">Ваше правило. Усе непозначене записується як порив — на вашу користь, ніколи проти вас.</string>
+    <string name="rule_messages">Повідомлення</string>
+    <string name="rule_calls">Дзвінки</string>
+    <string name="rule_meeting">Зустрічі</string>
+    <string name="rule_reacting">Реакції на його пости</string>
+    <string name="rule_profile">Заходи в профіль</string>
+    <string name="rule_profile_hint">Більшість лишає це як порив</string>
+    <string name="ncs_rule_note">Перенесено з перших питань. Змінити можна будь-коли на екрані «Без контакту».</string>
+    <string name="ncs_start_counting">Почати відлік</string>
+    <string name="breathe_h1">Шістдесят секунд. Одна кнопка.</string>
+    <string name="breathe_ready">Готово</string>
+    <string name="breathe_well_done">Чудово.</string>
+    <string name="breathe_how_now">Як зараз?</string>
+    <string name="breathe_left">Залишилося %1$d с</string>
+    <string name="breathe_start">Почати</string>
+    <string name="breathe_again">Ще раз</string>
+    <string name="breathe_skip">Пропустити</string>
+    <string name="breathe_static_version">Статична версія</string>
+    <string name="breathe_animated_version">Версія з анімацією</string>
+    <string name="roadmap_retake">Пройти знову</string>
+    <string name="roadmap_h1">Де ви зараз, у дієсловах.</string>
+    <string name="roadmap_lede">П’ять станів, а не перегони. Відкотитися на день — нормально.</string>
+    <string name="roadmap_here_since">тут від %1$s</string>
+    <string name="roadmap_feel_body">Зараз ведуть почуття. Сповіщення, спогади й тиша звучать гучніше, ніж є насправді. З вами все гаразд — це найважчий відрізок, і він минає.</string>
+    <string name="roadmap_what_helps">Що допомагає зараз</string>
+    <string name="roadmap_tonight_task">Завдання на вечір · 30-денний план ›</string>
+    <string name="roadmap_the_path">Шлях</string>
+    <string name="roadmap_now">Зараз</string>
+    <string name="roadmap_next">Далі</string>
+    <string name="stage_feel">Відчувати</string>
+    <string name="stage_feel_sub">Пережити порив. Одиниця часу — сьогоднішній вечір.</string>
+    <string name="stage_understand">Розуміти</string>
+    <string name="stage_understand_sub">Побачити закономірність: коли накриває і що ви собі кажете.</string>
+    <string name="stage_rebuild">Відбудовувати</string>
+    <string name="stage_rebuild_sub">Ваші вечори, ваші місця, ваші люди — по одному назад.</string>
+    <string name="stage_grow">Зростати</string>
+    <string name="stage_grow_sub">Знати, чого хочете наступного разу і чого більше не приймете.</string>
+    <string name="stage_open">Відкриватися</string>
+    <string name="stage_open_sub">Місце для когось нового — на ваших умовах.</string>
+    <string name="stage_feel_line">Зараз ведуть почуття. Це найважчий відрізок, і він минає.</string>
+    <string name="stage_understand_line">Ви починаєте бачити закономірність — коли накриває і що ви собі кажете.</string>
+    <string name="stage_rebuild_line">Ваші вечори, ваші місця, ваші люди повертаються по одному.</string>
+    <string name="stage_grow_line">Ви краще розумієте, чого хочете наступного разу — і чого не приймете.</string>
+    <string name="stage_open_line">Є місце для когось нового, на ваших умовах і у вашому темпі.</string>
+    <string name="roadmap_attachment">Погляд крізь прив’язаність</string>
+    <string name="roadmap_hypothesis">Гіпотеза</string>
+    <string name="roadmap_attachment_body">Ваші відповіді схиляються до тривожного типу: коли настає тиша, ви шукаєте підтвердження. Це стиль, а не вада — і він визначає, які завдання ми запропонуємо першими.</string>
+    <string name="roadmap_how_we_read">Як ми це читаємо ›</string>
+    <string name="roadmap_talk_human">Поговорити з людиною ›</string>
+    <string name="milestones_h1">Рахується від загальної суми.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d день без контакту. Зрив спиняє лік на день — він ніколи не повертає вас до нуля.</item>
+        <item quantity="few">%1$d дні без контакту. Зрив спиняє лік на день — він ніколи не повертає вас до нуля.</item>
+        <item quantity="many">%1$d днів без контакту. Зрив спиняє лік на день — він ніколи не повертає вас до нуля.</item>
+        <item quantity="other">%1$d дня без контакту. Зрив спиняє лік на день — він ніколи не повертає вас до нуля.</item>
+    </plurals>
+    <string name="milestones_next">Далі: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d з %2$d · приблизно %3$d день у вашому темпі</item>
+        <item quantity="few">%1$d з %2$d · приблизно %3$d дні у вашому темпі</item>
+        <item quantity="many">%1$d з %2$d · приблизно %3$d днів у вашому темпі</item>
+        <item quantity="other">%1$d з %2$d · приблизно %3$d дня у вашому темпі</item>
+    </plurals>
+    <string name="milestones_tail">Жодна віха не забирається назад.</string>
+    <string-array name="milestone_copy">
+        <item>Будь-який шлях починається з одного рішення.</item>
+        <item>Цілий тиждень, коли ви обирали себе.</item>
+        <item>Ви доводите собі, що справляєтеся.</item>
+        <item>Цілий місяць, відданий вашому відновленню.</item>
+        <item>Ви вчитеся відповідати з ясною головою, а не на пориві.</item>
+        <item>Відновлення стає частиною звичайного дня.</item>
+        <item>Ви збудували міцнішу основу для майбутнього.</item>
+        <item>Ваша послідовність стала сталою силою.</item>
+        <item>Рік, коли ви обирали себе. Погляньте, який шлях пройдено.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дні</item>
+        <item quantity="many">%1$d днів</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Рахується від загальної суми, тож це ваше назавжди.</string>
+    <string name="milestone_since_day1">Від першого дня</string>
+    <string name="milestone_next_line">Далі: %1$s · %2$d днів у вашому темпі.</string>
+    <string name="milestone_keep_going">Продовжувати</string>
+    <string name="milestone_share">Поділитися (без цифр про нього)</string>
+    <string name="programs_h1">По одній невеликій справі на день.</string>
+    <string name="programs_lede">Кожна програма дає на головний екран одне завдання. Запуск завдання відбувається тут, усередині програми.</string>
+    <string name="programs_active">Активні</string>
+    <string name="programs_slots">%1$d з %2$d місць</string>
+    <string name="programs_tonight_prefix">Сьогодні ввечері:</string>
+    <string name="programs_paused">На паузі</string>
+    <string name="programs_resume">Продовжити</string>
+    <string name="programs_start">Запустити програму</string>
+    <string name="programs_tail">Не більше трьох активних. Менше — теж добре.</string>
+    <string name="pd_why">Чому це допомагає</string>
+    <string name="pd_how">Як</string>
+    <string name="pd_start">Почати · %1$d хв</string>
+    <string name="pd_not_tonight">Не сьогодні</string>
+    <string name="course_about">Про курс</string>
+    <string name="course_steps">Кроки</string>
+    <string name="course_continue_step">Продовжити · крок %1$d</string>
+    <string name="lesson_done_next">Готово · наступний крок</string>
+    <string name="ntf_h1">Одне на день і ніколи вночі.</string>
+    <string name="ntf_lede">Так за замовчуванням. Можна й рідше. Ми ніколи не надсилаємо «ви ось-ось втратите серію» — тут нема чого втрачати.</string>
+    <string name="ntf_quiet_hours">Тихі години</string>
+    <string name="ntf_quiet_sub">У цей проміжок нічого не приходить — зокрема й завдання дня</string>
+    <string name="ntf_from">Від</string>
+    <string name="ntf_until">До</string>
+    <string name="ntf_quiet_note">Ваша найважча година — 22:00–23:59, і проміжок її закриває. Пік узято з вашого звіту про закономірності.</string>
+    <string name="ntf_what_you_get">Що ви отримуєте</string>
+    <string name="ntf_task">Завдання на вечір</string>
+    <string name="ntf_task_sub">Один рядок, о 21:30 · з ваших активних програм</string>
+    <string name="ntf_checkin">Нагадування відмітитися</string>
+    <string name="ntf_checkin_sub">Лише якщо ви не відкривали застосунок до 20:00</string>
+    <string name="ntf_milestones">Віхи</string>
+    <string name="ntf_milestones_sub">Коли досягнуто накопичувальну віху</string>
+    <string name="ntf_coach">Нотатки коуча</string>
+    <string name="ntf_coach_sub">Щотижнева нотатка про ваші закономірності, у неділю вранці</string>
+    <string name="ntf_offers">Пропозиції</string>
+    <string name="ntf_offers_sub">Знижки на Plus. За замовчуванням вимкнено.</string>
+    <string name="ntf_cap_note">Межа: одне сповіщення на день, яке прийде першим. Віхи в цю межу не входять.</string>
+    <string name="ntf_tail">Можна вимкнути все, і Lovence все одно працює.</string>
+    <string name="md_h1">Що ми зберігаємо і як довго.</string>
+    <string name="md_lede">Усе, що нижче, належить вам. Експортуйте, скоротіть термін зберігання або видаліть — для кожного інструмента або все одразу.</string>
+    <string name="md_per_tool">За інструментами</string>
+    <string name="md_tool_note">Натисніть на інструмент, щоб скоротити термін зберігання або очистити його.</string>
+    <string name="md_tool_journal">Щоденник думок</string>
+    <string name="md_tool_journal_sub">записів: %1$d · зберігаються, доки не видалите</string>
+    <string name="md_tool_letters">Ненадіслані листи (SOS)</string>
+    <string name="md_tool_letters_sub">листів: %1$d · нікому не надіслані</string>
+    <string name="md_tool_letters_sub_draft">листів: %1$d, 1 чернетка · нікому не надіслані</string>
+    <string name="md_tool_reasons">Причини (чому все скінчилося)</string>
+    <string name="md_tool_reasons_sub">причин: %1$d · показуються у важкі вечори</string>
+    <string name="md_tool_screenshots">Скриншоти листування (Знайти слова)</string>
+    <string name="md_tool_screenshots_sub">Обробляються й видаляються</string>
+    <string name="md_tool_palm">Фото долоні</string>
+    <string name="md_tool_palm_sub">Видаляється після розбору; лишається тільки текст</string>
+    <string name="md_tool_mood">Настрій і позначки</string>
+    <string name="md_tool_mood_sub">Живить ваш звіт про закономірності</string>
+    <string name="md_tool_nocontact">Журнал «Без контакту»</string>
+    <string name="md_tool_nocontact_sub">Дні, пориви, контакт — лише числа</string>
+    <string name="md_tool_nocontact_sub_counted">днів: %1$d, поривів: %2$d, контактів: %3$d — лише числа</string>
+    <string name="md_kept_forever">Назавжди</string>
+    <string name="md_kept_not">Не зберігається</string>
+    <string name="md_kept_text_only">Лише текст</string>
+    <string name="md_kept_12_months">12 місяців</string>
+    <string name="md_export_subject">Експорт Lovence</string>
+    <string name="cd_d1_title">Чому так тягне написати.</string>
+    <string name="cd_d1_sub">Пауза на розуміння · 2 хв</string>
+    <string name="cd_d1_p1">Після розставання — або кінця невизначених стосунків — мозок далі чекає уваги, повідомлень і дрібних заохочень, до яких звик. Коли все це зникає, перепад відчувається як падіння.</string>
+    <string name="cd_d1_p2">Тому зайти в профіль чи захотіти написати здається майже автоматичним.</string>
+    <string name="cd_d1_p3">Щоб почуття минуло, не обов\'язково за ним діяти.</string>
+    <string-array name="cd_d1_tags">
+        <item>Дізнатися, чи сумує він</item>
+        <item>Перестати перевіряти</item>
+        <item>Відчути себе нормально</item>
+    </string-array>
+    <string name="cd_d2_title">Розкладіть спогади.</string>
+    <string name="cd_d2_sub">Звірка з реальністю · по одному спогаду</string>
+    <string name="cd_d2_lede">Голова повторює хороше й обрізає те, що боліло. Покладіть кожен спогад туди, де йому місце.</string>
+    <string-array name="cd_memories">
+        <item>Недільні ранки</item>
+        <item>Як він сміявся з моїх жартів</item>
+        <item>Бути для когось своєю людиною</item>
+        <item>Чекати відповіді годинами</item>
+        <item>Чути, що я «занадто»</item>
+    </string-array>
+    <string name="cd_d3_title">Напишіть усе, що хотіли б сказати.</string>
+    <string name="cd_d3_sub">Лист-видих · його не буде надіслано. Він дає почуттю безпечне місце.</string>
+    <string name="cd_d4_title">Момент, який ви б переграли.</string>
+    <string name="cd_d4_sub">Не щоб винити себе. Щоб побачити, як вчинили б інакше.</string>
+    <string name="cd_d4_ph1">Ніч, коли я надіслала шість повідомлень поспіль…</string>
+    <string name="cd_d4_ph2">Вимагати відповіді до півночі</string>
+    <string name="cd_d4_ph3">Сказати один раз, що мені боляче — і відкласти телефон</string>
+    <string name="cd_d14_title">Лист собі з першого дня.</string>
+    <string name="cd_d14_sub">Що ви хочете, щоб знала ви з першого дня?</string>
+    <string name="cd_d14_example">Дізнатися, чи думає він про мене</string>
+    <string name="common_tonight">Сьогодні ввечері</string>
+    <string name="common_today">Сьогодні</string>
+    <string name="cr_line_respond">Як він відповідає зараз</string>
+    <string name="cr_line_accept_no">Якби він сказав ні</string>
+    <string name="cr_line_reason">Головна причина</string>
+    <string name="cr_note_respect">Поважати це — частина того, щоб відпустити.</string>
+    <string name="cr_note_reaching_out">Перший крок робите ви.</string>
+    <string name="cr_note_loop">Це те коло, з якого виходять найперше.</string>
+    <string name="cr_note_four_days">Чотири дні плану йдуть спершу на це.</string>
+    <string name="cq_q1">Як давно ви розсталися?</string>
+    <string-array name="cq_q1_options">
+        <item>Менше тижня тому</item>
+        <item>1–4 тижні тому</item>
+        <item>1–3 місяці тому</item>
+        <item>Більше 3 місяців тому</item>
+    </string-array>
+    <string name="cq_q2">Хто завершив?</string>
+    <string-array name="cq_q2_options">
+        <item>Він</item>
+        <item>Я</item>
+        <item>Вирішили разом</item>
+        <item>Усе складно</item>
+    </string-array>
+    <string name="cq_q3">Яка була головна причина?</string>
+    <string name="cq_q3_sub">Та, що спадає першою.</string>
+    <string-array name="cq_q3_options">
+        <item>Проблеми виявилися сильнішими за нас</item>
+        <item>Один із нас перестав відчувати близькість</item>
+        <item>Довіру було зламано</item>
+        <item>Ми хотіли різного</item>
+        <item>Скінчилося згарячу</item>
+        <item>Я вже не впевнена</item>
+        <item>Інше</item>
+    </string-array>
+    <string name="cq_q4">Що змінилося для вас відтоді?</string>
+    <string name="cq_q4_sub">Позначте все, що правда.</string>
+    <string-array name="cq_q4_options">
+        <item>Зрозуміла, що все ще хочу ці стосунки</item>
+        <item>Сумую, але не впевнена щодо повернення</item>
+        <item>Тепер бачу наші проблеми інакше</item>
+        <item>Відчуваю провину</item>
+        <item>Відчуваю переважно самотність</item>
+        <item>Питаю себе, чи був це правильний вибір</item>
+    </string-array>
+    <string name="cq_q5">Що відбувалося після розставання?</string>
+    <string-array name="cq_q5_options">
+        <item>Писала або дзвонила багато разів</item>
+        <item>Просила ще один шанс</item>
+        <item>Ми сходилися й розходилися знову</item>
+        <item>Ми бачилися або були близькі</item>
+        <item>Він написав першим</item>
+        <item>У нас були спокійні розмови</item>
+        <item>Ми обоє тримали дистанцію</item>
+        <item>Нічого — ми не спілкувалися</item>
+    </string-array>
+    <string name="cq_q6">Як він відповідає вам зараз?</string>
+    <string-array name="cq_q6_options">
+        <item>Тепло й зі справжнім інтересом</item>
+        <item>Звично — іноді пише першим</item>
+        <item>Відповідає, але пишу я</item>
+        <item>Холодно або відсторонено</item>
+        <item>Ігнорує</item>
+        <item>Попросив дати йому спокій</item>
+        <item>Перестав відповідати</item>
+        <item>Я сама обрала не спілкуватися</item>
+    </string-array>
+    <string name="cq_q7">На що ви сподіваєтеся просто зараз?</string>
+    <string-array name="cq_q7_options">
+        <item>Повернути стосунки</item>
+        <item>Одну спокійну розмову</item>
+        <item>Вибачитися</item>
+        <item>Дізнатися, чи є ще шанс</item>
+        <item>Поставити крапку</item>
+        <item>Перестати про нього думати</item>
+    </string-array>
+    <string name="cq_q8">Якби він сказав, що не хоче повертатися — ви б це прийняли?</string>
+    <string name="cq_q8_sub">Чесна відповідь. Від неї залежить, що ми запропонуємо.</string>
+    <string-array name="cq_q8_options">
+        <item>Так, навіть якщо буде боляче</item>
+        <item>Думаю, так, але було б важко</item>
+        <item>Не впевнена</item>
+        <item>Ні, я б далі намагалася</item>
+    </string-array>
+    <string name="cq_q9">Що має змінитися, щоб це було здоровим?</string>
+    <string name="cq_q9_sub">Своїми словами.</string>
+    <string name="cdf_day_eyebrow">День %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Коли %1$s, я %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Дні 1–4 · Розірвати коло.</item>
+        <item>Дні 5–9 · Побачити ясно.</item>
+        <item>Дні 10–14 · Обрати.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Без контакту, поки ви дивитеся. Зустрітися зі справжнім розставанням, визнати свою частину.</item>
+        <item>Звірка з реальністю, взаємність, ваші наміри.</item>
+        <item>Витримати тишу, одне повідомлення, якщо все ще хочете, не гнатися за відповіддю.</item>
+    </string-array>
+    <string name="cl_phase_break">Розірвати коло.</string>
+    <string name="cl_phase_see">Побачити ясно.</string>
+    <string name="cl_phase_choose">Обрати.</string>
+    <string-array name="cl_yes_no">
+        <item>Так</item>
+        <item>Ні</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Так</item>
+        <item>Не впевнена</item>
+        <item>Ні</item>
+    </string-array>
+    <string name="cl_d1_title">Розірвати коло контакту</string>
+    <string name="cl_d1_sub">Чому так тягне написати</string>
+    <string name="cl_d2_title">Зустрітися зі справжнім розставанням</string>
+    <string name="cl_d3_title">Любов чи страх?</string>
+    <string name="cl_d4_title">Визнати свою частину</string>
+    <string name="cl_d5_title">Поважати межу</string>
+    <string name="cl_d5_q1">Він просив дати йому простір або перестати писати?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Так</item>
+        <item>Ні</item>
+        <item>Не впевнена</item>
+    </string-array>
+    <string name="cl_d5_q2">Ви зараз у чорному списку?</string>
+    <string name="cl_d5_q3">Він ясно сказав, що стосунки завершені?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Так</item>
+        <item>Ні</item>
+        <item>Було незрозуміло</item>
+    </string-array>
+    <string name="cl_d5_insight">Тривога хоче визначеності.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Відмова й невідомість загострюють чутливість до відторгнення, і відповідь починає здаватися терміново потрібною.</item>
+        <item>Голова може казати: \"Якби я пояснила ще одну річ…\"</item>
+        <item>Але ще одне повідомлення не створює взаємного інтересу. Межа — не задача, яку треба розв\'язати.</item>
+    </string-array>
+    <string name="cl_d5_done">День 5 пройдено</string>
+    <string name="cl_d5_done_body">Зрозуміти, де проходить межа, — перший крок до того, щоб її поважати.</string>
+    <string name="cl_d6_title">Зробити зміну справжньою</string>
+    <string name="cl_d6_insight">\"Я змінюся\" — це не план.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Справжня зміна конкретна.</item>
+        <item>Замість обіцянки стати зовсім іншою людиною вирішіть, що ви справді зробите, коли повторяться ті самі ситуації.</item>
+    </string-array>
+    <string name="cl_d6_done">День 6 пройдено</string>
+    <string name="cl_d6_done_body">Ви перетворили \"я змінюся\" на те, що справді можна зробити інакше.</string>
+    <string name="cl_d7_title">Перша звірка з реальністю</string>
+    <string name="cl_d7_q1">Ви все ще хочете повернути саме ці стосунки?</string>
+    <string name="cl_d7_q2">Чи змогли б ви прийняти \"ні\", не намагаючись переконати?</string>
+    <string name="cl_d7_insight">Дистанція — не прийом, щоб за вами засумували.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Відсутність контакту дає почуттям час улягтися, щоб ви побачили стосунки ясніше.</item>
+        <item>Мета не в тому: \"Як повернути його?\"</item>
+        <item>А в тому: \"Чи можу я ухвалити наступне рішення без паніки?\"</item>
+    </string-array>
+    <string name="cl_d7_done">День 7 пройдено</string>
+    <string name="cl_d7_done_body">Тиждень позаду — ви бачите, що змінилося насправді, а не лише те, на що сподіваєтеся.</string>
+    <string name="cl_d8_title">Шукати взаємність</string>
+    <string name="cl_d8_q1">Після розставання він…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Написав першим</item>
+        <item>Питав про моє життя</item>
+        <item>Підтримував розмову</item>
+        <item>Пропонував побачитися</item>
+        <item>Відповідав тепло</item>
+        <item>Відповідав коротко</item>
+        <item>Ігнорував мене</item>
+        <item>Просив не писати йому</item>
+    </string-array>
+    <string name="cl_d8_insight">Надія — це почуття. Взаємність — це поведінка.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Це особливо важливо після невизначених стосунків, де сама невідомість робить зв\'язок надзвичайно сильним.</item>
+        <item>Замість питання \"А раптом він усе ще любить мене потай?\"\nдивіться: хто робить перший крок? Хто ставить питання? Хто пропонує плани? Хто підтримує зв\'язок?</item>
+        <item>Взаємний інтерес рано чи пізно виявляється у вчинках.</item>
+    </string-array>
+    <string name="cl_d8_done">День 8 пройдено</string>
+    <string name="cl_d8_done_body">Ви вчитеся читати вчинки замість того, щоб надією здобувати відповідь.</string>
+    <string name="cl_d9_title">Перевірте свої наміри</string>
+    <string name="cl_d9_q1">Чому ви хочете написати?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Хочу відновити зв\'язок</item>
+        <item>Хочу вибачитися</item>
+        <item>Мені потрібна крапка</item>
+        <item>Хочу знати, чи сумує він</item>
+        <item>Хочу ще один шанс</item>
+        <item>Він написав першим</item>
+    </string-array>
+    <string name="cl_d9_q2">Що він має відчути, прочитавши ваше повідомлення?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Що можна спокійно відповісти</item>
+        <item>Цікавість</item>
+        <item>Любов</item>
+        <item>Провину</item>
+        <item>Страх втратити мене</item>
+        <item>Що його зрозуміли</item>
+    </string-array>
+    <string name="cl_d9_q3">Вам буде нормально, якщо він прочитає й не відповість?</string>
+    <string name="cl_d9_insight">Повідомлення може виглядати спокійним і все одно тиснути.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Тиск приходить через провину, емоційний торг або перекладання відповідальності за ваші почуття.</item>
+        <item>Безпечна спроба лишає місце для однієї можливості: він може не захотіти повертатися.</item>
+    </string-array>
+    <string name="cl_d9_done">День 9 пройдено</string>
+    <string name="cl_d9_done_body">Перевірити наміри зараз — означає менше шкодувати про надіслане потім.</string>
+    <string name="cl_d10_title">Витримати тишу</string>
+    <string name="cl_d10_timer">Нічого не робіть 90 секунд.</string>
+    <string name="cl_d10_timer_sub">Нехай дискомфорт просто буде, не намагайтеся його виправити.</string>
+    <string name="cl_d10_q1">Де дискомфорт відчувається найсильніше?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Груди</item>
+        <item>Живіт</item>
+        <item>Горло</item>
+        <item>Скрізь</item>
+        <item>Не впевнена</item>
+    </string-array>
+    <string name="cl_d10_q2">Що допоможе пережити порив і не написати?</string>
+    <string name="cl_d10_q2_sub">Оберіть те, що ви справді зробите.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Прибрати телефон</item>
+        <item>Вийти пройтися</item>
+        <item>Увімкнути музику</item>
+        <item>Написати натомість подрузі</item>
+        <item>Писати в «Ненадіслані»</item>
+        <item>Відкрити SOS</item>
+        <item>Прийняти душ</item>
+        <item>Лягти спати й не перевіряти</item>
+    </string-array>
+    <string name="cl_d10_insight">Тиша створює прогалину в інформації. А мозок прогалин не зносить.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Коли емоційно важлива людина не відповідає, невідомість запускає румінацію — нескінченні перевірки, розбір і вигадування пояснень.</item>
+        <item>Ще одна відповідь заспокоїть тривогу ненадовго.</item>
+        <item>Уміння витримувати незнання повертає вам контроль.</item>
+    </string-array>
+    <string name="cl_d10_done">День 10 пройдено</string>
+    <string name="cl_d10_done_body">Ви пройшли крізь тишу, і вам не знадобилася ще одна відповідь, щоб стало нормально.</string>
+    <string name="cl_d11_title">Ви готові?</string>
+    <string name="cl_d11_q1">Він просив вас не писати?</string>
+    <string name="cl_d11_q2">Ви в чорному списку?</string>
+    <string name="cl_d11_q3">Чи змогли б ви прийняти відсутність відповіді?</string>
+    <string name="cl_d11_q4">Чи змогли б ви прийняти пряме \"ні\"?</string>
+    <string name="cl_d11_q5">Чи змогли б ви спинитися після одного повідомлення?</string>
+    <string name="cl_d11_q6">Ви пишете, щоб відновити зв\'язок — чи щоб угамувати тривогу?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Щоб відновити зв\'язок</item>
+        <item>Переважно щоб стало легше</item>
+        <item>Не впевнена</item>
+    </string-array>
+    <string name="cl_d11_insight">Бути готовою — не означає не боятися.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Це означає, що ви можете написати, не потребуючи певної відповіді, щоб вам було нормально.</item>
+        <item>Для повернення потрібні двоє, і обоє мають бути вільні це обрати.</item>
+    </string-array>
+    <string name="cl_d11_done">День 11 пройдено</string>
+    <string name="cl_d11_done_body">Тепер ви чесно знаєте, чи готові написати.</string>
+    <string name="cl_d12_title">Одне повідомлення. І все.</string>
+    <string name="cl_d12_sub">Тільки якщо дні 1–11 усе ще кажуть так</string>
+    <string name="cl_d12_done">День 12 пройдено</string>
+    <string name="cl_d12_done_body">Яким би не був цей день, ваша частина зроблена.</string>
+    <string name="cl_d13_title">Не женіться за відповіддю</string>
+    <string name="cl_d13_q1">Що сталося?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Відповів тепло</item>
+        <item>Відповів нейтрально</item>
+        <item>Відповів холодно</item>
+        <item>Сказав, що не хоче спілкуватися</item>
+        <item>Не відповів</item>
+    </string-array>
+    <string name="cl_d13_insight">Голова захоче перетворити натяки на відповіді.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Після розставання — особливо після невизначених стосунків — дрібні сигнали здаються значно більшими, ніж вони є.</item>
+        <item>Чому так довго? Чому цей емодзі? Чому він нічого не спитав про мене?</item>
+        <item>Це мозок намагається зняти невідомість. Шукайте закономірності, а не натяки.</item>
+    </string-array>
+    <string name="cl_d13_done">День 13 пройдено</string>
+    <string name="cl_d13_done_body">Ви прочитали ситуацію замість того, щоб гнатися за яснішою відповіддю.</string>
+    <string name="cl_d14_title">Оберіть, що буде далі</string>
+    <string name="clr_d3_fear_title">Страх втрати</string>
+    <string name="clr_d3_fear_p1">Те, що тягне назад, схоже не так на любов до нього, як на страх перед тим, що означає відпустити — лишитися самій, почати спочатку або втратити майбутнє, яке ви собі уявляли.</string>
+    <string name="clr_d3_love_title">Емоційна прив\'язаність</string>
+    <string name="clr_d3_love_p1">У вашому бажанні повернути це є справжня любов і зв\'язок — але прив\'язаність часто міцнішає саме під загрозою, тож варто перевірити, чи працювали самі стосунки, а не лише зв\'язок.</string>
+    <string name="clr_d3_mixed_title">Любов і страх змішалися</string>
+    <string name="clr_d3_mixed_p1">Зараз обидва тягнуть вас приблизно однаково — справжня любов і страх перед тим, що означає втратити. Найближчі дні саме для того, щоб їх розплутати.</string>
+    <string name="clr_d5_clear_title">Його межа ясна.</string>
+    <string name="clr_d5_clear_p1">Написати знову не створить зближення. Зараз шанобливий крок — дати йому простір.</string>
+    <string name="clr_d5_open_title">Прямої заборони на контакт немає.</string>
+    <string name="clr_d5_open_p1">Це не означає, що треба писати просто зараз. У вас ще є час вирішити, чи буде контакт корисним вам обом.</string>
+    <string name="clr_d8_strong_title">Ясні ознаки взаємності</string>
+    <string name="clr_d8_strong_p1">Це видно з учинків, а не лише зі слів — він пише першим, питає, бере участь.</string>
+    <string name="clr_d8_low_title">Взаємності зараз мало</string>
+    <string name="clr_d8_low_p1">Те, що ви бачите зараз, не схоже на взаємний інтерес — це інформація, а не вирок вам.</string>
+    <string name="clr_d8_mixed_title">Змішані сигнали</string>
+    <string name="clr_d8_mixed_p1">Участь є, але поки недостатньо рівна, щоб читати її як ясну взаємність.</string>
+    <string name="clr_d9_pressure_title">Можливо, ви сподіваєтеся, що повідомлення змінить його рішення.</string>
+    <string name="clr_d9_pressure_p1">Це варто помітити до того, як ви щось напишете: повідомлення, яке має переконати, рідко читається як безпечне.</string>
+    <string name="clr_d9_connection_title">Ви шукаєте зв\'язок.</string>
+    <string name="clr_d9_connection_p1">Це здоровіша точка старту, ніж у більшості.</string>
+    <string name="clr_d9_reassurance_title">Можливо, ви все ще шукаєте, щоб вас заспокоїли.</string>
+    <string name="clr_d9_reassurance_p1">Після розставання це нормально — просто будьте чесні із собою щодо того, що вам зараз потрібно.</string>
+    <string name="clr_d11_ready_title">Можливо, ви готові до однієї шанобливої спроби.</string>
+    <string name="clr_d11_ready_p1">Бути готовою — не означає не боятися: означає написати, не потребуючи певної відповіді, щоб вам було нормально.</string>
+    <string name="clr_d11_notready_title">Ви поки не готові написати.</string>
+    <string name="clr_d11_notready_boundary">Він попросив простору, або ви в чорному списку — це ясний сигнал, а не перешкода, яку треба обійти.</string>
+    <string name="clr_d11_notready_silence">Тиша все ще відчувається як те, що вам треба виправити.</string>
+    <string name="clr_d12_hold_title">Не надіслати — теж вибір</string>
+    <string name="clr_d12_hold_boundary">Зараз є ясний сигнал, що контакт небажаний. Повідомлення було б не зближенням, а кроком через уже поставлену межу.</string>
+    <string name="clr_d12_hold_notready">Ви не цілком готові до будь-якої відповіді. Надіслати раніше цієї готовності зазвичай дає більше тривоги, а не більше ясності.</string>
+    <string name="clr_d12_hold_p2">Чекати слушного моменту — не уникання. Повідомлення, надіслане щоб угамувати власну тривогу, рідко читається спокійним.</string>
+    <string name="clr_d12_send_title">Одне повідомлення. І все.</string>
+    <string name="clr_d12_send_p1">Надішліть одне повідомлення. Не дзвоніть одразу після. Не досилайте пояснень. Не питайте, чому немає відповіді. Лишіть місце для рішення.</string>
+    <string name="clr_d12_msg_apology">Привіт, [Ім\'я]. Я подумала про те, що сталося, і розумію, що зробила тобі боляче. Я не чекаю відповіді й не хочу тиснути. Просто хотіла щиро вибачитися і визнати свою частину.</string>
+    <string name="clr_d12_msg_they_first">Привіт. Дякую, що написав. Рада тебе чути. У мене теж був час подумати, і я була б відкрита спокійно поговорити, без тиску й поспіху.</string>
+    <string name="clr_d12_msg_default">Привіт, [Ім\'я]. Я взяла час подумати про те, що сталося, і про свою частину в цьому. Не хочу тиснути й не хочу тебе переконувати. Якщо колись захочеш поговорити, я буду відкрита. Якщо ні — я розумію і прийму це.</string>
+    <string name="clr_d12_send_p3">Надіслати повідомлення — означає віддати контроль над тим, що буде далі. Ваша частина закінчується, коли воно пішло.</string>
+    <string name="clr_d13_warm_title">Він відгукується на зв\'язок.</string>
+    <string name="clr_d13_warm_p1">Не кидайтеся одразу обговорювати стосунки.</string>
+    <string name="clr_d13_neutral_title">Він відповів, але наміри все ще неясні.</string>
+    <string name="clr_d13_neutral_p1">Тримайте його темп замість того, щоб створювати більше близькості.</string>
+    <string name="clr_d13_cold_title">Відповідь каже, що йому потрібно більше дистанції.</string>
+    <string name="clr_d13_cold_p1">Не намагайтеся перетворити холодну відповідь на теплу.</string>
+    <string name="clr_d13_no_title">Він дав вам ясну відповідь.</string>
+    <string name="clr_d13_no_p1">Поважати її — наступний крок.</string>
+    <string name="clr_d13_silence_title">Тиша — теж інформація.</string>
+    <string name="clr_d13_silence_p1">Не надсилайте ще одне повідомлення, щоб вимусити ясність.</string>
+    <string name="clr_d14_warm_title">Ідіть повільно</string>
+    <string name="clr_d14_warm_p1">Є ознаки взаємного інтересу. Не повертайтеся бігом у попередні стосунки. Нехай учинки покажуть, чи може вирости щось здоровіше.</string>
+    <string name="clr_d14_warm_cta">Продовжувати обережно</string>
+    <string name="clr_d14_neutral_title">Нехай ясність створять учинки</string>
+    <string name="clr_d14_neutral_p1">Зв\'язок усе ще невизначений. Тримайте його темп і не кваптеся з розмовою про стосунки.</string>
+    <string name="clr_d14_neutral_cta">Дати час</string>
+    <string name="clr_d14_cold_title">Створити простір</string>
+    <string name="clr_d14_cold_p1">Відповідь каже вам, що зараз зближення немає. Вам не треба нікого переконувати.</string>
+    <string name="clr_d14_cold_cta">Відступити</string>
+    <string name="clr_d14_no_title">Прийміть відповідь</string>
+    <string name="clr_d14_no_p1">Ви отримали ясність, хай і не ту відповідь, на яку сподівалися. Не починайте спілкування знову.</string>
+    <string name="clr_d14_no_cta">Іти далі</string>
+    <string name="clr_d14_silence_title">Не надсилайте друге повідомлення</string>
+    <string name="clr_d14_silence_p1">Відсутність відповіді — теж інформація. Поверніться до плану, який ви склали на десятий день, замість того щоб здобувати ще одну відповідь.</string>
+    <string name="clr_d14_silence_cta">Відкрити мій план</string>
+    <string-array name="je_triggers">
+        <item>Я його побачила</item>
+        <item>Він написав мені</item>
+        <item>Мені стало самотньо</item>
+        <item>Я зайшла в його профіль</item>
+        <item>Інше</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Самотньо</item>
+        <item>Тривожно</item>
+        <item>Сумно</item>
+        <item>Злість</item>
+        <item>Надія</item>
+        <item>Розбитість</item>
+    </string-array>
+    <string name="je_situation_placeholder">Побачила, що він у мережі опівночі…</string>
+    <string name="je_thought_placeholder">Він спілкується з кимось новим.</string>
+    <string name="safety_detail_us_988">Подзвонити або написати на 988 · цілодобово · англійська та іспанська</string>
+    <string name="safety_detail_us_ctl">Надіслати HOME на 741741 · відповідає навчений фахівець</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · надіслати START на 88788 · якщо поруч із ним небезпечно</string>
+    <string name="safety_detail_ca_988">Подзвонити або написати на 988 · цілодобово · англійська та французька</string>
+    <string name="safety_detail_gb_samaritans">Подзвонити 116 123 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_gb_shout">Надіслати SHOUT на 85258 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_ie_samaritans">Подзвонити 116 123 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_ie_text">Надіслати HELLO на 50808 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_au_lifeline">Подзвонити 13 11 14 · цілодобово</string>
+    <string name="safety_detail_au_respect">1800 737 732 · домашнє, сімейне й сексуалізоване насильство</string>
+    <string name="safety_detail_nz_1737">Подзвонити або написати на 1737 · безкоштовно, цілодобово</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · безкоштовно, цілодобово</string>
+    <string name="md_coach">Коуч</string>
+    <string name="md_coach_body">Пам’ять коуча складається лише з переліченого вище. Нічого не продається. Відповіді пишуть наші постачальники ШІ, і вони не використовують ваші слова для навчання своїх моделей.</string>
+    <string name="md_how_ai_works">Як працює ШІ ›</string>
+    <string name="md_actions">Дії</string>
+    <string name="md_export">Експортувати все</string>
+    <string name="md_export_sub">Читабельний файл прийде на вашу пошту за кілька хвилин</string>
+    <string name="md_delete_all">Видалити всі мої дані</string>
+    <string name="md_delete_all_sub">Разом з обліковим записом. Запитаємо двічі. Скасувати не можна.</string>
+    <string name="md_privacy">Політика конфіденційності · оновлена %1$s</string>
+    <string name="md_read">Читати ›</string>
+    <string name="safety_quick_exit">Швидкий вихід</string>
+    <string name="safety_h1">Сьогодні необов’язково нести це самій.</string>
+    <string name="safety_lede">Lovence — це самодопомога, не терапія. Ці люди справжні, безкоштовні й не сплять.</string>
+    <string name="safety_right_now">Просто зараз · %1$s</string>
+    <string name="safety_text">Написати</string>
+    <string name="safety_call">Зателефонувати</string>
+    <string name="safety_danger">Якщо вам загрожує безпосередня небезпека, телефонуйте %1$s.</string>
+    <string name="safety_danger_local">Якщо вам загрожує безпосередня небезпека, телефонуйте до місцевої екстреної служби.</string>
+    <string name="safety_right_now_anywhere">Просто зараз</string>
+    <string name="safety_directory">Знайти лінію допомоги</string>
+    <string name="safety_directory_sub">Світовий довідник безкоштовних конфіденційних ліній · findahelpline.com</string>
+    <string name="safety_open">Відкрити</string>
+    <string name="safety_choose_country">Оберіть країну</string>
+    <string name="safety_other_country">Інша країна</string>
+    <string name="safety_friend_draft">Привіт, вечір видався важким. Зателефонуєш або напишеш, коли зможеш?</string>
+    <string name="safety_change_country">Не тут? Змінити країну ›</string>
+    <string name="safety_someone">Хтось, хто вас знає</string>
+    <string name="safety_text_friend">Написати другу</string>
+    <string name="safety_text_friend_sub">Ми накидаємо один щирий рядок — надсилати чи ні, вирішуєте ви</string>
+    <string name="safety_therapist">Знайти терапевта</string>
+    <string name="safety_therapist_sub">Довідники, варіанти за гнучкою ціною</string>
+    <string name="safety_breathe">Подихати зі мною хвилину</string>
+    <string name="journal_h1">Дайте думкам місце.</string>
+    <string name="journal_lede">Ситуація → думка → почуття → переформулювання. Близько трьох хвилин, і застосунок усе пам’ятає.</string>
+    <string name="journal_lede_empty">Ситуація → думка → почуття → переформулювання. Близько трьох хвилин.</string>
+    <string name="journal_whats_on_mind">Про що ви думаєте просто зараз?</string>
+    <string name="journal_new_entry">Новий запис</string>
+    <string name="journal_coach_note">Коуч пов’яже це з тим, що ви писали раніше — ніщо не покидає ваш обліковий запис.</string>
+    <string name="journal_this_week">Цього тижня</string>
+    <string name="journal_n_entries">Записів: %1$d</string>
+    <string name="journal_entries">Записи</string>
+    <string name="journal_all_n">Усі %1$d ›</string>
+    <string name="journal_thought_label">Думка:</string>
+    <string name="journal_reframe_label">Переформулювання:</string>
+    <string name="journal_empty_h">Тут поки порожньо — так і задумано.</string>
+    <string name="journal_empty_sub">Перший запис зазвичай найгучніша думка вечора. Закономірності проступають після трьох-чотирьох.</string>
+    <string name="journal_private_lead">За замовчуванням приватно.</string>
+    <string name="journal_private_body">Записи лишаються у вашому обліковому записі; коуч читає їх лише щоб відобразити назад. Видалити будь-що й будь-коли можна в «Моїх даних».</string>
+    <string name="journal_write_first">Написати перший</string>
+    <string name="journal_not_now_breathe">Не зараз — просто подихати</string>
+    <string name="je_step1">1 · Ситуація</string>
+    <string name="je_step2">2 · Думка</string>
+    <string name="je_step3">3 · Почуття</string>
+    <string name="je_step4">4 · Переформулювання</string>
+    <string name="je_step5">5 · Відображення</string>
+    <string name="je_saved">Збережено</string>
+    <string name="je_t1">Що сталося?</string>
+    <string name="je_t2">Що промайнуло в голові?</string>
+    <string name="je_t3">Як це відчувалося?</string>
+    <string name="je_t4">Подивімося на цю думку ще раз.</string>
+    <string name="je_t5">Дещо, чого ви могли не помітити.</string>
+    <string name="je_t6">Збережено.</string>
+    <string name="je_s1">Одного рядка досить.</string>
+    <string name="je_s2">Перша думка, без правок. Вона не зобов’язана бути справедливою.</string>
+    <string name="je_s3">Позначте те, що підходить. Силу виставте повзунком.</string>
+    <string name="je_s4">Коуч називає закономірність. Правдивішу версію пишете ви.</string>
+    <string name="je_s6">Запис 24. Знайти його можна в розділі «Записи» будь-коли.</string>
+    <string name="je_or_your_words">Або своїми словами</string>
+    <string name="je_consent_lead">Лишається у вашому обліковому записі.</string>
+    <string name="je_consent_body">Коуч читає це, щоб відобразити назад — ні з ким не ділиться, і будь-який запис можна видалити в «Моїх даних».</string>
+    <string name="je_raw_hint">Сира версія допомагає більше за ввічливу.</string>
+    <string name="je_how_strong">Наскільки сильно зараз</string>
+    <string name="je_barely">ледь</string>
+    <string name="je_n_of_10">%1$d з 10</string>
+    <string name="je_all_of_me">повністю</string>
+    <string name="je_truer_version">Правдивіша й добріша версія</string>
+    <string name="je_starter_hint">Початок узято з вашого ж переформулювання від %1$s. Змінюйте вільно.</string>
+    <string name="je_feeling_now">Зараз: %1$s · %2$d з 10 (було %3$d)</string>
+    <string name="je_scope">Самодопомога, не терапія. Якщо сьогоднішній вечір важчий за це — поговоріть з людиною.</string>
+    <string name="je_breathe_minute">Подихати хвилину</string>
+    <string name="je_breathe_minute_sub">Перш ніж відкласти телефон</string>
+    <string name="je_log_urge">Позначити як утриманий порив</string>
+    <string name="je_log_urge_sub">Рахується на вашу користь, ніколи проти вас</string>
+    <string name="je_save_reframe">Зберегти переформулювання</string>
+    <string name="je_keep_entry">Зберегти запис</string>
+    <string name="je_back_to_journal">Повернутися до щоденника</string>
+    <string name="je_skip_step">Пропустити крок</string>
+    <string name="pt_seg_week">Цей тиждень</string>
+    <string name="pt_seg_month">Місяць</string>
+    <string name="pt_seg_since">Від %1$s</string>
+    <string name="pt_h1">%1$s, простими словами.</string>
+    <string name="pt_lede">Зібрано на цьому пристрої з ваших позначок, щоденника, SOS і журналу «Без контакту». Це не оцінка.</string>
+    <string name="pt_lead_up">Відрізок виявився рівнішим, ніж відчувався.</string>
+    <string name="pt_lead_down">Відрізок був важчим — і ви все одно приходили.</string>
+    <string name="pt_lead_even">Тримаєтеся досить рівно.</string>
+    <string name="pt_lead_unknown">Перший погляд на ваші закономірності.</string>
+    <string name="pt_lead_empty">Читати поки майже нічого.</string>
+    <string name="pt_story_sos_one">Один момент SOS, і ви його витримали.</string>
+    <string name="pt_story_sos">Моментів SOS: %1$d, і кожен витримано.</string>
+    <string name="pt_story_sos_late">Моментів SOS: %1$d, майже всі після 22:00 — і кожен витримано.</string>
+    <string name="pt_story_letter_one">Один лист написано й збережено, не надіслано.</string>
+    <string name="pt_story_letters">Листів написано й збережено, не надіслано: %1$d.</string>
+    <string name="pt_story_mood_up">Під кінець настрій піднявся.</string>
+    <string name="pt_story_mood_down">Під кінець настрій просів.</string>
+    <string name="pt_story_mood_even">Настрій тримався досить рівно.</string>
+    <string name="pt_story_thought">«%1$s» поверталася %2$d рази.</string>
+    <string name="pt_story_eased">І щоразу відпускало після переформулювання.</string>
+    <string name="pt_story_empty">Відмітьтеся на головному екрані або напишіть запис у щоденник — і тут з’являться ваші власні слова й цифри.</string>
+    <string name="pt_when_it_hits">Коли накриває</string>
+    <string name="pt_sos_journal_by_hour">SOS і щоденник, за годинами</string>
+    <string name="pt_quiet_legend">Тихі години %1$s–%2$s</string>
+    <string name="pt_peak">Найбільше моментів припадає на %1$s.</string>
+    <string name="pt_when_few">Поки моментів мало — картина проступить, коли їх стане більше.</string>
+    <string name="pt_how_heart_felt">Що було на серці</string>
+    <string name="pt_checkins">%1$d з %2$d днів</string>
+    <string name="pt_mood_empty">За цей відрізок позначок ще немає.</string>
+    <string name="pt_thoughts_back">Думки, які поверталися</string>
+    <string name="pt_journal_link">Щоденник ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">щоразу відпускало</string>
+    <string name="pt_space_kept">Збережена дистанція</string>
+    <string name="pt_nocontact_link">Без контакту ›</string>
+    <string name="pt_contact_free">без контакту</string>
+    <string name="pt_urges_held">поривів утримано</string>
+    <string name="pt_letters_kept">листів збережено, не надіслано</string>
+    <string name="pt_one_thing">Одне, що варто спробувати</string>
+    <string name="pt_try_breathe">Найбільше моментів припадає на %1$s. Спробуйте хвилину дихання о %2$s — до піку, а не під час нього.</string>
+    <string name="pt_try_journal">Наступного разу, коли з’явиться «%1$s», запишіть цю думку, перш ніж їй відповідати.</string>
+    <string name="pt_try_checkin">Відмічайтеся на головному екрані раз на день. З кожним днем звіт стає точнішим.</string>
+    <string name="pt_breathe_now">Подихати зараз</string>
+    <string name="pt_new_entry">Новий запис</string>
+    <string name="pt_check_in">Відмітитися</string>
+    <string name="pt_not_now">Не зараз</string>
+    <string name="pt_keep_week">Гаразд, залишимо це на інший раз.</string>
+    <string name="pt_undo">Повернути</string>
+    <string name="pt_closing">Ви відмітилися %1$d з %2$d днів. Це означає більше, ніж будь-яка цифра тут.</string>
+    <string name="pt_closing_hard">Ви відмітилися %1$d з %2$d днів, зокрема у важкі. Це означає більше, ніж будь-яка цифра тут.</string>
+    <string name="pt_closing_none">Те, що ви повернулися сюди подивитися, теж рахується.</string>
+    <string name="pt_signature">— ваш коуч</string>
+    <string name="pt_scope">Частина Plus · самодопомога, не терапія.</string>
+    <string name="cs_title">Перш ніж почати</string>
+    <string name="cs_eyebrow">План ясності · 14 днів</string>
+    <string name="cs_h1">Спершу одна чесна хвилина.</string>
+    <string name="cs_lede">Думати про повернення можна. Але деякі стосунки не варто переглядати, і краще запитати зараз, ніж будувати навколо таких стосунків план.</string>
+    <string name="cs_question">У тих стосунках чи траплялося щось із цього — бодай раз?</string>
+    <string name="cs_i1">Він бив, штовхав або завдавав мені фізичного болю</string>
+    <string name="cs_i2">Він примушував мене до сексу або тиснув на мене</string>
+    <string name="cs_i3">Він часто ображав, принижував або зневажав мене</string>
+    <string name="cs_i4">Я боялася його або того, що він зробить</string>
+    <string name="cs_i5">Він контролював мої гроші, телефон або моє спілкування</string>
+    <string name="cs_i6">Він погрожував нашкодити мені, собі або близькій мені людині</string>
+    <string name="cs_unsure">Я не впевнена</string>
+    <string name="cs_none">Нічого з цього</string>
+    <string name="cs_warn_h">Тоді цей план — не той інструмент.</string>
+    <string name="cs_warn_unsure">Якщо ви не впевнені, спершу поговоріть про це.</string>
+    <string name="cs_warn_body">Те, що ви описуєте, — це насильство, і ясність щодо повернення не те, у чому має допомагати застосунок. Люди, які на цьому знаються, допоможуть — безкоштовно, сьогодні й без осуду.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Загрожує небезпека просто зараз? Телефонуйте %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Безкоштовну конфіденційну лінію поруч із вами можна знайти на findahelpline.com. Загрожує небезпека просто зараз? Телефонуйте до місцевої екстреної служби.</string>
+    <string name="cs_scope">Цей крок не можна пропустити, і ми ставимо ці питання щоразу при запуску плану. Ваша відповідь не зберігається.</string>
+    <string name="cs_continue">Перейти до питань</string>
+    <string name="cs_answer_to_continue">Дайте відповідь вище, щоб продовжити</string>
+    <string name="cq_eyebrow">Ясність · перед планом</string>
+    <string name="cq_free_placeholder">Наприклад: розмовляти без сварок, заново вибудувати довіру, поважати межі…</string>
+    <string name="cq_free_hint">Подумайте, що мало б стати інакше — а не що вам хотілося б, щоб сталося.</string>
+    <string name="cq_see_result">Подивитися, що це означає</string>
+    <string name="cr_what_you_told">Що ви розповіли</string>
+    <string name="cr_your_focus">Ваш фокус</string>
+    <string name="cr_possible_h">Варто дослідити — повільно.</string>
+    <string name="cr_possible_lede">Привід придивитися, а не привід поспішати.</string>
+    <string name="cr_possible_focus">Чи готові ви обоє розібратися з тим, що до цього призвело, — а не чи сумуєте ви одне за одним.</string>
+    <string name="cr_notyet_h">Поки ні. Спершу дистанція.</string>
+    <string name="cr_notyet_lede">Повернення звідси зазвичай приносить більше болю, а не більше ясності.</string>
+    <string name="cr_notyet_focus">30 днів дистанції, по одній невеликій справі ввечері. Потім вирішувати на свіжу голову.</string>
+    <string name="cr_notyet_comfort">Ви зможете пройти це знову за 30 днів. Відповіді можуть виявитися іншими.</string>
+    <string name="cr_boundary_h">Він попросив дистанції. Це і є відповідь.</string>
+    <string name="cr_boundary_lede">Повірити йому — найдобріше, що можна зробити, і для нього, і для вас. Цей план не допоможе переконати його й не має намагатися.</string>
+    <string name="cr_boundary_focus">Простір для вас, а не стратегія для нього. По одній невеликій справі ввечері.</string>
+    <string name="cr_boundary_comfort">Туга за ним справжня. З цією частиною ми допоможемо, по одному вечору за раз.</string>
+    <string name="cr_scope_possible">Це не передбачення того, як він учинить. Самодопомога, не терапія.</string>
+    <string name="cr_scope_other">Вирішувати просто зараз не потрібно. Самодопомога, не терапія.</string>
+    <string name="cr_build_plan">Скласти мій 14-денний план ясності</string>
+    <string name="cr_sit_with_this">Спершу побути з цим</string>
+    <string name="cr_start_nocontact">Почати з «Без контакту»</string>
+    <string name="cr_text_anyway">Я все одно хочу написати → SOS</string>
+    <string name="cp_h1">Зрозуміти, чого ви хочете насправді — перш ніж напишете.</string>
+    <string name="cp_lede">14 днів, по одній справі на день. Це не план повернути його. Це план вирішити на ясну голову. Будь-яка відповідь — хороша.</string>
+    <string name="cp_how_it_works">Як це влаштовано</string>
+    <string name="cp_day12_rule">День 12 = одне повідомлення, не більше</string>
+    <string name="cp_the_14_days">14 днів</string>
+    <string name="cp_scope">Кожен день пов’язаний із лічильником «Без контакту». Показується, бо ваша мета — «ясність»; інструменти дистанції завжди за одне торкання в SOS. Самодопомога, не терапія.</string>
+    <string name="cp_start_day1">Почати день 1</string>
+    <string name="cd_keep_for_day14">Зберегти до 14-го дня</string>
+    <string name="cd_tonight_want">Чого вам найбільше хочеться сьогодні ввечері?</string>
+    <string name="cd_one_line">Одним рядком. Ви перечитаєте його на 14-й день.</string>
+    <string name="cd_done_tonight">На сьогодні готово</string>
+    <string name="cd_sort_n">Розібрати спогадів: %1$d</string>
+    <string name="cd_n_left">залишилося %1$d</string>
+    <string name="cd_i_miss_this">За цим сумую</string>
+    <string name="cd_this_hurt">Це завдавало болю</string>
+    <string name="cd_what_you_sorted">Що ви розібрали</string>
+    <string name="cd_sorted_note">Якщо за кимось сумуєш, це ще не означає, що стосунки працювали.</string>
+    <string name="cd_what_i_miss">За чим сумую</string>
+    <string name="cd_what_hurt">Що завдавало болю</string>
+    <string name="cd_sort_hint">Кілька частих для початку. Натисніть на розібране, щоб повернути назад.</string>
+    <string name="cd_keep_unsent">Залишити невідправленим</string>
+    <string name="cd_release_hint">Збережено разом із вашими невідправленими листами з SOS. Прочитати можете лише ви.</string>
+    <string name="cd_never_sent_lead">Ніколи не надіслано, ніколи не показано.</string>
+    <string name="cd_never_sent_body">Видалити можна будь-коли в «Моїх даних».</string>
+    <string name="cd_what_happened">Що сталося</string>
+    <string name="cd_instead_of">Замість того щоб</string>
+    <string name="cd_next_time">Наступного разу я</string>
+    <string name="cd_keep_see_choices">Зберегти · переглянути мої варіанти</string>
+    <string name="cd_on_day1_you_wrote">Першого дня ви написали</string>
+    <string name="cd_example_note">Це приклад — у справжній 14-й день тут буде ваш власний рядок.</string>
+    <string name="cd_dear_day1">Люба я з першого дня,</string>
+    <string name="cd_start_anywhere">Починайте звідки завгодно.</string>
+    <string name="cd_next_choose">Далі ви оберете: одне спокійне повідомлення, більше дистанції або завершення — із нотатками плану поруч.</string>
+    <string name="explore_open_clarity">Відкрити план ясності (прототип) ›</string>
+    <string name="nocontact_start_h1">Візьміть дистанцію, з підтримкою.</string>
+    <string name="nocontact_start_lede">Ми рахуємо дні, коли ви зберегли дистанцію — накопичувально. Зрив позначається, але не карається.</string>
+    <string name="nocontact_start_counter_sub">Ваш перший день без контакту починається сьогодні ввечері.</string>
+    <string name="nocontact_from_onboarding">з перших питань</string>
+    <string name="nocontact_profile_hint">Натомість позначається як порив</string>
+    <string name="nocontact_start_tonight">Почати відлік сьогодні</string>
+    <string-array name="contact_rule_names">
+        <item>Повідомлення</item>
+        <item>Дзвінки</item>
+        <item>Зустрічі</item>
+        <item>Реакції на його дописи</item>
+        <item>Перегляд його профілю</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Перший крок</item>
+        <item>Тиждень стійкості</item>
+        <item>Набираю хід</item>
+        <item>Місяць позаду</item>
+        <item>Емоційна рівновага</item>
+        <item>Внутрішнє зростання</item>
+        <item>Нова глава</item>
+        <item>Сильніша, ніж раніше</item>
+        <item>Повністю повернула себе</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d з останніх 30 днів · тримати дистанцію, з підтримкою</string>
+    <string name="milestone_recap_counts">Поривів утримано: %1$d, зривів: %2$d — і ви все одно поверталися. Саме це й важливо.</string>
+    <string name="journal_week_quiet">Поки тиждень спокійний. Перший запис зазвичай найгучніша думка вечора.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Цього тижня ця думка прийшла один раз — %2$s — і ви записали правдивішу версію. Із цього й починається.</item>
+        <item quantity="few">Цього тижня та сама думка приходила %1$d рази — %2$s. Щоразу ви записували правдивішу версію. Вона стає вашою.</item>
+        <item quantity="many">Цього тижня та сама думка приходила %1$d разів — %2$s. Щоразу ви записували правдивішу версію. Вона стає вашою.</item>
+        <item quantity="other">Цього тижня та сама думка приходила %1$d разу — %2$s. Щоразу ви записували правдивішу версію. Вона стає вашою.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× цього тижня</string>
+    <string name="je_distortion_explainer">«%1$s» — це здогад про те, що відбувається з його боку. Того, що ви справді знаєте, менше — решту ви дописали самі.</string>
+    <string name="je_reflection_with_past">«%2$s» поверталася цього тижня %1$d рази — і щоразу ви відмовляли себе за кілька рядків. Минулого разу ви написали:</string>
+    <string name="je_reflection_close">Це не збіг. Це формується навичка.</string>
+    <string name="je_reflection_first">Ви вперше назвали тут «%1$s». Назвати — це більша частина роботи; наступного разу переформулювання прийде швидше.</string>
+    <string name="je_waiting_situation">Оберіть або опишіть, що сталося</string>
+    <string name="je_waiting_thought">Запишіть думку, щоб продовжити</string>
+    <string name="md_export_sub_local">Читабельний текст, який можна зберегти або надіслати куди завгодно</string>
+    <string name="md_confirm1_title">Видалити все?</string>
+    <string name="md_confirm1_body">Записів щоденника: %1$d, невідправлених листів: %2$d, причин: %3$d, ваш лік «Без контакту» і ваші налаштування. Скасувати це неможливо.</string>
+    <string name="md_confirm1_cta">Так, видалити все</string>
+    <string name="md_confirm2_title">Остання перевірка.</string>
+    <string name="md_confirm2_body">Зникне все, зокрема %2$d листів, які могли прочитати лише ви. Якщо захочете, ви можете почати заново вже сьогодні.</string>
+    <string name="md_confirm2_cta">Видалити, я впевнена</string>
+    <string name="md_keep_my_data">Залишити мої дані</string>
+    <string name="profile_patterns_none">Цього тижня позначок поки немає. Перша — на головному екрані, одне торкання.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Одна позначка цього тижня. Закономірності коуч читає після трьох-чотирьох.</item>
+        <item quantity="few">%1$d позначки цього тижня. Те, що коуч у них прочитає, прийде з тижневим звітом.</item>
+        <item quantity="many">%1$d позначок цього тижня. Те, що коуч у них прочитає, прийде з тижневим звітом.</item>
+        <item quantity="other">%1$d позначки цього тижня. Те, що коуч у них прочитає, прийде з тижневим звітом.</item>
+    </plurals>
+    <string name="programs_lede_empty">Оберіть одну програму. На головному екрані з’явиться її завдання на вечір; запуск відбувається тут.</string>
+    <string name="programs_empty_sub">Жодна програма не запущена. Для початку однієї більш ніж досить.</string>
+    <string name="programs_for_stage">Для етапу «%1$s»</string>
+    <string name="programs_recommended">Рекомендуємо</string>
+    <string name="programs_day1_tonight">Сьогодні перший день.</string>
+    <string name="programs_start_30">Почати 30-денний план</string>
+    <string name="programs_next_step">Наступний крок</string>
+    <string name="programs_next_prefix">Далі:</string>
+    <string name="programs_steps_done">%1$d з %2$d кроків</string>
+    <string name="programs_day_of">День %1$d з %2$d</string>
+    <string name="programs_ends">Завершиться %1$s</string>
+    <string name="programs_no_rush">На паузі · поспішати нікуди</string>
+    <string name="programs_pause">Поставити програму на паузу</string>
+    <string name="programs_done_skipped">Виконано: %1$d · пропущено: %2$d</string>
+    <string name="pd_start_plain">Почати</string>
+    <string name="pd_done_tonight">На сьогодні готово</string>
+    <string name="pd_do_it_anyway">Усе одно зробити</string>
+    <string name="course_n_done">%1$d з %2$d пройдено</string>
+    <string name="course_finished">Пройдено · повернутися до програм</string>
+    <string name="cl_taken_line">Кожен курс, у якому ви відкрили хоча б крок. Продовжуйте з того місця, де спинилися.</string>
+    <string name="cl_saved_line">Відкладено на спокійний вечір. Нічого не згорає.</string>
+    <string name="cl_taken_empty_h">Поки жодного курсу.</string>
+    <string name="cl_taken_empty_line">Кожен — це кілька коротких кроків по парі хвилин. Для початку вистачить одного.</string>
+    <string name="cl_saved_empty_h">Поки нічого не збережено.</string>
+    <string name="cl_saved_empty_line">Натисніть закладку на курсі, щоб він лишився тут на потім.</string>
+    <string name="cl_browse">Переглянути курси</string>
+    <string name="cl_finished">Пройдено</string>
+    <string name="cl_save">Зберегти на потім</string>
+    <string name="cl_unsave">Прибрати зі збережених</string>
+    <string name="si_nav">Вхід</string>
+    <string name="si_title">Купували Lovence на сайті?</string>
+    <string name="si_note">Ми надішлемо на цю адресу код із шести цифр. Він потрібен лише щоб знайти вашу передплату.</string>
+    <string name="si_email_hint">Пошта</string>
+    <string name="si_code_title">Перевірте пошту.</string>
+    <string name="si_code_sub">Ми надіслали код із шести цифр на %1$s</string>
+    <string name="si_code_hint">Листа немає? Іноді йде хвилину — і загляньте у спам.</string>
+    <string name="si_verify">Підтвердити</string>
+    <string name="si_resend">Надіслати код ще раз</string>
+    <string name="si_resend_in">Надіслати знову за %1$d с</string>
+    <string name="si_err_code">Код не збігся. Спробуйте ще раз.</string>
+    <string name="si_err_attempts">Забагато спроб. Запросіть новий код.</string>
+    <string name="si_err_network">Зв’язок обірвався. Перевірте його й спробуйте знову.</string>
+    <string name="si_found">Передплата повернулася.</string>
+    <string name="si_found_line">Пошту прив’язано на цьому пристрої.</string>
+    <string name="si_no_plan_h">Ви увійшли.</string>
+    <string name="si_no_plan_line">До цієї пошти не прив’язано передплати. У Lovence і так усе безкоштовно.</string>
+    <string name="home_no_programs">Немає запущених програм. Оберіть одну в розділі «Усі програми» — однієї цілком досить.</string>
+    <string name="home_paused_task">На паузі — повернетеся, коли захочете.</string>
+    <string name="home_done_today">Сьогодні виконано</string>
+    <string name="explore_no_programs">Поки нічого не запущено. Оберіть одну в розділі «Усі програми».</string>
+    <string name="ntf_channel_name">Щоденне нагадування</string>
+    <string name="ntf_channel_desc">Не частіше одного на день і ніколи в тихі години.</string>
+    <string name="ntf_push_checkin_title">Що сьогодні на серці?</string>
+    <string name="ntf_push_checkin_body">Одне торкання. Втрачати тут нічого.</string>
+    <string name="ntf_push_task_title">Сьогодні · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d день без контакту</item>
+        <item quantity="few">%1$d дні без контакту</item>
+        <item quantity="many">%1$d днів без контакту</item>
+        <item quantity="other">%1$d дня без контакту</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Накопичувально. Нічого не обнулилося.</string>
+    <string name="ntf_push_coach_title">Ваш тиждень у закономірностях</string>
+    <string name="ntf_push_coach_body">Три позначки або більше — у коуча є для вас коротка нотатка.</string>
+    <string name="legal_privacy">Конфіденційність</string>
+    <string name="legal_terms">Умови</string>
+    <string name="legal_refund">Повернення коштів</string>
+    <string name="md_privacy_short">Політика конфіденційності</string>
+    <string name="support_mail_subject">Lovence Android · підтримка</string>
+    <string name="je_coach_reading">Читаємо вашу думку…</string>
+    <string name="je_starter_coach">Початок від коуча. Змінюйте вільно — ваші слова головніші.</string>
+    <string name="pd_takeaways">Що забрати з собою</string>
+    <string name="pd_mission">Завдання на вечір</string>
+    <string name="cdf_continue">Продовжити</string>
+    <string name="cdf_done_tonight">На сьогодні готово</string>
+    <string name="cdf_insight">Пауза на усвідомлення</string>
+    <string name="cdf_pick_up_to">Оберіть не більше %1$d.</string>
+    <string name="cdf_mood_title">Що ви сьогодні відчуваєте щодо розставання?</string>
+    <string name="cdf_mood_line">Одне торкання. Це потрапить до ваших позначок.</string>
+    <string name="cdf_compare_title">Порівняйте із собою.</string>
+    <string name="cdf_compare_day1">Першого дня я відчувала</string>
+    <string name="cdf_compare_today">У день %1$d я відчуваю</string>
+    <string name="cdf_no_mood_yet">Позначок поки немає.</string>
+    <string name="cdf_seconds_left">%1$d с · побудьте з цим</string>
+    <string name="cdf_timer_done">Ви побули з цим.</string>
+    <string name="cdf_changes_title">Що б ви зробили інакше?</string>
+    <string name="cdf_changes_line">Закінчіть фрази діями, які залежать від вас. Однієї досить.</string>
+    <string name="cdf_when">Коли…</string>
+    <string name="cdf_when_placeholder">він не відповідає цілий день</string>
+    <string name="cdf_will">Я буду…</string>
+    <string name="cdf_will_placeholder">чекати й не надішлю друге повідомлення</string>
+    <string name="cdf_save_changes">Зберегти мої зміни</string>
+    <string name="cdf_my_changes">Мої зміни</string>
+    <string name="cp_finished">Повернутися до плану</string>
+    <string name="cp_continue_day">Продовжити · день %1$d</string>
+    <string name="ob_continue">Продовжити</string>
+    <string name="ob_see_result">Подивитися, де я</string>
+    <string name="ob_your_goal">Ваша мета</string>
+    <string name="ob_eyebrow_feeling">Просто зараз</string>
+    <string name="ob_eyebrow_loop">Петля</string>
+    <string name="ob_eyebrow_goal">Ваша мета</string>
+    <string name="ob_eyebrow_time">Час</string>
+    <string name="ob_eyebrow_nocontact">Без контакту</string>
+    <string name="ob_eyebrow_quiet">Тихі години</string>
+    <string name="ob_feeling_title">Що ви відчуваєте просто зараз?</string>
+    <string name="ob_feeling_line">Неправильних відповідей немає. Це лише задає, з чого ми почнемо.</string>
+    <string name="ob_feeling_cant_accept">Я все ще не можу прийняти, що все скінчилося</string>
+    <string name="ob_feeling_miss_them">Я сумую за ним щодня</string>
+    <string name="ob_feeling_moving_on">Я намагаюся рухатися далі</string>
+    <string name="ob_feeling_better">Мені стало трохи легше</string>
+    <string name="ob_feeling_new_chapter">Я готова до нового розділу</string>
+    <string name="ob_loop_title">Що найчастіше відбувається у важкий вечір?</string>
+    <string name="ob_loop_line">Позначте все, що вам знайоме.</string>
+    <string name="ob_loop_text">Хочу йому написати</string>
+    <string name="ob_loop_profile">Заходжу до нього в профіль</string>
+    <string name="ob_loop_replay">Прокручую, що пішло не так</string>
+    <string name="ob_loop_blame">Звинувачую себе</string>
+    <string name="ob_loop_hurts">Просто все болить</string>
+    <string name="ob_goal_title">Чого ви хочете від найближчих тижнів?</string>
+    <string name="ob_goal_line">Це можна змінити будь-коли в розділі «Ви». Від цього залежить, що ми показуємо — і чого не показуємо.</string>
+    <string name="ob_goal_edit_line">Від цього залежить, що ми показуємо — і чого не показуємо.</string>
+    <string name="ob_time_title">Скільки минуло від розставання?</string>
+    <string name="ob_time_line">Приблизно — нормально.</string>
+    <string name="ob_time_days">Дні</string>
+    <string name="ob_time_weeks">Кілька тижнів</string>
+    <string name="ob_time_months">Від місяця до трьох</string>
+    <string name="ob_time_longer">Довше</string>
+    <string name="ob_rule_title">Що вважається контактом для вас?</string>
+    <string name="ob_rule_line">Це ваше правило. Пізніше його можна змінити.</string>
+    <string name="ob_hardest_title">Коли найважче?</string>
+    <string name="ob_hardest_line">У цей час ми будемо м’якшими — і ніколи не пишемо вночі.</string>
+    <string name="ob_hardest_night">Пізно ввечері</string>
+    <string name="ob_hardest_mornings">Зранку</string>
+    <string name="ob_hardest_weekends">На вихідних</string>
+    <string name="ob_hardest_post">Коли він щось публікує</string>
+    <string name="ob_result_from_answers">За вашими відповідями</string>
+    <string name="ob_result_title">Ви на етапі «%1$s».</string>
+    <string name="ob_result_stage_of">%1$s, етап %2$d з %3$d</string>
+    <string name="ob_result_looks_like">Як це виглядає</string>
+    <string name="ob_obs_night">Ви сказали, що пізні вечори — найважча година.</string>
+    <string name="ob_obs_mornings">Ви сказали, що найважче зранку — у перші хвилини після пробудження.</string>
+    <string name="ob_obs_weekends">Ви сказали, що найважче на вихідних, коли в днів менше форми.</string>
+    <string name="ob_obs_post">Ви сказали, що найважче, коли він щось публікує. Це тригер, а не знак.</string>
+    <string name="ob_obs_text">Бажання написати йому тягне найгучніше. Хотіти — не те саме, що зробити.</string>
+    <string name="ob_obs_profile">Заходи в його профіль відчуваються як автоматизм. Це петля винагороди, а не слабкість.</string>
+    <string name="ob_obs_replay">Прокручуючи, що пішло не так, розум шукає відповідь — це не доказ вашої провини.</string>
+    <string name="ob_obs_blame">Зараз ви багато себе звинувачуєте. Цій частині потрібен м’якший голос.</string>
+    <string name="ob_obs_hurts">Коли болить одразу все — так і відчувається цей відрізок. Гучно буде не завжди.</string>
+    <string name="ob_obs_stage_feel">Мета зараз невелика: пережити сьогоднішній вечір. Розуміння прийде наступним.</string>
+    <string name="ob_obs_stage_understand">Ви починаєте бачити закономірність. Далі — помічати її, коли вона з’являється.</string>
+    <string name="ob_obs_stage_rebuild">Тепер є місце, щоб відбудувати свої вечори — по одному.</string>
+    <string name="ob_obs_stage_grow">Ви готові подумати, чого хочете далі — на своїх умовах.</string>
+    <string name="ob_result_tonight">Одна справа на сьогодні</string>
+    <string name="ob_result_tonight_line">Усе інше може почекати.</string>
+    <string name="ob_result_minutes">%1$d хв</string>
+    <string name="ob_task_phone">Віднесіть телефон до іншої кімнати на 30 хвилин.</string>
+    <string name="ob_task_write">Запишіть найгучнішу думку один раз у «Щоденник думок».</string>
+    <string name="ob_task_breathe">Подихайте хвилину перед сном.</string>
+    <string name="ob_result_not_therapy">Самодопомога, не терапія.</string>
+    <string name="ob_result_start">Почати із сьогоднішнього вечора</string>
+    <string name="ob_result_skip">Поки пропустити</string>
+    <string name="portrait_nav">Майбутнє кохання</string>
+    <string name="portrait_lead">Портрет кохання, яке вам пасує.</string>
+    <string name="portrait_body">Сім питань про те, як ви хочете, щоб з вами поводилися — а не про нього.</string>
+    <string name="portrait_duration">Близько 3 хвилин.</string>
+    <string name="portrait_what_you_get">Написаний портрет одного з чотирьох способів любити й того, на що варто дивитися. Без облич і без припущень про стать.</string>
+    <string name="portrait_plus_note_b">Безкоштовно: заголовок і перший абзац.</string>
+    <string name="portrait_plus_note">Повний портрет входить до Plus.</string>
+    <string name="portrait_scope">Вправа на роздуми, не передбачення. Самодопомога, не терапія.</string>
+    <string name="portrait_start">Почати питання</string>
+    <string name="portrait_step_of">%1$d з %2$d</string>
+    <string name="portrait_pick_closest">Оберіть найближче.</string>
+    <string name="portrait_waiting">Оберіть варіант, щоб продовжити</string>
+    <string name="portrait_write">Написати мій портрет</string>
+    <string name="portrait_loading_title">Пишемо ваш портрет</string>
+    <string name="portrait_loading_sub">Перетворюємо сім відповідей на один спосіб любити…</string>
+    <string name="portrait_stage1">З’ясовуємо, що вам потрібно</string>
+    <string name="portrait_stage2">Складаємо ваш профіль стосунків</string>
+    <string name="portrait_stage3">Добираємо слова</string>
+    <string name="portrait_match_type">ОДИН ІЗ ЧОТИРЬОХ СПОСОБІВ ЛЮБИТИ</string>
+    <string name="portrait_sec_qualities">На що дивитися</string>
+    <string name="portrait_sec_healthy">Як відчуватиметься здорове кохання</string>
+    <string name="portrait_sec_red_flags">Чого ви більше ніколи не хочете</string>
+    <string name="portrait_unlock_cap">Ми сказали про це до тесту. Портрет вище в будь-якому разі лишається вашим.</string>
+    <string name="portrait_result_footer">Вправа на роздуми, складена з ваших відповідей — не тест і не передбачення. Пройти знову можна будь-коли.</string>
+    <string name="portrait_finish">Завершити</string>
+    <string name="portrait_share">Поділитися портретом</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Відображення, а не передбачення.</string>
+    <string name="palm_body">Хіромантія — стара історія, а не передбачення. Ми використовуємо її як дзеркало: лінії це приводи подумати про те, як ви зближуєтеся і як довіряєте.</string>
+    <string name="palm_lines_caption">1 · Лінія серця — як ви любите.\n2 · Лінія голови — як ви вирішуєте.\n3 · Лінія життя — що дає вам опору.\nПісля читання натисніть на будь-яку лінію.</string>
+    <string name="palm_consent_b">Перш ніж завантажити:</string>
+    <string name="palm_consent">фотографія використовується один раз, щоб знайти лінії, і одразу після цього видаляється. Лишається тільки написане читання. Жоден сторонній сервіс її не зберігає.</string>
+    <string name="palm_plus_note_b">Безкоштовно: що відображає кожна з трьох ліній.</string>
+    <string name="palm_plus_note">Як вони читаються разом — частина Plus.</string>
+    <string name="palm_start">Я розумію — зробити фото</string>
+    <string name="palm_maybe_later">Можливо, пізніше</string>
+    <string name="palm_capture_lead">Помістіть долоню в рамку.</string>
+    <string name="palm_capture_body">М’яке рівне світло. Без тіней на лініях.</string>
+    <string name="palm_capture_hint">Пальці розслаблені, долоня пласка</string>
+    <string name="palm_left">Ліва долоня</string>
+    <string name="palm_right">Права долоня</string>
+    <string name="palm_either">Будь-яка</string>
+    <string name="palm_take_photo">Зробити фото</string>
+    <string name="palm_choose_photo">Обрати з галереї</string>
+    <string name="palm_used_once">Використовується один раз, щоб обвести лінії, потім видаляється. Лишається тільки написане читання.</string>
+    <string name="palm_review_title">Перевірте фото</string>
+    <string name="palm_review_sub">Переконайтеся, що долоню видно повністю.</string>
+    <string name="palm_use_photo">Використати це фото</string>
+    <string name="palm_retake">Перезняти</string>
+    <string name="palm_loading_title">Читаємо ваші лінії…</string>
+    <string name="palm_loading_sub">Це займе кілька митей. Це відображення, а не передбачення.</string>
+    <string name="palm_cancel_delete">Скасувати — видалити фото</string>
+    <string name="palm_stage_heart">Лінія серця</string>
+    <string name="palm_stage_heart_done">Лінію серця знайдено</string>
+    <string name="palm_stage_head">Лінія голови</string>
+    <string name="palm_stage_head_sub">Розмічаємо, як ви вирішуєте</string>
+    <string name="palm_stage_life">Лінія життя</string>
+    <string name="palm_stage_deleted">Фото видалено</string>
+    <string name="palm_stage_deleted_sub">Відбувається до того, як відкриється читання</string>
+    <string name="palm_result_lead">Три лінії, три питання про те, як ви любите.</string>
+    <string name="palm_result_sub">Фото видалено. Натисніть на лінію, щоб прочитати, що вона відображає.</string>
+    <string name="palm_line_heart">Лінія серця — як ви любите</string>
+    <string name="palm_line_head">Лінія голови — як ви вирішуєте</string>
+    <string name="palm_line_life">Лінія життя — що дає вам опору</string>
+    <string name="palm_part_of_plus">Входить до Plus</string>
+    <string name="palm_plus_together">Як три лінії говорять одна з одною</string>
+    <string name="palm_plus_question">Одне питання, з яким варто побути цього тижня</string>
+    <string name="palm_unlock">Відкрити з 3 днями безкоштовно</string>
+    <string name="palm_unlock_cap">Ми сказали про це до фотографії. Читання ліній вище в будь-якому разі лишаються вашими.</string>
+    <string name="palm_scope">Хіромантія — це історія, а не наука. Ми використовуємо її як набір приводів подумати. Самодопомога, не терапія.</string>
+    <string name="palm_error_refused">Не вдалося прочитати це фото.</string>
+    <string name="palm_error_refused_body">Спробуйте чіткіше фото розкритої долоні. Нічого не збережено.</string>
+    <string name="palm_error_network">Зв’язок перервався.</string>
+    <string name="palm_error_network_body">Нічого не збережено. Перевірте з’єднання й спробуйте ще раз.</string>
+    <string name="common_try_again">Спробувати знову</string>
+    <string name="fw_title">Знайти слова</string>
+    <string name="fw_history">Історія</string>
+    <string name="fw_start_h1">Для чого вам потрібні слова?</string>
+    <string name="fw_start_lede">Одна відповідь і варіанти за нею. Підібрано під вашу мету — зараз це %1$s.</string>
+    <string name="fw_mode_reply">Допоможіть відповісти</string>
+    <string name="fw_mode_reply_sub">Він написав. Не запускайте петлю заново.</string>
+    <string name="fw_mode_sayno">М’яко відмовити</string>
+    <string name="fw_mode_sayno_sub">Запрошення або «можемо поговорити?».</string>
+    <string name="fw_mode_close">Завершити розмову</string>
+    <string name="fw_mode_close_sub">Закінчити без сварки й без прочинених дверей.</string>
+    <string name="fw_mode_start">Почати розмову</string>
+    <string name="fw_mode_start_sub">Перший крок за тобою. Одне повідомлення, без тиску.</string>
+    <string name="fw_tone_title">Як ви хочете прозвучати</string>
+    <string name="fw_tone_warm">Тепло</string>
+    <string name="fw_tone_plain">Просто</string>
+    <string name="fw_tone_firm">Твердо</string>
+    <string name="fw_tone_note">Жодного «флірту», поки ваша мета — дистанція: коуч не писатиме принаду.</string>
+    <string name="fw_add_message">Додати повідомлення</string>
+    <string name="fw_input_h1">Що він сказав?</string>
+    <string name="fw_input_lede">Скриншот листування. Додайте все, що допоможе відповіді влучити в ціль.</string>
+    <string name="fw_add_screenshot">Додати скриншот</string>
+    <string name="fw_screenshot_note">Читається один раз, потім видаляється</string>
+    <string name="fw_screenshots_added">Додано скриншотів: %1$d · читаються один раз, потім видаляються</string>
+    <string name="fw_add_another">Додати ще</string>
+    <string name="fw_their_message">Його останнє повідомлення, текстом (необов’язково)</string>
+    <string name="fw_their_placeholder">іноді сумую за цим</string>
+    <string name="fw_context">Контекст (необов’язково)</string>
+    <string name="fw_context_placeholder">Хто він, що відбувається, чого ви хочете досягти.</string>
+    <string name="fw_kept_note">Зберігаються лише ваш запит і відповідь, в «Історії».</string>
+    <string name="fw_cta_waiting">Додайте його повідомлення</string>
+    <string name="fw_cta">Знайти слова</string>
+    <string name="fw_loading_title">Читаємо повідомлення…</string>
+    <string name="fw_loading_sub">Зазвичай кілька секунд. Пишемо відповіді, які звучать як ви.</string>
+    <string name="fw_error_unreadable">Не вдалося прочитати цей скриншот.</string>
+    <string name="fw_error_unreadable_body">Спробуйте чіткіше зображення або опишіть повідомлення текстом. Нічого не збережено.</string>
+    <string name="fw_error_network">Зв’язок перервався.</string>
+    <string name="fw_error_network_body">Ваше повідомлення й контекст у безпеці на цьому телефоні. Перевірте з’єднання й спробуйте ще раз.</string>
+    <string name="fw_result_h1">Один варіант відповіді · не надіслано</string>
+    <string name="fw_result_sub">Звідси нічого не надсилається. Оберіть те, що звучить як ви.</string>
+    <string name="fw_see_more">Показати ще %1$d</string>
+    <string name="fw_copy">Скопіювати відповідь</string>
+    <string name="fw_copied">Скопійовано. Вставте у свій чат.</string>
+    <string name="fw_dont_reply">Не відповідати · позначити як утриманий порив</string>
+    <string name="fw_history_lede">Що ви питали і що надіслали.</string>
+    <string name="fw_history_sub">Лише запити й відповіді. Скриншоти ніколи не зберігалися.</string>
+    <string name="fw_history_empty">Запитів поки немає.</string>
+    <string name="fw_history_empty_body">Відповідь з’явиться тут після першого запиту. Скриншоти — ніколи.</string>
+    <string name="fw_history_clear">Очистити…</string>
+    <string name="fw_history_clear_title">Очистити історію?</string>
+    <string name="fw_history_clear_body">Це видалить із цього телефона всі запити й відповіді.</string>
+    <string name="fw_history_clear_confirm">Очистити історію</string>
+    <string name="fw_history_keep">Залишити</string>
+    <string name="fw_outcome_copied">Скопійовано</string>
+    <string name="fw_outcome_not_copied">Не скопійовано</string>
+    <string name="fw_outcome_no_reply">Не відповіла · позначено як утриманий порив</string>
+    <string name="fw_find_something">Знайти слова для чогось</string>
+    <string name="pt_share_line">Тиждень закономірностей, збережено. Lovence — самодопомога після розставання.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d день без контакту, у загальний лік. Lovence.</item>
+        <item quantity="few">%1$d дні без контакту, у загальний лік. Lovence.</item>
+        <item quantity="many">%1$d днів без контакту, у загальний лік. Lovence.</item>
+        <item quantity="other">%1$d дня без контакту, у загальний лік. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Як працює коуч</string>
+    <string name="md_how_ai_body">Коли ви завершуєте запис у щоденнику, моделі, яка називає закономірність, надсилаються лише ситуація, думка й почуття. Більше нічого телефон не покидає, а скриншоти й фотографії ніколи не зберігаються. «Знайти слова» і Love Palm надсилають зображення один раз і лишають тільки текст, що повернувся. Коуч не зберігає про вас жодної пам’яті на сервері.</string>
+    <string name="roadmap_lens_sheet_body">Це випливає лише з того, що ви обрали в питанні «Що найчастіше відбувається у важкий вечір?» — бажання написати йому або заходи в його профіль. І те й інше вказує на те, що в тиші ви тягнетеся до контакту.</string>
+    <string name="roadmap_lens_sheet_note">Типи прив’язаності — це спосіб подивитися на закономірності в близькості, а не ярлик. Терапевт зможе розібрати це з вами як слід.</string>
+    <string name="cat_recovery_name">30-денний план дій</string>
+    <string name="cat_recovery_caption">30 днів · одна справа щовечора</string>
+    <string name="cat_recovery_about">Тридцять коротких уроків про те, з чого складається тяга до колишнього, і в кожному — одне невелике завдання на вечір.</string>
+    <string name="cat_recovery_tagline">Щовечора одна справа на 3–10 хвилин: прибрати телефон, одна хороша річ, одна звірка з реальністю.</string>
+    <string name="cat_ready_name">Коли будете готові</string>
+    <string name="cat_ready_caption">30 днів · коротке завдання щодня</string>
+    <string name="cat_ready_about">На випадок, коли побачення знову можливі: тридцять невеликих завдань про те, як зрозуміти, чого ви хочете, і сказати про це.</string>
+    <string name="cat_quest">Завдання</string>
+    <string name="cat_day_n">День %1$d</string>
+    <string name="cat_minutes">%1$d хв</string>
+    <string name="cat_steps_minutes">Кроків: %1$d · %2$d хв</string>
+    <string name="cat_level_stabilise">Стабілізуватися</string>
+    <string name="cat_level_understand">Зрозуміти себе</string>
+    <string name="cat_level_rebuild">Зібрати себе заново</string>
+    <string name="cat_level_forward">Іти далі</string>
+</resources>

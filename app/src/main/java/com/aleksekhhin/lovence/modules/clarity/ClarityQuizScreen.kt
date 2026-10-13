@@ -56,18 +56,25 @@ import com.aleksekhhin.lovence.ui.theme.AppSpacing
 import com.aleksekhhin.lovence.ui.theme.LovenceTheme
 import org.koin.compose.koinInject
 
-data class ClarityQ(val title: String, val sub: String? = null, val options: List<String> = emptyList(), val multi: Boolean = false, val none: Int? = null, val free: Boolean = false)
+data class ClarityQ(
+    @androidx.annotation.StringRes val title: Int,
+    @androidx.annotation.StringRes val sub: Int? = null,
+    @androidx.annotation.ArrayRes val options: Int? = null,
+    val multi: Boolean = false,
+    val none: Int? = null,
+    val free: Boolean = false,
+)
 
 val CLARITY_QUESTIONS = listOf(
-    ClarityQ("How long ago did you break up?", options = listOf("Less than a week ago", "1–4 weeks ago", "1–3 months ago", "More than 3 months ago")),
-    ClarityQ("Who ended it?", options = listOf("They did", "I did", "We decided together", "It’s complicated")),
-    ClarityQ("What was the main reason?", "The one that comes first.", listOf("We were overwhelmed by our problems", "One of us stopped feeling close", "Trust was broken", "We wanted different things", "It ended in the heat of the moment", "I’m not sure anymore", "Something else")),
-    ClarityQ("What changed for you since?", "Pick everything true.", listOf("I realised I still want the relationship", "I miss them but I’m unsure about going back", "I see our problems differently now", "I feel guilty", "I mostly feel lonely", "I question whether it was the right choice"), multi = true),
-    ClarityQ("What has happened since the breakup?", options = listOf("I texted or called them repeatedly", "I asked for another chance", "We got back together and broke up again", "We met or slept together", "They reached out first", "We’ve had calm conversations", "We’ve both kept some distance", "Nothing — we haven’t been in touch"), multi = true, none = 7),
-    ClarityQ("How do they respond to you now?", options = listOf("Warm and genuinely interested", "Normally — sometimes they initiate", "They respond, but I’m the one reaching out", "Cold or distant", "They ignore me", "They’ve asked me to leave them alone", "They’ve stopped replying", "I’ve chosen not to be in touch")),
-    ClarityQ("What are you hoping for right now?", options = listOf("The relationship back", "One calm conversation", "To apologise", "To know whether there’s still a chance", "Closure", "To stop thinking about them")),
-    ClarityQ("If they said they don’t want to get back together — could you accept it?", "Honest answer. It changes what we suggest.", listOf("Yes, even though it would hurt", "I think so, but it would be hard", "I’m not sure", "No, I’d keep trying")),
-    ClarityQ("What would need to change for it to be healthy?", "In your words.", free = true),
+    ClarityQ(R.string.cq_q1, options = R.array.cq_q1_options),
+    ClarityQ(R.string.cq_q2, options = R.array.cq_q2_options),
+    ClarityQ(R.string.cq_q3, R.string.cq_q3_sub, R.array.cq_q3_options),
+    ClarityQ(R.string.cq_q4, R.string.cq_q4_sub, R.array.cq_q4_options, multi = true),
+    ClarityQ(R.string.cq_q5, options = R.array.cq_q5_options, multi = true, none = 7),
+    ClarityQ(R.string.cq_q6, options = R.array.cq_q6_options),
+    ClarityQ(R.string.cq_q7, options = R.array.cq_q7_options),
+    ClarityQ(R.string.cq_q8, R.string.cq_q8_sub, R.array.cq_q8_options),
+    ClarityQ(R.string.cq_q9, R.string.cq_q9_sub, free = true),
 )
 
 /** PRD routing: Q6 "asked me to leave them alone" → boundary; Q6 cold/ignore/stopped or Q8 "keep trying" → notyet; else possible. */
@@ -104,13 +111,13 @@ fun ClarityQuizScreen(nav: NavigationManager = koinInject(), session: com.alekse
                 Column(Modifier.padding(horizontal = AppSpacing.md).padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Eyebrow(stringResource(R.string.cq_eyebrow), accent = true)
-                        PageHeader(qq.title, qq.sub)
+                        PageHeader(stringResource(qq.title), qq.sub?.let { stringResource(it) })
                     }
                     if (qq.free) {
-                        PaperTextField(free, { free = it }, label = qq.title, placeholder = stringResource(R.string.cq_free_placeholder), minLines = 4, maxLines = 7)
+                        PaperTextField(free, { free = it }, label = stringResource(qq.title), placeholder = stringResource(R.string.cq_free_placeholder), minLines = 4, maxLines = 7)
                         Text(stringResource(R.string.cq_free_hint), style = t.footnote, color = c.textMuted)
                     } else Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        qq.options.forEachIndexed { o, label ->
+                        qq.options?.let { androidx.compose.ui.res.stringArrayResource(it) }.orEmpty().forEachIndexed { o, label ->
                             val sel = o in answers.value[k]
                             OptionRow(label, sel, {
                                 val cur = answers.value[k]

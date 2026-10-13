@@ -65,3 +65,10 @@ interface ProgramDao {
     @Upsert suspend fun upsert(e: ProgramStateEntity)
     @Query("DELETE FROM program_state WHERE programId = :id") suspend fun deleteState(id: String)
 }
+
+@Dao
+interface FindWordsDao {
+    @Query("SELECT * FROM find_words_requests ORDER BY createdAt DESC") fun all(): Flow<List<com.aleksekhhin.lovence.data.entity.FindWordsRequestEntity>>
+    @Insert suspend fun insert(e: com.aleksekhhin.lovence.data.entity.FindWordsRequestEntity): Long
+    @Query("DELETE FROM find_words_requests") suspend fun clear()
+}

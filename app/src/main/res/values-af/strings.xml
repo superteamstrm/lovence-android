@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Terug</string>
+    <string name="common_clear">Maak skoon</string>
+    <string name="common_close">Maak toe</string>
+    <string name="common_edit">Wysig</string>
+    <string name="common_done">Klaar</string>
+    <string name="common_delete">Vee uit</string>
+    <string name="common_cancel">Kanselleer</string>
+    <string name="common_save">Stoor</string>
+    <string name="common_leave_quietly">Gaan stilletjies weg</string>
+    <string name="tab_home">Tuis</string>
+    <string name="tab_explore">Verken</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — ek wil vir hom skryf</string>
+    <string name="tab_profile">Profiel</string>
+    <string name="welcome_title">Welkom by Lovence.</string>
+    <string name="welcome_lede">’n Rustige plek vir die weke ná die uitmekaargaan: vanaand deurkom, die patroon verstaan, weer jouself word.</string>
+    <string name="welcome_scope">Selfhelp, nie terapie nie. Privaat by verstek. SOS en menslike hulp is altyd gratis.</string>
+    <string name="welcome_start">Begin</string>
+    <string name="welcome_have_account">Ek het reeds ’n rekening</string>
+    <string name="safety_title">Praat met ’n mens</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pouse</string>
+    <string name="sos_pause_h1">Kom ons haal eers net asem.</string>
+    <string name="sos_pause_lede">Jy hoef nou niks te besluit nie.</string>
+    <string name="breath_in">In</string>
+    <string name="breath_hold">Hou</string>
+    <string name="breath_out">Uit</string>
+    <string name="sos_pause_round_note">Dit was een rondte. Wat jy ook al nou voel, is reg.</string>
+    <string name="sos_pause_pause">Pouse</string>
+    <string name="sos_pause_resume">Gaan voort</string>
+    <string name="sos_pause_pause_a11y">Stop asemhaling</string>
+    <string name="sos_pause_resume_a11y">Hervat asemhaling</string>
+    <string name="sos_pause_skip">Slaan asemhaling oor</string>
+    <string name="sos_pause_calmer">Ek voel ’n bietjie kalmer</string>
+    <string name="sos_talk_human_instead">Praat eerder met ’n mens</string>
+    <string name="human_title">Praat met ’n mens</string>
+    <string name="human_lede">As vanaand swaarder is as die uitmekaargaan self, reik na iemand uit. Dit is gratis en vertroulik.</string>
+    <string name="human_988">Bel of skryf na 988</string>
+    <string name="human_988_sub">Krisislyn · VSA, 24 uur</string>
+    <string name="human_text">Stuur HOME na 741741</string>
+    <string name="human_text_sub">Crisis Text Line · VSA</string>
+    <string name="human_local">Vind hulp waar jy woon</string>
+    <string name="human_local_sub">Plaaslike lyne in jou land</string>
+    <string name="human_friend">Skryf vir iemand wat jy vertrou</string>
+    <string name="human_friend_sub">’n Vriendin, ’n broer of suster, enigiemand by wie jy veilig is</string>
+    <string name="human_footnote">Lovence is selfhelp, nie terapie of nooddienste nie. Die bronne wat gewys word, hang af van jou winkel se land en kan verander.</string>
+    <string name="leave_title">Jou brief is veilig</string>
+    <string name="leave_body">Dit is as ’n konsep gestoor en wag vir jou by Ongestuur.</string>
+    <string name="leave_leave">Gaan weg</string>
+    <string name="leave_keep_writing">Skryf verder</string>
+    <string name="sos_options_h1">Wil jy steeds vir hom skryf?</string>
+    <string name="sos_options_lede">Kies wat vandag help. Niks word van hier af gestuur nie.</string>
+    <string name="sos_opt_write">Skryf dit eerder hier</string>
+    <string name="sos_opt_write_sub">Dit bly by jou. Dit word nooit gestuur nie.</string>
+    <string name="sos_opt_sim">Kyk hoe dit sou afloop</string>
+    <string name="sos_opt_sim_sub">Die waarskynlikste weergawe van daardie gesprek.</string>
+    <string name="sos_opt_reasons">Herinner my hoekom dit geëindig het</string>
+    <string name="sos_opt_reasons_sub">Jou eie woorde, van ’n helderder dag af.</string>
+    <string name="sos_opt_breathe">Haal weer asem</string>
+    <string name="sos_opt_breathe_sub">Nog ’n minuut, sonder haas.</string>
+    <string name="sos_opt_human">Praat met ’n mens</string>
+    <string name="sos_opt_human_sub">Gratis, vertroulik, nou dadelik.</string>
+    <string name="sos_options_footnote">Selfhelp, nie terapie nie. Niks wat jy hier skryf, word gestuur nie.</string>
+    <string name="sos_vault_title">Ongestuur</string>
+    <string name="sos_vault_h1">Sê dit alles. Hier.</string>
+    <string name="sos_vault_lede">Jou boodskap sal nie gestuur word nie. Dit kry net ’n veilige plek om te bestaan.</string>
+    <string name="sos_vault_restored">Jou brief van %1$s is steeds hier.</string>
+    <string name="sos_vault_start_fresh">Begin van voor af</string>
+    <string name="sos_vault_field_label">Vir hom — word nooit gestuur nie</string>
+    <string name="sos_vault_placeholder">Ek begin en vee dit elke keer uit…</string>
+    <string name="sos_vault_private">Net jy kan dit lees · vee dit uit by Ongestuurde briewe</string>
+    <string name="sos_vault_cta_waiting">Skryf ’n reël sodat dit gestoor word</string>
+    <string name="sos_vault_cta">Los dit hier</string>
+    <string-array name="sos_vault_starters">
+        <item>Ek het jou nooit vertel</item>
+        <item>Ek mis</item>
+        <item>Dit maak my steeds seer dat</item>
+        <item>Ek wens jy het geweet</item>
+    </string-array>
+    <string name="sos_kept_h1">Goed. Moenie dit nou stuur nie.</string>
+    <string name="sos_kept_body">Jy het ’n pouse gekies in plaas van ’n reaksie. Dit verg krag — en dit tel, vandag en môre.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">drang teruggehou hierdie week</item>
+        <item quantity="other">drange teruggehou hierdie week</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">dag sonder kontak</item>
+        <item quantity="other">dae sonder kontak</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Gestoor by jou ongestuurde briewe (%1$d) ›</string>
+    <string name="sos_kept_done">Genoeg vir vandag</string>
+    <string name="sos_kept_write_another">Skryf nog een</string>
+    <string name="sos_kept_write_instead">Skryf dit eerder neer</string>
+    <string name="sos_letters_title">Ongestuurde briewe</string>
+    <string name="sos_letters_h1">Gehou, ongestuur.</string>
+    <string name="sos_letters_lede">Net jy kan hulle lees. Tik Wysig om enigeen uit te vee.</string>
+    <string name="sos_letters_empty">Nog niks gehou nie.</string>
+    <string name="sos_sim_title">Hoe dit sou afloop</string>
+    <string name="sos_sim_lede">Een manier waarop vanaand kon verloop.</string>
+    <string name="sos_sim_frame_label">Simulasie · niks word gestuur nie</string>
+    <string name="sos_sim_frame_a11y">Gesimuleerde gesprek, niks word gestuur nie</string>
+    <string name="sos_sim_q_title">Wil jy dit steeds stuur?</string>
+    <string name="sos_sim_q_body">Jy weet reeds hoe dit eindig. Jy hoef dit nie vanaand weer te beleef nie.</string>
+    <string name="sos_sim_keep_unsent">Nee — laat dit ongestuur bly</string>
+    <string name="sos_sim_talk">Ek moet met iemand praat</string>
+    <string name="sos_reasons_title">Hoekom dit geëindig het</string>
+    <string name="sos_reasons_empty_h1">Skryf dit neer terwyl dit helder is.</string>
+    <string name="sos_reasons_empty_lede">Op swaarder aande sal jy jou eie redes hier kry.</string>
+    <string name="sos_reasons_h1">Dit het jy op ’n helderder dag geskryf.</string>
+    <string name="sos_reasons_lede">Nie om wonde oop te maak nie — om te onthou dat jy redes gehad het.</string>
+    <string name="sos_reasons_written">Geskryf %1$s</string>
+    <string name="sos_reasons_add_more">+ Voeg nog een by vir volgende keer</string>
+    <string name="sos_reasons_add_first">Voeg jou eerste rede by</string>
+    <string name="sos_reasons_leave">Ek onthou. Ek los dit so.</string>
+    <string name="sos_reasons_add_title">Voeg ’n rede by</string>
+    <string name="sos_reasons_add_hint">Skryf dit neer terwyl dit helder is. Jy sal dit hier kry op swaarder aande.</string>
+    <string name="sos_reasons_add_label">Rede hoekom dit geëindig het</string>
+    <string name="sos_reasons_add_placeholder">Wat ek nie wil vergeet nie, is…</string>
+    <string name="common_see_more">Sien meer ›</string>
+    <string name="common_see_all">Sien alles ›</string>
+    <string name="common_change">verander</string>
+    <string name="stub_line">Hierdie skerm word later gebou.</string>
+    <string name="goal_distance">afstand</string>
+    <string name="goal_clarity">helderheid</string>
+    <string name="goal_unsure">ek weet nog nie</string>
+    <string name="goal_distance_title">Ek wil afstand van hom hê</string>
+    <string name="goal_clarity_title">Ek wil helderheid hê oor of ek moet teruggaan</string>
+    <string name="goal_unsure_title">Eerlik, ek weet nog nie</string>
+    <string name="goal_distance_detail">Ondersteuning, geen kontak nie, take vir vanaand</string>
+    <string name="goal_clarity_detail">’n Veertiendaagse helderheidsplan, eers ’n veiligheidstoets</string>
+    <string name="goal_unsure_detail">Ons begin daarmee om vanaand deur te kom</string>
+    <string name="nocontact_title">Geen kontak</string>
+    <string name="breathe_title">Haal asem</string>
+    <string name="roadmap_title">Die pad</string>
+    <string name="milestones_title">Mylpale</string>
+    <string name="programs_title">Programme</string>
+    <string name="course_title">Kursus</string>
+    <string name="journal_title">Gedagtedagboek</string>
+    <string name="patterns_title">Patrone</string>
+    <string name="notifications_title">Kennisgewings</string>
+    <string name="mydata_title">My data</string>
+    <string name="clarity_title">Helderheidsplan</string>
+    <string name="later_portrait">Portret van jou toekomstige liefde</string>
+    <string name="later_findwords">Vind die woorde</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Goeienaand, %1$s</string>
+    <string name="home_sub">Vandag is dit genoeg om dit net deur te kom.</string>
+    <string name="home_stage">Fase: %1$s</string>
+    <string name="home_programs_active">Aktiewe programme: %1$d</string>
+    <string name="home_roadmap_link">Die pad ›</string>
+    <string name="home_mood_question">Hoe gaan dit vandag met jou hart?</string>
+    <string name="home_mood_today">Jou hart vandag</string>
+    <string name="home_mood_change">verander</string>
+    <string name="mood_hopeful">Hoopvol</string>
+    <string name="mood_calm">Kalm</string>
+    <string name="mood_uncertain">Onseker</string>
+    <string name="mood_tired">Moeg</string>
+    <string name="mood_sad">Hartseer</string>
+    <string name="home_tonight">Vanaand</string>
+    <string name="home_all_programs">Alle programme</string>
+    <string name="home_space_for_you">’n Bietjie ruimte vir jou</string>
+    <string name="home_here_when">Ons is hier wanneer jy ons nodig het</string>
+    <string name="explore_optional">VERKEN · OPSIONEEL</string>
+    <string name="home_tail">Jy is genoeg.</string>
+    <string name="tool_text_your_ex">Skryf vir jou eks</string>
+    <string name="tool_text_your_ex_sub">Stop en vind die regte woorde</string>
+    <string name="tool_no_contact">Geen kontak</string>
+    <string name="tool_no_contact_sub">Neem ruimte, met ondersteuning</string>
+    <string name="tool_journal">Gedagtedagboek</string>
+    <string name="tool_journal_sub">Gee jou gedagtes ruimte · KGT</string>
+    <string name="tool_breathe">Haal asem</string>
+    <string name="tool_breathe_sub">60 sekondes, een knoppie</string>
+    <string name="tool_roadmap">Die pad</string>
+    <string name="tool_roadmap_sub">Fase: Voel · wat nou help</string>
+    <string name="tool_portrait">Portret van jou toekomstige liefde</string>
+    <string name="tool_portrait_sub">’n Bietjie ruimte om te droom</string>
+    <string name="tool_portrait_sub_plus">’n Bietjie ruimte om te droom · die uitslag is deel van Plus</string>
+    <string name="tool_findwords">Vind die woorde</string>
+    <string name="tool_findwords_sub">Wanneer jy nie weet wat om te antwoord nie</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">’n Weerspieëling, nie ’n voorspelling nie</string>
+    <string name="explore_sub">Alles hier, teen jou eie tempo.</string>
+    <string name="explore_goal_prefix">Georden volgens jou doel:</string>
+    <string name="explore_your_programs">Jou programme</string>
+    <string name="explore_tools">Gereedskap</string>
+    <string name="explore_mind_mood">Gemoed en stemming</string>
+    <string name="explore_clarity_hidden">Die helderheidsplan is versteek by jou doel. Verander jou doel by Jy om dit te sien.</string>
+    <string name="explore_tail">Niks hier is huiswerk nie.</string>
+    <string name="program_active">Aktief</string>
+    <string name="program_done_today">Vandag gedoen</string>
+    <string name="program_tonight">Vanaand</string>
+    <string name="profile_title">Jy</string>
+    <string name="profile_since">%1$s · by ons sedert %2$s</string>
+    <string name="profile_stage_line">Gevoelens lei nou. Dit is die swaarste stuk en dit gaan verby.</string>
+    <string name="profile_goal">Doel: %1$s</string>
+    <string name="profile_change_goal">verander doel</string>
+    <string name="profile_patterns">Jou patrone</string>
+    <string name="profile_full_report">Volle verslag ›</string>
+    <string name="profile_days_of_30">Dae sonder kontak uit die laaste 30: %1$d</string>
+    <string name="profile_to_next">Tot die volgende: %1$d</string>
+    <string name="profile_courses">Kursusse</string>
+    <string name="profile_courses_taken">Voltooide kursusse</string>
+    <string name="profile_saved">Gestoor vir later</string>
+    <string name="profile_account">Rekening</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktief · bestuur in Google Play</string>
+    <string name="profile_plus_inactive">Onaktief · kyk na pakkette</string>
+    <string name="profile_notifications_sub">Stil ure 22:00–08:00 · een per dag</string>
+    <string name="profile_mydata_sub">Uitvoer, uitvee en hoe lank elke gereedskapstuk dinge hou</string>
+    <string name="profile_safety">Hulpbronne</string>
+    <string name="profile_safety_sub">Praat met ’n mens · plaaslike lyne</string>
+    <string name="profile_support">Ondersteuning</string>
+    <string name="profile_tail">Selfhelp, nie terapie nie.</string>
+    <string name="common_continue">Gaan voort</string>
+    <string name="common_n_of_m">%1$d van %2$d</string>
+    <string name="nocontact_h1">Jy beskerm jou eie rus.</string>
+    <string name="nocontact_lede">Dae word kumulatief getel. Een oomblik vee nie jou vordering uit nie.</string>
+    <string name="nocontact_of_last_30">uit die laaste 30 dae</string>
+    <string name="nocontact_counter_sub">sonder kontak · langste streep %1$d dae · sedert %2$s</string>
+    <string name="nocontact_legend_free">sonder kontak</string>
+    <string name="nocontact_legend_urge">drang, teruggehou</string>
+    <string name="nocontact_legend_contact">kontak</string>
+    <string name="nocontact_next">Volgende: %1$d dae</string>
+    <string name="nocontact_to_go">nog %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — getel uit die totaal, nie uit die streep nie.</string>
+    <string name="nocontact_something_happened">Het iets gebeur?</string>
+    <string name="nocontact_had_urge">Ek het ’n drang gehad</string>
+    <string name="nocontact_had_contact">Ek het kontak gehad</string>
+    <string name="nocontact_log_note">Hoe dit ook al sy, dit is reg. Die aanteken maak die SOS-gereedskap oop as jy dit wil hê. Drange wat jy teruggehou het, tel vir jou, nooit teen jou nie.</string>
+    <string name="nocontact_what_counts">Wat as kontak tel</string>
+    <string name="nocontact_rule_profile">Om na sy profiel te kyk</string>
+    <string name="nocontact_rule_note">Om na sy profiel te kyk word as ’n drang aangeteken, nie as kontak nie — so het jy dit die eerste dag gekies.</string>
+    <string name="ncs_when_h1">Wanneer het jou afstand begin?</string>
+    <string name="ncs_when_lede">Die laaste keer toe julle kontak gehad het. Ongeveer is genoeg — die telling is kumulatief, nie ’n stophorlosie nie.</string>
+    <string name="ncs_prev_month">Vorige maand</string>
+    <string name="ncs_next_month">Volgende maand</string>
+    <string name="ncs_today">Vandag</string>
+    <string name="ncs_yesterday">Gister</string>
+    <string name="ncs_week_ago">’n Week gelede</string>
+    <string name="ncs_month_ago">Omtrent ’n maand</string>
+    <string name="ncs_dont_remember">Ek onthou nie</string>
+    <string name="ncs_rule_h1">Wat tel vir jou as kontak?</string>
+    <string name="ncs_rule_lede">Jou reël. Alles wat nie gemerk is nie, word as ’n drang aangeteken — vir jou, nooit teen jou nie.</string>
+    <string name="rule_messages">Boodskappe</string>
+    <string name="rule_calls">Oproepe</string>
+    <string name="rule_meeting">Ontmoeting</string>
+    <string name="rule_reacting">Reageer op sy plasings</string>
+    <string name="rule_profile">Om na sy profiel te kyk</string>
+    <string name="rule_profile_hint">Die meeste los dit as ’n drang</string>
+    <string name="ncs_rule_note">Geneem uit die inleidende vrae. Jy kan dit enige tyd op die Geen kontak-skerm verander.</string>
+    <string name="ncs_start_counting">Begin tel</string>
+    <string name="breathe_h1">Sestig sekondes. Een knoppie.</string>
+    <string name="breathe_ready">Gereed</string>
+    <string name="breathe_well_done">Mooi so.</string>
+    <string name="breathe_how_now">Hoe voel dit nou?</string>
+    <string name="breathe_left">%1$d s oor</string>
+    <string name="breathe_start">Begin</string>
+    <string name="breathe_again">Weer</string>
+    <string name="breathe_skip">Slaan oor</string>
+    <string name="breathe_static_version">Statiese weergawe</string>
+    <string name="breathe_animated_version">Geanimeerde weergawe</string>
+    <string name="roadmap_retake">Doen weer</string>
+    <string name="roadmap_h1">Waar jy is, in werkwoorde.</string>
+    <string name="roadmap_lede">Vyf toestande, nie ’n wedren nie. ’n Tree terug vir een dag is heeltemal gewoon.</string>
+    <string name="roadmap_here_since">hier sedert %1$s</string>
+    <string name="roadmap_feel_body">Gevoelens lei nou. Kennisgewings, herinneringe en stilte klink harder as wat hulle werklik is. Daar is niks met jou verkeerd nie — dit is die swaarste stuk en dit gaan verby.</string>
+    <string name="roadmap_what_helps">Wat nou help</string>
+    <string name="roadmap_tonight_task">Vanaand se taak · 30-dae-plan ›</string>
+    <string name="roadmap_the_path">Die pad</string>
+    <string name="roadmap_now">Nou</string>
+    <string name="roadmap_next">Volgende</string>
+    <string name="stage_feel">Voel</string>
+    <string name="stage_feel_sub">Om deur die drang te kom. Die tydseenheid is vanaand.</string>
+    <string name="stage_understand">Verstaan</string>
+    <string name="stage_understand_sub">Om die patroon te sien: wanneer dit tref en wat jy vir jouself sê.</string>
+    <string name="stage_rebuild">Herbou</string>
+    <string name="stage_rebuild_sub">Jou aande, jou plekke, jou mense — een vir een terug.</string>
+    <string name="stage_grow">Groei</string>
+    <string name="stage_grow_sub">Om te weet wat jy volgende keer wil hê en wat jy nie meer aanvaar nie.</string>
+    <string name="stage_open">Oopmaak</string>
+    <string name="stage_open_sub">Ruimte vir iemand nuut — op jou voorwaardes.</string>
+    <string name="stage_feel_line">Gevoelens lei nou. Dit is die swaarste stuk en dit gaan verby.</string>
+    <string name="stage_understand_line">Jy begin die patroon sien — wanneer dit tref en wat jy vir jouself sê.</string>
+    <string name="stage_rebuild_line">Jou aande, jou plekke en jou mense kom een vir een terug.</string>
+    <string name="stage_grow_line">Jy weet meer oor wat jy volgende keer wil hê — en wat jy nie sal aanvaar nie.</string>
+    <string name="stage_open_line">Daar is ruimte vir iemand nuut, op jou voorwaardes en teen jou tempo.</string>
+    <string name="roadmap_attachment">’n Blik deur gehegtheid</string>
+    <string name="roadmap_hypothesis">Hipotese</string>
+    <string name="roadmap_attachment_body">Jou antwoorde neig na die angstige: wanneer dit stil word, soek jy gerusstelling. Dit is ’n styl, nie ’n fout nie — en dit bepaal watter take ons eerste voorstel.</string>
+    <string name="roadmap_how_we_read">Hoe ons dit lees ›</string>
+    <string name="roadmap_talk_human">Praat met ’n mens ›</string>
+    <string name="milestones_h1">Getel uit die totaal.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d kontakvrye dag tot dusver. \'n Terugval laat die telling \'n dag lank wag — dit stuur jou nooit terug na nul nie.</item>
+        <item quantity="other">%1$d kontakvrye dae tot dusver. \'n Terugval laat die telling \'n dag lank wag — dit stuur jou nooit terug na nul nie.</item>
+    </plurals>
+    <string name="milestones_next">Volgende: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d van %2$d · ongeveer %3$d dag teen jou tempo</item>
+        <item quantity="other">%1$d van %2$d · ongeveer %3$d dae teen jou tempo</item>
+    </plurals>
+    <string name="milestones_tail">Geen mylpaal word ooit weggeneem nie.</string>
+    <string-array name="milestone_copy">
+        <item>Elke reis begin met een keuse.</item>
+        <item>\'n Volle week waarin jy jouself gekies het.</item>
+        <item>Jy bewys aan jouself dat jy dit kan doen.</item>
+        <item>\'n Volle maand op jou herstel gerig.</item>
+        <item>Jy leer om met helderheid te antwoord in plaas van met impuls.</item>
+        <item>Genesing word deel van jou daaglikse lewe.</item>
+        <item>Jy het \'n sterker fondament vir jou toekoms gebou.</item>
+        <item>Jou volharding het in blywende veerkrag verander.</item>
+        <item>Een jaar waarin jy jouself gekies het. Kyk hoe ver jy gekom het.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dae</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Dit word uit die totaal getel, so dit is vir altyd joune.</string>
+    <string name="milestone_since_day1">Sedert dag een</string>
+    <string name="milestone_next_line">Volgende: %1$s · %2$d dae teen jou tempo.</string>
+    <string name="milestone_keep_going">Hou aan</string>
+    <string name="milestone_share">Deel (sonder syfers oor hom)</string>
+    <string name="programs_h1">Een klein taak per dag.</string>
+    <string name="programs_lede">Elke program gee Tuis een taak. ’n Taak begin hier, binne die program.</string>
+    <string name="programs_active">Aktief</string>
+    <string name="programs_slots">%1$d van %2$d plekke</string>
+    <string name="programs_tonight_prefix">Vanaand:</string>
+    <string name="programs_paused">Op pouse</string>
+    <string name="programs_resume">Hervat</string>
+    <string name="programs_start">Begin ’n program</string>
+    <string name="programs_tail">Hoogstens drie op ’n slag. Minder is heeltemal reg.</string>
+    <string name="pd_why">Hoekom dit help</string>
+    <string name="pd_how">Hoe</string>
+    <string name="pd_start">Begin · %1$d min</string>
+    <string name="pd_not_tonight">Nie vanaand nie</string>
+    <string name="course_about">Oor die kursus</string>
+    <string name="course_steps">Stappe</string>
+    <string name="course_continue_step">Gaan voort · stap %1$d</string>
+    <string name="lesson_done_next">Klaar · volgende stap</string>
+    <string name="ntf_h1">Een per dag, nooit in die nag nie.</string>
+    <string name="ntf_lede">Dit is die verstek. Jy kan minder hê. Ons stuur nooit „jy gaan jou streep verloor“ nie — daar is geen streep om te verloor nie.</string>
+    <string name="ntf_quiet_hours">Stil ure</string>
+    <string name="ntf_quiet_sub">Niks kom in hierdie venster aan nie — ook nie die daaglikse taak nie</string>
+    <string name="ntf_from">Van</string>
+    <string name="ntf_until">Tot</string>
+    <string name="ntf_quiet_note">Jou swaarste uur is 22:00–23:59 — die venster dek dit. Die piek kom uit jou patroonverslag.</string>
+    <string name="ntf_what_you_get">Wat jy kry</string>
+    <string name="ntf_task">Vanaand se taak</string>
+    <string name="ntf_task_sub">Een reël om 21:30 · uit jou aktiewe programme</string>
+    <string name="ntf_checkin">Herinnering om in te teken</string>
+    <string name="ntf_checkin_sub">Net as jy die app nie teen 20:00 oopgemaak het nie</string>
+    <string name="ntf_milestones">Mylpale</string>
+    <string name="ntf_milestones_sub">Wanneer ’n kumulatiewe mylpaal bereik word</string>
+    <string name="ntf_coach">Afrigter se gedagtes</string>
+    <string name="ntf_coach_sub">’n Weeklikse nota oor patrone, Sondagoggend</string>
+    <string name="ntf_offers">Aanbiedings</string>
+    <string name="ntf_offers_sub">Plus-afslag. Standaard af.</string>
+    <string name="ntf_cap_note">Limiet: een kennisgewing per dag, wat ook al eerste kom. Mylpale tel nie by die limiet nie.</string>
+    <string name="ntf_tail">Jy kan alles afskakel en Lovence werk steeds.</string>
+    <string name="md_h1">Wat ons hou, en vir hoe lank.</string>
+    <string name="md_lede">Alles hieronder is joune. Voer dit uit, verkort dit of vee dit uit — per gereedskapstuk of alles op een slag.</string>
+    <string name="md_per_tool">Per gereedskapstuk</string>
+    <string name="md_tool_note">Tik ’n gereedskapstuk om te verkort hoe lank dit dinge hou, of om dit leeg te maak.</string>
+    <string name="md_tool_journal">Gedagtedagboek</string>
+    <string name="md_tool_journal_sub">%1$d inskrywings · bewaar totdat jy dit uitvee</string>
+    <string name="md_tool_letters">Ongestuurde briewe (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d briewe · nooit aan iemand gestuur nie</string>
+    <string name="md_tool_letters_sub_draft">%1$d briewe, 1 konsep · nooit aan iemand gestuur nie</string>
+    <string name="md_tool_reasons">Redes (Waarom dit geëindig het)</string>
+    <string name="md_tool_reasons_sub">%1$d redes · gewys op die swaarder aande</string>
+    <string name="md_tool_screenshots">Geselsskermkiekies (Vind die woorde)</string>
+    <string name="md_tool_screenshots_sub">Verwerk, daarna uitgevee</string>
+    <string name="md_tool_palm">Handpalmfoto\'s</string>
+    <string name="md_tool_palm_sub">Uitgevee ná die lesing; net die teks bly</string>
+    <string name="md_tool_mood">Stemming en inklokke</string>
+    <string name="md_tool_mood_sub">Dryf jou patroonverslag</string>
+    <string name="md_tool_nocontact">Geen Kontak-rekord</string>
+    <string name="md_tool_nocontact_sub">Dae, drange, kontak — net tellings</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d dae, %2$d drange, %3$d kontakte — net tellings</string>
+    <string name="md_kept_forever">Vir altyd</string>
+    <string name="md_kept_not">Nie bewaar nie</string>
+    <string name="md_kept_text_only">Net teks</string>
+    <string name="md_kept_12_months">12 maande</string>
+    <string name="md_export_subject">Lovence-uitvoer</string>
+    <string name="cd_d1_title">Waarom die drang om te sms so sterk voel.</string>
+    <string name="cd_d1_sub">Insigpouse · 2 min</string>
+    <string name="cd_d1_p1">Ná \'n breuk — of die einde van \'n situationship — bly jou brein die aandag, boodskappe en klein belonings verwag waaraan dit gewoond was. Wanneer dit wegval, voel die kontras soos \'n val.</string>
+    <string name="cd_d1_p2">Dis een rede waarom dit amper outomaties kan voel om hul profiel te gaan kyk of te wil sms.</string>
+    <string name="cd_d1_p3">Jy hoef nie op die gevoel te reageer vir dit om verby te gaan nie.</string>
+    <string-array name="cd_d1_tags">
+        <item>Om te weet of hulle my mis</item>
+        <item>Om op te hou kyk</item>
+        <item>Om reg te voel</item>
+    </string-array>
+    <string name="cd_d2_title">Sorteer die herinneringe.</string>
+    <string name="cd_d2_sub">Werklikheidstoets · een herinnering op \'n slag</string>
+    <string name="cd_d2_lede">Jou gedagtes speel die goeie dele oor en knip weg wat seergemaak het. Sit elke herinnering waar dit regtig hoort.</string>
+    <string-array name="cd_memories">
+        <item>Sondagoggende</item>
+        <item>Hoe hulle vir my grappe gelag het</item>
+        <item>Om iemand se mens te wees</item>
+        <item>Ure wag vir \'n antwoord</item>
+        <item>Om te hoor ek is “te veel”</item>
+    </string-array>
+    <string name="cd_d3_title">Skryf alles wat jy wens jy kon sê.</string>
+    <string name="cd_d3_sub">Loslaatboodskap · dit word nie gestuur nie. Dit gee die gevoel \'n veilige plek om te bestaan.</string>
+    <string name="cd_d4_title">Een oomblik wat jy wens jy kon oordoen.</string>
+    <string name="cd_d4_sub">Nie om jouself te blameer nie. Om te sien wat jy anders sou doen.</string>
+    <string name="cd_d4_ph1">Die aand toe ek ses boodskappe agtermekaar gestuur het…</string>
+    <string name="cd_d4_ph2">Om \'n antwoord voor middernag te eis</string>
+    <string name="cd_d4_ph3">Sê een keer dat ek seer het — en sit die foon neer</string>
+    <string name="cd_d14_title">\'n Brief aan jou Dag 1-self.</string>
+    <string name="cd_d14_sub">Wat wil jy hê moet Dag 1-jy weet?</string>
+    <string name="cd_d14_example">Om te weet of hulle nog aan my dink</string>
+    <string name="common_tonight">Vanaand</string>
+    <string name="common_today">Vandag</string>
+    <string name="cr_line_respond">Hoe hulle nou reageer</string>
+    <string name="cr_line_accept_no">As hulle nee gesê het</string>
+    <string name="cr_line_reason">Die hoofrede</string>
+    <string name="cr_note_respect">Om dit te respekteer is deel van loslaat.</string>
+    <string name="cr_note_reaching_out">Jy is die een wat uitreik.</string>
+    <string name="cr_note_loop">Dis die kringloop om eerste uit te stap.</string>
+    <string name="cr_note_four_days">Vier dae van die plan gaan eerste hieraan.</string>
+    <string name="cq_q1">Hoe lank gelede het julle uitmekaargegaan?</string>
+    <string-array name="cq_q1_options">
+        <item>Minder as \'n week gelede</item>
+        <item>1–4 weke gelede</item>
+        <item>1–3 maande gelede</item>
+        <item>Meer as 3 maande gelede</item>
+    </string-array>
+    <string name="cq_q2">Wie het dit beëindig?</string>
+    <string-array name="cq_q2_options">
+        <item>Hulle</item>
+        <item>Ek</item>
+        <item>Ons het saam besluit</item>
+        <item>Dis ingewikkeld</item>
+    </string-array>
+    <string name="cq_q3">Wat was die hoofrede?</string>
+    <string name="cq_q3_sub">Die een wat eerste opkom.</string>
+    <string-array name="cq_q3_options">
+        <item>Ons probleme was te veel vir ons</item>
+        <item>Een van ons het opgehou naby voel</item>
+        <item>Vertroue is gebreek</item>
+        <item>Ons wou verskillende dinge hê</item>
+        <item>Dit het in die hitte van die oomblik geëindig</item>
+        <item>Ek weet nie meer nie</item>
+        <item>Iets anders</item>
+    </string-array>
+    <string name="cq_q4">Wat het sedertdien vir jou verander?</string>
+    <string name="cq_q4_sub">Kies alles wat waar is.</string>
+    <string-array name="cq_q4_options">
+        <item>Ek het besef ek wil die verhouding nog hê</item>
+        <item>Ek mis hulle, maar ek is onseker oor teruggaan</item>
+        <item>Ek sien ons probleme nou anders</item>
+        <item>Ek voel skuldig</item>
+        <item>Ek voel meestal eensaam</item>
+        <item>Ek twyfel of dit die regte keuse was</item>
+    </string-array>
+    <string name="cq_q5">Wat het sedert die breuk gebeur?</string>
+    <string-array name="cq_q5_options">
+        <item>Ek het hulle herhaaldelik gesms of gebel</item>
+        <item>Ek het om nog \'n kans gevra</item>
+        <item>Ons het weer bymekaargekom en weer uitmekaargegaan</item>
+        <item>Ons het mekaar gesien of saam geslaap</item>
+        <item>Hulle het eerste uitgereik</item>
+        <item>Ons het kalm gesprekke gehad</item>
+        <item>Ons het albei bietjie afstand gehou</item>
+        <item>Niks — ons was nie in kontak nie</item>
+    </string-array>
+    <string name="cq_q6">Hoe reageer hulle nou op jou?</string>
+    <string-array name="cq_q6_options">
+        <item>Warm en opreg geïnteresseerd</item>
+        <item>Normaal — soms begin hulle</item>
+        <item>Hulle antwoord, maar ek is die een wat uitreik</item>
+        <item>Koud of afsydig</item>
+        <item>Hulle ignoreer my</item>
+        <item>Hulle het my gevra om hulle uit te los</item>
+        <item>Hulle het opgehou antwoord</item>
+        <item>Ek het gekies om nie in kontak te wees nie</item>
+    </string-array>
+    <string name="cq_q7">Waarop hoop jy nou?</string>
+    <string-array name="cq_q7_options">
+        <item>Die verhouding terug</item>
+        <item>Een kalm gesprek</item>
+        <item>Om verskoning te vra</item>
+        <item>Om te weet of daar nog \'n kans is</item>
+        <item>Afsluiting</item>
+        <item>Om op te hou aan hulle dink</item>
+    </string-array>
+    <string name="cq_q8">As hulle sê hulle wil nie weer bymekaarkom nie — sou jy dit kon aanvaar?</string>
+    <string name="cq_q8_sub">Eerlike antwoord. Dit verander wat ons voorstel.</string>
+    <string-array name="cq_q8_options">
+        <item>Ja, al sou dit seermaak</item>
+        <item>Ek dink so, maar dit sou swaar wees</item>
+        <item>Ek is nie seker nie</item>
+        <item>Nee, ek sou aanhou probeer</item>
+    </string-array>
+    <string name="cq_q9">Wat sou moes verander om dit gesond te maak?</string>
+    <string name="cq_q9_sub">In jou eie woorde.</string>
+    <string name="cdf_day_eyebrow">Dag %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Wanneer %1$s, sal ek %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Dae 1–4 · Breek die kringloop.</item>
+        <item>Dae 5–9 · Sien dit helder.</item>
+        <item>Dae 10–14 · Kies.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Geen kontak terwyl jy kyk nie. Kyk die werklike breuk in die oë, erken jou aandeel.</item>
+        <item>Werklikheidstoetse, wederkerigheid, jou bedoelings.</item>
+        <item>Oorleef die stilte, een boodskap as jy nog wil, moenie die antwoord jaag nie.</item>
+    </string-array>
+    <string name="cl_phase_break">Breek die kringloop.</string>
+    <string name="cl_phase_see">Sien dit helder.</string>
+    <string name="cl_phase_choose">Kies.</string>
+    <string-array name="cl_yes_no">
+        <item>Ja</item>
+        <item>Nee</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Ja</item>
+        <item>Ek is nie seker nie</item>
+        <item>Nee</item>
+    </string-array>
+    <string name="cl_d1_title">Breek die kontakkringloop</string>
+    <string name="cl_d1_sub">Waarom die drang om te sms so sterk voel</string>
+    <string name="cl_d2_title">Kyk die werklike breuk in die oë</string>
+    <string name="cl_d3_title">Liefde of vrees?</string>
+    <string name="cl_d4_title">Erken jou aandeel</string>
+    <string name="cl_d5_title">Respekteer die grens</string>
+    <string name="cl_d5_q1">Het jou eks jou gevra om hulle ruimte te gee of op te hou kontak maak?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Ja</item>
+        <item>Nee</item>
+        <item>Ek is nie seker nie</item>
+    </string-array>
+    <string name="cl_d5_q2">Is jy tans geblokkeer?</string>
+    <string name="cl_d5_q3">Het hulle jou duidelik gesê die verhouding is verby?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Ja</item>
+        <item>Nee</item>
+        <item>Dit was onduidelik</item>
+    </string-array>
+    <string name="cl_d5_insight">Angs soek sekerheid.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Verwerping en onsekerheid kan verwerpingsensitiwiteit aanskakel, en dan voel \'n antwoord dringend nodig.</item>
+        <item>Jou brein sê dalk vir jou: “As ek net nog een ding kon verduidelik…”</item>
+        <item>Maar nog \'n boodskap kan nie wedersydse belangstelling skep nie. \'n Grens is nie iets wat jy moet oplos nie.</item>
+    </string-array>
+    <string name="cl_d5_done">Dag 5 voltooi</string>
+    <string name="cl_d5_done_body">Om te weet waar die grens lê, is die eerste stap om dit te respekteer.</string>
+    <string name="cl_d6_title">Maak verandering werklik</string>
+    <string name="cl_d6_insight">“Ek sal verander” is nie \'n plan nie.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Werklike verandering is spesifiek.</item>
+        <item>In plaas daarvan om te belowe om \'n heeltemal ander mens te word, besluit wat jy werklik gaan doen wanneer dieselfde situasies weer gebeur.</item>
+    </string-array>
+    <string name="cl_d6_done">Dag 6 voltooi</string>
+    <string name="cl_d6_done_body">Jy het “Ek sal verander” verander in iets wat jy werklik anders kan doen.</string>
+    <string name="cl_d7_title">Jou eerste werklikheidstoets</string>
+    <string name="cl_d7_q1">Wil jy hierdie spesifieke verhouding nog terughê?</string>
+    <string name="cl_d7_q2">Sou jy “nee” kon aanvaar sonder om hul gedagtes te probeer verander?</string>
+    <string name="cl_d7_insight">Afstand is nie \'n truuk om iemand jou te laat mis nie.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Geen kontak gee jou emosionele stelsel tyd om te bedaar, sodat jy die verhouding helderder kan sien.</item>
+        <item>Die doel is nie: “Hoe kry ek hulle terug?” nie</item>
+        <item>Dit is: “Kan ek my volgende besluit sonder paniek neem?”</item>
+    </string-array>
+    <string name="cl_d7_done">Dag 7 voltooi</string>
+    <string name="cl_d7_done_body">Een week in — jy sien wat werklik verander het, nie net wat jy hoop het nie.</string>
+    <string name="cl_d8_title">Kyk vir wederkerigheid</string>
+    <string name="cl_d8_q1">Sedert die breuk, het hulle…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>My eerste gekontak</item>
+        <item>Oor my lewe gevra</item>
+        <item>Gesprekke aan die gang gehou</item>
+        <item>Voorgestel om my te sien</item>
+        <item>Warm gereageer</item>
+        <item>Kortaf gereageer</item>
+        <item>My geïgnoreer</item>
+        <item>My gevra om hulle nie te kontak nie</item>
+    </string-array>
+    <string name="cl_d8_insight">Hoop is \'n gevoel. Wederkerigheid is gedrag.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Dit tel veral ná \'n situationship, waar die onsekerheid self die band ongewoon intens kan laat voel.</item>
+        <item>In plaas daarvan om te vra: “Hou hulle in die geheim nog van my?”\nkyk na: Wie begin? Wie vra vrae? Wie maak planne? Wie hou die band lewend?</item>
+        <item>Wedersydse belangstelling wys uiteindelik in gedrag.</item>
+    </string-array>
+    <string name="cl_d8_done">Dag 8 voltooi</string>
+    <string name="cl_d8_done_body">Jy leer om gedrag te lees in plaas van jou pad na \'n antwoord te hoop.</string>
+    <string name="cl_d9_title">Toets jou bedoelings</string>
+    <string name="cl_d9_q1">Hoekom wil jy uitreik?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Ek wil weer verbind</item>
+        <item>Ek wil verskoning vra</item>
+        <item>Ek het afsluiting nodig</item>
+        <item>Ek wil weet of hulle my mis</item>
+        <item>Ek wil nog \'n kans hê</item>
+        <item>Hulle het my eerste gekontak</item>
+    </string-array>
+    <string name="cl_d9_q2">Wat wil jy hê moet hulle voel nadat hulle jou boodskap gelees het?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Veilig om te antwoord</item>
+        <item>Nuuskierig</item>
+        <item>Bemind</item>
+        <item>Skuldig</item>
+        <item>Bang om my te verloor</item>
+        <item>Verstaan</item>
+    </string-array>
+    <string name="cl_d9_q3">Sou jy reg wees as hulle dit lees en nooit antwoord nie?</string>
+    <string name="cl_d9_insight">\'n Boodskap kan kalm lyk en steeds druk dra.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Druk kan insluip deur skuld, deur emosionele onderhandeling of deur iemand verantwoordelik te maak vir hoe jy voel.</item>
+        <item>\'n Veilige poging om weer te verbind laat ruimte vir een moontlikheid: hulle mag kies om nie weer te verbind nie.</item>
+    </string-array>
+    <string name="cl_d9_done">Dag 9 voltooi</string>
+    <string name="cl_d9_done_body">Om nou jou bedoelings te toets, beteken minder spyt oor wat jy later stuur.</string>
+    <string name="cl_d10_title">Oorleef die stilte</string>
+    <string name="cl_d10_timer">Moenie 90 sekondes lank iets doen nie.</string>
+    <string name="cl_d10_timer_sub">Laat die ongemak daar wees sonder om dit te probeer regmaak.</string>
+    <string name="cl_d10_q1">Waar voel jy die ongemak die meeste?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Bors</item>
+        <item>Maag</item>
+        <item>Keel</item>
+        <item>Oral</item>
+        <item>Ek is nie seker nie</item>
+    </string-array>
+    <string name="cl_d10_q2">Wat kan jou help om deur die drang te kom sonder om uit te reik?</string>
+    <string name="cl_d10_q2_sub">Kies wat jy werklik sou doen.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Sit my foon weg</item>
+        <item>Gaan stap</item>
+        <item>Luister na musiek</item>
+        <item>Sms eerder \'n vriend</item>
+        <item>Skryf in Ongestuurde boodskappe</item>
+        <item>Gebruik SOS</item>
+        <item>Gaan stort</item>
+        <item>Gaan slaap sonder om weer te kyk</item>
+    </string-array>
+    <string name="cl_d10_insight">Stilte skep \'n inligtingsgaping. En jou brein haat inligtingsgapings.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Wanneer iemand wat emosioneel belangrik is nie antwoord nie, kan onsekerheid herkouing aanskakel — herhaaldelik kyk, ontleed en verklarings verbeel.</item>
+        <item>Om nog \'n antwoord te probeer kry, kan daardie angs tydelik stil maak.</item>
+        <item>Om te leer leef met nie weet nie, gee die beheer aan jou terug.</item>
+    </string-array>
+    <string name="cl_d10_done">Dag 10 voltooi</string>
+    <string name="cl_d10_done_body">Jy het deur die stilte gekom sonder dat nog \'n antwoord nodig was om reg te voel.</string>
+    <string name="cl_d11_title">Is jy gereed?</string>
+    <string name="cl_d11_q1">Het hulle jou gevra om hulle nie te kontak nie?</string>
+    <string name="cl_d11_q2">Is jy geblokkeer?</string>
+    <string name="cl_d11_q3">Sou jy geen antwoord kon aanvaar?</string>
+    <string name="cl_d11_q4">Sou jy \'n direkte “nee” kon aanvaar?</string>
+    <string name="cl_d11_q5">Sou jy ná een boodskap kon ophou?</string>
+    <string name="cl_d11_q6">Reik jy uit om te verbind — of om jou angs te stil?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Om te verbind</item>
+        <item>Meestal om beter te voel</item>
+        <item>Ek is nie seker nie</item>
+    </string-array>
+    <string name="cl_d11_insight">Om gereed te wees om uit te reik gaan nie oor onbevrees wees nie.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Dit beteken jy kan kontak maak sonder dat \'n bepaalde antwoord nodig is om reg te voel.</item>
+        <item>Om weer te verbind verg twee mense wat albei vry is om dit te kies.</item>
+    </string-array>
+    <string name="cl_d11_done">Dag 11 voltooi</string>
+    <string name="cl_d11_done_body">Jy weet nou eerlik of jy gereed is om uit te reik.</string>
+    <string name="cl_d12_title">Een boodskap. Dis al.</string>
+    <string name="cl_d12_sub">Net as dae 1–11 steeds ja sê</string>
+    <string name="cl_d12_done">Dag 12 voltooi</string>
+    <string name="cl_d12_done_body">Watter pad hierdie dag ook al gevat het, jou deel daaraan is klaar.</string>
+    <string name="cl_d13_title">Moenie die antwoord jaag nie</string>
+    <string name="cl_d13_q1">Wat het gebeur?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Hulle het warm geantwoord</item>
+        <item>Hulle het neutraal geantwoord</item>
+        <item>Hulle het koud geantwoord</item>
+        <item>Hulle het gesê hulle wil nie kontak hê nie</item>
+        <item>Hulle het nie geantwoord nie</item>
+    </string-array>
+    <string name="cl_d13_insight">Jou brein sal leidrade in antwoorde wil verander.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Ná \'n breuk — veral ná \'n onsekere situationship — kan klein seine baie groter voel as wat hulle werklik is.</item>
+        <item>Hoekom het hulle so lank gevat? Hoekom daardie emoji? Hoekom het hulle my niks gevra nie?</item>
+        <item>Dis jou brein wat onsekerheid probeer oplos. Soek patrone, nie leidrade nie.</item>
+    </string-array>
+    <string name="cl_d13_done">Dag 13 voltooi</string>
+    <string name="cl_d13_done_body">Jy het die situasie gelees in plaas van \'n duideliker antwoord te jaag.</string>
+    <string name="cl_d14_title">Kies wat volgende gebeur</string>
+    <string name="clr_d3_fear_title">Vrees vir verlies</string>
+    <string name="clr_d3_fear_p1">Wat jou terugtrek, lyk minder na liefde vir wie hulle is en meer na vrees vir wat loslaat sou beteken — alleen wees, oorbegin, of die toekoms verloor wat jy jou voorgestel het.</string>
+    <string name="clr_d3_love_title">Emosionele gehegtheid</string>
+    <string name="clr_d3_love_p1">Daar is werklike liefde en verbondenheid in hoekom jy dit terug wil hê — maar gehegtheid word dikwels die sterkste net wanneer dit bedreig word, so dit loon om te kyk of die verhouding self, en nie net die band nie, gewerk het.</string>
+    <string name="clr_d3_mixed_title">Liefde en vrees is vermeng</string>
+    <string name="clr_d3_mixed_p1">Albei trek nou omtrent ewe hard aan jou — egte liefde vir hulle, en vrees vir wat dit sou beteken om hulle te verloor. Om die twee uitmekaar te haal, is waarvoor die volgende paar dae is.</string>
+    <string name="clr_d5_clear_title">Hul grens is duidelik.</string>
+    <string name="clr_d5_clear_p1">Om weer uit te reik sou nie verbinding skep nie. Op die oomblik is die respekvolle volgende stap om hulle ruimte te gee.</string>
+    <string name="clr_d5_open_title">Daar is geen uitdruklike geen-kontak-grens nie.</string>
+    <string name="clr_d5_open_p1">Dit beteken nie jy moet nou al uitreik nie. Jy het nog tyd om te besluit of kontak vir julle albei gesond sou wees.</string>
+    <string name="clr_d8_strong_title">Sterk tekens van wederkerigheid</string>
+    <string name="clr_d8_strong_p1">Hulle wys dit in gedrag, nie net in woorde nie — hulle begin, hulle vra, hulle bly betrokke.</string>
+    <string name="clr_d8_low_title">Min wederkerigheid op die oomblik</string>
+    <string name="clr_d8_low_p1">Wat jy nou sien, lyk nie na wedersydse belangstelling nie — dis inligting, nie \'n oordeel oor jou nie.</string>
+    <string name="clr_d8_mixed_title">Gemengde seine</string>
+    <string name="clr_d8_mixed_p1">Daar is \'n mate van betrokkenheid, maar dit is nog nie bestendig genoeg om as duidelike wederkerigheid te lees nie.</string>
+    <string name="clr_d9_pressure_title">Jy hoop dalk die boodskap verander hul besluit.</string>
+    <string name="clr_d9_pressure_p1">Dis die moeite werd om dit raak te sien voordat jy iets skryf — \'n boodskap wat iemand se gedagtes wil verander, voel vir hulle selde veilig.</string>
+    <string name="clr_d9_connection_title">Jy soek verbinding.</string>
+    <string name="clr_d9_connection_p1">Dis \'n gesonder plek om van af uit te reik as die meeste.</string>
+    <string name="clr_d9_reassurance_title">Jy soek dalk nog gerusstelling.</string>
+    <string name="clr_d9_reassurance_p1">Dis normaal ná \'n breuk — wees net eerlik met jouself oor wat jy nou werklik nodig het.</string>
+    <string name="clr_d11_ready_title">Jy is dalk gereed vir een respekvolle poging.</string>
+    <string name="clr_d11_ready_p1">Gereed wees beteken nie onbevrees wees nie — dit beteken jy kan uitreik sonder dat \'n bepaalde antwoord nodig is om reg te voel.</string>
+    <string name="clr_d11_notready_title">Jy is nog nie gereed om uit te reik nie.</string>
+    <string name="clr_d11_notready_boundary">Hulle het om ruimte gevra, of jy is geblokkeer — dis \'n duidelike sein, nie iets om omheen te werk nie.</string>
+    <string name="clr_d11_notready_silence">Stilte voel steeds na iets wat jy sou moes regmaak.</string>
+    <string name="clr_d12_hold_title">Om nie te stuur nie is ook \'n keuse</string>
+    <string name="clr_d12_hold_boundary">Op die oomblik is daar \'n duidelike sein dat kontak nie welkom is nie. Om \'n boodskap te stuur sou nie verbinding wees nie — dit sou \'n grens oorskry wat hulle reeds gestel het.</string>
+    <string name="clr_d12_hold_notready">Jy is nog nie heeltemal gereed vir watter antwoord ook al terugkom nie. \'n Boodskap wat voor daardie gereedheid gestuur word, skep gewoonlik meer angs, nie meer helderheid nie.</string>
+    <string name="clr_d12_hold_p2">Om vir die regte oomblik te wag is nie vermyding nie. \'n Boodskap wat gestuur word om jou eie angs te stil, klink selde kalm vir die ander persoon.</string>
+    <string name="clr_d12_send_title">Een boodskap. Dis al.</string>
+    <string name="clr_d12_send_p1">Stuur een boodskap. Moenie dadelik daarna bel nie. Moenie nog \'n verduideliking stuur nie. Moenie vra hoekom hulle nie geantwoord het nie. Gee hulle ruimte om te besluit.</string>
+    <string name="clr_d12_msg_apology">Hallo, [Naam]. Ek het gedink oor wat gebeur het, en ek verstaan dat ek jou seergemaak het. Ek verwag nie \'n antwoord nie en ek wil jou nie onder druk plaas nie. Ek wou net opreg verskoning vra en verantwoordelikheid vir my deel vat.</string>
+    <string name="clr_d12_msg_they_first">Hallo. Dankie dat jy uitgereik het. Dis goed om van jou te hoor. Ek het ook tyd gehad om te dink, en ek sal oop wees om kalm te gesels, sonder druk en sonder om iets te jaag.</string>
+    <string name="clr_d12_msg_default">Hallo, [Naam]. Ek het tyd gevat om te dink oor wat gebeur het en oor my deel daarin. Ek wil jou nie onder druk plaas of jou gedagtes verander nie. As jy ooit oop sou wees om te gesels, sal ek ook daarvoor oop wees. Indien nie, verstaan ek dit en sal ek dit respekteer.</string>
+    <string name="clr_d12_send_p3">Om die boodskap te stuur beteken om beheer oor wat volgende gebeur, te laat vaar. Jou deel eindig wanneer die boodskap gestuur is.</string>
+    <string name="clr_d13_warm_title">Hulle is by die band betrokke.</string>
+    <string name="clr_d13_warm_p1">Moenie dadelik in \'n gesprek oor die verhouding inhardloop nie.</string>
+    <string name="clr_d13_neutral_title">Hulle het geantwoord, maar hul bedoelings is nog onduidelik.</string>
+    <string name="clr_d13_neutral_p1">Volg hul tempo in plaas daarvan om meer nabyheid te probeer skep.</string>
+    <string name="clr_d13_cold_title">Hul antwoord dui daarop dat hulle meer afstand nodig het.</string>
+    <string name="clr_d13_cold_p1">Moenie \'n koue antwoord in \'n warme probeer verander nie.</string>
+    <string name="clr_d13_no_title">Hulle het jou \'n duidelike antwoord gegee.</string>
+    <string name="clr_d13_no_p1">Om dit te respekteer is die volgende stap.</string>
+    <string name="clr_d13_silence_title">Stilte is ook inligting.</string>
+    <string name="clr_d13_silence_p1">Moenie nog \'n boodskap stuur om helderheid af te dwing nie.</string>
+    <string name="clr_d14_warm_title">Vat dit stadig</string>
+    <string name="clr_d14_warm_p1">Daar is tekens van wedersydse belangstelling. Moenie terughardloop in die ou verhouding nie. Laat julle albei deur dade wys of iets gesonder kan groei.</string>
+    <string name="clr_d14_warm_cta">Gaan versigtig voort</string>
+    <string name="clr_d14_neutral_title">Laat hul dade die helderheid bring</string>
+    <string name="clr_d14_neutral_p1">Die band is steeds onseker. Volg hul tempo en moenie op \'n onmiddellike gesprek oor die verhouding aandring nie.</string>
+    <string name="clr_d14_neutral_cta">Gee dit tyd</string>
+    <string name="clr_d14_cold_title">Maak ruimte</string>
+    <string name="clr_d14_cold_p1">Hul antwoord sê vir jou hulle beweeg nou nie na verbinding toe nie. Jy hoef hulle nie te oortuig nie.</string>
+    <string name="clr_d14_cold_cta">Tree terug</string>
+    <string name="clr_d14_no_title">Respekteer die antwoord</string>
+    <string name="clr_d14_no_p1">Jy het helderheid gekry, al was dit nie die antwoord waarop jy gehoop het nie. Moenie weer kontak maak nie.</string>
+    <string name="clr_d14_no_cta">Beweeg vorentoe</string>
+    <string name="clr_d14_silence_title">Moenie boodskap #2 stuur nie</string>
+    <string name="clr_d14_silence_p1">Geen antwoord is ook inligting. Keer terug na die plan wat jy op Dag 10 gemaak het, in plaas van om nog \'n antwoord te probeer kry.</string>
+    <string name="clr_d14_silence_cta">Gebruik my plan</string>
+    <string-array name="je_triggers">
+        <item>Ek het hulle gesien</item>
+        <item>Hulle het my gesms</item>
+        <item>Ek het eensaam gevoel</item>
+        <item>Ek het hul profiel gekyk</item>
+        <item>Iets anders</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Eensaam</item>
+        <item>Angstig</item>
+        <item>Hartseer</item>
+        <item>Kwaad</item>
+        <item>Hoopvol</item>
+        <item>Gebroke</item>
+    </string-array>
+    <string name="je_situation_placeholder">Gesien hulle was om middernag aanlyn…</string>
+    <string name="je_thought_placeholder">Hulle praat met iemand nuuts.</string>
+    <string name="safety_detail_us_988">Bel of sms 988 · 24/7 · Engels en Spaans</string>
+    <string name="safety_detail_us_ctl">Sms HOME na 741741 · \'n opgeleide berader antwoord</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · sms START na 88788 · as jy onveilig by hulle voel</string>
+    <string name="safety_detail_ca_988">Bel of sms 988 · 24/7 · Engels en Frans</string>
+    <string name="safety_detail_gb_samaritans">Bel 116 123 · gratis, 24/7</string>
+    <string name="safety_detail_gb_shout">Sms SHOUT na 85258 · gratis, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · gratis, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Bel 116 123 · gratis, 24/7</string>
+    <string name="safety_detail_ie_text">Sms HELLO na 50808 · gratis, 24/7</string>
+    <string name="safety_detail_au_lifeline">Bel 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · huishoudelike, gesins- en seksuele geweld</string>
+    <string name="safety_detail_nz_1737">Bel of sms 1737 · gratis, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, 24/7</string>
+    <string name="md_coach">Die afrigter</string>
+    <string name="md_coach_body">Die afrigter se geheue kom net uit wat hierbo gelys is. Niks word verkoop nie. Antwoorde word geskryf deur ons KI-verskaffers, wat nie jou woorde gebruik om hul modelle op te lei nie.</string>
+    <string name="md_how_ai_works">Hoe die KI werk ›</string>
+    <string name="md_actions">Aksies</string>
+    <string name="md_export">Voer alles uit</string>
+    <string name="md_export_sub">’n Leesbare lêer, binne ’n paar minute na jou e-pos</string>
+    <string name="md_delete_all">Vee al my data uit</string>
+    <string name="md_delete_all_sub">Ook die rekening. Vra twee keer. Kan nie ongedaan gemaak word nie.</string>
+    <string name="md_privacy">Privaatheidsbeleid · opgedateer %1$s</string>
+    <string name="md_read">Lees ›</string>
+    <string name="safety_quick_exit">Vinnige uitgang</string>
+    <string name="safety_h1">Jy hoef dit nie vanaand alleen te dra nie.</string>
+    <string name="safety_lede">Lovence is selfhelp, nie terapie nie. Hierdie mense is eg, gratis en wakker.</string>
+    <string name="safety_right_now">Nou dadelik · %1$s</string>
+    <string name="safety_text">Skryf</string>
+    <string name="safety_call">Bel</string>
+    <string name="safety_danger">As jy in onmiddellike gevaar is, bel %1$s.</string>
+    <string name="safety_danger_local">As jy in onmiddellike gevaar is, bel jou plaaslike noodnommer.</string>
+    <string name="safety_right_now_anywhere">Nou dadelik</string>
+    <string name="safety_directory">Vind ’n hulplyn</string>
+    <string name="safety_directory_sub">’n Wêreldwye gids van gratis, vertroulike lyne · findahelpline.com</string>
+    <string name="safety_open">Maak oop</string>
+    <string name="safety_choose_country">Kies ’n land</string>
+    <string name="safety_other_country">Êrens anders</string>
+    <string name="safety_friend_draft">Haai — vanaand is swaar. Kan jy my bel of vir my skryf wanneer jy kan?</string>
+    <string name="safety_change_country">Nie hier nie? Verander land ›</string>
+    <string name="safety_someone">Iemand wat jou ken</string>
+    <string name="safety_text_friend">Skryf vir ’n vriendin</string>
+    <string name="safety_text_friend_sub">Ons skryf een eerlike reël — jy stuur dit, of nie</string>
+    <string name="safety_therapist">Vind ’n terapeut</string>
+    <string name="safety_therapist_sub">Gidse, opsies met aangepaste tariewe</string>
+    <string name="safety_breathe">Haal ’n minuut lank saam met my asem</string>
+    <string name="journal_h1">Maak ruimte vir jou gedagtes.</string>
+    <string name="journal_lede">Situasie → gedagte → gevoel → herformulering. Omtrent drie minute, en dit onthou.</string>
+    <string name="journal_lede_empty">Situasie → gedagte → gevoel → herformulering. Omtrent drie minute.</string>
+    <string name="journal_whats_on_mind">Wat is nou in jou gedagtes?</string>
+    <string name="journal_new_entry">Nuwe inskrywing</string>
+    <string name="journal_coach_note">Die afrigter koppel dit aan wat jy vroeër geskryf het — niks verlaat jou rekening nie.</string>
+    <string name="journal_this_week">Hierdie week</string>
+    <string name="journal_n_entries">Inskrywings: %1$d</string>
+    <string name="journal_entries">Inskrywings</string>
+    <string name="journal_all_n">Al %1$d ›</string>
+    <string name="journal_thought_label">Gedagte:</string>
+    <string name="journal_reframe_label">Herformulering:</string>
+    <string name="journal_empty_h">Nog niks hier nie — dit is juis die punt.</string>
+    <string name="journal_empty_sub">Die eerste inskrywing is gewoonlik die hardste gedagte van die aand. Patrone wys ná drie of vier.</string>
+    <string name="journal_private_lead">Privaat by verstek.</string>
+    <string name="journal_private_body">Inskrywings bly in jou rekening; die afrigter lees hulle net om dit terug te weerspieël. Vee enigiets uit, enige tyd, by My data.</string>
+    <string name="journal_write_first">Skryf die eerste een</string>
+    <string name="journal_not_now_breathe">Nie nou nie — haal net asem</string>
+    <string name="je_step1">1 · Situasie</string>
+    <string name="je_step2">2 · Gedagte</string>
+    <string name="je_step3">3 · Gevoel</string>
+    <string name="je_step4">4 · Herformulering</string>
+    <string name="je_step5">5 · Nadenke</string>
+    <string name="je_saved">Gestoor</string>
+    <string name="je_t1">Wat het gebeur?</string>
+    <string name="je_t2">Wat het deur jou kop gegaan?</string>
+    <string name="je_t3">Hoe het dit gevoel?</string>
+    <string name="je_t4">Kom ons kyk weer na die gedagte.</string>
+    <string name="je_t5">Iets wat jy dalk nie opgemerk het nie.</string>
+    <string name="je_t6">Gehou.</string>
+    <string name="je_s1">Een reël is genoeg.</string>
+    <string name="je_s2">Die eerste gedagte, ongeredigeer. Dit hoef nie regverdig te wees nie.</string>
+    <string name="je_s3">Kies wat pas. Sterkte: skuif dit.</string>
+    <string name="je_s4">Die afrigter noem die patroon. Jy skryf die warer weergawe.</string>
+    <string name="je_s6">Inskrywing 24. Jy kan dit enige tyd onder Inskrywings kry.</string>
+    <string name="je_or_your_words">Of in jou eie woorde</string>
+    <string name="je_consent_lead">Bly in jou rekening.</string>
+    <string name="je_consent_body">Die afrigter lees dit om dit terug te weerspieël — niks word met iemand gedeel nie, en jy kan enige inskrywing by My data uitvee.</string>
+    <string name="je_raw_hint">Die rou weergawe help meer as die beleefde een.</string>
+    <string name="je_how_strong">Hoe sterk, nou dadelik</string>
+    <string name="je_barely">skaars</string>
+    <string name="je_n_of_10">%1$d van 10</string>
+    <string name="je_all_of_me">my hele wese</string>
+    <string name="je_truer_version">’n Warer, vriendeliker weergawe</string>
+    <string name="je_starter_hint">’n Begin uit jou eie herformulering van %1$s. Wysig gerus.</string>
+    <string name="je_feeling_now">Gevoel nou: %1$s · %2$d van 10 (was %3$d)</string>
+    <string name="je_scope">Selfhelp, nie terapie nie. As vanaand swaarder is as dit — praat met ’n mens.</string>
+    <string name="je_breathe_minute">Haal ’n minuut lank asem</string>
+    <string name="je_breathe_minute_sub">Voordat jy die foon neersit</string>
+    <string name="je_log_urge">Teken dit aan as ’n drang wat jy teruggehou het</string>
+    <string name="je_log_urge_sub">Tel vir jou, nooit teen jou nie</string>
+    <string name="je_save_reframe">Stoor herformulering</string>
+    <string name="je_keep_entry">Hou hierdie inskrywing</string>
+    <string name="je_back_to_journal">Terug na die dagboek</string>
+    <string name="je_skip_step">Slaan hierdie stap oor</string>
+    <string name="pt_seg_week">Hierdie week</string>
+    <string name="pt_seg_month">Maand</string>
+    <string name="pt_seg_since">Sedert %1$s</string>
+    <string name="pt_h1">%1$s, in eenvoudige woorde.</string>
+    <string name="pt_lede">Op hierdie toestel saamgestel uit jou intekeninge, dagboek, SOS en Geen kontak-log. Niks hier is ’n punt nie.</string>
+    <string name="pt_lead_up">’n Rustiger tyd as wat dit gevoel het.</string>
+    <string name="pt_lead_down">’n Swaarder tyd — en jy het aanhou opdaag.</string>
+    <string name="pt_lead_even">Jy hou redelik stabiel.</string>
+    <string name="pt_lead_unknown">’n Eerste blik op jou patrone.</string>
+    <string name="pt_lead_empty">Nog nie veel om te lees nie.</string>
+    <string name="pt_story_sos_one">Een SOS-oomblik, en jy het dit gehou.</string>
+    <string name="pt_story_sos">SOS-oomblikke: %1$d, elkeen gehou.</string>
+    <string name="pt_story_sos_late">SOS-oomblikke: %1$d, die meeste ná 22:00 — en elkeen gehou.</string>
+    <string name="pt_story_letter_one">Een brief geskryf en gehou, nie gestuur nie.</string>
+    <string name="pt_story_letters">Briewe geskryf en gehou, nie gestuur nie: %1$d.</string>
+    <string name="pt_story_mood_up">Stemming het teen die einde gelig.</string>
+    <string name="pt_story_mood_down">Stemming het teen die einde gedaal.</string>
+    <string name="pt_story_mood_even">Stemming het redelik gelyk gebly.</string>
+    <string name="pt_story_thought">%1$s het %2$d keer teruggekom.</string>
+    <string name="pt_story_eased">Elke keer het dit ná die herformulering verlig.</string>
+    <string name="pt_story_empty">Teken in by Tuis of skryf ’n dagboekinskrywing, en dit vul in met jou eie woorde en syfers.</string>
+    <string name="pt_when_it_hits">Wanneer dit tref</string>
+    <string name="pt_sos_journal_by_hour">SOS + dagboek, per uur</string>
+    <string name="pt_quiet_legend">Stil ure %1$s–%2$s</string>
+    <string name="pt_peak">Die meeste oomblikke val tussen %1$s.</string>
+    <string name="pt_when_few">Nog net ’n paar oomblikke — die vorm word duideliker met meer.</string>
+    <string name="pt_how_heart_felt">Hoe jou hart gevoel het</string>
+    <string name="pt_checkins">%1$d van %2$d dae</string>
+    <string name="pt_mood_empty">Nog geen intekeninge in hierdie tyd nie.</string>
+    <string name="pt_thoughts_back">Gedagtes wat teruggekom het</string>
+    <string name="pt_journal_link">Dagboek ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">elke keer verlig</string>
+    <string name="pt_space_kept">Ruimte gehou</string>
+    <string name="pt_nocontact_link">Geen kontak ›</string>
+    <string name="pt_contact_free">sonder kontak</string>
+    <string name="pt_urges_held">drange teruggehou</string>
+    <string name="pt_letters_kept">briewe gehou, nie gestuur nie</string>
+    <string name="pt_one_thing">Een ding om volgende te probeer</string>
+    <string name="pt_try_breathe">Die meeste oomblikke kom omtrent %1$s. Probeer ’n minuut se asemhaling om %2$s — voor die piek, nie tydens nie.</string>
+    <string name="pt_try_journal">Volgende keer as %1$s opduik, skryf dit neer voordat jy daarop antwoord.</string>
+    <string name="pt_try_checkin">Teken een keer per dag by Tuis in. Die verslag word skerper met elke dag wat jy aanteken.</string>
+    <string name="pt_breathe_now">Haal nou asem</string>
+    <string name="pt_new_entry">Nuwe inskrywing</string>
+    <string name="pt_check_in">Teken in</string>
+    <string name="pt_not_now">Nie nou nie</string>
+    <string name="pt_keep_week">Goed, dit wag vir ’n ander keer.</string>
+    <string name="pt_undo">Ontdoen</string>
+    <string name="pt_closing">Jy het %1$d van %2$d dae ingeteken. Dit tel meer as enige syfer hier.</string>
+    <string name="pt_closing_hard">Jy het %1$d van %2$d dae ingeteken, ook die moeilikes. Dit tel meer as enige syfer hier.</string>
+    <string name="pt_closing_none">Om terug te kom en hierna te kyk, tel ook.</string>
+    <string name="pt_signature">— jou afrigter</string>
+    <string name="pt_scope">Deel van Plus · selfhelp, nie terapie nie.</string>
+    <string name="cs_title">Voordat ons begin</string>
+    <string name="cs_eyebrow">Helderheidsplan · 14 dae</string>
+    <string name="cs_h1">Eers een eerlike minuut.</string>
+    <string name="cs_lede">Om oor hereniging te dink is toegelaat. Maar sommige verhoudings behoort nie heroorweeg te word nie, en ons vra liewer nou as om ’n plan om so een te bou.</string>
+    <string name="cs_question">Het enigiets hiervan in daardie verhouding gebeur — al was dit net een keer?</string>
+    <string name="cs_i1">Hy het my geslaan, geskop, gestoot of fisies seergemaak</string>
+    <string name="cs_i2">Hy het my gedruk of gedwing tot seks</string>
+    <string name="cs_i3">Hy het my gereeld beledig, verneder of afgekraak</string>
+    <string name="cs_i4">Ek was bang vir hom, of vir wat hy sou doen</string>
+    <string name="cs_i5">Hy het my geld, my foon of wie ek sien, beheer</string>
+    <string name="cs_i6">Hy het gedreig om my, homself of iemand vir wie ek omgee, seer te maak</string>
+    <string name="cs_unsure">Ek is nie seker nie</string>
+    <string name="cs_none">Niks hiervan nie</string>
+    <string name="cs_warn_h">Dan is hierdie plan nie die regte gereedskap nie.</string>
+    <string name="cs_warn_unsure">As jy nie seker is nie, praat eers daaroor.</string>
+    <string name="cs_warn_body">Wat jy beskryf, is geweld, en ’n app behoort nie te help met helderheid oor teruggaan nie. Mense wat dit goed ken, kan — gratis, vanaand, en sonder om jou te oordeel.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Nou in gevaar? Bel %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Vind ’n gratis, vertroulike lyn naby jou by findahelpline.com. Nou in gevaar? Bel jou plaaslike noodnommer.</string>
+    <string name="cs_scope">Hierdie stap kan nie oorgeslaan word nie en ons vra dit elke keer wanneer die plan begin word. Jou antwoord word nie gestoor nie.</string>
+    <string name="cs_continue">Gaan voort na die vrae</string>
+    <string name="cs_answer_to_continue">Antwoord hierbo om voort te gaan</string>
+    <string name="cq_eyebrow">Helderheid · voor die plan</string>
+    <string name="cq_free_placeholder">Byvoorbeeld: praat sonder om te baklei, vertroue herbou, grense respekteer…</string>
+    <string name="cq_free_hint">Dink aan wat anders sou moes wees — nie aan wat jy wens sou gebeur nie.</string>
+    <string name="cq_see_result">Kyk wat dit sê</string>
+    <string name="cr_what_you_told">Wat jy ons vertel het</string>
+    <string name="cr_your_focus">Jou fokus</string>
+    <string name="cr_possible_h">Die moeite werd om te verken — stadig.</string>
+    <string name="cr_possible_lede">’n Rede om te kyk, nie ’n rede om te jaag nie.</string>
+    <string name="cr_possible_focus">Of julle albei bereid is om aan te spreek wat dit veroorsaak het — nie of julle mekaar nog mis nie.</string>
+    <string name="cr_notyet_h">Nog nie. Eers afstand.</string>
+    <string name="cr_notyet_lede">Om van hier af te herenig, beteken gewoonlik meer seer, nie meer helderheid nie.</string>
+    <string name="cr_notyet_focus">30 dae se ruimte, een klein taak per aand. Besluit dan met ’n helderder kop.</string>
+    <string name="cr_notyet_comfort">Jy kan dit oor 30 dae weer doen. Die antwoorde kan anders lyk.</string>
+    <string name="cr_boundary_h">Hy het om ruimte gevra. Dit is ’n antwoord.</string>
+    <string name="cr_boundary_lede">Om hom te glo is die vriendelikste stap — vir hom en vir jou. Hierdie plan kan jou nie help om sy gedagtes te verander nie, en dit behoort ook nie te probeer nie.</string>
+    <string name="cr_boundary_focus">Ruimte vir jou, nie ’n strategie vir hom nie. Een klein taak per aand.</string>
+    <string name="cr_boundary_comfort">Dat jy hom mis, is eg. Met daardie deel kan ons help, een aand op ’n slag.</string>
+    <string name="cr_scope_possible">Nie ’n voorspelling van wat hy gaan doen nie. Selfhelp, nie terapie nie.</string>
+    <string name="cr_scope_other">Jy hoef nie nou te besluit nie. Selfhelp, nie terapie nie.</string>
+    <string name="cr_build_plan">Bou my 14-dae-helderheidsplan</string>
+    <string name="cr_sit_with_this">Laat dit eers besink</string>
+    <string name="cr_start_nocontact">Begin met Geen kontak</string>
+    <string name="cr_text_anyway">Ek wil tog vir hom skryf → SOS</string>
+    <string name="cp_h1">Vind uit wat jy regtig wil hê — voordat jy skryf.</string>
+    <string name="cp_lede">14 dae, een taak per dag. Nie ’n plan om hom terug te kry nie. ’n Plan om met ’n helder kop te besluit. Albei antwoorde is goed.</string>
+    <string name="cp_how_it_works">Hoe dit werk</string>
+    <string name="cp_day12_rule">Dag 12 = een boodskap, hoogstens</string>
+    <string name="cp_the_14_days">Die 14 dae</string>
+    <string name="cp_scope">Elke dag werk saam met die Geen kontak-teller. Dit word gewys omdat jou doel „helderheid“ is; afstandsgereedskap bly een tik weg in SOS. Selfhelp, nie terapie nie.</string>
+    <string name="cp_start_day1">Begin dag 1</string>
+    <string name="cd_keep_for_day14">Hou dit vir dag 14</string>
+    <string name="cd_tonight_want">Wat wil jy vanaand die meeste hê?</string>
+    <string name="cd_one_line">In een reël. Jy lees dit weer op dag 14.</string>
+    <string name="cd_done_tonight">Klaar vir vanaand</string>
+    <string name="cd_sort_n">Sorteer herinneringe (%1$d)</string>
+    <string name="cd_n_left">%1$d oor</string>
+    <string name="cd_i_miss_this">Dit mis ek</string>
+    <string name="cd_this_hurt">Dit het seergemaak</string>
+    <string name="cd_what_you_sorted">Wat jy gesorteer het</string>
+    <string name="cd_sorted_note">Dat jy iemand mis, beteken nie outomaties dat dit gewerk het nie.</string>
+    <string name="cd_what_i_miss">Wat ek mis</string>
+    <string name="cd_what_hurt">Wat seergemaak het</string>
+    <string name="cd_sort_hint">Algemenes om mee te begin. Tik ’n gesorteerde een om dit terug te sit.</string>
+    <string name="cd_keep_unsent">Hou dit ongestuur</string>
+    <string name="cd_release_hint">Gestoor saam met jou ongestuurde briewe uit SOS. Net jy kan dit lees.</string>
+    <string name="cd_never_sent_lead">Nooit gestuur, nooit gedeel nie.</string>
+    <string name="cd_never_sent_body">Vee dit enige tyd uit by My data.</string>
+    <string name="cd_what_happened">Wat gebeur het</string>
+    <string name="cd_instead_of">In plaas van</string>
+    <string name="cd_next_time">Volgende keer sal ek</string>
+    <string name="cd_keep_see_choices">Hou dit · sien my keuses</string>
+    <string name="cd_on_day1_you_wrote">Op dag 1 het jy geskryf</string>
+    <string name="cd_example_note">Voorbeeld — op ’n egte dag 14 is dit jou eie reël.</string>
+    <string name="cd_dear_day1">Liewe ek van dag 1,</string>
+    <string name="cd_start_anywhere">Begin enige plek.</string>
+    <string name="cd_next_choose">Volgende kies jy: een kalm boodskap, meer ruimte, of afsluiting — met die plan se notas langs jou.</string>
+    <string name="explore_open_clarity">Maak die helderheidsplan oop (prototipe) ›</string>
+    <string name="nocontact_start_h1">Neem ruimte, met ondersteuning.</string>
+    <string name="nocontact_start_lede">Ons tel die dae wat jy jou ruimte behou het — kumulatief. ’n Struikeling word aangeteken, nie gestraf nie.</string>
+    <string name="nocontact_start_counter_sub">Jou eerste dag sonder kontak begin vanaand.</string>
+    <string name="nocontact_from_onboarding">uit die inleidende vrae</string>
+    <string name="nocontact_profile_hint">Eerder as ’n drang aangeteken</string>
+    <string name="nocontact_start_tonight">Begin vanaand tel</string>
+    <string-array name="contact_rule_names">
+        <item>Boodskappe</item>
+        <item>Oproepe</item>
+        <item>Ontmoetings</item>
+        <item>Reageer op sy plasings</item>
+        <item>Kyk na sy profiel</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Eerste tree</item>
+        <item>Een week sterk</item>
+        <item>Momentum bou</item>
+        <item>Een maand mylpaal</item>
+        <item>Emosionele balans</item>
+        <item>Innerlike groei</item>
+        <item>Nuwe hoofstuk</item>
+        <item>Sterker as voorheen</item>
+        <item>Heeltemal teruggewen</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d uit die laaste 30 dae · neem ruimte, met ondersteuning</string>
+    <string name="milestone_recap_counts">Drange teruggehou: %1$d, struikelings: %2$d — en jy het aanhou terugkom. Dit is die deel wat tel.</string>
+    <string name="journal_week_quiet">’n Stil week tot dusver. Die eerste inskrywing is gewoonlik die hardste gedagte van die aand.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Een keer hierdie week het die patroon opgeduik — %2$s — en jy het ’n waarder weergawe geskryf. So begin dit.</item>
+        <item quantity="other">%1$d keer hierdie week het dieselfde patroon opgeduik — %2$s. Elke keer het jy ’n waarder weergawe geskryf. Dit word joune.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× hierdie week</string>
+    <string name="je_distortion_explainer">„%1$s“ is ’n raaiskoot oor wat aan sy kant gebeur. Wat jy regtig weet, is minder as dit — die res het jy ingevul.</string>
+    <string name="je_reflection_with_past">%2$s het %1$d keer hierdie week opgeduik — en elke keer het jy jouself binne ’n paar reëls daaruit gepraat. Laas het jy geskryf:</string>
+    <string name="je_reflection_close">Dit is nie toeval nie. Dit is ’n vaardigheid wat vorm aanneem.</string>
+    <string name="je_reflection_first">Die eerste keer dat jy %1$s hier genoem het. Om dit te benoem is die grootste deel van die werk; volgende keer kom die herformulering vinniger.</string>
+    <string name="je_waiting_situation">Kies of skryf wat gebeur het</string>
+    <string name="je_waiting_thought">Skryf die gedagte om voort te gaan</string>
+    <string name="md_export_sub_local">’n Leesbare teks wat jy kan stoor of enige plek heen stuur</string>
+    <string name="md_confirm1_title">Vee alles uit?</string>
+    <string name="md_confirm1_body">Dagboekinskrywings: %1$d, ongestuurde briewe: %2$d, redes: %3$d, jou Geen kontak-telling en jou instellings. Dit kan nie ongedaan gemaak word nie.</string>
+    <string name="md_confirm1_cta">Ja, vee alles uit</string>
+    <string name="md_confirm2_title">Laaste toets.</string>
+    <string name="md_confirm2_body">Alles gaan weg, ook %2$d briewe wat net jy kon lees. Jy kan vanaand weer begin as jy wil.</string>
+    <string name="md_confirm2_cta">Vee uit, ek is seker</string>
+    <string name="md_keep_my_data">Hou my data</string>
+    <string name="profile_patterns_none">Nog geen intekeninge hierdie week nie. Die eerste een is by Tuis — een tik.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Een intekening hierdie week. Patrone lees die afrigter eers ná drie of vier.</item>
+        <item quantity="other">%1$d intekeninge hierdie week. Wat die afrigter daarin lees, kom saam met die weeklikse oorsig.</item>
+    </plurals>
+    <string name="programs_lede_empty">Kies een program. Tuis wys sy taak vir vanaand; die begin gebeur hier.</string>
+    <string name="programs_empty_sub">Geen program loop nie. Een is heeltemal genoeg om mee te begin.</string>
+    <string name="programs_for_stage">Vir die %1$s-fase</string>
+    <string name="programs_recommended">Aanbeveel</string>
+    <string name="programs_day1_tonight">Dag 1 vanaand.</string>
+    <string name="programs_start_30">Begin die 30-dae-plan</string>
+    <string name="programs_next_step">Volgende stap</string>
+    <string name="programs_next_prefix">Volgende:</string>
+    <string name="programs_steps_done">%1$d van %2$d stappe</string>
+    <string name="programs_day_of">Dag %1$d van %2$d</string>
+    <string name="programs_ends">Eindig %1$s</string>
+    <string name="programs_no_rush">Op pouse · geen haas nie</string>
+    <string name="programs_pause">Stop die program</string>
+    <string name="programs_done_skipped">%1$d gedoen · %2$d oorgeslaan</string>
+    <string name="pd_start_plain">Begin</string>
+    <string name="pd_done_tonight">Klaar vir vanaand</string>
+    <string name="pd_do_it_anyway">Doen dit tog</string>
+    <string name="course_n_done">%1$d van %2$d gedoen</string>
+    <string name="course_finished">Voltooi · terug na programme</string>
+    <string name="cl_taken_line">Elke kursus waarvan jy ’n stap oopgemaak het. Gaan voort waar jy opgehou het.</string>
+    <string name="cl_saved_line">Gehou vir ’n rustiger aand. Niks verval nie.</string>
+    <string name="cl_taken_empty_h">Nog geen kursus begin nie.</string>
+    <string name="cl_taken_empty_line">Elkeen is ’n paar kort stappe van ’n paar minute. Een is genoeg om mee te begin.</string>
+    <string name="cl_saved_empty_h">Nog niks gestoor nie.</string>
+    <string name="cl_saved_empty_line">Tik die boekmerk op ’n kursus sodat dit hier bly vir later.</string>
+    <string name="cl_browse">Blaai deur kursusse</string>
+    <string name="cl_finished">Voltooi</string>
+    <string name="cl_save">Stoor vir later</string>
+    <string name="cl_unsave">Verwyder uit gestoor</string>
+    <string name="si_nav">Teken in</string>
+    <string name="si_title">Het jy Lovence op die web gekoop?</string>
+    <string name="si_note">Ons stuur ’n sessyferkode na hierdie adres. Dit word net gebruik om jou plan te vind.</string>
+    <string name="si_email_hint">E-pos</string>
+    <string name="si_code_title">Kyk na jou e-pos.</string>
+    <string name="si_code_sub">Ons het ’n sessyferkode na %1$s gestuur</string>
+    <string name="si_code_hint">Geen e-pos nie? Dit kan ’n minuut neem — kyk ook in gemorspos.</string>
+    <string name="si_verify">Bevestig</string>
+    <string name="si_resend">Stuur die kode weer</string>
+    <string name="si_resend_in">Nuwe kode oor %1$d s</string>
+    <string name="si_err_code">Die kode pas nie. Probeer weer.</string>
+    <string name="si_err_attempts">Te veel pogings. Vra ’n nuwe kode aan.</string>
+    <string name="si_err_network">Verbinding onderbreek. Kontroleer dit en probeer weer.</string>
+    <string name="si_found">Jou plan is terug.</string>
+    <string name="si_found_line">Die e-posadres is op hierdie toestel gekoppel.</string>
+    <string name="si_no_plan_h">Ingeteken.</string>
+    <string name="si_no_plan_line">Geen plan is aan hierdie e-pos gekoppel nie. In Lovence is alles in elk geval gratis.</string>
+    <string name="home_no_programs">Geen program loop nie. Kies een onder Alle programme — een is genoeg.</string>
+    <string name="home_paused_task">Op pouse — tel op wanneer jy wil.</string>
+    <string name="home_done_today">Vandag gedoen</string>
+    <string name="explore_no_programs">Nog niks loop nie. Kies een onder Alle programme.</string>
+    <string name="ntf_channel_name">Daaglikse stootjie</string>
+    <string name="ntf_channel_desc">Hoogstens een per dag, nooit in stil ure nie.</string>
+    <string name="ntf_push_checkin_title">Hoe gaan dit vandag met jou hart?</string>
+    <string name="ntf_push_checkin_body">Een tik. Daar is geen streep om te verloor nie.</string>
+    <string name="ntf_push_task_title">Vanaand · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d dag sonder kontak</item>
+        <item quantity="other">%1$d dae sonder kontak</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulatief. Niks is teruggestel nie.</string>
+    <string name="ntf_push_coach_title">Jou week in patrone</string>
+    <string name="ntf_push_coach_body">Drie intekeninge of meer — die afrigter het ’n kort nota vir jou.</string>
+    <string name="legal_privacy">Privaatheid</string>
+    <string name="legal_terms">Voorwaardes</string>
+    <string name="legal_refund">Terugbetalings</string>
+    <string name="md_privacy_short">Privaatheidsbeleid</string>
+    <string name="support_mail_subject">Lovence Android · ondersteuning</string>
+    <string name="je_coach_reading">Ek lees jou gedagte…</string>
+    <string name="je_starter_coach">’n Begin van die afrigter. Wysig gerus — jou woorde wen.</string>
+    <string name="pd_takeaways">Wat om saam te neem</string>
+    <string name="pd_mission">Vanaand se missie</string>
+    <string name="cdf_continue">Gaan voort</string>
+    <string name="cdf_done_tonight">Klaar vir vanaand</string>
+    <string name="cdf_insight">Insigpouse</string>
+    <string name="cdf_pick_up_to">Kies tot %1$d.</string>
+    <string name="cdf_mood_title">Hoe voel jy vandag oor die uitmekaargaan?</string>
+    <string name="cdf_mood_line">Een tik. Dit sluit by jou intekeninge aan.</string>
+    <string name="cdf_compare_title">Vergelyk jouself.</string>
+    <string name="cdf_compare_day1">Op dag 1 het ek gevoel</string>
+    <string name="cdf_compare_today">Op dag %1$d voel ek</string>
+    <string name="cdf_no_mood_yet">Nog geen intekening aangeteken nie.</string>
+    <string name="cdf_seconds_left">%1$d s · bly daarby</string>
+    <string name="cdf_timer_done">Jy het daarby gebly.</string>
+    <string name="cdf_changes_title">Wat sou jy anders doen?</string>
+    <string name="cdf_changes_line">Voltooi die sinne met dade wat van jou afhang. Een is genoeg.</string>
+    <string name="cdf_when">Wanneer…</string>
+    <string name="cdf_when_placeholder">hy ’n hele dag nie antwoord nie</string>
+    <string name="cdf_will">sal ek…</string>
+    <string name="cdf_will_placeholder">wag en nie ’n tweede boodskap stuur nie</string>
+    <string name="cdf_save_changes">Stoor my veranderinge</string>
+    <string name="cdf_my_changes">My veranderinge</string>
+    <string name="cp_finished">Terug na die plan</string>
+    <string name="cp_continue_day">Gaan voort · dag %1$d</string>
+    <string name="ob_continue">Gaan voort</string>
+    <string name="ob_see_result">Wys waar ek is</string>
+    <string name="ob_your_goal">Jou doel</string>
+    <string name="ob_eyebrow_feeling">Nou dadelik</string>
+    <string name="ob_eyebrow_loop">Die kringloop</string>
+    <string name="ob_eyebrow_goal">Jou doel</string>
+    <string name="ob_eyebrow_time">Tyd</string>
+    <string name="ob_eyebrow_nocontact">Geen kontak</string>
+    <string name="ob_eyebrow_quiet">Stil ure</string>
+    <string name="ob_feeling_title">Hoe voel jy nou dadelik?</string>
+    <string name="ob_feeling_line">Geen verkeerde antwoorde nie. Dit bepaal net waar ons begin.</string>
+    <string name="ob_feeling_cant_accept">Ek kan nog steeds nie aanvaar dat dit verby is nie</string>
+    <string name="ob_feeling_miss_them">Ek mis hom elke dag</string>
+    <string name="ob_feeling_moving_on">Ek probeer aanbeweeg</string>
+    <string name="ob_feeling_better">Ek voel ’n bietjie beter</string>
+    <string name="ob_feeling_new_chapter">Ek is gereed vir ’n nuwe hoofstuk</string>
+    <string name="ob_loop_title">Wat gebeur die meeste op ’n moeilike aand?</string>
+    <string name="ob_loop_line">Kies alles wat bekend klink.</string>
+    <string name="ob_loop_text">Ek wil vir hom skryf</string>
+    <string name="ob_loop_profile">Ek kyk na sy profiel</string>
+    <string name="ob_loop_replay">Ek speel oor wat verkeerd geloop het</string>
+    <string name="ob_loop_blame">Ek blameer myself</string>
+    <string name="ob_loop_hurts">Alles maak net seer</string>
+    <string name="ob_goal_title">Wat wil jy uit die volgende paar weke hê?</string>
+    <string name="ob_goal_line">Jy kan dit enige tyd by Jy verander. Dit bepaal wat ons wys — en wat nie.</string>
+    <string name="ob_goal_edit_line">Dit bepaal wat ons wys — en wat nie.</string>
+    <string name="ob_time_title">Hoe lank gelede was die uitmekaargaan?</string>
+    <string name="ob_time_line">Ongeveer is genoeg.</string>
+    <string name="ob_time_days">Dae</string>
+    <string name="ob_time_weeks">’n Paar weke</string>
+    <string name="ob_time_months">Een tot drie maande</string>
+    <string name="ob_time_longer">Langer</string>
+    <string name="ob_rule_title">Wat tel vir jou as kontak?</string>
+    <string name="ob_rule_line">Dit is jou reël. Jy kan dit later wysig.</string>
+    <string name="ob_hardest_title">Wanneer is dit die swaarste?</string>
+    <string name="ob_hardest_line">Dan sal ons sagter wees — en ons stuur nooit iets in die nag nie.</string>
+    <string name="ob_hardest_night">Laat in die nag</string>
+    <string name="ob_hardest_mornings">Oggende</string>
+    <string name="ob_hardest_weekends">Naweke</string>
+    <string name="ob_hardest_post">Wanneer hy iets plaas</string>
+    <string name="ob_result_from_answers">Uit jou antwoorde</string>
+    <string name="ob_result_title">Jy is in die %1$s-fase.</string>
+    <string name="ob_result_stage_of">%1$s, fase %2$d van %3$d</string>
+    <string name="ob_result_looks_like">Hoe dit lyk</string>
+    <string name="ob_obs_night">Jy het gesê laataande is die swaarste uur.</string>
+    <string name="ob_obs_mornings">Jy het gesê oggende is die swaarste — die eerste minute ná jy wakker word.</string>
+    <string name="ob_obs_weekends">Jy het gesê naweke is die swaarste, wanneer die dae minder vorm het.</string>
+    <string name="ob_obs_post">Jy het gesê dit is die swaarste wanneer hy iets plaas. Dit is ’n sneller, nie ’n teken nie.</string>
+    <string name="ob_obs_text">Om vir hom te wil skryf, is die hardste trek. Om te wil is nie dieselfde as om te doen nie.</string>
+    <string name="ob_obs_profile">Om na sy profiel te kyk, voel outomaties. Dit is die beloningskringloop, nie swakheid nie.</string>
+    <string name="ob_obs_replay">Om oor te speel wat verkeerd geloop het, is jou gedagtes wat ’n antwoord soek — nie bewys dat jy misluk het nie.</string>
+    <string name="ob_obs_blame">Jy blameer jouself nou baie. Daardie deel verdien ’n sagter stem.</string>
+    <string name="ob_obs_hurts">Dat alles tegelyk seermaak, is presies hoe hierdie tyd voel. Dit bly nie so hard nie.</string>
+    <string name="ob_obs_stage_feel">Die doel is vir nou klein: kom deur vanaand. Verstaan kom daarna.</string>
+    <string name="ob_obs_stage_understand">Jy begin die patroon sien. Volgende is om dit raak te sien wanneer dit opduik.</string>
+    <string name="ob_obs_stage_rebuild">Daar is nou ruimte om jou aande te herbou — een op ’n slag.</string>
+    <string name="ob_obs_stage_grow">Jy is gereed om te dink oor wat jy volgende wil hê — op jou voorwaardes.</string>
+    <string name="ob_result_tonight">Een ding vir vanaand</string>
+    <string name="ob_result_tonight_line">Al die res kan wag.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Sit die foon vir 30 minute in ’n ander kamer.</string>
+    <string name="ob_task_write">Skryf die hardste gedagte een keer neer, in die Gedagtedagboek.</string>
+    <string name="ob_task_breathe">Haal ’n minuut lank asem voor slaaptyd.</string>
+    <string name="ob_result_not_therapy">Selfhelp, nie terapie nie.</string>
+    <string name="ob_result_start">Begin met vanaand</string>
+    <string name="ob_result_skip">Slaan vir eers oor</string>
+    <string name="portrait_nav">Toekomstige liefde</string>
+    <string name="portrait_lead">’n Portret van die liefde wat by jou pas.</string>
+    <string name="portrait_body">Sewe vrae oor hoe jy behandel wil word — nie oor hom nie.</string>
+    <string name="portrait_duration">Omtrent 3 minute.</string>
+    <string name="portrait_what_you_get">’n Geskrewe portret van een van vier maniere van liefhê, en waarna om te kyk. Geen gesigte, geen aannames oor geslag nie.</string>
+    <string name="portrait_plus_note_b">Gratis: die opskrif en die eerste paragraaf.</string>
+    <string name="portrait_plus_note">Die volledige portret is deel van Plus.</string>
+    <string name="portrait_scope">’n Oefening in nadenke, nie ’n voorspelling nie. Selfhelp, nie terapie nie.</string>
+    <string name="portrait_start">Begin die vrae</string>
+    <string name="portrait_step_of">%1$d van %2$d</string>
+    <string name="portrait_pick_closest">Kies die naaste een.</string>
+    <string name="portrait_waiting">Kies een om voort te gaan</string>
+    <string name="portrait_write">Skryf my portret</string>
+    <string name="portrait_loading_title">Ek skryf jou portret</string>
+    <string name="portrait_loading_sub">Ek verander sewe antwoorde in een manier van liefhê…</string>
+    <string name="portrait_stage1">Ek verstaan wat jy nodig het</string>
+    <string name="portrait_stage2">Ek vorm jou verhoudingsprofiel</string>
+    <string name="portrait_stage3">Ek vind die woorde</string>
+    <string name="portrait_match_type">EEN VAN VIER MANIERE VAN LIEFHÊ</string>
+    <string name="portrait_sec_qualities">Waarna om te kyk</string>
+    <string name="portrait_sec_healthy">Hoe gesonde liefde sal voel</string>
+    <string name="portrait_sec_red_flags">Wat jy nooit weer wil hê nie</string>
+    <string name="portrait_unlock_cap">Ons het dit voor die vasvra gesê. Die portret hierbo bly in elk geval joune.</string>
+    <string name="portrait_result_footer">’n Oefening in nadenke wat uit jou antwoorde gebou is — nie ’n toets nie, nie ’n voorspelling nie. Doen dit enige tyd weer.</string>
+    <string name="portrait_finish">Voltooi</string>
+    <string name="portrait_share">Deel portret</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">’n Weerspieëling, nie ’n voorspelling nie.</string>
+    <string name="palm_body">Handlees is ’n ou storie, nie ’n voorspelling nie. Ons gebruik dit as ’n spieël: die lyne is aansporings oor hoe jy verbind en vertrou.</string>
+    <string name="palm_lines_caption">1 · Hartlyn — hoe jy liefhet.\n2 · Kopleyn — hoe jy besluit.\n3 · Lewenslyn — wat jou rustig hou.\nTik ná die lesing op enige lyn.</string>
+    <string name="palm_consent_b">Voordat jy die foto oplaai:</string>
+    <string name="palm_consent">dit word een keer gebruik om die lyne te vind en net daarna uitgevee. Net die geskrewe nadenke word gehou. Geen derde party stoor dit nie.</string>
+    <string name="palm_plus_note_b">Gratis: wat elk van die drie lyne weerspieël.</string>
+    <string name="palm_plus_note">Hoe hulle saam gelees word, is deel van Plus.</string>
+    <string name="palm_start">Ek verstaan — neem die foto</string>
+    <string name="palm_maybe_later">Dalk later</string>
+    <string name="palm_capture_lead">Plaas een handpalm binne die raam.</string>
+    <string name="palm_capture_body">Sagte, gelyke lig. Geen skaduwees oor die lyne nie.</string>
+    <string name="palm_capture_hint">Vingers ontspanne, handpalm plat</string>
+    <string name="palm_left">Linkerhandpalm</string>
+    <string name="palm_right">Regterhandpalm</string>
+    <string name="palm_either">Enigeen</string>
+    <string name="palm_take_photo">Neem die foto</string>
+    <string name="palm_choose_photo">Kies uit biblioteek</string>
+    <string name="palm_used_once">Een keer gebruik om die lyne te volg, dan uitgevee. Net die geskrewe nadenke word gehou.</string>
+    <string name="palm_review_title">Kyk na jou foto</string>
+    <string name="palm_review_sub">Maak seker die hele handpalm is sigbaar.</string>
+    <string name="palm_use_photo">Gebruik hierdie foto</string>
+    <string name="palm_retake">Neem weer</string>
+    <string name="palm_loading_title">Ek lees jou lyne…</string>
+    <string name="palm_loading_sub">Dit neem ’n paar oomblikke. Dit is ’n weerspieëling, nie ’n voorspelling nie.</string>
+    <string name="palm_cancel_delete">Kanselleer — vee die foto uit</string>
+    <string name="palm_stage_heart">Hartlyn</string>
+    <string name="palm_stage_heart_done">Hartlyn gevind</string>
+    <string name="palm_stage_head">Kopleyn</string>
+    <string name="palm_stage_head_sub">Ek karteer hoe jy besluit</string>
+    <string name="palm_stage_life">Lewenslyn</string>
+    <string name="palm_stage_deleted">Foto uitgevee</string>
+    <string name="palm_stage_deleted_sub">Gebeur voordat die lesing oopmaak</string>
+    <string name="palm_result_lead">Drie lyne, drie vrae oor hoe jy liefhet.</string>
+    <string name="palm_result_sub">Foto uitgevee. Tik ’n lyn om te lees wat dit weerspieël.</string>
+    <string name="palm_line_heart">Hartlyn — hoe jy liefhet</string>
+    <string name="palm_line_head">Kopleyn — hoe jy besluit</string>
+    <string name="palm_line_life">Lewenslyn — wat jou rustig hou</string>
+    <string name="palm_part_of_plus">Deel van Plus</string>
+    <string name="palm_plus_together">Hoe die drie lyne met mekaar praat</string>
+    <string name="palm_plus_question">Een vraag om hierdie week mee te sit</string>
+    <string name="palm_unlock">Sluit oop met 3 dae gratis</string>
+    <string name="palm_unlock_cap">Ons het dit voor die foto gesê. Die lynlesings hierbo bly in elk geval joune.</string>
+    <string name="palm_scope">Handlees is ’n storie, nie ’n wetenskap nie. Ons gebruik dit as ’n stel aansporings. Selfhelp, nie terapie nie.</string>
+    <string name="palm_error_refused">Ons kon hierdie foto nie lees nie.</string>
+    <string name="palm_error_refused_body">Probeer ’n duideliker foto van ’n oop handpalm. Niks is gehou nie.</string>
+    <string name="palm_error_network">Verbinding onderbreek.</string>
+    <string name="palm_error_network_body">Niks is gehou nie. Kyk na die verbinding en probeer weer.</string>
+    <string name="common_try_again">Probeer weer</string>
+    <string name="fw_title">Vind die woorde</string>
+    <string name="fw_history">Geskiedenis</string>
+    <string name="fw_start_h1">Waarvoor het jy woorde nodig?</string>
+    <string name="fw_start_lede">Een antwoord en die opsies daaragter. Afgestem op jou doel — nou %1$s.</string>
+    <string name="fw_mode_reply">Help my antwoord</string>
+    <string name="fw_mode_reply_sub">Hy het geskryf. Moenie die kringloop weer aan die gang sit nie.</string>
+    <string name="fw_mode_sayno">Sê nee, vriendelik</string>
+    <string name="fw_mode_sayno_sub">’n Uitnodiging of ’n „kan ons praat“.</string>
+    <string name="fw_mode_close">Sluit ’n gesprek af</string>
+    <string name="fw_mode_close_sub">Eindig dit, sonder bakleiery, sonder ’n oop deur.</string>
+    <string name="fw_mode_start">Begin ’n gesprek</string>
+    <string name="fw_mode_start_sub">Jy steek eerste uit. Een boodskap, geen druk nie.</string>
+    <string name="fw_tone_title">Hoe jy wil klink</string>
+    <string name="fw_tone_warm">Warm</string>
+    <string name="fw_tone_plain">Eenvoudig</string>
+    <string name="fw_tone_firm">Ferm</string>
+    <string name="fw_tone_note">Geen „flirterig“ solank jou doel afstand is nie — die afrigter skryf nie aas nie.</string>
+    <string name="fw_add_message">Voeg die boodskap by</string>
+    <string name="fw_input_h1">Wat het hy gesê?</string>
+    <string name="fw_input_lede">’n Skermskoot van die gesprek. Voeg enigiets by wat help dat die antwoord reg land.</string>
+    <string name="fw_add_screenshot">Voeg ’n skermskoot by</string>
+    <string name="fw_screenshot_note">Een keer gelees, dan uitgevee</string>
+    <string name="fw_screenshots_added">Skermskote bygevoeg: %1$d · een keer gelees, dan uitgevee</string>
+    <string name="fw_add_another">Voeg nog een by</string>
+    <string name="fw_their_message">Sy laaste boodskap, in teks (opsioneel)</string>
+    <string name="fw_their_placeholder">mis dit soms</string>
+    <string name="fw_context">Konteks (opsioneel)</string>
+    <string name="fw_context_placeholder">Wie hy is, wat aangaan, wat jy wil bereik.</string>
+    <string name="fw_kept_note">Net jou versoek en die antwoord word gehou, in Geskiedenis.</string>
+    <string name="fw_cta_waiting">Voeg sy boodskap by</string>
+    <string name="fw_cta">Vind die woorde</string>
+    <string name="fw_loading_title">Ek lees die boodskap…</string>
+    <string name="fw_loading_sub">Gewoonlik ’n paar sekondes. Ek skryf antwoorde wat soos jy klink.</string>
+    <string name="fw_error_unreadable">Ons kon hierdie skermskoot nie lees nie.</string>
+    <string name="fw_error_unreadable_body">Probeer ’n duideliker beeld, of beskryf die boodskap in teks. Niks is gehou nie.</string>
+    <string name="fw_error_network">Verbinding onderbreek.</string>
+    <string name="fw_error_network_body">Jou boodskap en konteks is veilig op hierdie foon. Kyk na die verbinding en probeer weer.</string>
+    <string name="fw_result_h1">Een manier om te antwoord · nie gestuur nie</string>
+    <string name="fw_result_sub">Niks word van hier af gestuur nie. Kies wat na jou voel.</string>
+    <string name="fw_see_more">Sien %1$d meer</string>
+    <string name="fw_copy">Kopieer antwoord</string>
+    <string name="fw_copied">Gekopieer. Plak dit in jou geselsie.</string>
+    <string name="fw_dont_reply">Moenie antwoord nie · teken dit aan as ’n drang wat jy teruggehou het</string>
+    <string name="fw_history_lede">Wat jy gevra het, wat jy gestuur het.</string>
+    <string name="fw_history_sub">Net versoeke en antwoorde. Skermskote is nooit gehou nie.</string>
+    <string name="fw_history_empty">Nog geen versoeke nie.</string>
+    <string name="fw_history_empty_body">Die antwoord verskyn hier ná jou eerste versoek. Skermskote nooit.</string>
+    <string name="fw_history_clear">Maak skoon…</string>
+    <string name="fw_history_clear_title">Maak geskiedenis skoon?</string>
+    <string name="fw_history_clear_body">Dit vee elke versoek en antwoord van hierdie foon af uit.</string>
+    <string name="fw_history_clear_confirm">Maak geskiedenis skoon</string>
+    <string name="fw_history_keep">Hou dit</string>
+    <string name="fw_outcome_copied">Gekopieer</string>
+    <string name="fw_outcome_not_copied">Nie gekopieer nie</string>
+    <string name="fw_outcome_no_reply">Het nie geantwoord nie · aangeteken as ’n drang wat teruggehou is</string>
+    <string name="fw_find_something">Vind die woorde vir iets</string>
+    <string name="pt_share_line">’n Week se patrone, gehou. Lovence — selfhelp ná ’n uitmekaargaan.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d kontakvrye dag, by die totaal getel. Lovence.</item>
+        <item quantity="other">%1$d kontakvrye dae, by die totaal getel. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Hoe die afrigter werk</string>
+    <string name="md_how_ai_body">Wanneer jy ’n dagboekinskrywing voltooi, word net die situasie, die gedagte en die gevoelens na die model gestuur wat die patroon benoem. Niks anders verlaat die foon nie, en geen skermskoot of foto word ooit gehou nie. Vind die woorde en Love Palm stuur die beeld een keer en hou net die teks wat terugkom. Die afrigter hou geen geheue van jou op die bediener nie.</string>
+    <string name="roadmap_lens_sheet_body">Dit kom net uit wat jy gekies het by „Wat gebeur die meeste op ’n moeilike aand?“ — om vir hom te wil skryf, of om na sy profiel te kyk. Albei dui op soek na kontak wanneer dit stil word.</string>
+    <string name="roadmap_lens_sheet_note">Gehegtheidstyle is ’n manier om na patrone van nabyheid te kyk, nie ’n etiket nie. ’n Terapeut kan dit behoorlik saam met jou ondersoek.</string>
+    <string name="cat_recovery_name">30-dae-aksieplan</string>
+    <string name="cat_recovery_caption">30 dae · een taak per aand</string>
+    <string name="cat_recovery_about">Dertig kort lesse oor waaruit die trek na jou eks bestaan, elkeen met een klein missie vir die aand.</string>
+    <string name="cat_recovery_tagline">Elke aand een taak van 3–10 minute: foon weg, een goeie ding, een werklikheidstoets.</string>
+    <string name="cat_ready_name">Wanneer jy gereed is</string>
+    <string name="cat_ready_caption">30 dae · ’n kort missie per dag</string>
+    <string name="cat_ready_about">Vir wanneer uitgaan weer op die tafel is: dertig klein missies oor om te weet wat jy wil hê en om dit te sê.</string>
+    <string name="cat_quest">Uitdaging</string>
+    <string name="cat_day_n">Dag %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d stappe · %2$d min</string>
+    <string name="cat_level_stabilise">Stabiliseer</string>
+    <string name="cat_level_understand">Verstaan jouself</string>
+    <string name="cat_level_rebuild">Herbou jouself</string>
+    <string name="cat_level_forward">Beweeg vorentoe</string>
+</resources>

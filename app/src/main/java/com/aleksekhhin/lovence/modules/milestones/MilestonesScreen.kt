@@ -45,19 +45,28 @@ import com.aleksekhhin.lovence.ui.theme.LovenceTheme
 import com.aleksekhhin.lovence.ui.theme.ssp
 import org.koin.compose.koinInject
 
-data class Milestone(val tier: Int, val badge: Int, val name: String, val days: Int, val copy: String)
+data class Milestone(val tier: Int, val badge: Int, val days: Int)
 
+/** Name and subtitle live in `milestone_names` / `milestone_copy`, index-aligned with this list. */
 val MILESTONES = listOf(
-    Milestone(1, R.drawable.badge_first_step, "First Step", 1, "Every journey begins with a single choice."),
-    Milestone(2, R.drawable.badge_one_week_strong, "One Week Strong", 7, "One full week of choosing yourself."),
-    Milestone(3, R.drawable.badge_building_momentum, "Building Momentum", 14, "You’re proving to yourself that you can do this."),
-    Milestone(4, R.drawable.badge_one_month_milestone, "One Month Milestone", 30, "A full month focused on your healing."),
-    Milestone(5, R.drawable.badge_emotional_balance, "Emotional Balance", 45, "You’re learning to respond with clarity instead of impulse."),
-    Milestone(6, R.drawable.badge_inner_growth, "Inner Growth", 60, "Healing is becoming part of your daily life."),
-    Milestone(7, R.drawable.badge_new_chapter, "New Chapter", 90, "You’ve built a stronger foundation for your future."),
-    Milestone(8, R.drawable.badge_stronger_than_before, "Stronger Than Before", 180, "Your consistency has transformed into lasting resilience."),
-    Milestone(9, R.drawable.badge_fully_reclaimed, "Fully Reclaimed", 365, "One year of choosing yourself. Look how far you’ve come."),
+    Milestone(1, R.drawable.badge_first_step, 1),
+    Milestone(2, R.drawable.badge_one_week_strong, 7),
+    Milestone(3, R.drawable.badge_building_momentum, 14),
+    Milestone(4, R.drawable.badge_one_month_milestone, 30),
+    Milestone(5, R.drawable.badge_emotional_balance, 45),
+    Milestone(6, R.drawable.badge_inner_growth, 60),
+    Milestone(7, R.drawable.badge_new_chapter, 90),
+    Milestone(8, R.drawable.badge_stronger_than_before, 180),
+    Milestone(9, R.drawable.badge_fully_reclaimed, 365),
 )
+
+@Composable
+fun milestoneName(m: Milestone): String =
+    androidx.compose.ui.res.stringArrayResource(R.array.milestone_names)[m.tier - 1]
+
+@Composable
+fun milestoneCopy(m: Milestone): String =
+    androidx.compose.ui.res.stringArrayResource(R.array.milestone_copy)[m.tier - 1]
 
 /** 17 Milestones — nine rewards re-based on the cumulative count; next milestone with an honest pace estimate. Sample: 21 days. */
 @Composable
@@ -67,18 +76,18 @@ fun MilestonesScreen(nav: NavigationManager = koinInject(), vm: com.aleksekhhin.
     val nc by vm.state.collectAsStateWithLifecycle()
     val days = nc?.freeTotal ?: 0
     val next = MILESTONES.firstOrNull { it.days > days }
-    val fmt = java.time.format.DateTimeFormatter.ofPattern("d MMM", java.util.Locale.ENGLISH)
+    val fmt = java.time.format.DateTimeFormatter.ofPattern("d MMM", java.util.Locale.getDefault())
     Column(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
         NavBar(stringResource(R.string.milestones_title), NavLeading.Back, nav::goBack)
         Column(Modifier.verticalScroll(rememberScrollState()).padding(horizontal = AppSpacing.md), verticalArrangement = Arrangement.spacedBy(AppSpacing.section)) {
-            PageHeader(stringResource(R.string.milestones_h1), stringResource(R.string.milestones_lede, days))
+            PageHeader(stringResource(R.string.milestones_h1), androidx.compose.ui.res.pluralStringResource(R.plurals.milestones_lede, days, days))
             if (next != null) SurfaceCard(kind = SurfaceKind.Sage) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                     Image(painterResource(next.badge), null, Modifier.size(64.dp))
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Text(stringResource(R.string.milestones_next, next.name), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
+                        Text(stringResource(R.string.milestones_next, milestoneName(next)), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
                         Track(days / next.days.toFloat())
-                        Text(stringResource(R.string.milestones_pace, days, next.days, next.days - days), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
+                        Text(androidx.compose.ui.res.pluralStringResource(R.plurals.milestones_pace, next.days - days, days, next.days, next.days - days), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                     }
                 }
             }
@@ -95,8 +104,8 @@ fun MilestonesScreen(nav: NavigationManager = koinInject(), vm: com.aleksekhhin.
                         ) {
                             Image(painterResource(m.badge), null, Modifier.size(48.dp).alpha(if (earned || isNext) 1f else 0.32f))
                             Column(Modifier.weight(1f)) {
-                                Text("${m.name} · ${m.days} ${if (m.days == 1) "day" else "days"}", style = t.subhead.copy(fontWeight = FontWeight.SemiBold), color = if (earned || isNext) c.text else c.textMuted)
-                                Text(m.copy, style = t.footnote, color = c.textMuted, modifier = Modifier.padding(top = 1.dp))
+                                Text("${milestoneName(m)} · ${androidx.compose.ui.res.pluralStringResource(R.plurals.milestone_days, m.days, m.days)}", style = t.subhead.copy(fontWeight = FontWeight.SemiBold), color = if (earned || isNext) c.text else c.textMuted)
+                                Text(milestoneCopy(m), style = t.footnote, color = c.textMuted, modifier = Modifier.padding(top = 1.dp))
                             }
                             when {
                                 earned -> Text(java.time.LocalDate.ofEpochDay(earnedDay!!).format(fmt), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)

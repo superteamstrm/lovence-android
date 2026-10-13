@@ -45,6 +45,7 @@ import com.aleksekhhin.lovence.ui.components.NavLeading
 import com.aleksekhhin.lovence.ui.components.OptionRow
 import com.aleksekhhin.lovence.ui.components.PageHeader
 import com.aleksekhhin.lovence.ui.components.SectionHeader
+import com.aleksekhhin.lovence.ui.components.SectionNote
 import com.aleksekhhin.lovence.ui.components.SectionTitle
 import com.aleksekhhin.lovence.ui.components.SurfaceCard
 import com.aleksekhhin.lovence.ui.components.SurfaceKind
@@ -81,7 +82,7 @@ fun NoContactScreen(vm: NoContactViewModel = koinViewModel()) {
                                 Text(stringResource(R.string.nocontact_of_last_30), style = t.headline, color = c.textMuted, modifier = Modifier.padding(start = 6.dp, bottom = 8.dp))
                             }
                             Text(
-                                if (st.isSetUp) stringResource(R.string.nocontact_counter_sub, st.longestRun, LocalDate.ofEpochDay(st.startDay!!).format(DateTimeFormatter.ofPattern("d MMM", Locale.ENGLISH)))
+                                if (st.isSetUp) stringResource(R.string.nocontact_counter_sub, st.longestRun, LocalDate.ofEpochDay(st.startDay!!).format(DateTimeFormatter.ofPattern("d MMM", Locale.getDefault())))
                                 else stringResource(R.string.nocontact_start_counter_sub),
                                 style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted,
                             )
@@ -122,11 +123,9 @@ fun NoContactScreen(vm: NoContactViewModel = koinViewModel()) {
                     Spacer(Modifier.navigationBarsPadding().height(AppSpacing.lg))
                 } else {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                            SectionTitle(stringResource(R.string.nocontact_what_counts)); Text(stringResource(R.string.nocontact_from_onboarding), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
-                        }
+                        SectionHeader(stringResource(R.string.nocontact_what_counts), modifier = Modifier.padding(bottom = 0.dp)) { SectionNote(stringResource(R.string.nocontact_from_onboarding)) }
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            ruleNames.forEachIndexed { i, n -> if (i != 3) OptionRow(n, i in st.rule, { }, hint = if (i == 4) stringResource(R.string.nocontact_profile_hint) else null, multi = true) }
+                            ruleNames.forEachIndexed { i, n -> if (i != 3) OptionRow(n, i in st.rule, { vm.toggleRule(st.rule, i) }, hint = if (i == 4) stringResource(R.string.nocontact_profile_hint) else null, multi = true) }
                         }
                     }
                     DockSpacer(1)

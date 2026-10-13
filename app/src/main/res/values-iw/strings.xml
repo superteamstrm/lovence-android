@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">חזרה</string>
+    <string name="common_clear">נקה</string>
+    <string name="common_close">סגירה</string>
+    <string name="common_edit">עריכה</string>
+    <string name="common_done">הושלם</string>
+    <string name="common_delete">מחיקה</string>
+    <string name="common_cancel">ביטול</string>
+    <string name="common_save">שמירה</string>
+    <string name="common_leave_quietly">לצאת בשקט</string>
+    <string name="tab_home">בית</string>
+    <string name="tab_explore">לחקור</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — אני רוצה לשלוח להם הודעה</string>
+    <string name="tab_profile">פרופיל</string>
+    <string name="welcome_title">ברוכים הבאים ל-Lovence.</string>
+    <string name="welcome_lede">מקום רגוע לשבועות שאחרי פרידה: לעבור את הלילה, להבין את הדפוס, לחזור להיות עצמכם.</string>
+    <string name="welcome_scope">עזרה עצמית, לא טיפול. פרטי כברירת מחדל. SOS ועזרה אנושית תמיד בחינם.</string>
+    <string name="welcome_start">להתחיל</string>
+    <string name="welcome_have_account">כבר יש לי חשבון</string>
+    <string name="safety_title">לדבר עם אדם</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">עצירה</string>
+    <string name="sos_pause_h1">בואו פשוט ננשום קודם.</string>
+    <string name="sos_pause_lede">אתם לא חייבים להחליט שום דבר כרגע.</string>
+    <string name="breath_in">שאיפה</string>
+    <string name="breath_hold">החזקה</string>
+    <string name="breath_out">נשיפה</string>
+    <string name="sos_pause_round_note">זה סבב אחד. כל מה שאתם מרגישים עכשיו — זה בסדר.</string>
+    <string name="sos_pause_pause">עצירה</string>
+    <string name="sos_pause_resume">המשך</string>
+    <string name="sos_pause_pause_a11y">השהיית הנשימה</string>
+    <string name="sos_pause_resume_a11y">המשך הנשימה</string>
+    <string name="sos_pause_skip">דילוג על הנשימה</string>
+    <string name="sos_pause_calmer">אני מרגיש/ה קצת יותר רגוע/ה</string>
+    <string name="sos_talk_human_instead">לדבר עם אדם במקום</string>
+    <string name="human_title">לדבר עם אדם</string>
+    <string name="human_lede">אם הלילה מרגיש כבד יותר מפרידה, בבקשה פנו לעזרה. השירותים האלה חינמיים ודיסקרטיים.</string>
+    <string name="human_988">התקשרו או שלחו הודעה ל-988</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · ארה״ב, 24/7</string>
+    <string name="human_text">שלחו HOME ל-741741</string>
+    <string name="human_text_sub">Crisis Text Line · ארה״ב</string>
+    <string name="human_local">מצאו עזרה במקום מגוריכם</string>
+    <string name="human_local_sub">קווים מקומיים במדינה שלכם</string>
+    <string name="human_friend">שלחו הודעה למישהו שאתם סומכים עליו</string>
+    <string name="human_friend_sub">חבר/ה, אח/ות, כל אדם בטוח</string>
+    <string name="human_footnote">Lovence היא עזרה עצמית, לא טיפול ולא שירות חירום. המשאבים שמוצגים תלויים בחנות שלך ועשויים להשתנות.</string>
+    <string name="leave_title">המכתב שלכם בטוח</string>
+    <string name="leave_body">הוא נשמר כטיוטה. הוא יחכה כאן בפעם הבאה שתפתחו את ״לא נשלח״.</string>
+    <string name="leave_leave">יציאה</string>
+    <string name="leave_keep_writing">להמשיך לכתוב</string>
+    <string name="sos_options_h1">עדיין רוצים לשלוח להם הודעה?</string>
+    <string name="sos_options_lede">בחרו מה שעוזר הלילה. שום דבר כאן לא נשלח.</string>
+    <string name="sos_opt_write">לכתוב את זה כאן במקום</string>
+    <string name="sos_opt_write_sub">זה נשאר אצלכם. לעולם לא נשלח.</string>
+    <string name="sos_opt_sim">לראות איך זה עלול להתנהל</string>
+    <string name="sos_opt_sim_sub">הגרסה הסבירה ביותר של השיחה הזאת.</string>
+    <string name="sos_opt_reasons">להזכיר לי למה זה נגמר</string>
+    <string name="sos_opt_reasons_sub">המילים שלכם, מיום צלול יותר.</string>
+    <string name="sos_opt_breathe">לנשום שוב</string>
+    <string name="sos_opt_breathe_sub">עוד דקה, בלי למהר.</string>
+    <string name="sos_opt_human">לדבר עם אדם</string>
+    <string name="sos_opt_human_sub">בחינם, בדיסקרטיות, עכשיו.</string>
+    <string name="sos_options_footnote">עזרה עצמית, לא טיפול. שום דבר שתכתבי כאן לא נשלח.</string>
+    <string name="sos_vault_title">לא נשלח</string>
+    <string name="sos_vault_h1">תגידו הכול. כאן.</string>
+    <string name="sos_vault_lede">ההודעה שלכם לא תישלח. פשוט יהיה לה מקום בטוח להתקיים בו.</string>
+    <string name="sos_vault_restored">המכתב שלכם מ-%1$s עדיין כאן.</string>
+    <string name="sos_vault_start_fresh">להתחיל מחדש</string>
+    <string name="sos_vault_field_label">אליהם — לעולם לא נשלח</string>
+    <string name="sos_vault_placeholder">אני כל הזמן מתחיל/ה לכתוב את זה ומוחק/ת…</string>
+    <string name="sos_vault_private">רק אתם יכולים לקרוא אותו · אפשר למחוק במכתבים שלא נשלחו</string>
+    <string name="sos_vault_cta_waiting">כתבו שורה כדי לשמור</string>
+    <string name="sos_vault_cta">לשמור את זה כאן</string>
+    <string-array name="sos_vault_starters">
+        <item>אף פעם לא סיפרתי לך</item>
+        <item>אני מתגעגע/ת ל</item>
+        <item>עדיין כואב לי ש</item>
+        <item>הלוואי שהיית יודע/ת</item>
+    </string-array>
+    <string name="sos_kept_h1">יופי. עכשיו אל תשלחו את זה.</string>
+    <string name="sos_kept_body">בחרתם לעצור במקום להגיב. זה דורש כוח — וזה נחשב, הלילה וגם מחר.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">דחף שהוחזק השבוע</item>
+        <item quantity="two">דחפים שהוחזקו השבוע</item>
+        <item quantity="other">דחפים שהוחזקו השבוע</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">יום ללא קשר</item>
+        <item quantity="two">ימים ללא קשר</item>
+        <item quantity="other">ימים ללא קשר</item>
+    </plurals>
+    <string name="sos_kept_saved_link">נשמר במכתבים שלא שלחת (%1$d) ›</string>
+    <string name="sos_kept_done">לעת עתה זה מספיק</string>
+    <string name="sos_kept_write_another">לכתוב עוד אחד</string>
+    <string name="sos_kept_write_instead">לכתוב את זה במקום</string>
+    <string name="sos_letters_title">מכתבים שלא נשלחו</string>
+    <string name="sos_letters_h1">נשמרו, לא נשלחו.</string>
+    <string name="sos_letters_lede">רק אתם יכולים לקרוא אותם. הקישו על ״עריכה״ כדי למחוק כל אחד מהם.</string>
+    <string name="sos_letters_empty">עוד לא שמרת כלום.</string>
+    <string name="sos_sim_title">איך זה עלול להתנהל</string>
+    <string name="sos_sim_lede">דרך אחת שבה הלילה עלול להתנהל.</string>
+    <string name="sos_sim_frame_label">סימולציה · שום דבר לא נשלח</string>
+    <string name="sos_sim_frame_a11y">שיחה מדומה, שום דבר לא נשלח</string>
+    <string name="sos_sim_q_title">עדיין רוצים לשלוח?</string>
+    <string name="sos_sim_q_body">אתם כבר יודעים איך זה נגמר. אתם לא חייבים לחוות את זה שוב הלילה.</string>
+    <string name="sos_sim_keep_unsent">לא — להשאיר את זה לא נשלח</string>
+    <string name="sos_sim_talk">אני צריך/ה לדבר עם מישהו</string>
+    <string name="sos_reasons_title">למה זה נגמר</string>
+    <string name="sos_reasons_empty_h1">כתבו את זה כל עוד זה ברור.</string>
+    <string name="sos_reasons_empty_lede">בלילות הקשים יותר, כאן תמצאו את הסיבות שלכם.</string>
+    <string name="sos_reasons_h1">כתבתם את אלה ביום צלול יותר.</string>
+    <string name="sos_reasons_lede">לא כדי לפתוח פצעים — כדי לזכור שהיו לכם סיבות.</string>
+    <string name="sos_reasons_written">נכתב %1$s</string>
+    <string name="sos_reasons_add_more">+ הוסיפי עוד אחת לפעם הבאה</string>
+    <string name="sos_reasons_add_first">הוסיפו את הסיבה הראשונה</string>
+    <string name="sos_reasons_leave">אני זוכר/ת. אוותר על זה.</string>
+    <string name="sos_reasons_add_title">הוספת סיבה</string>
+    <string name="sos_reasons_add_hint">כתבו את זה כל עוד זה ברור. תמצאו את זה כאן בלילות הקשים יותר.</string>
+    <string name="sos_reasons_add_label">סיבה שזה נגמר</string>
+    <string name="sos_reasons_add_placeholder">מה שאני לא רוצה לשכוח זה…</string>
+    <string name="common_see_more">עוד ›</string>
+    <string name="common_see_all">הכול ›</string>
+    <string name="common_change">שינוי</string>
+    <string name="stub_line">המסך הזה ייבנה בשלב מאוחר יותר.</string>
+    <string name="goal_distance">מרחק</string>
+    <string name="goal_clarity">בהירות</string>
+    <string name="goal_unsure">עוד לא בטוחה</string>
+    <string name="goal_distance_title">אני רוצה מרחק מהם</string>
+    <string name="goal_clarity_title">אני רוצה בהירות לגבי חידוש הקשר</string>
+    <string name="goal_unsure_title">אני באמת עוד לא יודע/ת</string>
+    <string name="goal_distance_detail">תמיכה, ללא קשר, משימות שמתחילות מהלילה</string>
+    <string name="goal_clarity_detail">תוכנית בהירות ל-14 יום, עם בדיקת בטיחות קודם</string>
+    <string name="goal_unsure_detail">נתחיל בלעבור את הלילה הזה</string>
+    <string name="nocontact_title">ללא קשר</string>
+    <string name="breathe_title">נשימה</string>
+    <string name="roadmap_title">מפת הדרך</string>
+    <string name="milestones_title">אבני דרך</string>
+    <string name="programs_title">תוכניות</string>
+    <string name="course_title">קורס</string>
+    <string name="journal_title">יומן מחשבות</string>
+    <string name="patterns_title">דפוסים</string>
+    <string name="notifications_title">התראות</string>
+    <string name="mydata_title">הנתונים שלי</string>
+    <string name="clarity_title">תוכנית בהירות</string>
+    <string name="later_portrait">דיוקן האהבה העתידית שלכם</string>
+    <string name="later_findwords">למצוא את המילים</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">ערב טוב, %1$s</string>
+    <string name="home_sub">הלילה, רק לעבור אותו.</string>
+    <string name="home_stage">שלב: %1$s</string>
+    <string name="home_programs_active">%1$d תוכניות פעילות</string>
+    <string name="home_roadmap_link">מפת הדרך ›</string>
+    <string name="home_mood_question">איך הלב שלכם מרגיש היום?</string>
+    <string name="home_mood_today">הלב שלכם היום</string>
+    <string name="home_mood_change">שינוי</string>
+    <string name="mood_hopeful">תקווה</string>
+    <string name="mood_calm">רוגע</string>
+    <string name="mood_uncertain">ספק</string>
+    <string name="mood_tired">עייפות</string>
+    <string name="mood_sad">עצב</string>
+    <string name="home_tonight">הלילה</string>
+    <string name="home_all_programs">כל התוכניות</string>
+    <string name="home_space_for_you">קצת מרחב בשבילכם</string>
+    <string name="home_here_when">כאן כשתצטרכו אותנו</string>
+    <string name="explore_optional">לחקור · לא חובה</string>
+    <string name="home_tail">אתם מספיקים.</string>
+    <string name="tool_text_your_ex">לכתוב לאקס</string>
+    <string name="tool_text_your_ex_sub">עצרו רגע ומצאו את המילים הנכונות</string>
+    <string name="tool_no_contact">ללא קשר</string>
+    <string name="tool_no_contact_sub">לקחת מרחב, עם תמיכה</string>
+    <string name="tool_journal">יומן מחשבות</string>
+    <string name="tool_journal_sub">מקום למחשבות שלכם · CBT</string>
+    <string name="tool_breathe">נשימה</string>
+    <string name="tool_breathe_sub">60 שניות, כפתור אחד</string>
+    <string name="tool_roadmap">מפת הדרך</string>
+    <string name="tool_roadmap_sub">שלב: להרגיש · מה עוזר עכשיו</string>
+    <string name="tool_portrait">דיוקן האהבה העתידית שלכם</string>
+    <string name="tool_portrait_sub">קצת מקום לחלום</string>
+    <string name="tool_portrait_sub_plus">קצת מקום לחלום · התוצאה היא חלק מ‑Plus</string>
+    <string name="tool_findwords">למצוא את המילים</string>
+    <string name="tool_findwords_sub">כשאתם לא יודעים מה לענות</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">השתקפות, לא תחזית</string>
+    <string name="explore_sub">הכול כאן, בקצב שלכם.</string>
+    <string name="explore_goal_prefix">מסודר לפי המטרה שלך:</string>
+    <string name="explore_your_programs">התוכניות שלכם</string>
+    <string name="explore_tools">כלים</string>
+    <string name="explore_mind_mood">נפש ומצב רוח</string>
+    <string name="explore_clarity_hidden">תוכנית הבהירות מוסתרת עבור המטרה שלך. שני אותה ב«את» כדי לראות אותה.</string>
+    <string name="explore_tail">שום דבר כאן הוא לא שיעורי בית.</string>
+    <string name="program_active">פעילה</string>
+    <string name="program_done_today">נעשה היום</string>
+    <string name="program_tonight">הלילה</string>
+    <string name="profile_title">אתם</string>
+    <string name="profile_since">%1$s · איתנו מאז %2$s</string>
+    <string name="profile_stage_line">הרגשות מובילים עכשיו. זו התקופה הקשה ביותר, והיא חולפת.</string>
+    <string name="profile_goal">מטרה: %1$s</string>
+    <string name="profile_change_goal">שינוי מטרה</string>
+    <string name="profile_patterns">הדפוסים שלכם</string>
+    <string name="profile_full_report">הדוח המלא ›</string>
+    <string name="profile_days_of_30">%1$d ימים בלי קשר מתוך 30 האחרונים</string>
+    <string name="profile_to_next">%1$d עד הבאה</string>
+    <string name="profile_courses">קורסים</string>
+    <string name="profile_courses_taken">קורסים שנלקחו</string>
+    <string name="profile_saved">נשמר לאחר כך</string>
+    <string name="profile_account">חשבון</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">פעיל · ניהול ב‑Google Play</string>
+    <string name="profile_plus_inactive">לא פעיל · לצפייה במסלולים</string>
+    <string name="profile_notifications_sub">שעות שקט 22:00–08:00 · אחת ביום</string>
+    <string name="profile_mydata_sub">ייצוא, מחיקה, וכמה זמן כל כלי שומר דברים</string>
+    <string name="profile_safety">משאבי בטיחות</string>
+    <string name="profile_safety_sub">לדבר עם אדם · קווים מקומיים</string>
+    <string name="profile_support">תמיכה</string>
+    <string name="profile_tail">עזרה עצמית, לא טיפול.</string>
+    <string name="common_continue">המשיכו</string>
+    <string name="common_n_of_m">%1$d מתוך %2$d</string>
+    <string name="nocontact_h1">אתם מגנים על השלווה שלכם.</string>
+    <string name="nocontact_lede">הימים נספרים במצטבר. רגע אחד לא מוחק את ההתקדמות שלכם.</string>
+    <string name="nocontact_of_last_30">מתוך 30 הימים האחרונים</string>
+    <string name="nocontact_counter_sub">בלי קשר · הרצף הארוך ביותר %1$d ימים · מאז %2$s</string>
+    <string name="nocontact_legend_free">ללא קשר</string>
+    <string name="nocontact_legend_urge">דחף, שהוחזק</string>
+    <string name="nocontact_legend_contact">קשר</string>
+    <string name="nocontact_next">הבא: %1$d ימים</string>
+    <string name="nocontact_to_go">עוד %1$d</string>
+    <string name="nocontact_next_body">«%1$s» — נספר מתוך הסך הכול, לא מתוך רצף.</string>
+    <string name="nocontact_something_happened">קרה משהו?</string>
+    <string name="nocontact_had_urge">היה לי דחף</string>
+    <string name="nocontact_had_contact">היה לי קשר</string>
+    <string name="nocontact_log_note">כך או כך: זה בסדר. התיעוד פותח את כלי ה-SOS אם תרצו בהם. דחפים שהחזקתם נספרים לטובתכם, אף פעם לא נגדכם.</string>
+    <string name="nocontact_what_counts">מה נחשב לקשר</string>
+    <string name="nocontact_rule_profile">בדיקת הפרופיל שלהם</string>
+    <string name="nocontact_rule_note">הצצה לפרופיל שלהם נרשמת כדחף, לא כקשר — כך בחרת ביום הראשון.</string>
+    <string name="ncs_when_h1">מתי התחיל המרחב שלכם?</string>
+    <string name="ncs_when_lede">הפעם האחרונה שהייתם בקשר. בערך זה בסדר — הספירה מצטברת, היא לא סטופר.</string>
+    <string name="ncs_prev_month">החודש הקודם</string>
+    <string name="ncs_next_month">החודש הבא</string>
+    <string name="ncs_today">היום</string>
+    <string name="ncs_yesterday">אתמול</string>
+    <string name="ncs_week_ago">לפני שבוע</string>
+    <string name="ncs_month_ago">לפני כחודש</string>
+    <string name="ncs_dont_remember">לא זוכר/ת</string>
+    <string name="ncs_rule_h1">מה נחשב עבורכם ליצירת קשר?</string>
+    <string name="ncs_rule_lede">הכלל שלכם. כל מה שלא מסומן מתועד כדחף — נספר לטובתכם, אף פעם לא נגדכם.</string>
+    <string name="rule_messages">הודעות</string>
+    <string name="rule_calls">שיחות</string>
+    <string name="rule_meeting">מפגשים</string>
+    <string name="rule_reacting">תגובות לפוסטים שלהם</string>
+    <string name="rule_profile">בדיקת הפרופיל שלהם</string>
+    <string name="rule_profile_hint">רוב האנשים משאירים את זה כדחף</string>
+    <string name="ncs_rule_note">נלקח מההגדרה הראשונה. אפשר לשנות בכל רגע במסך «בלי קשר».</string>
+    <string name="ncs_start_counting">להתחיל לספור</string>
+    <string name="breathe_h1">שישים שניות. כפתור אחד.</string>
+    <string name="breathe_ready">מוכנים</string>
+    <string name="breathe_well_done">כל הכבוד.</string>
+    <string name="breathe_how_now">איך זה מרגיש עכשיו?</string>
+    <string name="breathe_left">נותרו %1$d ש׳</string>
+    <string name="breathe_start">להתחיל</string>
+    <string name="breathe_again">שוב</string>
+    <string name="breathe_skip">דילוג</string>
+    <string name="breathe_static_version">גרסה סטטית</string>
+    <string name="breathe_animated_version">גרסה מונפשת</string>
+    <string name="roadmap_retake">צילום מחדש</string>
+    <string name="roadmap_h1">איפה אתם, בפעלים.</string>
+    <string name="roadmap_lede">חמישה מצבים, לא מרוץ. לחזור אחורה ליום זה נורמלי.</string>
+    <string name="roadmap_here_since">כאן מאז %1$s</string>
+    <string name="roadmap_feel_body">כרגע הרגשות מובילים. התראות, זיכרונות ושתיקה — כולם נשמעים חזק יותר ממה שהם. אין איתך שום דבר לא בסדר. זה הקטע הקשה ביותר, והוא עובר.</string>
+    <string name="roadmap_what_helps">מה עוזר עכשיו</string>
+    <string name="roadmap_tonight_task">המשימה להערב · תוכנית 30 הימים ›</string>
+    <string name="roadmap_the_path">הדרך</string>
+    <string name="roadmap_now">עכשיו</string>
+    <string name="roadmap_next">הבא</string>
+    <string name="stage_feel">להרגיש</string>
+    <string name="stage_feel_sub">לעבור את הדחף. הלילה הוא יחידת הזמן.</string>
+    <string name="stage_understand">להבין</string>
+    <string name="stage_understand_sub">לראות את הדפוס: מתי זה מכה, מה אתם אומרים לעצמכם.</string>
+    <string name="stage_rebuild">לבנות מחדש</string>
+    <string name="stage_rebuild_sub">הערבים, המקומות, האנשים שלכם — חוזרים אחד אחד.</string>
+    <string name="stage_grow">לצמוח</string>
+    <string name="stage_grow_sub">לדעת מה אתם רוצים בפעם הבאה, ועל מה לא תסכימו.</string>
+    <string name="stage_open">להיפתח</string>
+    <string name="stage_open_sub">מקום למישהו חדש — בתנאים שלכם.</string>
+    <string name="stage_feel_line">הרגשות מובילים עכשיו. זו התקופה הקשה ביותר, והיא חולפת.</string>
+    <string name="stage_understand_line">אתם מתחילים לראות את הדפוס — מתי זה מכה, מה אתם אומרים לעצמכם.</string>
+    <string name="stage_rebuild_line">הערבים שלכם, המקומות שלכם, האנשים שלכם חוזרים אחד אחד.</string>
+    <string name="stage_grow_line">אתם יודעים יותר על מה שאתם רוצים בפעם הבאה — ועל מה שלא תסכימו לו.</string>
+    <string name="stage_open_line">יש מקום למישהו חדש, בתנאים שלכם ובקצב שלכם.</string>
+    <string name="roadmap_attachment">עדשת ההתקשרות</string>
+    <string name="roadmap_hypothesis">השערה</string>
+    <string name="roadmap_attachment_body">התשובות שלך נוטות לחרדה: את מחפשת הרגעה כשנהיה שקט. זה סגנון, לא פגם — והוא קובע אילו משימות נציע קודם.</string>
+    <string name="roadmap_how_we_read">איך אנחנו קוראים את זה ›</string>
+    <string name="roadmap_talk_human">לדבר עם בן אדם ›</string>
+    <string name="milestones_h1">נספר לפי הסך הכול.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">יום אחד ללא קשר עד עכשיו. מעידה עוצרת את הספירה ליום — היא אף פעם לא מחזירה אותך לאפס.</item>
+        <item quantity="two">יומיים ללא קשר עד עכשיו. מעידה עוצרת את הספירה ליום — היא אף פעם לא מחזירה אותך לאפס.</item>
+        <item quantity="other">%1$d ימים ללא קשר עד עכשיו. מעידה עוצרת את הספירה ליום — היא אף פעם לא מחזירה אותך לאפס.</item>
+    </plurals>
+    <string name="milestones_next">הבא: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d מתוך %2$d · בערך יום אחד בקצב שלך</item>
+        <item quantity="two">%1$d מתוך %2$d · בערך יומיים בקצב שלך</item>
+        <item quantity="other">%1$d מתוך %2$d · בערך %3$d ימים בקצב שלך</item>
+    </plurals>
+    <string name="milestones_tail">אף תג לא נלקח לעולם.</string>
+    <string-array name="milestone_copy">
+        <item>כל דרך מתחילה בבחירה אחת.</item>
+        <item>שבוע שלם שבחרת בעצמך.</item>
+        <item>את מוכיחה לעצמך שאת מסוגלת.</item>
+        <item>חודש שלם שהוקדש להחלמה שלך.</item>
+        <item>את לומדת להגיב מתוך בהירות ולא מתוך דחף.</item>
+        <item>ההחלמה הופכת לחלק מהיום־יום.</item>
+        <item>בנית בסיס יציב יותר לעתיד שלך.</item>
+        <item>ההתמדה שלך הפכה לכוח שנשאר.</item>
+        <item>שנה שבחרת בעצמך. תראי כמה דרך עשית.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">יום אחד</item>
+        <item quantity="two">יומיים</item>
+        <item quantity="other">%1$d ימים</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s נספר לפי הסך הכול, אז זה שלכם לתמיד.</string>
+    <string name="milestone_since_day1">מאז היום הראשון</string>
+    <string name="milestone_next_line">הבא: %1$s · %2$d ימים בקצב שלך.</string>
+    <string name="milestone_keep_going">להמשיך</string>
+    <string name="milestone_share">שיתוף (בלי מספרים עליהם)</string>
+    <string name="programs_h1">משימה קטנה אחת ביום.</string>
+    <string name="programs_lede">כל תוכנית נותנת למסך הבית משימה אחת. התחלת המשימה קורית כאן, בתוך התוכנית.</string>
+    <string name="programs_active">פעילה</string>
+    <string name="programs_slots">%1$d מתוך %2$d מקומות</string>
+    <string name="programs_tonight_prefix">הערב:</string>
+    <string name="programs_paused">מושהה</string>
+    <string name="programs_resume">המשך</string>
+    <string name="programs_start">להתחיל תוכנית</string>
+    <string name="programs_tail">לכל היותר שלוש פעילות. פחות זה גם בסדר.</string>
+    <string name="pd_why">למה זה עוזר</string>
+    <string name="pd_how">איך</string>
+    <string name="pd_start">להתחיל · %1$d דק׳</string>
+    <string name="pd_not_tonight">לא הלילה</string>
+    <string name="course_about">אודות</string>
+    <string name="course_steps">צעדים</string>
+    <string name="course_continue_step">המשך · צעד %1$d</string>
+    <string name="lesson_done_next">בוצע · השלב הבא</string>
+    <string name="ntf_h1">אחת ביום, אף פעם לא בלילה.</string>
+    <string name="ntf_lede">זו ברירת המחדל. אפשר גם פחות. אנחנו אף פעם לא שולחים ״אתם עומדים לאבד את הרצף״ — אין רצף לאבד.</string>
+    <string name="ntf_quiet_hours">שעות שקטות</string>
+    <string name="ntf_quiet_sub">שום דבר לא מגיע בחלון הזה — כולל המשימה היומית</string>
+    <string name="ntf_from">משעה</string>
+    <string name="ntf_until">עד שעה</string>
+    <string name="ntf_quiet_note">השעה הקשה ביותר שלך היא 22:00–23:59, והחלון מכסה אותה. השיא מתוך דוח הדפוסים שלך.</string>
+    <string name="ntf_what_you_get">מה תקבלו</string>
+    <string name="ntf_task">המשימה של הלילה</string>
+    <string name="ntf_task_sub">שורה אחת, ב‑21:30 · מהתוכניות הפעילות שלך</string>
+    <string name="ntf_checkin">תזכורת לצ׳ק-אין</string>
+    <string name="ntf_checkin_sub">רק אם לא פתחת את האפליקציה עד 20:00</string>
+    <string name="ntf_milestones">אבני דרך</string>
+    <string name="ntf_milestones_sub">כשמגיעים לאבן דרך מצטברת</string>
+    <string name="ntf_coach">הערות המאמן</string>
+    <string name="ntf_coach_sub">פתק שבועי על הדפוסים שלך, ביום ראשון בבוקר</string>
+    <string name="ntf_offers">מבצעים</string>
+    <string name="ntf_offers_sub">הנחות על Plus. כבוי כברירת מחדל.</string>
+    <string name="ntf_cap_note">מגבלה: התראה אחת ביום, הראשונה שמגיעה. אבני דרך לא נספרות במגבלה.</string>
+    <string name="ntf_tail">אפשר לכבות הכול ו-Lovence עדיין עובדת.</string>
+    <string name="md_h1">מה אנחנו שומרים, ולכמה זמן.</string>
+    <string name="md_lede">כל מה שלמטה שייך לך. אפשר לייצא, לקצר את זמן השמירה או למחוק — לכל כלי בנפרד או הכול בבת אחת.</string>
+    <string name="md_per_tool">לפי כלי</string>
+    <string name="md_tool_note">הקישי על כלי כדי לקצר כמה זמן הוא שומר דברים, או כדי לרוקן אותו.</string>
+    <string name="md_tool_journal">יומן מחשבות</string>
+    <string name="md_tool_journal_sub">%1$d רשומות · נשארות עד שתמחקי</string>
+    <string name="md_tool_letters">מכתבים שלא נשלחו (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d מכתבים · לא נשלחו לאף אחד</string>
+    <string name="md_tool_letters_sub_draft">%1$d מכתבים וטיוטה אחת · לא נשלחו לאף אחד</string>
+    <string name="md_tool_reasons">סיבות (למה זה נגמר)</string>
+    <string name="md_tool_reasons_sub">%1$d סיבות · מוצגות בערבים הקשים</string>
+    <string name="md_tool_screenshots">צילומי שיחה (למצוא את המילים)</string>
+    <string name="md_tool_screenshots_sub">מעובדים ואז נמחקים</string>
+    <string name="md_tool_palm">תמונות כף היד</string>
+    <string name="md_tool_palm_sub">נמחקות אחרי הקריאה; רק הטקסט נשאר</string>
+    <string name="md_tool_mood">מצב רוח ורישומים</string>
+    <string name="md_tool_mood_sub">מזין את דוח הדפוסים שלך</string>
+    <string name="md_tool_nocontact">יומן ללא קשר</string>
+    <string name="md_tool_nocontact_sub">ימים, דחפים, קשר — רק מספרים</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d ימים, %2$d דחפים, %3$d מגעים — רק מספרים</string>
+    <string name="md_kept_forever">תמיד</string>
+    <string name="md_kept_not">לא נשמר</string>
+    <string name="md_kept_text_only">טקסט בלבד</string>
+    <string name="md_kept_12_months">12 חודשים</string>
+    <string name="md_export_subject">ייצוא מ‑Lovence</string>
+    <string name="cd_d1_title">למה הדחף לכתוב כל כך חזק.</string>
+    <string name="cd_d1_sub">רגע של הבנה · 2 דק׳</string>
+    <string name="cd_d1_p1">אחרי פרידה — או אחרי סוף של קשר לא מוגדר — המוח ממשיך לצפות לתשומת הלב, להודעות ולתגמולים הקטנים שהתרגל אליהם. כשזה נעלם, הפער מרגיש כמו נפילה.</string>
+    <string name="cd_d1_p2">זו אחת הסיבות שלהציץ בפרופיל או לרצות לכתוב מרגיש כמעט אוטומטי.</string>
+    <string name="cd_d1_p3">לא חייבים לפעול לפי התחושה כדי שהיא תחלוף.</string>
+    <string-array name="cd_d1_tags">
+        <item>לדעת אם הוא מתגעגע</item>
+        <item>להפסיק לבדוק</item>
+        <item>להרגיש בסדר</item>
+    </string-array>
+    <string name="cd_d2_title">סדרי את הזיכרונות.</string>
+    <string name="cd_d2_sub">בדיקת מציאות · זיכרון אחד בכל פעם</string>
+    <string name="cd_d2_lede">הראש מנגן שוב את החלקים היפים וגוזר את מה שכאב. שימי כל זיכרון איפה שהוא באמת שייך.</string>
+    <string-array name="cd_memories">
+        <item>בקרי יום ראשון</item>
+        <item>איך הוא צחק מהבדיחות שלי</item>
+        <item>להיות האדם של מישהו</item>
+        <item>לחכות לתשובה שעות</item>
+        <item>לשמוע שאני «יותר מדי»</item>
+    </string-array>
+    <string name="cd_d3_title">כתבי כל מה שהיית רוצה להגיד.</string>
+    <string name="cd_d3_sub">מכתב שחרור · הוא לא יישלח. הוא נותן לרגש מקום בטוח.</string>
+    <string name="cd_d4_title">רגע אחד שהיית עושה אחרת.</string>
+    <string name="cd_d4_sub">לא כדי להאשים את עצמך, אלא כדי לראות מה היית עושה אחרת.</string>
+    <string name="cd_d4_ph1">הלילה ששלחתי שש הודעות ברצף…</string>
+    <string name="cd_d4_ph2">לדרוש תשובה לפני חצות</string>
+    <string name="cd_d4_ph3">לומר פעם אחת שנפגעתי — ולהניח את הטלפון</string>
+    <string name="cd_d14_title">מכתב לעצמך מהיום הראשון.</string>
+    <string name="cd_d14_sub">מה את רוצה שהאת מהיום הראשון תדע?</string>
+    <string name="cd_d14_example">לדעת אם הוא עדיין חושב עליי</string>
+    <string name="common_tonight">הערב</string>
+    <string name="common_today">היום</string>
+    <string name="cr_line_respond">איך הוא מגיב עכשיו</string>
+    <string name="cr_line_accept_no">אם הוא היה אומר לא</string>
+    <string name="cr_line_reason">הסיבה המרכזית</string>
+    <string name="cr_note_respect">לכבד את זה הוא חלק מלשחרר.</string>
+    <string name="cr_note_reaching_out">את זו שפונה.</string>
+    <string name="cr_note_loop">זו הלולאה שיוצאים ממנה ראשונה.</string>
+    <string name="cr_note_four_days">ארבעה ימים מהתוכנית הולכים קודם לזה.</string>
+    <string name="cq_q1">מתי נפרדתם?</string>
+    <string-array name="cq_q1_options">
+        <item>לפני פחות משבוע</item>
+        <item>לפני 1–4 שבועות</item>
+        <item>לפני 1–3 חודשים</item>
+        <item>לפני יותר מ‑3 חודשים</item>
+    </string-array>
+    <string name="cq_q2">מי סיים?</string>
+    <string-array name="cq_q2_options">
+        <item>הוא</item>
+        <item>אני</item>
+        <item>החלטנו יחד</item>
+        <item>זה מסובך</item>
+    </string-array>
+    <string name="cq_q3">מה הייתה הסיבה המרכזית?</string>
+    <string name="cq_q3_sub">זו שעולה ראשונה.</string>
+    <string-array name="cq_q3_options">
+        <item>הבעיות גברו עלינו</item>
+        <item>אחד מאיתנו הפסיק להרגיש קרוב</item>
+        <item>האמון נשבר</item>
+        <item>רצינו דברים שונים</item>
+        <item>זה נגמר ברגע של כעס</item>
+        <item>אני כבר לא בטוחה</item>
+        <item>משהו אחר</item>
+    </string-array>
+    <string name="cq_q4">מה השתנה אצלך מאז?</string>
+    <string name="cq_q4_sub">סמני כל מה שנכון.</string>
+    <string-array name="cq_q4_options">
+        <item>הבנתי שאני עדיין רוצה את הקשר</item>
+        <item>מתגעגעת אבל לא בטוחה לגבי לחזור</item>
+        <item>אני רואה את הבעיות שלנו אחרת עכשיו</item>
+        <item>אני מרגישה אשמה</item>
+        <item>אני בעיקר מרגישה בודדה</item>
+        <item>אני שואלת את עצמי אם זו הייתה הבחירה הנכונה</item>
+    </string-array>
+    <string name="cq_q5">מה קרה מאז הפרידה?</string>
+    <string-array name="cq_q5_options">
+        <item>כתבתי או התקשרתי שוב ושוב</item>
+        <item>ביקשתי עוד הזדמנות</item>
+        <item>חזרנו ונפרדנו שוב</item>
+        <item>נפגשנו או היינו יחד</item>
+        <item>הוא פנה ראשון</item>
+        <item>היו בינינו שיחות רגועות</item>
+        <item>שנינו שמרנו מרחק</item>
+        <item>כלום — לא היינו בקשר</item>
+    </string-array>
+    <string name="cq_q6">איך הוא מגיב אלייך עכשיו?</string>
+    <string-array name="cq_q6_options">
+        <item>בחום ובעניין אמיתי</item>
+        <item>רגיל — לפעמים הוא פותח</item>
+        <item>עונה, אבל אני זו שכותבת</item>
+        <item>קר או מרוחק</item>
+        <item>מתעלם ממני</item>
+        <item>ביקש שאעזוב אותו</item>
+        <item>הפסיק לענות</item>
+        <item>אני בחרתי לא להיות בקשר</item>
+    </string-array>
+    <string name="cq_q7">למה את מקווה עכשיו?</string>
+    <string-array name="cq_q7_options">
+        <item>להחזיר את הקשר</item>
+        <item>שיחה רגועה אחת</item>
+        <item>להתנצל</item>
+        <item>לדעת אם יש עוד סיכוי</item>
+        <item>סגירת מעגל</item>
+        <item>להפסיק לחשוב עליו</item>
+    </string-array>
+    <string name="cq_q8">אם היה אומר שהוא לא רוצה לחזור — היית מצליחה לקבל את זה?</string>
+    <string name="cq_q8_sub">תשובה כנה. היא משנה את מה שנציע.</string>
+    <string-array name="cq_q8_options">
+        <item>כן, גם אם יכאב</item>
+        <item>נראה לי שכן, אבל יהיה קשה</item>
+        <item>לא בטוחה</item>
+        <item>לא, הייתי ממשיכה לנסות</item>
+    </string-array>
+    <string name="cq_q9">מה היה צריך להשתנות כדי שזה יהיה בריא?</string>
+    <string name="cq_q9_sub">במילים שלך.</string>
+    <string name="cdf_day_eyebrow">יום %1$d · %2$s</string>
+    <string name="cdf_commitment_line">כש%1$s, אני %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>ימים 1–4 · לשבור את הלולאה.</item>
+        <item>ימים 5–9 · לראות בבהירות.</item>
+        <item>ימים 10–14 · לבחור.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>בלי קשר בזמן שאת מסתכלת. להתמודד עם הפרידה האמיתית ולהכיר בחלק שלך.</item>
+        <item>בדיקות מציאות, הדדיות, הכוונות שלך.</item>
+        <item>לעמוד בשתיקה, הודעה אחת אם עדיין בא לך, ולא לרדוף אחרי התשובה.</item>
+    </string-array>
+    <string name="cl_phase_break">לשבור את הלולאה.</string>
+    <string name="cl_phase_see">לראות בבהירות.</string>
+    <string name="cl_phase_choose">לבחור.</string>
+    <string-array name="cl_yes_no">
+        <item>כן</item>
+        <item>לא</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>כן</item>
+        <item>לא בטוחה</item>
+        <item>לא</item>
+    </string-array>
+    <string name="cl_d1_title">לשבור את לולאת הקשר</string>
+    <string name="cl_d1_sub">למה הדחף לכתוב כל כך חזק</string>
+    <string name="cl_d2_title">להתמודד עם הפרידה האמיתית</string>
+    <string name="cl_d3_title">אהבה או פחד?</string>
+    <string name="cl_d4_title">להכיר בחלק שלך</string>
+    <string name="cl_d5_title">לכבד את הגבול</string>
+    <string name="cl_d5_q1">הוא ביקש מרחב או שתפסיקי לכתוב?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>כן</item>
+        <item>לא</item>
+        <item>לא בטוחה</item>
+    </string-array>
+    <string name="cl_d5_q2">את חסומה כרגע?</string>
+    <string name="cl_d5_q3">הוא אמר במפורש שהקשר נגמר?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>כן</item>
+        <item>לא</item>
+        <item>זה לא היה ברור</item>
+    </string-array>
+    <string name="cl_d5_insight">החרדה רוצה ודאות.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>דחייה וחוסר ודאות מגבירים רגישות לדחייה, וגורמים לתשובה להרגיש דחופה.</item>
+        <item>הראש עשוי להגיד לך: \"אם רק הייתי מסבירה עוד דבר אחד…\"</item>
+        <item>אבל עוד הודעה לא יוצרת עניין הדדי. גבול הוא לא בעיה שאת צריכה לפתור.</item>
+    </string-array>
+    <string name="cl_d5_done">יום 5 הושלם</string>
+    <string name="cl_d5_done_body">לדעת איפה עובר הגבול זה הצעד הראשון לכבד אותו.</string>
+    <string name="cl_d6_title">להפוך את השינוי לאמיתי</string>
+    <string name="cl_d6_insight">\"אני אשתנה\" זו לא תוכנית.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>שינוי אמיתי הוא קונקרטי.</item>
+        <item>במקום להבטיח להיות אדם אחר לגמרי, החליטי מה באמת תעשי כשאותם מצבים יחזרו.</item>
+    </string-array>
+    <string name="cl_d6_done">יום 6 הושלם</string>
+    <string name="cl_d6_done_body">הפכת את \"אני אשתנה\" למשהו שבאמת אפשר לעשות אחרת.</string>
+    <string name="cl_d7_title">בדיקת המציאות הראשונה שלך</string>
+    <string name="cl_d7_q1">את עדיין רוצה בחזרה בדיוק את הקשר הזה?</string>
+    <string name="cl_d7_q2">היית מצליחה לקבל \"לא\" בלי לנסות לשנות את דעתו?</string>
+    <string name="cl_d7_insight">מרחק הוא לא טריק כדי שיתגעגעו אלייך.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>ניתוק קשר נותן למערכת הרגשית זמן להירגע, כדי שתראי את הקשר בבהירות.</item>
+        <item>המטרה היא לא: \"איך אני מחזירה אותו?\"</item>
+        <item>אלא: \"האם אני יכולה לקבל את ההחלטה הבאה בלי פאניקה?\"</item>
+    </string-array>
+    <string name="cl_d7_done">יום 7 הושלם</string>
+    <string name="cl_d7_done_body">שבוע עבר — את רואה מה באמת השתנה, לא רק מה שאת מקווה.</string>
+    <string name="cl_d8_title">לחפש הדדיות</string>
+    <string name="cl_d8_q1">מאז הפרידה, האם הוא…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>פנה ראשון</item>
+        <item>שאל על החיים שלי</item>
+        <item>המשיך שיחות</item>
+        <item>הציע להיפגש</item>
+        <item>ענה בחום</item>
+        <item>ענה קצר</item>
+        <item>התעלם ממני</item>
+        <item>ביקש שלא אכתוב</item>
+    </string-array>
+    <string name="cl_d8_insight">תקווה היא רגש. הדדיות היא התנהגות.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>זה נכון במיוחד אחרי קשר לא מוגדר, שבו חוסר הוודאות עצמו גורם לחיבור להרגיש חזק במיוחד.</item>
+        <item>במקום לשאול: \"אולי הוא עדיין אוהב אותי בסתר?\"\nתסתכלי: מי פותח? מי שואל? מי מציע? מי משאיר את החיבור חי?</item>
+        <item>עניין הדדי מופיע בסוף בהתנהגות.</item>
+    </string-array>
+    <string name="cl_d8_done">יום 8 הושלם</string>
+    <string name="cl_d8_done_body">את לומדת לקרוא התנהגות במקום לייצר תשובה מתוך תקווה.</string>
+    <string name="cl_d9_title">בדקי את הכוונות שלך</string>
+    <string name="cl_d9_q1">למה את רוצה לכתוב?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>רוצה לחדש קשר</item>
+        <item>רוצה להתנצל</item>
+        <item>צריכה סגירת מעגל</item>
+        <item>רוצה לדעת אם הוא מתגעגע</item>
+        <item>רוצה עוד הזדמנות</item>
+        <item>הוא פנה ראשון</item>
+    </string-array>
+    <string name="cl_d9_q2">מה את רוצה שהוא ירגיש אחרי שיקרא?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>שבטוח לענות</item>
+        <item>סקרנות</item>
+        <item>אהבה</item>
+        <item>אשמה</item>
+        <item>פחד לאבד אותי</item>
+        <item>שהבינו אותו</item>
+    </string-array>
+    <string name="cl_d9_q3">היה לך בסדר אם היה קורא ולא עונה לעולם?</string>
+    <string name="cl_d9_insight">הודעה יכולה להיראות רגועה ועדיין ללחוץ.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>הלחץ מגיע דרך אשמה, מיקוח רגשי או הטלת אחריות על מה שאת מרגישה.</item>
+        <item>ניסיון בטוח משאיר מקום לאפשרות אחת: הוא יכול לבחור לא לחזור.</item>
+    </string-array>
+    <string name="cl_d9_done">יום 9 הושלם</string>
+    <string name="cl_d9_done_body">לבדוק את הכוונות עכשיו זה פחות חרטה על מה שתשלחי אחר כך.</string>
+    <string name="cl_d10_title">לעמוד בשתיקה</string>
+    <string name="cl_d10_timer">אל תעשי כלום 90 שניות.</string>
+    <string name="cl_d10_timer_sub">תני לאי‑הנוחות להיות שם בלי לנסות לתקן אותה.</string>
+    <string name="cl_d10_q1">איפה את מרגישה את אי‑הנוחות הכי חזק?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>חזה</item>
+        <item>בטן</item>
+        <item>גרון</item>
+        <item>בכל מקום</item>
+        <item>לא בטוחה</item>
+    </string-array>
+    <string name="cl_d10_q2">מה יעזור לך לעבור את הדחף בלי לכתוב?</string>
+    <string name="cl_d10_q2_sub">בחרי את מה שבאמת תעשי.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>להרחיק את הטלפון</item>
+        <item>לצאת להליכה</item>
+        <item>לשים מוזיקה</item>
+        <item>לכתוב לחברה במקום</item>
+        <item>לכתוב ב«לא נשלחו»</item>
+        <item>לפתוח SOS</item>
+        <item>להתקלח</item>
+        <item>ללכת לישון בלי לבדוק שוב</item>
+    </string-array>
+    <string name="cl_d10_insight">שתיקה יוצרת חלל של מידע. והמוח שונא חללים.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>כשאדם משמעותי לא עונה, חוסר הוודאות עלול להפעיל גירה מחשבתית — בדיקות חוזרות, ניתוח והמצאת הסברים.</item>
+        <item>עוד תשובה תרגיע את החרדה לזמן קצר בלבד.</item>
+        <item>ללמוד להכיל את אי‑הידיעה מחזיר לך את השליטה.</item>
+    </string-array>
+    <string name="cl_d10_done">יום 10 הושלם</string>
+    <string name="cl_d10_done_body">עברת את השתיקה בלי להזדקק לעוד תשובה כדי להרגיש בסדר.</string>
+    <string name="cl_d11_title">את מוכנה?</string>
+    <string name="cl_d11_q1">הוא ביקש שלא תכתבי?</string>
+    <string name="cl_d11_q2">את חסומה?</string>
+    <string name="cl_d11_q3">היית מקבלת שאין תשובה?</string>
+    <string name="cl_d11_q4">היית מקבלת \"לא\" ישיר?</string>
+    <string name="cl_d11_q5">היית מצליחה לעצור אחרי הודעה אחת?</string>
+    <string name="cl_d11_q6">את כותבת כדי להתחבר — או כדי להשקיט את החרדה?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>כדי להתחבר</item>
+        <item>בעיקר כדי להרגיש טוב יותר</item>
+        <item>לא בטוחה</item>
+    </string-array>
+    <string name="cl_d11_insight">להיות מוכנה זה לא להיות בלי פחד.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>זה אומר שאת יכולה לכתוב בלי להזדקק לתשובה מסוימת כדי להרגיש בסדר.</item>
+        <item>חידוש קשר דורש שני אנשים, ששניהם חופשיים לבחור בו.</item>
+    </string-array>
+    <string name="cl_d11_done">יום 11 הושלם</string>
+    <string name="cl_d11_done_body">עכשיו את יודעת בכנות אם את מוכנה לכתוב.</string>
+    <string name="cl_d12_title">הודעה אחת. זהו.</string>
+    <string name="cl_d12_sub">רק אם ימים 1–11 עדיין אומרים כן</string>
+    <string name="cl_d12_done">יום 12 הושלם</string>
+    <string name="cl_d12_done_body">לאן שהיום הזה לא הלך, החלק שלך נגמר.</string>
+    <string name="cl_d13_title">אל תרדפי אחרי התשובה</string>
+    <string name="cl_d13_q1">מה קרה?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>ענה בחום</item>
+        <item>ענה ניטרלי</item>
+        <item>ענה בקור</item>
+        <item>אמר שהוא לא רוצה קשר</item>
+        <item>לא ענה</item>
+    </string-array>
+    <string name="cl_d13_insight">הראש ירצה להפוך רמזים לתשובות.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>אחרי פרידה — ובמיוחד אחרי קשר לא ברור — אותות קטנים נראים הרבה יותר גדולים ממה שהם.</item>
+        <item>למה זה לקח כל כך הרבה? למה האימוג׳י הזה? למה הוא לא שאל עליי כלום?</item>
+        <item>זה המוח שמנסה לסלק אי‑ודאות. חפשי דפוסים, לא רמזים.</item>
+    </string-array>
+    <string name="cl_d13_done">יום 13 הושלם</string>
+    <string name="cl_d13_done_body">קראת את המצב במקום לרדוף אחרי תשובה ברורה יותר.</string>
+    <string name="cl_d14_title">בחרי מה קורה עכשיו</string>
+    <string name="clr_d3_fear_title">פחד מאובדן</string>
+    <string name="clr_d3_fear_p1">מה שמושך אותך אחורה נראה פחות כמו אהבה אליו ויותר כמו פחד ממה שלשחרר אומר — להישאר לבד, להתחיל מחדש, או לאבד את העתיד שדמיינת.</string>
+    <string name="clr_d3_love_title">היקשרות רגשית</string>
+    <string name="clr_d3_love_p1">יש אהבה וחיבור אמיתיים בסיבה שאת רוצה את זה בחזרה — אבל היקשרות מתחזקת דווקא כשהיא מאוימת, אז שווה לבדוק אם הקשר עצמו עבד, ולא רק הקשר הרגשי.</string>
+    <string name="clr_d3_mixed_title">אהבה ופחד מעורבבים</string>
+    <string name="clr_d3_mixed_p1">כרגע שניהם מושכים בערך באותה עוצמה — אהבה אמיתית ופחד ממה שאובדן אומר. הימים הקרובים נועדו להתיר את זה.</string>
+    <string name="clr_d5_clear_title">הגבול שלו ברור.</string>
+    <string name="clr_d5_clear_p1">לכתוב שוב לא ייצור התקרבות. הצעד המכבד עכשיו הוא לתת לו מרחב.</string>
+    <string name="clr_d5_open_title">אין איסור מפורש על קשר.</string>
+    <string name="clr_d5_open_p1">זה לא אומר שצריך לכתוב עכשיו. יש לך עוד זמן להחליט אם קשר יהיה בריא לשניכם.</string>
+    <string name="clr_d8_strong_title">סימנים ברורים להדדיות</string>
+    <string name="clr_d8_strong_p1">זה נראה בהתנהגות, לא רק במילים — הוא פותח, שואל, מעורב.</string>
+    <string name="clr_d8_low_title">כרגע יש מעט הדדיות</string>
+    <string name="clr_d8_low_p1">מה שאת רואה עכשיו לא נראה כמו עניין הדדי — זו אינפורמציה, לא פסק דין עלייך.</string>
+    <string name="clr_d8_mixed_title">אותות מעורבים</string>
+    <string name="clr_d8_mixed_p1">יש מעורבות מסוימת, אבל עוד לא עקבית מספיק כדי להיקרא הדדיות ברורה.</string>
+    <string name="clr_d9_pressure_title">אולי את מקווה שההודעה תשנה את ההחלטה שלו.</string>
+    <string name="clr_d9_pressure_p1">שווה לשים לב לזה לפני שאת כותבת — הודעה שנועדה לשנות דעה כמעט אף פעם לא מרגישה בטוחה.</string>
+    <string name="clr_d9_connection_title">את מחפשת חיבור.</string>
+    <string name="clr_d9_connection_p1">זו נקודת פתיחה בריאה יותר מאשר אצל רוב האנשים.</string>
+    <string name="clr_d9_reassurance_title">אולי את עדיין מחפשת הרגעה.</string>
+    <string name="clr_d9_reassurance_p1">זה נורמלי אחרי פרידה — רק היי כנה עם עצמך לגבי מה שאת באמת צריכה עכשיו.</string>
+    <string name="clr_d11_ready_title">אולי את מוכנה לניסיון מכבד אחד.</string>
+    <string name="clr_d11_ready_p1">להיות מוכנה זה לא להיות בלי פחד — זה לכתוב בלי להזדקק לתשובה מסוימת כדי להרגיש בסדר.</string>
+    <string name="clr_d11_notready_title">את עוד לא מוכנה לכתוב.</string>
+    <string name="clr_d11_notready_boundary">הוא ביקש מרחב, או שאת חסומה — זה אות ברור, לא מכשול לעקוף.</string>
+    <string name="clr_d11_notready_silence">השתיקה עדיין מרגישה כמו משהו שאת צריכה לתקן.</string>
+    <string name="clr_d12_hold_title">לא לשלוח זו גם בחירה</string>
+    <string name="clr_d12_hold_boundary">כרגע יש אות ברור שקשר אינו רצוי. הודעה לא תהיה התקרבות — היא תעבור על גבול שכבר נקבע.</string>
+    <string name="clr_d12_hold_notready">את לא לגמרי מוכנה לכל תשובה שתגיע. לשלוח לפני המוכנות הזו יוצר בדרך כלל יותר חרדה, לא יותר בהירות.</string>
+    <string name="clr_d12_hold_p2">לחכות לרגע הנכון זו לא הימנעות. הודעה שנשלחת כדי להרגיע את החרדה שלך כמעט אף פעם לא נקראת רגועה בצד השני.</string>
+    <string name="clr_d12_send_title">הודעה אחת. זהו.</string>
+    <string name="clr_d12_send_p1">שלחי הודעה אחת. אל תתקשרי מיד אחריה. אל תשלחי עוד הסבר. אל תשאלי למה הוא לא ענה. תני לו מקום להחליט.</string>
+    <string name="clr_d12_msg_apology">היי [שם]. חשבתי על מה שקרה, ואני מבינה שפגעתי בך. אני לא מצפה לתשובה ולא רוצה ללחוץ. רק רציתי להתנצל בכנות ולקחת אחריות על החלק שלי.</string>
+    <string name="clr_d12_msg_they_first">היי. תודה שפנית. טוב לשמוע ממך. גם לי היה זמן לחשוב, ואני פתוחה לדבר ברוגע, בלי לחץ ובלי למהר.</string>
+    <string name="clr_d12_msg_default">היי [שם]. לקחתי זמן לחשוב על מה שקרה ועל החלק שלי בזה. אני לא רוצה ללחוץ עליך ולא לשנות את דעתך. אם אי פעם תרצה לדבר, גם אני אשמח. אם לא, אני מבינה ואכבד.</string>
+    <string name="clr_d12_send_p3">לשלוח את ההודעה זה לוותר על השליטה במה שיקרה אחר כך. החלק שלך נגמר ברגע שהיא יוצאת.</string>
+    <string name="clr_d13_warm_title">הוא נענה לחיבור.</string>
+    <string name="clr_d13_warm_p1">אל תקפצי מיד לשיחה על הקשר.</string>
+    <string name="clr_d13_neutral_title">הוא ענה, אבל הכוונה עדיין לא ברורה.</string>
+    <string name="clr_d13_neutral_p1">לכי בקצב שלו במקום לנסות לייצר קרבה.</string>
+    <string name="clr_d13_cold_title">התשובה שלו מרמזת שהוא צריך עוד מרחק.</string>
+    <string name="clr_d13_cold_p1">אל תנסי להפוך תשובה קרה לחמה.</string>
+    <string name="clr_d13_no_title">הוא נתן לך תשובה ברורה.</string>
+    <string name="clr_d13_no_p1">לכבד אותה זה הצעד הבא.</string>
+    <string name="clr_d13_silence_title">גם שתיקה היא אינפורמציה.</string>
+    <string name="clr_d13_silence_p1">אל תשלחי עוד הודעה כדי לכפות בהירות.</string>
+    <string name="clr_d14_warm_title">לכי לאט</string>
+    <string name="clr_d14_warm_p1">יש סימנים לעניין הדדי. אל תרוצי בחזרה לקשר הישן. תנו למעשים להראות אם משהו בריא יותר יכול לצמוח.</string>
+    <string name="clr_d14_warm_cta">להמשיך בזהירות</string>
+    <string name="clr_d14_neutral_title">תני למעשים ליצור בהירות</string>
+    <string name="clr_d14_neutral_p1">החיבור עדיין לא ודאי. לכי בקצב שלו ואל תאיצי שיחה על הקשר.</string>
+    <string name="clr_d14_neutral_cta">לתת זמן</string>
+    <string name="clr_d14_cold_title">לייצר מרחב</string>
+    <string name="clr_d14_cold_p1">התשובה שלו אומרת לך שאין התקרבות עכשיו. את לא צריכה לשכנע אף אחד.</string>
+    <string name="clr_d14_cold_cta">לצעוד אחורה</string>
+    <string name="clr_d14_no_title">כבדי את התשובה</string>
+    <string name="clr_d14_no_p1">קיבלת בהירות, גם אם לא את התשובה שקיווית לה. אל תיצרי קשר שוב.</string>
+    <string name="clr_d14_no_cta">להמשיך הלאה</string>
+    <string name="clr_d14_silence_title">אל תשלחי הודעה שנייה</string>
+    <string name="clr_d14_silence_p1">גם היעדר תשובה הוא אינפורמציה. חזרי לתוכנית שכתבת ביום העשירי במקום לחפש עוד תשובה.</string>
+    <string name="clr_d14_silence_cta">לפתוח את התוכנית שלי</string>
+    <string-array name="je_triggers">
+        <item>ראיתי אותו</item>
+        <item>הוא כתב לי</item>
+        <item>הרגשתי בודדה</item>
+        <item>נכנסתי לפרופיל שלו</item>
+        <item>משהו אחר</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>בודדה</item>
+        <item>חרדה</item>
+        <item>עצובה</item>
+        <item>כועסת</item>
+        <item>מקווה</item>
+        <item>שבורה</item>
+    </string-array>
+    <string name="je_situation_placeholder">ראיתי שהוא מחובר בחצות…</string>
+    <string name="je_thought_placeholder">הוא מדבר עם מישהי חדשה.</string>
+    <string name="safety_detail_us_988">חייגי או שלחי הודעה ל‑988 · מסביב לשעון · אנגלית וספרדית</string>
+    <string name="safety_detail_us_ctl">שלחי HOME ל‑741741 · עונה איש מקצוע מיומן</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · שלחי START ל‑88788 · אם את לא מרגישה בטוחה לידו</string>
+    <string name="safety_detail_ca_988">חייגי או שלחי הודעה ל‑988 · מסביב לשעון · אנגלית וצרפתית</string>
+    <string name="safety_detail_gb_samaritans">חייגי 116 123 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_gb_shout">שלחי SHOUT ל‑85258 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_ie_samaritans">חייגי 116 123 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_ie_text">שלחי HELLO ל‑50808 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_au_lifeline">חייגי 13 11 14 · מסביב לשעון</string>
+    <string name="safety_detail_au_respect">1800 737 732 · אלימות במשפחה ואלימות מינית</string>
+    <string name="safety_detail_nz_1737">חייגי או שלחי הודעה ל‑1737 · חינם, מסביב לשעון</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · חינם, מסביב לשעון</string>
+    <string name="md_coach">המאמן</string>
+    <string name="md_coach_body">הזיכרון של המאמן מגיע רק ממה שמופיע למעלה. שום דבר לא נמכר. את התשובות כותבים ספקי הבינה המלאכותית שלנו, והם לא משתמשים במילים שלך לאימון המודלים שלהם.</string>
+    <string name="md_how_ai_works">איך הבינה המלאכותית עובדת ›</string>
+    <string name="md_actions">פעולות</string>
+    <string name="md_export">ייצוא הכול</string>
+    <string name="md_export_sub">קובץ קריא, נשלח למייל שלך תוך כמה דקות</string>
+    <string name="md_delete_all">מחיקת כל הנתונים שלי</string>
+    <string name="md_delete_all_sub">כולל החשבון. נבקש אישור פעמיים. אי אפשר לבטל.</string>
+    <string name="md_privacy">מדיניות פרטיות · עודכנה ב‑%1$s</string>
+    <string name="md_read">לקריאה ›</string>
+    <string name="safety_quick_exit">יציאה מהירה</string>
+    <string name="safety_h1">אתם לא חייבים לשאת את זה לבד הלילה.</string>
+    <string name="safety_lede">Lovence היא עזרה עצמית, לא טיפול. האנשים האלה אמיתיים, השירות חינמי, והם ערים עכשיו.</string>
+    <string name="safety_right_now">עכשיו · %1$s</string>
+    <string name="safety_text">הודעה</string>
+    <string name="safety_call">שיחה</string>
+    <string name="safety_danger">אם אתם בסכנה מיידית, התקשרו ל-%1$s.</string>
+    <string name="safety_danger_local">אם אתם בסכנה מיידית, התקשרו למספר החירום המקומי.</string>
+    <string name="safety_right_now_anywhere">עכשיו</string>
+    <string name="safety_directory">למצוא קו תמיכה</string>
+    <string name="safety_directory_sub">מדריך עולמי לקווים חינמיים וחסויים · findahelpline.com</string>
+    <string name="safety_open">להיפתח</string>
+    <string name="safety_choose_country">בחירת מדינה</string>
+    <string name="safety_other_country">מקום אחר</string>
+    <string name="safety_friend_draft">היי — הלילה היה קשה. תוכל/י להתקשר או לשלוח לי הודעה כשמתאפשר לך?</string>
+    <string name="safety_change_country">לא כאן? שינוי מדינה ›</string>
+    <string name="safety_someone">מישהו שמכיר אתכם</string>
+    <string name="safety_text_friend">לשלוח הודעה לחבר/ה</string>
+    <string name="safety_text_friend_sub">ננסח שורה כנה אחת — את שולחת, או לא</string>
+    <string name="safety_therapist">למצוא מטפל/ת</string>
+    <string name="safety_therapist_sub">מאגרים, אפשרויות במחיר מותאם</string>
+    <string name="safety_breathe">נשמו איתי לדקה</string>
+    <string name="journal_h1">מקום למחשבות שלכם.</string>
+    <string name="journal_lede">מצב ← מחשבה ← רגש ← מסגור מחדש. כשלוש דקות, והיומן זוכר.</string>
+    <string name="journal_lede_empty">מצב ← מחשבה ← רגש ← מסגור מחדש. כשלוש דקות.</string>
+    <string name="journal_whats_on_mind">מה עובר לכם בראש עכשיו?</string>
+    <string name="journal_new_entry">רשומה חדשה</string>
+    <string name="journal_coach_note">המאמן יקשר את זה למה שכתבת קודם — שום דבר לא יוצא מהחשבון שלך.</string>
+    <string name="journal_this_week">השבוע</string>
+    <string name="journal_n_entries">%1$d רשומות</string>
+    <string name="journal_entries">רשומות</string>
+    <string name="journal_all_n">כל %1$d ›</string>
+    <string name="journal_thought_label">מחשבה:</string>
+    <string name="journal_reframe_label">מסגור מחדש:</string>
+    <string name="journal_empty_h">עדיין אין כאן כלום — וזו בדיוק הכוונה.</string>
+    <string name="journal_empty_sub">הרשומה הראשונה היא בדרך כלל המחשבה הכי רועשת של הערב. דפוסים מופיעים אחרי שלוש או ארבע.</string>
+    <string name="journal_private_lead">פרטי כברירת מחדל.</string>
+    <string name="journal_private_body">הרשומות נשארות בחשבון שלך; המאמן קורא אותן רק כדי לשקף בחזרה. אפשר למחוק כל דבר, בכל רגע, ב«הנתונים שלי».</string>
+    <string name="journal_write_first">לכתוב את הראשונה</string>
+    <string name="journal_not_now_breathe">לא עכשיו — רק לנשום</string>
+    <string name="je_step1">1 · מצב</string>
+    <string name="je_step2">2 · מחשבה</string>
+    <string name="je_step3">3 · רגש</string>
+    <string name="je_step4">4 · מסגור מחדש</string>
+    <string name="je_step5">5 · התבוננות</string>
+    <string name="je_saved">נשמר</string>
+    <string name="je_t1">מה קרה?</string>
+    <string name="je_t2">מה עבר לכם בראש?</string>
+    <string name="je_t3">איך זה הרגיש?</string>
+    <string name="je_t4">בואו נסתכל שוב על המחשבה.</string>
+    <string name="je_t5">משהו שאולי לא שמתם לב אליו.</string>
+    <string name="je_t6">נשמר.</string>
+    <string name="je_s1">שורה אחת מספיקה.</string>
+    <string name="je_s2">המחשבה הראשונה, בלי עריכה. היא לא חייבת להיות הוגנת.</string>
+    <string name="je_s3">בחרו מה שמתאים. עוצמה: הזיזו את המחוון.</string>
+    <string name="je_s4">המאמן מזהה את הדפוס. אתם כותבים את הגרסה הנכונה יותר.</string>
+    <string name="je_s6">רשומה 24. אפשר למצוא אותה ב«רשומות» בכל רגע.</string>
+    <string name="je_or_your_words">או במילים שלכם</string>
+    <string name="je_consent_lead">נשארת בחשבון שלך.</string>
+    <string name="je_consent_body">המאמן קורא אותה כדי לשקף בחזרה — היא לא משותפת עם אף אחד, ואפשר למחוק כל רשומה ב«הנתונים שלי».</string>
+    <string name="je_raw_hint">הגרסה הגולמית עוזרת יותר מהגרסה המנומסת.</string>
+    <string name="je_how_strong">כמה חזק, ממש עכשיו</string>
+    <string name="je_barely">בקושי</string>
+    <string name="je_n_of_10">%1$d מתוך 10</string>
+    <string name="je_all_of_me">כל כולי</string>
+    <string name="je_truer_version">גרסה נכונה יותר, ועדינה יותר</string>
+    <string name="je_starter_hint">פתיחה מתוך המסגור מחדש שלכם מ-%1$s. ערכו בחופשיות.</string>
+    <string name="je_feeling_now">הרגש עכשיו: %1$s · %2$d מתוך 10 (היה %3$d)</string>
+    <string name="je_scope">עזרה עצמית, לא טיפול. אם הערב כבד מזה — דברי עם בן אדם.</string>
+    <string name="je_breathe_minute">לנשום לדקה</string>
+    <string name="je_breathe_minute_sub">לפני שמניחים את הטלפון</string>
+    <string name="je_log_urge">לתעד את זה כדחף שהחזקתם</string>
+    <string name="je_log_urge_sub">נספר לטובתכם, אף פעם לא נגדכם</string>
+    <string name="je_save_reframe">שמירת המסגור מחדש</string>
+    <string name="je_keep_entry">לשמור את הרשומה</string>
+    <string name="je_back_to_journal">חזרה ליומן</string>
+    <string name="je_skip_step">לדלג על השלב הזה</string>
+    <string name="pt_seg_week">השבוע</string>
+    <string name="pt_seg_month">חודש</string>
+    <string name="pt_seg_since">מאז %1$s</string>
+    <string name="pt_h1">%1$s, במילים פשוטות.</string>
+    <string name="pt_lede">נאסף במכשיר הזה מהצ׳ק-אינים, מהיומן, מ-SOS ומתיעוד ״ללא קשר״. שום דבר כאן הוא לא ציון.</string>
+    <string name="pt_lead_up">תקופה יציבה יותר ממה שהרגישה.</string>
+    <string name="pt_lead_down">תקופה כבדה יותר — והמשכתם להופיע.</string>
+    <string name="pt_lead_even">יציב למדי.</string>
+    <string name="pt_lead_unknown">מבט ראשון על הדפוסים שלכם.</string>
+    <string name="pt_lead_empty">עדיין אין הרבה מה לקרוא.</string>
+    <string name="pt_story_sos_one">רגע SOS אחד, והחזקתם מעמד.</string>
+    <string name="pt_story_sos">%1$d רגעי SOS, בכל אחד מהם החזקתם מעמד.</string>
+    <string name="pt_story_sos_late">%1$d רגעי SOS, רובם אחרי 22:00 — בכל אחד מהם החזקתם מעמד.</string>
+    <string name="pt_story_letter_one">מכתב אחד נכתב ונשמר, לא נשלח.</string>
+    <string name="pt_story_letters">%1$d מכתבים נכתבו ונשמרו, לא נשלחו.</string>
+    <string name="pt_story_mood_up">מצב הרוח השתפר לקראת הסוף.</string>
+    <string name="pt_story_mood_down">מצב הרוח ירד לקראת הסוף.</string>
+    <string name="pt_story_mood_even">מצב הרוח נשאר די יציב.</string>
+    <string name="pt_story_thought">%1$s חזר %2$d פעמים.</string>
+    <string name="pt_story_eased">בכל פעם, זה הוקל אחרי המסגור מחדש.</string>
+    <string name="pt_story_empty">עשו צ׳ק-אין במסך הבית או כתבו רשומה ביומן, וכאן יתמלא במילים ובמספרים שלכם.</string>
+    <string name="pt_when_it_hits">מתי זה מכה</string>
+    <string name="pt_sos_journal_by_hour">SOS + יומן, לפי שעה</string>
+    <string name="pt_quiet_legend">שעות שקט %1$s–%2$s</string>
+    <string name="pt_peak">רוב הרגעים מגיעים בין %1$s.</string>
+    <string name="pt_when_few">רק כמה רגעים עד כה — התמונה תתבהר עם עוד.</string>
+    <string name="pt_how_heart_felt">איך הלב שלכם הרגיש</string>
+    <string name="pt_checkins">%1$d מתוך %2$d ימים</string>
+    <string name="pt_mood_empty">עדיין אין צ׳ק-אינים בתקופה הזו.</string>
+    <string name="pt_thoughts_back">מחשבות שחזרו</string>
+    <string name="pt_journal_link">יומן ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">הוקל בכל פעם</string>
+    <string name="pt_space_kept">מרחב שנשמר</string>
+    <string name="pt_nocontact_link">בלי קשר ›</string>
+    <string name="pt_contact_free">ללא קשר</string>
+    <string name="pt_urges_held">דחפים שהוחזקו</string>
+    <string name="pt_letters_kept">מכתבים שנשמרו, לא נשלחו</string>
+    <string name="pt_one_thing">דבר אחד לנסות בהמשך</string>
+    <string name="pt_try_breathe">רוב הרגעים מגיעים בסביבות %1$s. נסו דקה של נשימה ב-%2$s — לפני השיא, לא במהלכו.</string>
+    <string name="pt_try_journal">בפעם הבאה ש%1$s מופיע, כתבו אותו לפני שאתם מגיבים לו.</string>
+    <string name="pt_try_checkin">עשו צ׳ק-אין במסך הבית פעם ביום. הדוח נעשה מדויק יותר עם כל יום שאתם מתעדים.</string>
+    <string name="pt_breathe_now">לנשום עכשיו</string>
+    <string name="pt_new_entry">רשומה חדשה</string>
+    <string name="pt_check_in">צ׳ק-אין</string>
+    <string name="pt_not_now">לא עכשיו</string>
+    <string name="pt_keep_week">בסדר, זה יחכה לפעם אחרת.</string>
+    <string name="pt_undo">ביטול</string>
+    <string name="pt_closing">עשיתם צ׳ק-אין ב-%1$d מתוך %2$d ימים. זה שווה יותר מכל מספר כאן.</string>
+    <string name="pt_closing_hard">עשיתם צ׳ק-אין ב-%1$d מתוך %2$d ימים, כולל הקשים. זה שווה יותר מכל מספר כאן.</string>
+    <string name="pt_closing_none">גם לחזור ולהסתכל על זה נחשב.</string>
+    <string name="pt_signature">— המאמן שלך</string>
+    <string name="pt_scope">חלק מ-Plus · עזרה עצמית, לא טיפול.</string>
+    <string name="cs_title">לפני שמתחילים</string>
+    <string name="cs_eyebrow">תוכנית בהירות · 14 יום</string>
+    <string name="cs_h1">קודם כול, דקה אחת של כנות.</string>
+    <string name="cs_lede">מותר לחשוב על חידוש הקשר. אבל יש מערכות יחסים שאסור לשקול מחדש, ואנחנו מעדיפים לשאול עכשיו מאשר לבנות תוכנית סביב אחת כזו.</string>
+    <string name="cs_question">במערכת היחסים הזו, האם קרה משהו מהדברים האלה — אפילו פעם אחת?</string>
+    <string name="cs_i1">הם היכו, בעטו, דחפו או פגעו בי פיזית</string>
+    <string name="cs_i2">הם לחצו עליי או הכריחו אותי לקיים יחסי מין</string>
+    <string name="cs_i3">הם העליבו, השפילו או הקטינו אותי לעיתים קרובות</string>
+    <string name="cs_i4">פחדתי מהם, או ממה שהם עלולים לעשות</string>
+    <string name="cs_i5">הם שלטו בכסף שלי, בטלפון שלי או במי שפגשתי</string>
+    <string name="cs_i6">הם איימו לפגוע בי, בעצמם או במישהו שיקר לי</string>
+    <string name="cs_unsure">אני לא בטוח</string>
+    <string name="cs_none">אף אחד מאלה</string>
+    <string name="cs_warn_h">אז התוכנית הזו היא לא הכלי הנכון.</string>
+    <string name="cs_warn_unsure">אם אתם לא בטוחים, דברו על זה קודם.</string>
+    <string name="cs_warn_body">מה שאתם מתארים הוא התעללות, ובהירות לגבי חזרה היא לא משהו שאפליקציה צריכה לעזור בו. אנשים שמכירים את זה היטב יכולים — בחינם, הלילה, ובלי לשפוט אתכם.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. בסכנה ממש עכשיו? התקשרי ל‑%3$s.</string>
+    <string name="cs_warn_lines_anywhere">אפשר למצוא קו חינמי וחסוי קרוב אלייך ב‑findahelpline.com. בסכנה ממש עכשיו? התקשרי למספר החירום המקומי.</string>
+    <string name="cs_scope">אי אפשר לדלג על השלב הזה, ואנחנו שואלים אותו בכל פעם שהתוכנית מתחילה. התשובה שלכם לא נשמרת.</string>
+    <string name="cs_continue">המשך לשאלות</string>
+    <string name="cs_answer_to_continue">ענו למעלה כדי להמשיך</string>
+    <string name="cq_eyebrow">בהירות · לפני התוכנית</string>
+    <string name="cq_free_placeholder">למשל: לדבר בלי לריב, לבנות מחדש את האמון, לכבד גבולות…</string>
+    <string name="cq_free_hint">חשבי מה היה צריך להיות אחרת — לא מה היית רוצה שיקרה.</string>
+    <string name="cq_see_result">לראות מה זה אומר</string>
+    <string name="cr_what_you_told">מה שסיפרתם לנו</string>
+    <string name="cr_your_focus">המיקוד שלכם</string>
+    <string name="cr_possible_h">שווה לבדוק — לאט.</string>
+    <string name="cr_possible_lede">סיבה להתבונן, לא סיבה למהר.</string>
+    <string name="cr_possible_focus">האם שניכם מוכנים לטפל במה שגרם לזה — לא האם אתם עדיין מתגעגעים זה לזה.</string>
+    <string name="cr_notyet_h">עוד לא. קודם מרחק.</string>
+    <string name="cr_notyet_lede">חידוש קשר מהנקודה הזו בדרך כלל אומר יותר כאב, לא יותר בהירות.</string>
+    <string name="cr_notyet_focus">30 יום של מרחב, משימה קטנה אחת בכל לילה. אחר כך להחליט בראש צלול יותר.</string>
+    <string name="cr_notyet_comfort">אפשר לחזור על זה בעוד 30 יום. התשובות עשויות להיראות אחרת.</string>
+    <string name="cr_boundary_h">הם ביקשו מרחב. זו תשובה.</string>
+    <string name="cr_boundary_lede">להאמין להם זה הצעד הכי עדין — בשבילם ובשבילכם. התוכנית הזו לא יכולה לעזור לכם לשנות את דעתם, וגם לא צריכה לנסות.</string>
+    <string name="cr_boundary_focus">מרחב בשבילכם, לא אסטרטגיה כלפיהם. משימה קטנה אחת בכל לילה.</string>
+    <string name="cr_boundary_comfort">הגעגוע אליהם אמיתי. אנחנו יכולים לעזור עם החלק הזה, לילה אחד בכל פעם.</string>
+    <string name="cr_scope_possible">זו לא תחזית של מה שהם יעשו. עזרה עצמית, לא טיפול.</string>
+    <string name="cr_scope_other">אתם לא חייבים לקבל החלטה עכשיו. עזרה עצמית, לא טיפול.</string>
+    <string name="cr_build_plan">לבנות את תוכנית הבהירות שלי ל-14 יום</string>
+    <string name="cr_sit_with_this">קודם לעכל את זה</string>
+    <string name="cr_start_nocontact">להתחיל עם ״ללא קשר״</string>
+    <string name="cr_text_anyway">אני רוצה לשלוח להם הודעה בכל זאת → SOS</string>
+    <string name="cp_h1">גלו מה אתם באמת רוצים — לפני שאתם שולחים הודעה.</string>
+    <string name="cp_lede">14 יום, משימה אחת ביום. לא תוכנית להחזיר אותם. תוכנית להחליט בראש צלול. כל תשובה היא תשובה טובה.</string>
+    <string name="cp_how_it_works">איך זה עובד</string>
+    <string name="cp_day12_rule">יום 12 = הודעה אחת, לכל היותר</string>
+    <string name="cp_the_14_days">14 הימים</string>
+    <string name="cp_scope">כל יום מתחבר למונה «בלי קשר». מוצג כי המטרה שלך היא «בהירות»; הכלים לשמירת מרחק נשארים במרחק הקשה אחת ב‑SOS. עזרה עצמית, לא טיפול.</string>
+    <string name="cp_start_day1">להתחיל את יום 1</string>
+    <string name="cd_keep_for_day14">לשמור ליום 14</string>
+    <string name="cd_tonight_want">הערב, מה הכי מתחשק לך?</string>
+    <string name="cd_one_line">בשורה אחת. תקראי אותה שוב ביום 14.</string>
+    <string name="cd_done_tonight">סיימתי להלילה</string>
+    <string name="cd_sort_n">למיין %1$d זיכרונות</string>
+    <string name="cd_n_left">נשארו %1$d</string>
+    <string name="cd_i_miss_this">זה חסר לי</string>
+    <string name="cd_this_hurt">זה כאב</string>
+    <string name="cd_what_you_sorted">מה שמיינת</string>
+    <string name="cd_sorted_note">להתגעגע למישהו לא אומר אוטומטית שזה עבד.</string>
+    <string name="cd_what_i_miss">מה שאני מתגעגע/ת אליו</string>
+    <string name="cd_what_hurt">מה שכאב</string>
+    <string name="cd_sort_hint">כמה נפוצים להתחיל איתם. הקישי על אחד שמוין כדי להחזיר אותו.</string>
+    <string name="cd_keep_unsent">להשאיר לא נשלח</string>
+    <string name="cd_release_hint">נשמר יחד עם המכתבים שלא שלחת מ‑SOS. רק את יכולה לקרוא אותו.</string>
+    <string name="cd_never_sent_lead">מעולם לא נשלח, מעולם לא שותף.</string>
+    <string name="cd_never_sent_body">אפשר למחוק בכל רגע ב«הנתונים שלי».</string>
+    <string name="cd_what_happened">מה קרה</string>
+    <string name="cd_instead_of">במקום</string>
+    <string name="cd_next_time">בפעם הבאה אני</string>
+    <string name="cd_keep_see_choices">לשמור · לראות את האפשרויות שלי</string>
+    <string name="cd_on_day1_you_wrote">ביום 1 כתבת</string>
+    <string name="cd_example_note">דוגמה — ביום 14 אמיתי תהיה כאן השורה שלך.</string>
+    <string name="cd_dear_day1">אני היקרה מיום 1,</string>
+    <string name="cd_start_anywhere">אפשר להתחיל מכל מקום.</string>
+    <string name="cd_next_choose">אחר כך תבחרי: הודעה רגועה אחת, עוד מרחב, או סגירה — עם ההערות של התוכנית לצידך.</string>
+    <string name="explore_open_clarity">לפתוח את תוכנית הבהירות (אב טיפוס) ›</string>
+    <string name="nocontact_start_h1">קחי מרחב, עם תמיכה.</string>
+    <string name="nocontact_start_lede">אנחנו סופרים את הימים שבהם שמרת על המרחב שלך — בצבירה. מעידה נרשמת, לא נענשת.</string>
+    <string name="nocontact_start_counter_sub">היום הראשון שלך בלי קשר מתחיל הערב.</string>
+    <string name="nocontact_from_onboarding">מההגדרה הראשונה</string>
+    <string name="nocontact_profile_hint">נרשם כדחף במקום</string>
+    <string name="nocontact_start_tonight">להתחיל לספור הערב</string>
+    <string-array name="contact_rule_names">
+        <item>הודעות</item>
+        <item>שיחות</item>
+        <item>מפגשים</item>
+        <item>תגובות לפוסטים שלהם</item>
+        <item>בדיקת הפרופיל שלהם</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>צעד ראשון</item>
+        <item>שבוע של חוזק</item>
+        <item>צוברים תאוצה</item>
+        <item>אבן דרך של חודש</item>
+        <item>איזון רגשי</item>
+        <item>צמיחה פנימית</item>
+        <item>פרק חדש</item>
+        <item>חזקים מבעבר</item>
+        <item>חזרה מלאה לעצמכם</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d מתוך 30 הימים האחרונים · קחי מרחב, עם תמיכה</string>
+    <string name="milestone_recap_counts">%1$d דחפים שנעצרו, %2$d מעידות — והמשכת לחזור. זה החלק שנחשב.</string>
+    <string name="journal_week_quiet">שבוע שקט עד עכשיו. הרשומה הראשונה היא בדרך כלל המחשבה הכי רועשת של הערב.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">פעם אחת השבוע הדפוס צץ — %2$s — וכתבת גרסה נכונה יותר. ככה זה מתחיל.</item>
+        <item quantity="two">פעמיים השבוע צץ אותו דפוס — %2$s. בכל פעם כתבת גרסה נכונה יותר. זה נעשה שלך.</item>
+        <item quantity="other">%1$d פעמים השבוע צץ אותו דפוס — %2$s. בכל פעם כתבת גרסה נכונה יותר. זה נעשה שלך.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× השבוע</string>
+    <string name="je_distortion_explainer">«%1$s» היא ניחוש לגבי מה שקורה בצד שלהם. מה שאת באמת יודעת קטן מזה — את השאר השלמת בעצמך.</string>
+    <string name="je_reflection_with_past">%2$s חזר %1$d פעמים השבוע — ובכל פעם דיברת את עצמך החוצה תוך כמה שורות. בפעם הקודמת כתבת:</string>
+    <string name="je_reflection_close">זה לא צירוף מקרים. זו מיומנות שמתגבשת.</string>
+    <string name="je_reflection_first">זו הפעם הראשונה שאת נותנת ל%1$s שם כאן. לתת לזה שם זה רוב העבודה; בפעם הבאה הניסוח החדש יגיע מהר יותר.</string>
+    <string name="je_waiting_situation">בחרי או כתבי מה קרה</string>
+    <string name="je_waiting_thought">כתבי את המחשבה כדי להמשיך</string>
+    <string name="md_export_sub_local">טקסט קריא שאפשר לשמור או לשלוח לכל מקום</string>
+    <string name="md_confirm1_title">למחוק הכול?</string>
+    <string name="md_confirm1_body">%1$d רשומות יומן, %2$d מכתבים שלא נשלחו, %3$d סיבות, הספירה של «בלי קשר» וההגדרות שלך. אי אפשר לבטל את זה.</string>
+    <string name="md_confirm1_cta">כן, למחוק הכול</string>
+    <string name="md_confirm2_title">בדיקה אחרונה.</string>
+    <string name="md_confirm2_body">הכול נעלם, כולל %2$d מכתבים שרק את יכולת לקרוא. אם תרצי, אפשר להתחיל מחדש כבר הערב.</string>
+    <string name="md_confirm2_cta">למחוק, אני בטוחה</string>
+    <string name="md_keep_my_data">להשאיר את הנתונים שלי</string>
+    <string name="profile_patterns_none">אין עדיין רישומים השבוע. הראשון נמצא בדף הבית — הקשה אחת.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">רישום אחד השבוע. את הדפוסים המאמן קורא רק משלושה או ארבעה.</item>
+        <item quantity="two">שני רישומים השבוע. מה שהמאמן קורא בהם מגיע עם הסיכום השבועי.</item>
+        <item quantity="other">%1$d רישומים השבוע. מה שהמאמן קורא בהם מגיע עם הסיכום השבועי.</item>
+    </plurals>
+    <string name="programs_lede_empty">בחרי תוכנית אחת. דף הבית יציג את המשימה שלה להערב; ההתחלה קורית כאן.</string>
+    <string name="programs_empty_sub">אין תוכניות פעילות. אחת זה די והותר בשביל להתחיל.</string>
+    <string name="programs_for_stage">לשלב ״%1$s״</string>
+    <string name="programs_recommended">מומלץ</string>
+    <string name="programs_day1_tonight">יום 1 הערב.</string>
+    <string name="programs_start_30">להתחיל את תוכנית 30 הימים</string>
+    <string name="programs_next_step">השלב הבא</string>
+    <string name="programs_next_prefix">הבא:</string>
+    <string name="programs_steps_done">%1$d מתוך %2$d צעדים</string>
+    <string name="programs_day_of">יום %1$d מתוך %2$d</string>
+    <string name="programs_ends">מסתיימת ב‑%1$s</string>
+    <string name="programs_no_rush">מושהה · בלי למהר</string>
+    <string name="programs_pause">להשהות את התוכנית</string>
+    <string name="programs_done_skipped">%1$d בוצעו · %2$d דולגו</string>
+    <string name="pd_start_plain">להתחיל</string>
+    <string name="pd_done_tonight">סיימתי להלילה</string>
+    <string name="pd_do_it_anyway">לעשות את זה בכל זאת</string>
+    <string name="course_n_done">%1$d מתוך %2$d הושלמו</string>
+    <string name="course_finished">הסתיים · חזרה לתוכניות</string>
+    <string name="cl_taken_line">כל קורס שפתחת בו לפחות שלב אחד. תמשיכו מאיפה שעצרתם.</string>
+    <string name="cl_saved_line">נשמר לערב רגוע יותר. שום דבר לא פג.</string>
+    <string name="cl_taken_empty_h">עדיין לא התחלת אף קורס.</string>
+    <string name="cl_taken_empty_line">כל אחד הוא כמה שלבים קצרים של שתי דקות. אחד מספיק בשביל להתחיל.</string>
+    <string name="cl_saved_empty_h">עדיין לא שמרת כלום.</string>
+    <string name="cl_saved_empty_line">הקישו על הסימנייה בקורס כדי שיישאר כאן למועד אחר.</string>
+    <string name="cl_browse">לעיון בקורסים</string>
+    <string name="cl_finished">הושלם</string>
+    <string name="cl_save">לשמור למועד אחר</string>
+    <string name="cl_unsave">להסיר מהשמורים</string>
+    <string name="si_nav">התחברות</string>
+    <string name="si_title">קנית את Lovence באתר?</string>
+    <string name="si_note">אנחנו שולחים קוד בן שש ספרות לכתובת הזו. הוא משמש רק כדי למצוא את המנוי שלך.</string>
+    <string name="si_email_hint">אימייל</string>
+    <string name="si_code_title">בדקו את האימייל.</string>
+    <string name="si_code_sub">שלחנו קוד בן שש ספרות אל %1$s</string>
+    <string name="si_code_hint">לא הגיע? זה יכול לקחת דקה — בדקו גם בספאם.</string>
+    <string name="si_verify">אימות</string>
+    <string name="si_resend">לשלוח קוד שוב</string>
+    <string name="si_resend_in">קוד חדש בעוד %1$d שנ׳</string>
+    <string name="si_err_code">הקוד לא תואם. נסו שוב.</string>
+    <string name="si_err_attempts">יותר מדי ניסיונות. בקשו קוד חדש.</string>
+    <string name="si_err_network">החיבור נקטע. בדקו אותו ונסו שוב.</string>
+    <string name="si_found">המנוי שלך חזר.</string>
+    <string name="si_found_line">האימייל מקושר במכשיר הזה.</string>
+    <string name="si_no_plan_h">התחברת.</string>
+    <string name="si_no_plan_line">אין מנוי שמקושר לאימייל הזה. ב‑Lovence הכול חינם ממילא.</string>
+    <string name="home_no_programs">אין תוכנית פעילה. בחרי אחת ב«כל התוכניות» — אחת מספיקה.</string>
+    <string name="home_paused_task">מושהה — אפשר לחזור מתי שבא לך.</string>
+    <string name="home_done_today">נעשה היום</string>
+    <string name="explore_no_programs">עוד לא רץ כלום. בחרי אחת ב«כל התוכניות».</string>
+    <string name="ntf_channel_name">תזכורת יומית</string>
+    <string name="ntf_channel_desc">אחת ביום לכל היותר, אף פעם לא בשעות השקט.</string>
+    <string name="ntf_push_checkin_title">מה שלום הלב שלכם היום?</string>
+    <string name="ntf_push_checkin_body">הקשה אחת. אין שום רצף שאפשר לאבד.</string>
+    <string name="ntf_push_task_title">הלילה · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">יום אחד ללא קשר</item>
+        <item quantity="two">יומיים ללא קשר</item>
+        <item quantity="other">%1$d ימים ללא קשר</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">בצבירה. שום דבר לא אופס.</string>
+    <string name="ntf_push_coach_title">השבוע שלך בדפוסים</string>
+    <string name="ntf_push_coach_body">שלושה רישומים או יותר — למאמן יש פתק קצר בשבילך.</string>
+    <string name="legal_privacy">פרטיות</string>
+    <string name="legal_terms">תנאים</string>
+    <string name="legal_refund">החזרים</string>
+    <string name="md_privacy_short">מדיניות פרטיות</string>
+    <string name="support_mail_subject">Lovence Android · תמיכה</string>
+    <string name="je_coach_reading">קוראים את המחשבה שלך…</string>
+    <string name="je_starter_coach">התחלה מהמאמן. ערכי בחופשיות — המילים שלך קובעות.</string>
+    <string name="pd_takeaways">מה לקחת מזה</string>
+    <string name="pd_mission">המשימה להערב</string>
+    <string name="cdf_continue">המשיכו</string>
+    <string name="cdf_done_tonight">סיימתי להלילה</string>
+    <string name="cdf_insight">הפסקת תובנה</string>
+    <string name="cdf_pick_up_to">אפשר לבחור עד %1$d.</string>
+    <string name="cdf_mood_title">איך אתם מרגישים לגבי הפרידה היום?</string>
+    <string name="cdf_mood_line">הקשה אחת. זה מצטרף לצ׳ק-אינים שלכם.</string>
+    <string name="cdf_compare_title">השוו לעצמכם.</string>
+    <string name="cdf_compare_day1">ביום 1 הרגשתי</string>
+    <string name="cdf_compare_today">ביום %1$d אני מרגיש/ה</string>
+    <string name="cdf_no_mood_yet">אין עדיין רישום שמור.</string>
+    <string name="cdf_seconds_left">%1$d שנ׳ · הישארי עם זה</string>
+    <string name="cdf_timer_done">נשארתם עם זה.</string>
+    <string name="cdf_changes_title">מה הייתם עושים אחרת?</string>
+    <string name="cdf_changes_line">השלימו את המשפטים בפעולות שתלויות בכם. אחד מספיק.</string>
+    <string name="cdf_when">כש…</string>
+    <string name="cdf_when_placeholder">הם לא עונים יום שלם</string>
+    <string name="cdf_will">אני…</string>
+    <string name="cdf_will_placeholder">אחכה, ולא אשלח הודעה שנייה</string>
+    <string name="cdf_save_changes">לשמור את השינויים שלי</string>
+    <string name="cdf_my_changes">השינויים שלי</string>
+    <string name="cp_finished">חזרה לתוכנית</string>
+    <string name="cp_continue_day">המשך · יום %1$d</string>
+    <string name="ob_continue">המשיכו</string>
+    <string name="ob_see_result">לראות איפה אני</string>
+    <string name="ob_your_goal">המטרה שלכם</string>
+    <string name="ob_eyebrow_feeling">עכשיו</string>
+    <string name="ob_eyebrow_loop">המעגל</string>
+    <string name="ob_eyebrow_goal">המטרה שלכם</string>
+    <string name="ob_eyebrow_time">זמן</string>
+    <string name="ob_eyebrow_nocontact">ללא קשר</string>
+    <string name="ob_eyebrow_quiet">שעות שקטות</string>
+    <string name="ob_feeling_title">איך אתם מרגישים עכשיו?</string>
+    <string name="ob_feeling_line">אין תשובות לא נכונות. זה רק קובע מאיפה נתחיל.</string>
+    <string name="ob_feeling_cant_accept">אני עדיין לא מצליח להשלים עם זה שזה נגמר</string>
+    <string name="ob_feeling_miss_them">אני מתגעגע אליו כל יום</string>
+    <string name="ob_feeling_moving_on">אני מנסה להמשיך הלאה</string>
+    <string name="ob_feeling_better">אני מרגיש קצת יותר טוב</string>
+    <string name="ob_feeling_new_chapter">אני מוכן לפרק חדש</string>
+    <string name="ob_loop_title">מה קורה הכי הרבה בערב קשה?</string>
+    <string name="ob_loop_line">בחרו את כל מה שנשמע מוכר.</string>
+    <string name="ob_loop_text">אני רוצה לכתוב לו</string>
+    <string name="ob_loop_profile">אני בודק/ת את הפרופיל שלהם</string>
+    <string name="ob_loop_replay">אני משחזר/ת בראש מה השתבש</string>
+    <string name="ob_loop_blame">אני מאשים את עצמי</string>
+    <string name="ob_loop_hurts">הכול פשוט כואב</string>
+    <string name="ob_goal_title">מה אתם רוצים מהשבועות הקרובים?</string>
+    <string name="ob_goal_line">אפשר לשנות את זה בכל זמן ב״אתם״. זה קובע מה נציג — ומה לא.</string>
+    <string name="ob_goal_edit_line">זה קובע מה נציג — ומה לא.</string>
+    <string name="ob_time_title">כמה זמן עבר מהפרידה?</string>
+    <string name="ob_time_line">בערך זה בסדר.</string>
+    <string name="ob_time_days">ימים</string>
+    <string name="ob_time_weeks">כמה שבועות</string>
+    <string name="ob_time_months">חודש עד שלושה חודשים</string>
+    <string name="ob_time_longer">יותר</string>
+    <string name="ob_rule_title">מה נחשב עבורכם ליצירת קשר?</string>
+    <string name="ob_rule_line">זה הכלל שלכם. אפשר לערוך אותו מאוחר יותר.</string>
+    <string name="ob_hardest_title">מתי הכי קשה?</string>
+    <string name="ob_hardest_line">נהיה עדינים יותר בזמנים האלה — ולעולם לא נשלח שום דבר בלילה.</string>
+    <string name="ob_hardest_night">בשעות הלילה המאוחרות</string>
+    <string name="ob_hardest_mornings">בבקרים</string>
+    <string name="ob_hardest_weekends">בסופי שבוע</string>
+    <string name="ob_hardest_post">כשהם מפרסמים משהו</string>
+    <string name="ob_result_from_answers">מהתשובות שלכם</string>
+    <string name="ob_result_title">אתם בשלב ״%1$s״.</string>
+    <string name="ob_result_stage_of">%1$s, שלב %2$d מתוך %3$d</string>
+    <string name="ob_result_looks_like">איך זה נראה</string>
+    <string name="ob_obs_night">אמרתם שהערבים המאוחרים הם השעה הקשה ביותר.</string>
+    <string name="ob_obs_mornings">אמרתם שהבקרים הכי קשים — הדקות הראשונות אחרי ההתעוררות.</string>
+    <string name="ob_obs_weekends">אמרתם שסופי השבוע הכי קשים, כשלימים יש פחות מבנה.</string>
+    <string name="ob_obs_post">אמרתם שהכי קשה כשהם מפרסמים משהו. זה טריגר, לא סימן.</string>
+    <string name="ob_obs_text">הרצון לשלוח להם הודעה הוא המשיכה החזקה ביותר. לרצות זה לא אותו דבר כמו לעשות.</string>
+    <string name="ob_obs_profile">בדיקת הפרופיל שלהם מרגישה אוטומטית. זה מעגל התגמול, לא חולשה.</string>
+    <string name="ob_obs_replay">לשחזר מה השתבש זו הדרך של המוח שלכם לחפש תשובה — לא הוכחה שנכשלתם.</string>
+    <string name="ob_obs_blame">אתם מאשימים את עצמכם הרבה כרגע. החלק הזה ראוי לקול עדין יותר.</string>
+    <string name="ob_obs_hurts">כשהכול כואב בבת אחת — ככה מרגישה התקופה הזו. זה לא יישאר כל כך רועש.</string>
+    <string name="ob_obs_stage_feel">המטרה כרגע קטנה: לעבור את הלילה. ההבנה תבוא אחר כך.</string>
+    <string name="ob_obs_stage_understand">אתם מתחילים לראות את הדפוס. הצעד הבא הוא לשים לב אליו כשהוא מופיע.</string>
+    <string name="ob_obs_stage_rebuild">יש עכשיו מקום לבנות מחדש את הערבים שלכם — אחד בכל פעם.</string>
+    <string name="ob_obs_stage_grow">אתם מוכנים לחשוב על מה שאתם רוצים בהמשך — בתנאים שלכם.</string>
+    <string name="ob_result_tonight">דבר אחד להלילה</string>
+    <string name="ob_result_tonight_line">כל השאר יכול לחכות.</string>
+    <string name="ob_result_minutes">%1$d דק׳</string>
+    <string name="ob_task_phone">הניחו את הטלפון בחדר אחר ל-30 דקות.</string>
+    <string name="ob_task_write">כתבו את המחשבה הכי רועשת פעם אחת, ביומן המחשבות.</string>
+    <string name="ob_task_breathe">נשמו דקה אחת לפני השינה.</string>
+    <string name="ob_result_not_therapy">עזרה עצמית, לא טיפול.</string>
+    <string name="ob_result_start">להתחיל מהלילה</string>
+    <string name="ob_result_skip">לדלג בינתיים</string>
+    <string name="portrait_nav">האהבה העתידית</string>
+    <string name="portrait_lead">דיוקן של האהבה שמתאימה לכם.</string>
+    <string name="portrait_body">שבע שאלות על איך אתם רוצים שיתייחסו אליכם — לא עליהם.</string>
+    <string name="portrait_duration">כ-3 דקות.</string>
+    <string name="portrait_what_you_get">דיוקן כתוב של אחת מארבע דרכים לאהוב, ומה לחפש. בלי פנים, בלי הנחות לגבי מגדר.</string>
+    <string name="portrait_plus_note_b">בחינם: הכותרת והפסקה הראשונה.</string>
+    <string name="portrait_plus_note">הדיוקן המלא הוא חלק מ‑Plus.</string>
+    <string name="portrait_scope">תרגיל השתקפות, לא תחזית. עזרה עצמית, לא טיפול.</string>
+    <string name="portrait_start">להתחיל את השאלות</string>
+    <string name="portrait_step_of">%1$d מתוך %2$d</string>
+    <string name="portrait_pick_closest">בחרו את הקרוב ביותר.</string>
+    <string name="portrait_waiting">בחרו אחת כדי להמשיך</string>
+    <string name="portrait_write">לכתוב את הדיוקן שלי</string>
+    <string name="portrait_loading_title">כותבים את הדיוקן שלך</string>
+    <string name="portrait_loading_sub">הופכים שבע תשובות לדרך אחת לאהוב…</string>
+    <string name="portrait_stage1">מבינים מה אתם צריכים</string>
+    <string name="portrait_stage2">מעצבים את פרופיל הזוגיות שלכם</string>
+    <string name="portrait_stage3">מחפשים את המילים</string>
+    <string name="portrait_match_type">אחת מארבע דרכים לאהוב</string>
+    <string name="portrait_sec_qualities">למה כדאי לשים לב</string>
+    <string name="portrait_sec_healthy">איך אהבה בריאה תרגיש</string>
+    <string name="portrait_sec_red_flags">מה שלא תרצי שוב לעולם</string>
+    <string name="portrait_unlock_cap">אמרנו את זה לפני השאלון. הדיוקן למעלה נשאר שלך בכל מקרה.</string>
+    <string name="portrait_result_footer">תרגיל השתקפות שנבנה מהתשובות שלכם — לא מבחן, לא תחזית. אפשר לחזור עליו בכל זמן.</string>
+    <string name="portrait_finish">סיימו</string>
+    <string name="portrait_share">שתפו את הדיוקן</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">השתקפות, לא תחזית.</string>
+    <string name="palm_body">קריאה בכף יד היא סיפור ישן, לא נבואה. אנחנו משתמשים בה כמראה: הקווים הם שאלות על איך את מתחברת ואיך את בוטחת.</string>
+    <string name="palm_lines_caption">1 · קו הלב — איך את אוהבת.\n2 · קו הראש — איך את מחליטה.\n3 · קו החיים — מה מייצב אותך.\nאחרי הקריאה אפשר להקיש על כל קו.</string>
+    <string name="palm_consent_b">לפני ההעלאה:</string>
+    <string name="palm_consent">התמונה משמשת פעם אחת כדי למצוא את הקווים ונמחקת מיד אחר כך. נשמרת רק הקריאה הכתובה. אף צד שלישי לא שומר אותה.</string>
+    <string name="palm_plus_note_b">בחינם: מה כל אחד משלושת הקווים משקף.</string>
+    <string name="palm_plus_note">איך הם נקראים יחד — זה חלק מ‑Plus.</string>
+    <string name="palm_start">הבנתי — לצלם</string>
+    <string name="palm_maybe_later">אולי אחר כך</string>
+    <string name="palm_capture_lead">הניחו כף יד אחת בתוך המסגרת.</string>
+    <string name="palm_capture_body">אור רך ואחיד. בלי צללים על הקווים.</string>
+    <string name="palm_capture_hint">אצבעות רפויות, כף יד שטוחה</string>
+    <string name="palm_left">כף יד שמאל</string>
+    <string name="palm_right">כף יד ימין</string>
+    <string name="palm_either">לא משנה</string>
+    <string name="palm_take_photo">צילום</string>
+    <string name="palm_choose_photo">בחירה מהספרייה</string>
+    <string name="palm_used_once">משמשת פעם אחת כדי לשרטט את הקווים, ואז נמחקת. נשמרת רק הקריאה הכתובה.</string>
+    <string name="palm_review_title">בדוק את התמונה</string>
+    <string name="palm_review_sub">ודא שכל כף היד נראית.</string>
+    <string name="palm_use_photo">השתמש בתמונה הזו</string>
+    <string name="palm_retake">צילום מחדש</string>
+    <string name="palm_loading_title">קוראים את הקווים שלך…</string>
+    <string name="palm_loading_sub">זה לוקח רגע. זה שיקוף, לא נבואה.</string>
+    <string name="palm_cancel_delete">ביטול — למחוק את התמונה</string>
+    <string name="palm_stage_heart">קו הלב</string>
+    <string name="palm_stage_heart_done">קו הלב נמצא</string>
+    <string name="palm_stage_head">קו הראש</string>
+    <string name="palm_stage_head_sub">ממפים איך את מחליטה</string>
+    <string name="palm_stage_life">קו החיים</string>
+    <string name="palm_stage_deleted">התמונה נמחקה</string>
+    <string name="palm_stage_deleted_sub">קורה לפני שהקריאה נפתחת</string>
+    <string name="palm_result_lead">שלושה קווים, שלוש שאלות על איך את אוהבת.</string>
+    <string name="palm_result_sub">התמונה נמחקה. הקישי על קו כדי לקרוא מה הוא משקף.</string>
+    <string name="palm_line_heart">קו הלב — איך את אוהבת</string>
+    <string name="palm_line_head">קו הראש — איך את מחליטה</string>
+    <string name="palm_line_life">קו החיים — מה מייצב אותך</string>
+    <string name="palm_part_of_plus">חלק מ‑Plus</string>
+    <string name="palm_plus_together">איך שלושת הקווים מדברים זה עם זה</string>
+    <string name="palm_plus_question">שאלה אחת לשאת איתך השבוע</string>
+    <string name="palm_unlock">לפתוח עם 3 ימים חינם</string>
+    <string name="palm_unlock_cap">אמרנו את זה לפני התמונה. הקריאות של הקווים למעלה נשארות שלך בכל מקרה.</string>
+    <string name="palm_scope">קריאה בכף יד היא סיפור, לא מדע. אנחנו משתמשים בה כאוסף של שאלות. עזרה עצמית, לא טיפול.</string>
+    <string name="palm_error_refused">לא הצלחנו לקרוא את התמונה הזאת.</string>
+    <string name="palm_error_refused_body">נסי תמונה ברורה יותר של כף יד פתוחה. שום דבר לא נשמר.</string>
+    <string name="palm_error_network">החיבור נקטע.</string>
+    <string name="palm_error_network_body">שום דבר לא נשמר. בדקי את החיבור ונסי שוב.</string>
+    <string name="common_try_again">נסה שוב</string>
+    <string name="fw_title">למצוא את המילים</string>
+    <string name="fw_history">היסטוריה</string>
+    <string name="fw_start_h1">בשביל מה את צריכה מילים?</string>
+    <string name="fw_start_lede">תשובה אחת והאפשרויות שמאחוריה. מכוונת למטרה שלך — כרגע, %1$s.</string>
+    <string name="fw_mode_reply">עזרו לי להשיב</string>
+    <string name="fw_mode_reply_sub">הם כתבו. אל תתניעי את הלולאה מחדש.</string>
+    <string name="fw_mode_sayno">לסרב בעדינות</string>
+    <string name="fw_mode_sayno_sub">הזמנה או «אפשר לדבר».</string>
+    <string name="fw_mode_close">לסגור שיחה</string>
+    <string name="fw_mode_close_sub">לסיים אותה, בלי ריב ובלי להשאיר דלת פתוחה.</string>
+    <string name="fw_mode_start">לפתוח שיחה</string>
+    <string name="fw_mode_start_sub">את/ה פונה ראשון. הודעה אחת, בלי לחץ.</string>
+    <string name="fw_tone_title">איך אתם רוצים להישמע</string>
+    <string name="fw_tone_warm">חמים</string>
+    <string name="fw_tone_plain">פשוט</string>
+    <string name="fw_tone_firm">נחרץ</string>
+    <string name="fw_tone_note">בלי נימה «מפלרטטת» כל עוד המטרה שלך היא מרחק — המאמן לא כותב פיתיון.</string>
+    <string name="fw_add_message">להוסיף את ההודעה</string>
+    <string name="fw_input_h1">מה הם אמרו?</string>
+    <string name="fw_input_lede">צילום מסך של השיחה. הוסיפי כל מה שיעזור לתשובה לנחות נכון.</string>
+    <string name="fw_add_screenshot">הוסף צילום מסך</string>
+    <string name="fw_screenshot_note">נקרא פעם אחת, ואז נמחק</string>
+    <string name="fw_screenshots_added">נוספו %1$d צילומי מסך · נקראים פעם אחת, ואז נמחקים</string>
+    <string name="fw_add_another">להוסיף עוד אחד</string>
+    <string name="fw_their_message">ההודעה האחרונה שלהם, כטקסט (לא חובה)</string>
+    <string name="fw_their_placeholder">לפעמים זה חסר לי</string>
+    <string name="fw_context">הקשר (לא חובה)</string>
+    <string name="fw_context_placeholder">מי הם, מה קורה, מה את רוצה להשיג.</string>
+    <string name="fw_kept_note">נשמרים רק הבקשה שלך והתשובה, ב«היסטוריה».</string>
+    <string name="fw_cta_waiting">הוסיפו את ההודעה שלהם</string>
+    <string name="fw_cta">למצוא את המילים</string>
+    <string name="fw_loading_title">קוראים את ההודעה…</string>
+    <string name="fw_loading_sub">בדרך כלל כמה שניות. כותבים תשובות שנשמעות כמוך.</string>
+    <string name="fw_error_unreadable">לא הצלחנו לקרוא את צילום המסך הזה.</string>
+    <string name="fw_error_unreadable_body">נסי תמונה ברורה יותר, או תארי את ההודעה בטקסט. שום דבר לא נשמר.</string>
+    <string name="fw_error_network">החיבור נקטע.</string>
+    <string name="fw_error_network_body">ההודעה וההקשר שלך בטוחים בטלפון הזה. בדקי את החיבור ונסי שוב.</string>
+    <string name="fw_result_h1">דרך אחת להשיב · לא נשלחה</string>
+    <string name="fw_result_sub">שום דבר לא נשלח מכאן. בחרי את מה שנשמע כמוך.</string>
+    <string name="fw_see_more">הצג עוד %1$d</string>
+    <string name="fw_copy">להעתיק את התשובה</string>
+    <string name="fw_copied">הועתק. הדביקי בצ׳אט שלך.</string>
+    <string name="fw_dont_reply">לא להשיב · לרשום כדחף שנעצר</string>
+    <string name="fw_history_lede">מה ששאלתם, מה ששלחתם.</string>
+    <string name="fw_history_sub">רק בקשות ותשובות. צילומי מסך מעולם לא נשמרו.</string>
+    <string name="fw_history_empty">אין עדיין בקשות.</string>
+    <string name="fw_history_empty_body">התשובה תופיע כאן אחרי הבקשה הראשונה שלך. צילומי מסך — אף פעם.</string>
+    <string name="fw_history_clear">ניקוי…</string>
+    <string name="fw_history_clear_title">לנקות את ההיסטוריה?</string>
+    <string name="fw_history_clear_body">הפעולה תמחק כל בקשה וכל תשובה מהטלפון הזה.</string>
+    <string name="fw_history_clear_confirm">לנקות את ההיסטוריה</string>
+    <string name="fw_history_keep">להשאיר</string>
+    <string name="fw_outcome_copied">הועתק</string>
+    <string name="fw_outcome_not_copied">לא הועתק</string>
+    <string name="fw_outcome_no_reply">לא השבת · נרשם כדחף שנעצר</string>
+    <string name="fw_find_something">למצוא מילים למשהו</string>
+    <string name="pt_share_line">שבוע של דפוסים, נשמר. Lovence — עזרה עצמית אחרי פרידה.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">יום אחד ללא קשר, נספר בסך הכול. Lovence.</item>
+        <item quantity="two">יומיים ללא קשר, נספרים בסך הכול. Lovence.</item>
+        <item quantity="other">%1$d ימים ללא קשר, נספרים בסך הכול. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">איך המאמן עובד</string>
+    <string name="md_how_ai_body">כשאת מסיימת רשומת יומן, רק המצב, המחשבה והרגשות נשלחים למודל שנותן לדפוס שם. שום דבר אחר לא יוצא מהטלפון, ושום צילום מסך או תמונה לא נשמרים אף פעם. «למצוא מילים» ו‑Love Palm שולחים את התמונה פעם אחת ושומרים רק את הטקסט שחוזר. המאמן לא שומר עלייך שום זיכרון בשרת.</string>
+    <string name="roadmap_lens_sheet_body">זה מגיע רק ממה שבחרת ב«מה קורה הכי הרבה בערב קשה?» — הרצון לכתוב להם, או הצצה לפרופיל שלהם. שניהם מצביעים על הושטת יד לקשר כשנהיה שקט.</string>
+    <string name="roadmap_lens_sheet_note">סגנונות התקשרות הם דרך להסתכל על דפוסים בקרבה, לא תווית. מטפל/ת יכולים לחקור את זה איתכם כמו שצריך.</string>
+    <string name="cat_recovery_name">תוכנית פעולה ל‑30 יום</string>
+    <string name="cat_recovery_caption">30 יום · משימה אחת בכל ערב</string>
+    <string name="cat_recovery_about">שלושים שיעורים קצרים על ממה עשויה המשיכה אל האקס שלך, כל אחד עם משימה קטנה לערב.</string>
+    <string name="cat_recovery_tagline">בכל ערב משימה של 3–10 דקות: הטלפון בצד, דבר טוב אחד, בדיקת מציאות אחת.</string>
+    <string name="cat_ready_name">מוכנה כשתרצי</string>
+    <string name="cat_ready_caption">30 יום · משימה קצרה בכל יום</string>
+    <string name="cat_ready_about">לכשדייטים חוזרים לשולחן: שלושים משימות קטנות על לדעת מה את רוצה ולהגיד את זה.</string>
+    <string name="cat_quest">משימה</string>
+    <string name="cat_day_n">יום %1$d</string>
+    <string name="cat_minutes">%1$d דק׳</string>
+    <string name="cat_steps_minutes">%1$d שלבים · %2$d דק׳</string>
+    <string name="cat_level_stabilise">להתייצב</string>
+    <string name="cat_level_understand">להבין את עצמך</string>
+    <string name="cat_level_rebuild">לבנות את עצמך מחדש</string>
+    <string name="cat_level_forward">להמשיך הלאה</string>
+</resources>

@@ -60,7 +60,12 @@ fun AppNavHost(navigationManager: NavigationManager = koinInject(), prefs: Prefe
         enterTransition = enterSlide, exitTransition = exitSlide, popEnterTransition = popEnterSlide, popExitTransition = popExitSlide,
     ) {
         composable<Route.Welcome> { WelcomeScreen() }
+        composable<Route.SignIn> { com.aleksekhhin.lovence.modules.signin.SignInScreen() }
         composable<Route.Onboarding>(enterTransition = fadeEnter, exitTransition = fadeExit, popEnterTransition = fadeEnter, popExitTransition = fadeExit) { com.aleksekhhin.lovence.modules.onboarding.OnboardingScreen() }
+        composable<Route.Portrait> { com.aleksekhhin.lovence.modules.portrait.PortraitScreen() }
+        composable<Route.LovePalm> { com.aleksekhhin.lovence.modules.palm.LovePalmScreen() }
+        composable<Route.FindWords> { com.aleksekhhin.lovence.modules.findwords.FindWordsScreen() }
+        composable<Route.FindWordsHistory> { com.aleksekhhin.lovence.modules.findwords.FindWordsHistoryScreen() }
         composable<Route.GoalEdit> { com.aleksekhhin.lovence.modules.onboarding.GoalEditScreen() }
         composable<Route.Flow>(enterTransition = fadeEnter, exitTransition = fadeExit, popEnterTransition = fadeEnter, popExitTransition = fadeExit) { entry ->
             val route = entry.toRoute<Route.Flow>()
@@ -79,6 +84,7 @@ fun AppNavHost(navigationManager: NavigationManager = koinInject(), prefs: Prefe
         composable<Route.Programs> { ProgramsScreen() }
         composable<Route.ProgramDay> { e -> ProgramDayScreen(e.toRoute<Route.ProgramDay>().id) }
         composable<Route.Course> { e -> CourseScreen(e.toRoute<Route.Course>().id) }
+        composable<Route.CoursesList> { e -> com.aleksekhhin.lovence.modules.courses.CoursesListScreen(e.toRoute<Route.CoursesList>().kind) }
         composable<Route.Lesson> { e -> LessonScreen(e.toRoute<Route.Lesson>().id) }
         composable<Route.ThoughtJournal> { ThoughtJournalScreen() }
         composable<Route.JournalEntry>(enterTransition = enterUp, popExitTransition = exitDown) { JournalEntryScreen() }

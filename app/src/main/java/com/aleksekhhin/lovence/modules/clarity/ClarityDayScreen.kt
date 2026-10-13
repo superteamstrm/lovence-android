@@ -62,7 +62,7 @@ import com.aleksekhhin.lovence.ui.theme.ssp
 import org.koin.compose.koinInject
 import kotlinx.coroutines.launch
 
-private val MEMOS = listOf("Sunday mornings", "How they laughed at my jokes", "Being someone’s person", "Waiting hours for a reply", "Being told I was “too much”")
+
 
 /** 33 Clarity day — Day 1 insight + kept line, Day 2 memory sort, Day 3 release message, Day 4 own your part, Day 14 letter. Content for the other days is pending. */
 @OptIn(ExperimentalLayoutApi::class)
@@ -73,16 +73,21 @@ fun ClarityDayScreen(day: Int, nav: NavigationManager = koinInject(), prefs: com
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     val d = if (day in listOf(1, 2, 3, 4, 14)) day else 1
-    val (eye, title, sub) = when (d) {
-        2 -> Triple("Day 2 · Face the real breakup", "Sort the memories.", "Reality Check · one memory at a time")
-        3 -> Triple("Day 3 · Love or fear?", "Write everything you wish you could say.", "Release Message · it won’t be sent. It gives the feeling a safe place to exist.")
-        4 -> Triple("Day 4 · Own your part", "One moment you wish you could redo.", "Not to blame yourself. To see what you’d do differently.")
-        14 -> Triple("Day 14 · Choose what happens next", "A letter to your Day 1 self.", "What do you want Day‑1 you to know?")
-        else -> Triple("Day 1 · Break the contact loop", "Why the urge to text feels so strong.", "Insight Break · 2 min")
+    val (titleRes, subRes) = when (d) {
+        2 -> R.string.cd_d2_title to R.string.cd_d2_sub
+        3 -> R.string.cd_d3_title to R.string.cd_d3_sub
+        4 -> R.string.cd_d4_title to R.string.cd_d4_sub
+        14 -> R.string.cd_d14_title to R.string.cd_d14_sub
+        else -> R.string.cd_d1_title to R.string.cd_d1_sub
     }
+    val dayTitle = com.aleksekhhin.lovence.domain.clarity.ClarityContent.day(d)?.title ?: R.string.cl_d1_title
+    val eye = stringResource(R.string.cdf_day_eyebrow, d, stringResource(dayTitle))
+    val title = stringResource(titleRes)
+    val sub = stringResource(subRes)
     var want by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue()) }
     var letter by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue()) }
-    var pile by rememberSaveable { mutableStateOf(MEMOS) }
+    val memos = androidx.compose.ui.res.stringArrayResource(R.array.cd_memories).toList()
+    var pile by rememberSaveable { mutableStateOf(memos) }
     var miss by rememberSaveable { mutableStateOf(listOf<String>()) }
     var hurt by rememberSaveable { mutableStateOf(listOf<String>()) }
     val total = pile.size + miss.size + hurt.size
@@ -106,17 +111,17 @@ fun ClarityDayScreen(day: Int, nav: NavigationManager = koinInject(), prefs: com
                     1 -> {
                         SurfaceCard(kind = SurfaceKind.Sage) {
                             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                Text("After a breakup — or the end of a situationship — your brain keeps expecting the attention, messages and small rewards it was used to. When that disappears, the contrast feels like a crash.", style = t.callout.copy(lineHeight = 18.ssp), color = c.text)
-                                Text("That’s one reason checking their profile or wanting to text can feel almost automatic.", style = t.callout.copy(lineHeight = 18.ssp), color = c.text)
-                                Text("You don’t need to act on the feeling for it to pass.", style = t.yourWords, color = c.text)
+                                Text(stringResource(R.string.cd_d1_p1), style = t.callout.copy(lineHeight = 18.ssp), color = c.text)
+                                Text(stringResource(R.string.cd_d1_p2), style = t.callout.copy(lineHeight = 18.ssp), color = c.text)
+                                Text(stringResource(R.string.cd_d1_p3), style = t.yourWords, color = c.text)
                             }
                         }
                         Text(stringResource(R.string.cd_tonight_want), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.text2)
                         PaperTextField(want, { want = it }, label = stringResource(R.string.cd_tonight_want), placeholder = stringResource(R.string.cd_one_line), minLines = 1, maxLines = 3)
-                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { listOf("To know if they miss me", "To stop checking", "To feel okay").forEach { s -> Tag(s, onClick = { want = s.asValueAtEnd() }) } }
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { androidx.compose.ui.res.stringArrayResource(R.array.cd_d1_tags).forEach { s -> Tag(s, onClick = { want = s.asValueAtEnd() }) } }
                     }
                     2 -> {
-                        Text("Your mind replays the good parts and trims what hurt. Put each memory where it really belongs.", style = t.callout, color = c.text2)
+                        Text(stringResource(R.string.cd_d2_lede), style = t.callout, color = c.text2)
                         SurfaceCard {
                             if (pile.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
@@ -146,18 +151,18 @@ fun ClarityDayScreen(day: Int, nav: NavigationManager = koinInject(), prefs: com
                         ConsentNote(stringResource(R.string.cd_never_sent_lead), stringResource(R.string.cd_never_sent_body))
                     }
                     4 -> {
-                        listOf(R.string.cd_what_happened to "The night I sent six messages in a row…", R.string.cd_instead_of to "Demanding an answer before midnight", R.string.cd_next_time to "Say I’m hurt, once — and put the phone down").forEach { (l, ph) ->
+                        listOf(R.string.cd_what_happened to R.string.cd_d4_ph1, R.string.cd_instead_of to R.string.cd_d4_ph2, R.string.cd_next_time to R.string.cd_d4_ph3).forEach { (l, ph) ->
                             var v by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue()) }
                             Text(stringResource(l), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.text2)
-                            PaperTextField(v, { v = it }, label = stringResource(l), placeholder = ph, minLines = 2, maxLines = 4)
+                            PaperTextField(v, { v = it }, label = stringResource(l), placeholder = stringResource(ph), minLines = 2, maxLines = 4)
                         }
                     }
                     else -> {
                         SurfaceCard(kind = SurfaceKind.Blush) {
                             Column {
                                 Text(stringResource(R.string.cd_on_day1_you_wrote), style = t.footnote, color = c.textMuted)
-                                Text("“${kept?.first ?: "To know if they still think about me"}”", style = t.yourWords, color = c.text, modifier = Modifier.padding(top = 2.dp))
-                                Text(kept?.let { java.text.SimpleDateFormat("EEEE d MMMM", java.util.Locale.ENGLISH).format(java.util.Date(it.second)) } ?: stringResource(R.string.cd_example_note), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.text2, modifier = Modifier.padding(top = 2.dp))
+                                Text("“${kept?.first ?: stringResource(R.string.cd_d14_example)}”", style = t.yourWords, color = c.text, modifier = Modifier.padding(top = 2.dp))
+                                Text(kept?.let { java.text.SimpleDateFormat("EEEE d MMMM", java.util.Locale.getDefault()).format(java.util.Date(it.second)) } ?: stringResource(R.string.cd_example_note), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.text2, modifier = Modifier.padding(top = 2.dp))
                             }
                         }
                         Text(stringResource(R.string.cd_dear_day1), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.text2)

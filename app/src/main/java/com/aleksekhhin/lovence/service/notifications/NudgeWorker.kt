@@ -49,6 +49,7 @@ class NudgeWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
             pendingTask = pending,
             milestoneDaysToday = milestone,
             weekCheckIns = week,
+            quietFrom = prefs.quietFrom(), quietUntil = prefs.quietUntil(),
         )
         val nudges = NudgePlanner.plan(input)
         nudges.forEach(notifier::post)

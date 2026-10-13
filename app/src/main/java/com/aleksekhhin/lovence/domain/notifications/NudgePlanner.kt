@@ -21,16 +21,19 @@ data class NudgeInput(
     val pendingTask: Nudge.Task?,
     val milestoneDaysToday: Int?,
     val weekCheckIns: Int,
+    val quietFrom: Int = NudgePlanner.QUIET_FROM,
+    val quietUntil: Int = NudgePlanner.QUIET_UNTIL,
 )
 
 object NudgePlanner {
     const val QUIET_FROM = 22
     const val QUIET_UNTIL = 8
-    fun isQuiet(hour: Int) = hour >= QUIET_FROM || hour < QUIET_UNTIL
+    /** Overnight windows (22 → 8) wrap; daytime windows (13 → 15) don't. */
+    fun isQuiet(hour: Int, from: Int = QUIET_FROM, until: Int = QUIET_UNTIL) = if (from > until) hour >= from || hour < until else hour in from until until
 
     /** Pure: which nudges to post for this run. Milestones do not count toward the daily cap. */
     fun plan(i: NudgeInput): List<Nudge> {
-        if (i.flags.quiet && isQuiet(i.hour)) return emptyList()
+        if (i.flags.quiet && isQuiet(i.hour, i.quietFrom, i.quietUntil)) return emptyList()
         val out = mutableListOf<Nudge>()
         val capped = i.capUsedToday
         when (i.slot) {

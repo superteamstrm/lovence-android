@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Nazaj</string>
+    <string name="common_clear">Počisti</string>
+    <string name="common_close">Zapri</string>
+    <string name="common_edit">Uredi</string>
+    <string name="common_done">Končano</string>
+    <string name="common_delete">Izbriši</string>
+    <string name="common_cancel">Prekliči</string>
+    <string name="common_save">Shrani</string>
+    <string name="common_leave_quietly">Odidi tiho</string>
+    <string name="tab_home">Domov</string>
+    <string name="tab_explore">Razišči</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — želim mu pisati</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Dobrodošla v Lovence.</string>
+    <string name="welcome_lede">Miren prostor za tedne po razhodu: preživeti nocoj, razumeti vzorec, spet postati ti.</string>
+    <string name="welcome_scope">Samopomoč, ne terapija. Privzeto zasebno. SOS in človeška pomoč sta vedno brezplačna.</string>
+    <string name="welcome_start">Začni</string>
+    <string name="welcome_have_account">Račun že imam</string>
+    <string name="safety_title">Pogovori se s človekom</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Premor</string>
+    <string name="sos_pause_h1">Najprej samo zadihajmo.</string>
+    <string name="sos_pause_lede">Zdaj ti ni treba ničesar odločiti.</string>
+    <string name="breath_in">Vdih</string>
+    <string name="breath_hold">Zadrži</string>
+    <string name="breath_out">Izdih</string>
+    <string name="sos_pause_round_note">To je bil en krog. Karkoli zdaj čutiš, je v redu.</string>
+    <string name="sos_pause_pause">Premor</string>
+    <string name="sos_pause_resume">Nadaljuj</string>
+    <string name="sos_pause_pause_a11y">Ustavi dihanje</string>
+    <string name="sos_pause_resume_a11y">Nadaljuj dihanje</string>
+    <string name="sos_pause_skip">Preskoči dihanje</string>
+    <string name="sos_pause_calmer">Počutim se malce bolj umirjeno</string>
+    <string name="sos_talk_human_instead">Raje se pogovori s človekom</string>
+    <string name="human_title">Pogovori se s človekom</string>
+    <string name="human_lede">Če je nocoj težje kot razhod, se komu oglasi. Brezplačno je in zaupno.</string>
+    <string name="human_988">Pokliči ali piši na 988</string>
+    <string name="human_988_sub">Krizna linija · ZDA, 24/7</string>
+    <string name="human_text">Pošlji HOME na 741741</string>
+    <string name="human_text_sub">Crisis Text Line · ZDA</string>
+    <string name="human_local">Poišči pomoč tam, kjer živiš</string>
+    <string name="human_local_sub">Lokalne linije v tvoji državi</string>
+    <string name="human_friend">Piši nekomu, ki mu zaupaš</string>
+    <string name="human_friend_sub">Prijateljici, bratu ali sestri, komurkoli, ob komer si varna</string>
+    <string name="human_footnote">Lovence je samopomoč, ne terapija ali reševalna služba. Prikazani viri so odvisni od države tvoje trgovine in se lahko spremenijo.</string>
+    <string name="leave_title">Tvoje pismo je na varnem</string>
+    <string name="leave_body">Shranjeno je kot osnutek in te počaka med Neposlanimi.</string>
+    <string name="leave_leave">Odidi</string>
+    <string name="leave_keep_writing">Piši naprej</string>
+    <string name="sos_options_h1">Mu še vedno želiš pisati?</string>
+    <string name="sos_options_lede">Izberi, kar bo danes pomagalo. Od tu se ne pošlje nič.</string>
+    <string name="sos_opt_write">Raje napiši sem</string>
+    <string name="sos_opt_write_sub">Ostane pri tebi. Nikoli se ne pošlje.</string>
+    <string name="sos_opt_sim">Poglej, kako bi se izteklo</string>
+    <string name="sos_opt_sim_sub">Najverjetnejša različica tega pogovora.</string>
+    <string name="sos_opt_reasons">Spomni me, zakaj je konec</string>
+    <string name="sos_opt_reasons_sub">Tvoje lastne besede, z jasnejšega dne.</string>
+    <string name="sos_opt_breathe">Spet zadihaj</string>
+    <string name="sos_opt_breathe_sub">Še ena minuta, brez hitenja.</string>
+    <string name="sos_opt_human">Pogovori se s človekom</string>
+    <string name="sos_opt_human_sub">Brezplačno, zaupno, takoj zdaj.</string>
+    <string name="sos_options_footnote">Samopomoč, ne terapija. Nič, kar napišeš sem, se ne pošlje.</string>
+    <string name="sos_vault_title">Neposlano</string>
+    <string name="sos_vault_h1">Povej vse. Tukaj.</string>
+    <string name="sos_vault_lede">Tvoje sporočilo ne bo poslano. Dobi le varen prostor, kjer lahko obstaja.</string>
+    <string name="sos_vault_restored">Tvoje pismo z dne %1$s je še vedno tukaj.</string>
+    <string name="sos_vault_start_fresh">Začni znova</string>
+    <string name="sos_vault_field_label">Njemu — nikoli poslano</string>
+    <string name="sos_vault_placeholder">Nenehno začenjam in brišem…</string>
+    <string name="sos_vault_private">Bereš lahko samo ti · izbriši v Neposlanih pismih</string>
+    <string name="sos_vault_cta_waiting">Napiši vrstico, da se shrani</string>
+    <string name="sos_vault_cta">Pusti to tukaj</string>
+    <string-array name="sos_vault_starters">
+        <item>Nikoli ti nisem povedala</item>
+        <item>Pogrešam</item>
+        <item>Še vedno boli, da</item>
+        <item>Želim, da veš</item>
+    </string-array>
+    <string name="sos_kept_h1">Dobro. Zdaj tega ne pošlji.</string>
+    <string name="sos_kept_body">Izbrala si premor namesto odziva. To zahteva moč — in šteje, danes in jutri.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">zadržan vzgib ta teden</item>
+        <item quantity="two">zadržana vzgiba ta teden</item>
+        <item quantity="few">zadržani vzgibi ta teden</item>
+        <item quantity="other">zadržanih vzgibov ta teden</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">dan brez stika</item>
+        <item quantity="two">dneva brez stika</item>
+        <item quantity="few">dnevi brez stika</item>
+        <item quantity="other">dni brez stika</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Shranjeno med tvoja neposlana pisma (%1$d) ›</string>
+    <string name="sos_kept_done">Za danes dovolj</string>
+    <string name="sos_kept_write_another">Napiši še eno</string>
+    <string name="sos_kept_write_instead">Raje zapiši</string>
+    <string name="sos_letters_title">Neposlana pisma</string>
+    <string name="sos_letters_h1">Obdržana, neposlana.</string>
+    <string name="sos_letters_lede">Bereš jih lahko samo ti. S tapom na Uredi lahko katerokoli izbrišeš.</string>
+    <string name="sos_letters_empty">Zaenkrat nič obdržanega.</string>
+    <string name="sos_sim_title">Kako bi se izteklo</string>
+    <string name="sos_sim_lede">Eden od načinov, kako bi lahko potekal nocojšnji večer.</string>
+    <string name="sos_sim_frame_label">Simulacija · nič se ne pošlje</string>
+    <string name="sos_sim_frame_a11y">Simuliran pogovor, nič se ne pošlje</string>
+    <string name="sos_sim_q_title">Še vedno želiš poslati?</string>
+    <string name="sos_sim_q_body">Že veš, kako se konča. Nocoj ti tega ni treba znova doživeti.</string>
+    <string name="sos_sim_keep_unsent">Ne — naj ostane neposlano</string>
+    <string name="sos_sim_talk">Potrebujem pogovor z nekom</string>
+    <string name="sos_reasons_title">Zakaj je konec</string>
+    <string name="sos_reasons_empty_h1">Zapiši, dokler je jasno.</string>
+    <string name="sos_reasons_empty_lede">V težjih večerih boš tu našla svoje razloge.</string>
+    <string name="sos_reasons_h1">To si napisala na jasnejši dan.</string>
+    <string name="sos_reasons_lede">Ne zato, da bi odpirali rane — da se spomniš, da si imela razloge.</string>
+    <string name="sos_reasons_written">Napisano %1$s</string>
+    <string name="sos_reasons_add_more">+ Dodaj še enega za prihodnjič</string>
+    <string name="sos_reasons_add_first">Dodaj svoj prvi razlog</string>
+    <string name="sos_reasons_leave">Se spomnim. Pustim pri miru.</string>
+    <string name="sos_reasons_add_title">Dodaj razlog</string>
+    <string name="sos_reasons_add_hint">Zapiši, dokler je jasno. Našla boš tu v težjih večerih.</string>
+    <string name="sos_reasons_add_label">Razlog, zakaj je konec</string>
+    <string name="sos_reasons_add_placeholder">Česar nočem pozabiti, je…</string>
+    <string name="common_see_more">Pokaži več ›</string>
+    <string name="common_see_all">Pokaži vse ›</string>
+    <string name="common_change">spremeni</string>
+    <string name="stub_line">Ta zaslon bo narejen pozneje.</string>
+    <string name="goal_distance">razdalja</string>
+    <string name="goal_clarity">jasnost</string>
+    <string name="goal_unsure">še ne vem</string>
+    <string name="goal_distance_title">Želim razdaljo od njega</string>
+    <string name="goal_clarity_title">Želim jasnost o tem, ali naj se vrnem</string>
+    <string name="goal_unsure_title">Iskreno, še ne vem</string>
+    <string name="goal_distance_detail">Podpora, brez stika, naloge za nocoj</string>
+    <string name="goal_clarity_detail">Štirinajstdnevni načrt jasnosti, najprej preverjanje varnosti</string>
+    <string name="goal_unsure_detail">Začneva s tem, da preživiš nocoj</string>
+    <string name="nocontact_title">Brez stika</string>
+    <string name="breathe_title">Dihaj</string>
+    <string name="roadmap_title">Pot</string>
+    <string name="milestones_title">Mejniki</string>
+    <string name="programs_title">Programi</string>
+    <string name="course_title">Tečaj</string>
+    <string name="journal_title">Dnevnik misli</string>
+    <string name="patterns_title">Vzorci</string>
+    <string name="notifications_title">Obvestila</string>
+    <string name="mydata_title">Moji podatki</string>
+    <string name="clarity_title">Načrt jasnosti</string>
+    <string name="later_portrait">Portret tvoje prihodnje ljubezni</string>
+    <string name="later_findwords">Najdi besede</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Dober večer, %1$s</string>
+    <string name="home_sub">Nocoj ga je dovolj samo prebroditi.</string>
+    <string name="home_stage">Faza: %1$s</string>
+    <string name="home_programs_active">Aktivnih programov: %1$d</string>
+    <string name="home_roadmap_link">Pot ›</string>
+    <string name="home_mood_question">Kako je danes tvojemu srcu?</string>
+    <string name="home_mood_today">Tvoje srce danes</string>
+    <string name="home_mood_change">spremeni</string>
+    <string name="mood_hopeful">Upajoče</string>
+    <string name="mood_calm">Mirno</string>
+    <string name="mood_uncertain">Negotovo</string>
+    <string name="mood_tired">Utrujeno</string>
+    <string name="mood_sad">Žalostno</string>
+    <string name="home_tonight">Nocoj</string>
+    <string name="home_all_programs">Vsi programi</string>
+    <string name="home_space_for_you">Malo prostora zate</string>
+    <string name="home_here_when">Tu smo, ko nas potrebuješ</string>
+    <string name="explore_optional">RAZIŠČI · NEOBVEZNO</string>
+    <string name="home_tail">Dovolj si.</string>
+    <string name="tool_text_your_ex">Piši bivšemu</string>
+    <string name="tool_text_your_ex_sub">Ustavi se in najdi prave besede</string>
+    <string name="tool_no_contact">Brez stika</string>
+    <string name="tool_no_contact_sub">Vzemi si prostor, s podporo</string>
+    <string name="tool_journal">Dnevnik misli</string>
+    <string name="tool_journal_sub">Daj mislim prostor · KVT</string>
+    <string name="tool_breathe">Dihaj</string>
+    <string name="tool_breathe_sub">60 sekund, en gumb</string>
+    <string name="tool_roadmap">Pot</string>
+    <string name="tool_roadmap_sub">Faza: Čutiti · kaj zdaj pomaga</string>
+    <string name="tool_portrait">Portret tvoje prihodnje ljubezni</string>
+    <string name="tool_portrait_sub">Malo prostora za sanjarjenje</string>
+    <string name="tool_portrait_sub_plus">Malo prostora za sanjarjenje · rezultat je del Plus</string>
+    <string name="tool_findwords">Najdi besede</string>
+    <string name="tool_findwords_sub">Ko ne veš, kaj odgovoriti</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Odsev, ne napoved</string>
+    <string name="explore_sub">Vse tukaj, v tvojem tempu.</string>
+    <string name="explore_goal_prefix">Urejeno po tvojem cilju:</string>
+    <string name="explore_your_programs">Tvoji programi</string>
+    <string name="explore_tools">Orodja</string>
+    <string name="explore_mind_mood">Um in razpoloženje</string>
+    <string name="explore_clarity_hidden">Načrt jasnosti je pri tvojem cilju skrit. Spremeni cilj v razdelku Ti, da ga vidiš.</string>
+    <string name="explore_tail">Nič tukaj ni domača naloga.</string>
+    <string name="program_active">Aktivno</string>
+    <string name="program_done_today">Danes opravljeno</string>
+    <string name="program_tonight">Nocoj</string>
+    <string name="profile_title">Ti</string>
+    <string name="profile_since">%1$s · z nami od %2$s</string>
+    <string name="profile_stage_line">Zdaj vodijo občutki. To je najtežji del in bo minil.</string>
+    <string name="profile_goal">Cilj: %1$s</string>
+    <string name="profile_change_goal">spremeni cilj</string>
+    <string name="profile_patterns">Tvoji vzorci</string>
+    <string name="profile_full_report">Celotno poročilo ›</string>
+    <string name="profile_days_of_30">Dni brez stika v zadnjih 30: %1$d</string>
+    <string name="profile_to_next">Do naslednjega: %1$d</string>
+    <string name="profile_courses">Tečaji</string>
+    <string name="profile_courses_taken">Opravljeni tečaji</string>
+    <string name="profile_saved">Shranjeno za pozneje</string>
+    <string name="profile_account">Račun</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktivno · upravljaj v Google Play</string>
+    <string name="profile_plus_inactive">Neaktivno · poglej pakete</string>
+    <string name="profile_notifications_sub">Tihe ure 22.00–08.00 · eno na dan</string>
+    <string name="profile_mydata_sub">Izvoz, brisanje in kako dolgo katero orodje kaj hrani</string>
+    <string name="profile_safety">Viri pomoči</string>
+    <string name="profile_safety_sub">Pogovori se s človekom · lokalne linije</string>
+    <string name="profile_support">Podpora</string>
+    <string name="profile_tail">Samopomoč, ne terapija.</string>
+    <string name="common_continue">Nadaljuj</string>
+    <string name="common_n_of_m">%1$d od %2$d</string>
+    <string name="nocontact_h1">Varuješ svoj mir.</string>
+    <string name="nocontact_lede">Dnevi se štejejo kumulativno. En trenutek ne izbriše tvojega napredka.</string>
+    <string name="nocontact_of_last_30">od zadnjih 30 dni</string>
+    <string name="nocontact_counter_sub">brez stika · najdaljši niz %1$d dni · od %2$s</string>
+    <string name="nocontact_legend_free">brez stika</string>
+    <string name="nocontact_legend_urge">vzgib, zadržan</string>
+    <string name="nocontact_legend_contact">stik</string>
+    <string name="nocontact_next">Naprej: %1$d dni</string>
+    <string name="nocontact_to_go">še %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — šteje se iz skupne vsote, ne iz niza.</string>
+    <string name="nocontact_something_happened">Se je kaj zgodilo?</string>
+    <string name="nocontact_had_urge">Imela sem vzgib</string>
+    <string name="nocontact_had_contact">Imela sem stik</string>
+    <string name="nocontact_log_note">Tako ali tako je v redu. Zabeležka odpre orodja SOS, če jih želiš. Zadržani vzgibi štejejo zate, nikoli proti tebi.</string>
+    <string name="nocontact_what_counts">Kaj šteje kot stik</string>
+    <string name="nocontact_rule_profile">Gledanje njegovega profila</string>
+    <string name="nocontact_rule_note">Gledanje njegovega profila se zabeleži kot vzgib, ne kot stik — tako si izbrala prvi dan.</string>
+    <string name="ncs_when_h1">Kdaj se je začela tvoja razdalja?</string>
+    <string name="ncs_when_lede">Zadnjič, ko sta bila v stiku. Približno je dovolj — štetje je kumulativno, ne štoparica.</string>
+    <string name="ncs_prev_month">Prejšnji mesec</string>
+    <string name="ncs_next_month">Naslednji mesec</string>
+    <string name="ncs_today">Danes</string>
+    <string name="ncs_yesterday">Včeraj</string>
+    <string name="ncs_week_ago">Pred tednom</string>
+    <string name="ncs_month_ago">Približno mesec</string>
+    <string name="ncs_dont_remember">Se ne spomnim</string>
+    <string name="ncs_rule_h1">Kaj zate šteje kot stik?</string>
+    <string name="ncs_rule_lede">Tvoje pravilo. Vse neoznačeno se zabeleži kot vzgib — zate, nikoli proti tebi.</string>
+    <string name="rule_messages">Sporočila</string>
+    <string name="rule_calls">Klici</string>
+    <string name="rule_meeting">Srečanje</string>
+    <string name="rule_reacting">Odzivanje na njegove objave</string>
+    <string name="rule_profile">Gledanje njegovega profila</string>
+    <string name="rule_profile_hint">Večina to pusti kot vzgib</string>
+    <string name="ncs_rule_note">Povzeto iz uvodnih vprašanj. Kadarkoli lahko spremeniš na zaslonu Brez stika.</string>
+    <string name="ncs_start_counting">Začni šteti</string>
+    <string name="breathe_h1">Šestdeset sekund. En gumb.</string>
+    <string name="breathe_ready">Pripravljeno</string>
+    <string name="breathe_well_done">Odlično.</string>
+    <string name="breathe_how_now">Kako je zdaj?</string>
+    <string name="breathe_left">še %1$d s</string>
+    <string name="breathe_start">Začni</string>
+    <string name="breathe_again">Še enkrat</string>
+    <string name="breathe_skip">Preskoči</string>
+    <string name="breathe_static_version">Statična različica</string>
+    <string name="breathe_animated_version">Animirana različica</string>
+    <string name="roadmap_retake">Ponovi</string>
+    <string name="roadmap_h1">Kje si, v glagolih.</string>
+    <string name="roadmap_lede">Pet stanj, ne dirka. Korak nazaj za en dan je povsem običajen.</string>
+    <string name="roadmap_here_since">tukaj od %1$s</string>
+    <string name="roadmap_feel_body">Zdaj vodijo občutki. Obvestila, spomini in tišina zvenijo glasneje, kot v resnici so. Nič ni narobe s tabo — to je najtežji del in bo minil.</string>
+    <string name="roadmap_what_helps">Kaj zdaj pomaga</string>
+    <string name="roadmap_tonight_task">Nocojšnja naloga · 30-dnevni načrt ›</string>
+    <string name="roadmap_the_path">Pot</string>
+    <string name="roadmap_now">Zdaj</string>
+    <string name="roadmap_next">Naprej</string>
+    <string name="stage_feel">Čutiti</string>
+    <string name="stage_feel_sub">Prebroditi vzgib. Enota časa je nocojšnji večer.</string>
+    <string name="stage_understand">Razumeti</string>
+    <string name="stage_understand_sub">Videti vzorec: kdaj udari in kaj si govoriš.</string>
+    <string name="stage_rebuild">Graditi znova</string>
+    <string name="stage_rebuild_sub">Tvoji večeri, tvoji kraji, tvoji ljudje — eden za drugim nazaj.</string>
+    <string name="stage_grow">Rasti</string>
+    <string name="stage_grow_sub">Vedeti, kaj želiš naslednjič in česa ne boš več sprejela.</string>
+    <string name="stage_open">Odpreti se</string>
+    <string name="stage_open_sub">Prostor za nekoga novega — pod tvojimi pogoji.</string>
+    <string name="stage_feel_line">Zdaj vodijo občutki. To je najtežji del in bo minil.</string>
+    <string name="stage_understand_line">Začenjaš videti vzorec — kdaj udari in kaj si govoriš.</string>
+    <string name="stage_rebuild_line">Tvoji večeri, tvoji kraji in tvoji ljudje se vračajo eden za drugim.</string>
+    <string name="stage_grow_line">Več veš o tem, kaj želiš naslednjič — in česa ne boš sprejela.</string>
+    <string name="stage_open_line">Prostor za nekoga novega je tu, pod tvojimi pogoji in v tvojem tempu.</string>
+    <string name="roadmap_attachment">Pogled skozi navezanost</string>
+    <string name="roadmap_hypothesis">Hipoteza</string>
+    <string name="roadmap_attachment_body">Tvoji odgovori se nagibajo k tesnobnemu: ko nastopi tišina, iščeš pomiritev. To je slog, ne napaka — in določa, katere naloge predlagamo najprej.</string>
+    <string name="roadmap_how_we_read">Kako to beremo ›</string>
+    <string name="roadmap_talk_human">Pogovori se s človekom ›</string>
+    <string name="milestones_h1">Šteje se iz skupne vsote.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d dan brez stika doslej. Spodrsljaj štetje ustavi za en dan — nikoli pa te ne vrne na nič.</item>
+        <item quantity="two">%1$d dneva brez stika doslej. Spodrsljaj štetje ustavi za en dan — nikoli pa te ne vrne na nič.</item>
+        <item quantity="few">%1$d dnevi brez stika doslej. Spodrsljaj štetje ustavi za en dan — nikoli pa te ne vrne na nič.</item>
+        <item quantity="other">%1$d dni brez stika doslej. Spodrsljaj štetje ustavi za en dan — nikoli pa te ne vrne na nič.</item>
+    </plurals>
+    <string name="milestones_next">Naprej: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d od %2$d · pri tvojem tempu še približno %3$d dan</item>
+        <item quantity="two">%1$d od %2$d · pri tvojem tempu še približno %3$d dneva</item>
+        <item quantity="few">%1$d od %2$d · pri tvojem tempu še približno %3$d dnevi</item>
+        <item quantity="other">%1$d od %2$d · pri tvojem tempu še približno %3$d dni</item>
+    </plurals>
+    <string name="milestones_tail">Noben mejnik se nikoli ne odvzame.</string>
+    <string-array name="milestone_copy">
+        <item>Vsaka pot se začne z eno samo odločitvijo.</item>
+        <item>Teden dni, ko si na prvem mestu ti.</item>
+        <item>Sebi dokazuješ, da zmoreš.</item>
+        <item>Cel mesec, posvečen tvojemu okrevanju.</item>
+        <item>Učiš se odzivati z jasno glavo namesto impulzivno.</item>
+        <item>Okrevanje postaja del tvojega vsakdana.</item>
+        <item>Temelji za tvojo prihodnost so zdaj trdnejši.</item>
+        <item>Tvoja doslednost se je spremenila v trajno odpornost.</item>
+        <item>Leto dni, ko si na prvem mestu ti. Poglej, kako daleč sega tvoja pot.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d dan</item>
+        <item quantity="two">%1$d dneva</item>
+        <item quantity="few">%1$d dnevi</item>
+        <item quantity="other">%1$d dni</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Šteje se iz skupne vsote, zato je to tvoje za vedno.</string>
+    <string name="milestone_since_day1">Od prvega dne</string>
+    <string name="milestone_next_line">Naprej: %1$s · %2$d dni v tvojem tempu.</string>
+    <string name="milestone_keep_going">Kar naprej</string>
+    <string name="milestone_share">Deli (brez številk o njem)</string>
+    <string name="programs_h1">Ena majhna naloga na dan.</string>
+    <string name="programs_lede">Vsak program da Domovu eno nalogo. Naloga se začne tukaj, znotraj programa.</string>
+    <string name="programs_active">Aktivno</string>
+    <string name="programs_slots">%1$d od %2$d mest</string>
+    <string name="programs_tonight_prefix">Nocoj:</string>
+    <string name="programs_paused">Na premoru</string>
+    <string name="programs_resume">Nadaljuj</string>
+    <string name="programs_start">Začni program</string>
+    <string name="programs_tail">Največ trije hkrati. Manj je povsem v redu.</string>
+    <string name="pd_why">Zakaj to pomaga</string>
+    <string name="pd_how">Kako</string>
+    <string name="pd_start">Začni · %1$d min</string>
+    <string name="pd_not_tonight">Nocoj ne</string>
+    <string name="course_about">O tečaju</string>
+    <string name="course_steps">Koraki</string>
+    <string name="course_continue_step">Nadaljuj · korak %1$d</string>
+    <string name="lesson_done_next">Končano · naslednji korak</string>
+    <string name="ntf_h1">Eno na dan, nikoli ponoči.</string>
+    <string name="ntf_lede">To je privzeto. Lahko jih imaš manj. Nikoli ne pošljemo „kmalu boš izgubila niz“ — niza, ki bi ga lahko izgubila, ni.</string>
+    <string name="ntf_quiet_hours">Tihe ure</string>
+    <string name="ntf_quiet_sub">V tem oknu ne prispe nič — tudi dnevna naloga ne</string>
+    <string name="ntf_from">Od</string>
+    <string name="ntf_until">Do</string>
+    <string name="ntf_quiet_note">Tvoja najtežja ura je 22.00–23.59 — okno jo pokriva. Vrh iz tvojega poročila o vzorcih.</string>
+    <string name="ntf_what_you_get">Kaj boš dobivala</string>
+    <string name="ntf_task">Nocojšnja naloga</string>
+    <string name="ntf_task_sub">Ena vrstica ob 21.30 · iz tvojih aktivnih programov</string>
+    <string name="ntf_checkin">Opomnik za prijavo</string>
+    <string name="ntf_checkin_sub">Samo če aplikacije nisi odprla do 20.00</string>
+    <string name="ntf_milestones">Mejniki</string>
+    <string name="ntf_milestones_sub">Ko dosežeš kumulativni mejnik</string>
+    <string name="ntf_coach">Razmisleki trenerja</string>
+    <string name="ntf_coach_sub">Tedenska opomba o vzorcih, v nedeljo zjutraj</string>
+    <string name="ntf_offers">Ponudbe</string>
+    <string name="ntf_offers_sub">Popusti za Plus. Privzeto izklopljeno.</string>
+    <string name="ntf_cap_note">Omejitev: eno obvestilo na dan, kar pride prej. Mejniki ne štejejo v omejitev.</string>
+    <string name="ntf_tail">Vse lahko izklopiš in Lovence bo še vedno deloval.</string>
+    <string name="md_h1">Kaj hranimo in kako dolgo.</string>
+    <string name="md_lede">Vse spodaj je tvoje. Izvozi, skrajšaj ali izbriši — po orodjih ali vse naenkrat.</string>
+    <string name="md_per_tool">Po orodjih</string>
+    <string name="md_tool_note">Tapni orodje, da skrajšaš, kako dolgo hrani stvari, ali da ga izprazniš.</string>
+    <string name="md_tool_journal">Dnevnik misli</string>
+    <string name="md_tool_journal_sub">%1$d zapisov · shranjeno, dokler ne izbrišeš</string>
+    <string name="md_tool_letters">Neposlana pisma (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d pisem · nikoli poslana nikomur</string>
+    <string name="md_tool_letters_sub_draft">%1$d pisem, 1 osnutek · nikoli poslana nikomur</string>
+    <string name="md_tool_reasons">Razlogi (Zakaj se je končalo)</string>
+    <string name="md_tool_reasons_sub">%1$d razlogov · se pokažejo ob težjih večerih</string>
+    <string name="md_tool_screenshots">Posnetki klepeta (Najdi besede)</string>
+    <string name="md_tool_screenshots_sub">Obdelani, nato izbrisani</string>
+    <string name="md_tool_palm">Fotografije dlani</string>
+    <string name="md_tool_palm_sub">Izbrisane po branju; ostane samo besedilo</string>
+    <string name="md_tool_mood">Razpoloženje in javljanja</string>
+    <string name="md_tool_mood_sub">Iz tega nastane tvoje poročilo o vzorcih</string>
+    <string name="md_tool_nocontact">Dnevnik brez stika</string>
+    <string name="md_tool_nocontact_sub">Dnevi, vzgibi, stiki — samo števila</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d dni, %2$d vzgibov, %3$d stikov — samo števila</string>
+    <string name="md_kept_forever">Za vedno</string>
+    <string name="md_kept_not">Se ne hrani</string>
+    <string name="md_kept_text_only">Samo besedilo</string>
+    <string name="md_kept_12_months">12 mesecev</string>
+    <string name="md_export_subject">Izvoz Lovence</string>
+    <string name="cd_d1_title">Zakaj je nagon po sporočilu tako močan.</string>
+    <string name="cd_d1_sub">Trenutek uvida · 2 min</string>
+    <string name="cd_d1_p1">Po razhodu — ali po koncu nedefiniranega razmerja — možgani še naprej pričakujejo pozornost, sporočila in male nagrade, ki so jih bili vajeni. Ko tega ni več, se razlika občuti kot padec.</string>
+    <string name="cd_d1_p2">To je eden od razlogov, zakaj se zdita preverjanje profila te osebe ali želja po sporočilu skoraj samodejna.</string>
+    <string name="cd_d1_p3">Ni ti treba ukrepati po občutku, da bi minil.</string>
+    <string-array name="cd_d1_tags">
+        <item>Da izvem, ali me pogreša</item>
+        <item>Da neham preverjati</item>
+        <item>Da mi bo lažje</item>
+    </string-array>
+    <string name="cd_d2_title">Razvrsti spomine.</string>
+    <string name="cd_d2_sub">Preverjanje resničnosti · en spomin naenkrat</string>
+    <string name="cd_d2_lede">Um ponavlja lepe dele in izreže tisto, kar je bolelo. Vsak spomin postavi tja, kamor res sodi.</string>
+    <string-array name="cd_memories">
+        <item>Nedeljska jutra</item>
+        <item>Smeh ob mojih šalah</item>
+        <item>Biti nekomu vse</item>
+        <item>Ure čakanja na odgovor</item>
+        <item>Očitki, da sem „preveč“</item>
+    </string-array>
+    <string name="cd_d3_title">Napiši vse, kar ostaja neizrečeno.</string>
+    <string name="cd_d3_sub">Sporočilo za izpust · ne bo poslano. Občutku ponudi varen prostor.</string>
+    <string name="cd_d4_title">Trenutek, ki bi ga bilo vredno odigrati znova.</string>
+    <string name="cd_d4_sub">Ne za samoobtoževanje. Za to, da vidiš, kaj bi lahko šlo drugače.</string>
+    <string name="cd_d4_ph1">Večer, ko je šlo šest sporočil zapored…</string>
+    <string name="cd_d4_ph2">Zahtevati odgovor še pred polnočjo</string>
+    <string name="cd_d4_ph3">Enkrat povedati, da me je prizadelo — in odložiti telefon</string>
+    <string name="cd_d14_title">Pismo sebi s prvega dne.</string>
+    <string name="cd_d14_sub">Kaj naj ve tisti ti s prvega dne?</string>
+    <string name="cd_d14_example">Da izvem, ali še misli name</string>
+    <string name="common_tonight">Nocoj</string>
+    <string name="common_today">Danes</string>
+    <string name="cr_line_respond">Kako se zdaj odziva</string>
+    <string name="cr_line_accept_no">Če bi bil odgovor ne</string>
+    <string name="cr_line_reason">Glavni razlog</string>
+    <string name="cr_note_respect">Spoštovati to je del izpuščanja.</string>
+    <string name="cr_note_reaching_out">Stik vedno začneš ti.</string>
+    <string name="cr_note_loop">Iz te zanke je treba stopiti najprej.</string>
+    <string name="cr_note_four_days">Temu so namenjeni prvi štirje dnevi načrta.</string>
+    <string name="cq_q1">Kako dolgo je od razhoda?</string>
+    <string-array name="cq_q1_options">
+        <item>Manj kot teden dni</item>
+        <item>1–4 tedne</item>
+        <item>1–3 mesece</item>
+        <item>Več kot 3 mesece</item>
+    </string-array>
+    <string name="cq_q2">Kdo je naredil konec?</string>
+    <string-array name="cq_q2_options">
+        <item>Druga oseba</item>
+        <item>Jaz</item>
+        <item>Odločila sva se skupaj</item>
+        <item>Zapleteno je</item>
+    </string-array>
+    <string name="cq_q3">Kaj je bil glavni razlog?</string>
+    <string name="cq_q3_sub">Tisti, ki ti pride prvi na misel.</string>
+    <string-array name="cq_q3_options">
+        <item>Težave so naju preplavile</item>
+        <item>Eden od naju ni več čutil bližine</item>
+        <item>Zaupanje je bilo porušeno</item>
+        <item>Želela sva si različne stvari</item>
+        <item>Končalo se je v afektu</item>
+        <item>Ne vem več</item>
+        <item>Nekaj drugega</item>
+    </string-array>
+    <string name="cq_q4">Kaj se je od takrat spremenilo zate?</string>
+    <string name="cq_q4_sub">Izberi vse, kar drži.</string>
+    <string-array name="cq_q4_options">
+        <item>Vem, da si razmerje še želim</item>
+        <item>Pogrešam, a glede vrnitve omahujem</item>
+        <item>Na najine težave zdaj gledam drugače</item>
+        <item>Čutim krivdo</item>
+        <item>Večinoma čutim osamljenost</item>
+        <item>Sprašujem se, ali je bila to prava odločitev</item>
+    </string-array>
+    <string name="cq_q5">Kaj se je zgodilo po razhodu?</string>
+    <string-array name="cq_q5_options">
+        <item>Večkrat sporočila ali klici</item>
+        <item>Prošnja za novo priložnost</item>
+        <item>Spet skupaj in spet narazen</item>
+        <item>Srečanje ali noč skupaj</item>
+        <item>Prvi stik je prišel od druge osebe</item>
+        <item>Nekaj mirnih pogovorov</item>
+        <item>Nekaj distance z obeh strani</item>
+        <item>Nič — brez stika</item>
+    </string-array>
+    <string name="cq_q6">Kako se zdaj odziva nate?</string>
+    <string-array name="cq_q6_options">
+        <item>Toplo in z resničnim zanimanjem</item>
+        <item>Normalno — včasih je pobuda na drugi strani</item>
+        <item>Odgovarja, a stik vedno začnem jaz</item>
+        <item>Hladno ali zadržano</item>
+        <item>Me ignorira</item>
+        <item>Prošnja, naj pustim pri miru</item>
+        <item>Ne odgovarja več</item>
+        <item>Odločitev za brez stika je moja</item>
+    </string-array>
+    <string name="cq_q7">Česa si zdaj najbolj želiš?</string>
+    <string-array name="cq_q7_options">
+        <item>Razmerje nazaj</item>
+        <item>En miren pogovor</item>
+        <item>Opravičiti se</item>
+        <item>Vedeti, ali je še kakšna možnost</item>
+        <item>Zaključek</item>
+        <item>Nehati razmišljati o tem</item>
+    </string-array>
+    <string name="cq_q8">Če bi bil odgovor, da vrnitve ne bo — ali je to zate sprejemljivo?</string>
+    <string name="cq_q8_sub">Odgovori iskreno. Od tega je odvisno, kaj ti predlagamo.</string>
+    <string-array name="cq_q8_options">
+        <item>Da, čeprav bi bolelo</item>
+        <item>Mislim, da ja, a bi bilo težko</item>
+        <item>Ne vem</item>
+        <item>Ne, še naprej bi poskušal/a</item>
+    </string-array>
+    <string name="cq_q9">Kaj bi se moralo spremeniti, da bi bilo zdravo?</string>
+    <string name="cq_q9_sub">S svojimi besedami.</string>
+    <string name="cdf_day_eyebrow">Dan %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Ko %1$s, bom %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Dnevi 1–4 · Prekini zanko.</item>
+        <item>Dnevi 5–9 · Poglej jasno.</item>
+        <item>Dnevi 10–14 · Odloči se.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Brez stika, dokler gledaš. Sooči se z resničnim razhodom in priznaj svoj delež.</item>
+        <item>Preverjanje resničnosti, vzajemnost, tvoji nameni.</item>
+        <item>Prestani tišino, eno sporočilo, če si ga še želiš, in ne lovi odgovora.</item>
+    </string-array>
+    <string name="cl_phase_break">Prekini zanko.</string>
+    <string name="cl_phase_see">Poglej jasno.</string>
+    <string name="cl_phase_choose">Odloči se.</string>
+    <string-array name="cl_yes_no">
+        <item>Da</item>
+        <item>Ne</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Da</item>
+        <item>Ne vem</item>
+        <item>Ne</item>
+    </string-array>
+    <string name="cl_d1_title">Prekini zanko stika</string>
+    <string name="cl_d1_sub">Zakaj je nagon po sporočilu tako močan</string>
+    <string name="cl_d2_title">Sooči se z resničnim razhodom</string>
+    <string name="cl_d3_title">Ljubezen ali strah?</string>
+    <string name="cl_d4_title">Priznaj svoj delež</string>
+    <string name="cl_d5_title">Spoštuj mejo</string>
+    <string name="cl_d5_q1">Te je bivša oseba prosila za prostor ali da prenehaš s stikom?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Da</item>
+        <item>Ne</item>
+        <item>Ne vem</item>
+    </string-array>
+    <string name="cl_d5_q2">Si trenutno blokiran/a?</string>
+    <string name="cl_d5_q3">Je bilo jasno povedano, da je razmerja konec?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Da</item>
+        <item>Ne</item>
+        <item>Ni bilo jasno</item>
+    </string-array>
+    <string name="cl_d5_insight">Tesnoba hoče gotovost.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Zavrnitev in negotovost lahko sprožita občutljivost na zavrnitev, zaradi česar se zdi odgovor nujno potreben.</item>
+        <item>Možgani ti morda govorijo: „Samo še ena razlaga in vse bo jasno …“</item>
+        <item>A še eno sporočilo ne more ustvariti vzajemnega zanimanja. Meja ni nekaj, kar bi bilo treba rešiti.</item>
+    </string-array>
+    <string name="cl_d5_done">5. dan končan</string>
+    <string name="cl_d5_done_body">Vedeti, kje je meja, je prvi korak k temu, da jo spoštuješ.</string>
+    <string name="cl_d6_title">Naredi spremembo resnično</string>
+    <string name="cl_d6_insight">„Spremenim se“ ni načrt.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Resnična sprememba je konkretna.</item>
+        <item>Namesto da obljubiš, da boš povsem druga oseba, se odloči, kaj konkretno narediš, ko se iste situacije ponovijo.</item>
+    </string-array>
+    <string name="cl_d6_done">6. dan končan</string>
+    <string name="cl_d6_done_body">Iz „spremenim se“ je nastalo nekaj, kar lahko res narediš drugače.</string>
+    <string name="cl_d7_title">Prvo preverjanje resničnosti</string>
+    <string name="cl_d7_q1">Si res želiš nazaj prav to razmerje?</string>
+    <string name="cl_d7_q2">Je „ne“ zate sprejemljiv, brez poskusov prepričevanja?</string>
+    <string name="cl_d7_insight">Distanca ni trik, da bi te nekdo pogrešal.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Brez stika dobi tvoj čustveni sistem čas, da se umiri, in razmerje lahko vidiš bolj jasno.</item>
+        <item>Cilj ni: „Kako doseči, da se vrne?“</item>
+        <item>Ampak: „Ali zmorem naslednjo odločitev sprejeti brez panike?“</item>
+    </string-array>
+    <string name="cl_d7_done">7. dan končan</string>
+    <string name="cl_d7_done_body">Teden dni je za tabo — vidiš, kaj se je res spremenilo, ne le tega, kar upaš.</string>
+    <string name="cl_d8_title">Poišči vzajemnost</string>
+    <string name="cl_d8_q1">Je druga oseba po razhodu …</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Prva navezala stik</item>
+        <item>Vprašala po mojem življenju</item>
+        <item>Ohranjala pogovor</item>
+        <item>Predlagala srečanje</item>
+        <item>Odgovarjala toplo</item>
+        <item>Odgovarjala na kratko</item>
+        <item>Me ignorirala</item>
+        <item>Prosila, naj se ne javljam</item>
+    </string-array>
+    <string name="cl_d8_insight">Upanje je občutek. Vzajemnost je vedenje.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>To še posebej velja po nedefiniranem razmerju, kjer že sama negotovost naredi povezavo nenavadno intenzivno.</item>
+        <item>Namesto vprašanja: „Me na skrivaj še vedno ljubi?“\npoglej: Kdo naredi prvi korak? Kdo sprašuje? Kdo predlaga načrte? Kdo ohranja povezavo pri življenju?</item>
+        <item>Vzajemno zanimanje se prej ali slej pokaže v vedenju.</item>
+    </string-array>
+    <string name="cl_d8_done">8. dan končan</string>
+    <string name="cl_d8_done_body">Učiš se brati vedenje, namesto da odgovor iščeš v upanju.</string>
+    <string name="cl_d9_title">Preveri svoje namene</string>
+    <string name="cl_d9_q1">Zakaj se želiš javiti?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Želim obnoviti stik</item>
+        <item>Želim se opravičiti</item>
+        <item>Potrebujem zaključek</item>
+        <item>Želim vedeti, ali me pogreša</item>
+        <item>Želim še eno priložnost</item>
+        <item>Javila se je prva</item>
+    </string-array>
+    <string name="cl_d9_q2">Kaj naj druga oseba čuti, ko prebere tvoje sporočilo?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Varnost za odgovor</item>
+        <item>Radovednost</item>
+        <item>Ljubljenost</item>
+        <item>Krivdo</item>
+        <item>Strah, da me izgubi</item>
+        <item>Razumljenost</item>
+    </string-array>
+    <string name="cl_d9_q3">Bi bilo v redu, če ga prebere in nikoli ne odgovori?</string>
+    <string name="cl_d9_insight">Sporočilo je lahko videti mirno in vseeno nosi pritisk.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Pritisk se lahko pokaže skozi krivdo, čustveno barantanje ali prelaganje odgovornosti za tvoje počutje na drugega.</item>
+        <item>Varen poskus ponovnega stika pusti prostor eni možnosti: da se druga oseba odloči, da stika ne želi.</item>
+    </string-array>
+    <string name="cl_d9_done">9. dan končan</string>
+    <string name="cl_d9_done_body">Preverjanje namenov zdaj pomeni manj obžalovanja zaradi poslanega pozneje.</string>
+    <string name="cl_d10_title">Prestani tišino</string>
+    <string name="cl_d10_timer">90 sekund ne naredi ničesar.</string>
+    <string name="cl_d10_timer_sub">Pusti nelagodje, da je tu, brez poskusov popravljanja.</string>
+    <string name="cl_d10_q1">Kje nelagodje čutiš najbolj?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Prsi</item>
+        <item>Trebuh</item>
+        <item>Grlo</item>
+        <item>Povsod</item>
+        <item>Ne vem</item>
+    </string-array>
+    <string name="cl_d10_q2">Kaj bi ti pomagalo prebroditi vzgib brez javljanja?</string>
+    <string name="cl_d10_q2_sub">Izberi tisto, kar res narediš.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Pospraviti telefon</item>
+        <item>Iti na sprehod</item>
+        <item>Poslušati glasbo</item>
+        <item>Pisati prijatelju</item>
+        <item>Pisati v Neposlana sporočila</item>
+        <item>Uporabiti SOS</item>
+        <item>Iti pod tuš</item>
+        <item>Iti spat brez novega preverjanja</item>
+    </string-array>
+    <string name="cl_d10_insight">Tišina ustvari informacijsko vrzel. In možgani vrzeli sovražijo.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Ko nekdo, ki ti čustveno veliko pomeni, ne odgovori, lahko negotovost sproži premlevanje — nenehno preverjanje, analiziranje in izmišljanje razlag.</item>
+        <item>Poskus izvabiti še en odgovor tesnobo pomiri le začasno.</item>
+        <item>Ko se naučiš prenašati negotovost, dobiš nadzor nazaj.</item>
+    </string-array>
+    <string name="cl_d10_done">10. dan končan</string>
+    <string name="cl_d10_done_body">Tišina je minila — in za mir ni bil potreben nov odgovor.</string>
+    <string name="cl_d11_title">Si pripravljen/a?</string>
+    <string name="cl_d11_q1">Te je prosila, naj se ne javljaš?</string>
+    <string name="cl_d11_q2">Si blokiran/a?</string>
+    <string name="cl_d11_q3">Je odsotnost odgovora zate sprejemljiva?</string>
+    <string name="cl_d11_q4">Je neposreden „ne“ zate sprejemljiv?</string>
+    <string name="cl_d11_q5">Bi se ustavilo pri enem sporočilu?</string>
+    <string name="cl_d11_q6">Se javljaš zaradi stika — ali zato, da se umiri tesnoba?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Zaradi stika</item>
+        <item>Večinoma zato, da mi bo lažje</item>
+        <item>Ne vem</item>
+    </string-array>
+    <string name="cl_d11_insight">Pripravljenost na stik ne pomeni, da nisi v strahu.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Pomeni, da zmoreš stik, ne da bi tvoj mir visel na določenem odgovoru.</item>
+        <item>Za ponoven stik sta potrebna dva, ki ga oba lahko svobodno izbereta.</item>
+    </string-array>
+    <string name="cl_d11_done">11. dan končan</string>
+    <string name="cl_d11_done_body">Zdaj iskreno veš, ali si pripravljen/a na stik.</string>
+    <string name="cl_d12_title">Eno sporočilo. To je vse.</string>
+    <string name="cl_d12_sub">Samo če dnevi 1–11 še vedno pravijo da</string>
+    <string name="cl_d12_done">12. dan končan</string>
+    <string name="cl_d12_done_body">Kakor koli je ta dan potekal, tvoj del je opravljen.</string>
+    <string name="cl_d13_title">Ne lovi odgovora</string>
+    <string name="cl_d13_q1">Kaj se je zgodilo?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Odgovorila je toplo</item>
+        <item>Odgovorila je nevtralno</item>
+        <item>Odgovorila je hladno</item>
+        <item>Rekla je, da stika noče</item>
+        <item>Ni odgovorila</item>
+    </string-array>
+    <string name="cl_d13_insight">Možgani bodo hoteli iz drobtinic narediti odgovore.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Po razhodu — še posebej po negotovem, nedefiniranem razmerju — se drobni signali zdijo veliko večji, kot v resnici so.</item>
+        <item>Zakaj je odgovarjala tako dolgo? Zakaj je uporabila prav ta emoji? Zakaj me ni nič vprašala?</item>
+        <item>To so možgani, ki poskušajo razrešiti negotovost. Išči vzorce, ne drobtinic.</item>
+    </string-array>
+    <string name="cl_d13_done">13. dan končan</string>
+    <string name="cl_d13_done_body">Bereš situacijo, namesto da bi lovil jasnejši odgovor.</string>
+    <string name="cl_d14_title">Odloči se, kaj bo naprej</string>
+    <string name="clr_d3_fear_title">Strah pred izgubo</string>
+    <string name="clr_d3_fear_p1">Kar te vleče nazaj, je manj podobno ljubezni do te osebe in bolj strahu pred tem, kaj bi pomenil konec — samota, nov začetek ali izguba prihodnosti, ki si jo nosiš v glavi.</string>
+    <string name="clr_d3_love_title">Čustvena navezanost</string>
+    <string name="clr_d3_love_p1">V tem, zakaj si razmerje želiš nazaj, sta resnična ljubezen in povezanost — a navezanost je pogosto najmočnejša prav takrat, ko je ogrožena, zato je vredno preveriti, ali je delovalo razmerje samo, ne le vez.</string>
+    <string name="clr_d3_mixed_title">Ljubezen in strah sta pomešana</string>
+    <string name="clr_d3_mixed_p1">Oboje te vleče približno enako močno — resnična ljubezen do te osebe in strah pred tem, kaj bi pomenila izguba. Naslednjih nekaj dni je namenjenih prav razpletanju tega.</string>
+    <string name="clr_d5_clear_title">Meja je jasna.</string>
+    <string name="clr_d5_clear_p1">Novo javljanje ne bi ustvarilo ponovnega stika. Zdaj je spoštljiv naslednji korak dati prostor.</string>
+    <string name="clr_d5_open_title">Izrecne prepovedi stika ni.</string>
+    <string name="clr_d5_open_p1">To še ne pomeni, da se moraš javiti. Še imaš čas za odločitev, ali bi bil stik zdrav za oba.</string>
+    <string name="clr_d8_strong_title">Močni znaki vzajemnosti</string>
+    <string name="clr_d8_strong_p1">Kaže se v vedenju, ne le v besedah — pobuda, vprašanja, sodelovanje.</string>
+    <string name="clr_d8_low_title">Zdaj je vzajemnosti malo</string>
+    <string name="clr_d8_low_p1">To, kar vidiš zdaj, ni videti kot vzajemno zanimanje — to je informacija, ne sodba o tebi.</string>
+    <string name="clr_d8_mixed_title">Mešani signali</string>
+    <string name="clr_d8_mixed_p1">Nekaj odziva je, a ni dovolj doslednega, da bi ga brali kot jasno vzajemnost.</string>
+    <string name="clr_d9_pressure_title">Morda upaš, da bo sporočilo spremenilo odločitev druge osebe.</string>
+    <string name="clr_d9_pressure_p1">To je vredno opaziti, preden kaj napišeš — sporočilo, ki naj bi koga premislilo, se redko bere kot varno.</string>
+    <string name="clr_d9_connection_title">Iščeš povezanost.</string>
+    <string name="clr_d9_connection_p1">To je bolj zdravo izhodišče za stik kot večina drugih.</string>
+    <string name="clr_d9_reassurance_title">Morda še vedno iščeš pomiritev.</string>
+    <string name="clr_d9_reassurance_p1">Po razhodu je to običajno — le priznaj si, kaj zares potrebuješ prav zdaj.</string>
+    <string name="clr_d11_ready_title">Morda si pripravljen/a na en spoštljiv poskus.</string>
+    <string name="clr_d11_ready_p1">Pripravljenost ne pomeni brezstrašnosti — pomeni, da zmoreš stik, ne da bi tvoj mir visel na določenem odgovoru.</string>
+    <string name="clr_d11_notready_title">Za stik še nisi pripravljen/a.</string>
+    <string name="clr_d11_notready_boundary">Prosila je za prostor ali pa si blokiran/a — to je jasen signal, ne ovira, ki bi jo bilo treba zaobiti.</string>
+    <string name="clr_d11_notready_silence">Tišina se ti še vedno zdi nekaj, kar bi bilo treba popraviti.</string>
+    <string name="clr_d12_hold_title">Tudi ne poslati je odločitev</string>
+    <string name="clr_d12_hold_boundary">Zdaj je jasen signal, da stik ni dobrodošel. Poslano sporočilo ne bi bilo ponoven stik — bilo bi prestop meje, ki je že postavljena.</string>
+    <string name="clr_d12_hold_notready">Nisi še povsem pripravljen/a na katerikoli odgovor. Sporočilo, poslano pred to pripravljenostjo, običajno prinese več tesnobe, ne več jasnosti.</string>
+    <string name="clr_d12_hold_p2">Čakanje na pravi trenutek ni izogibanje. Sporočilo, poslano za lajšanje lastne tesnobe, se drugi osebi redko bere kot mirno.</string>
+    <string name="clr_d12_send_title">Eno sporočilo. To je vse.</string>
+    <string name="clr_d12_send_p1">Pošlji eno sporočilo. Ne pokliči takoj zatem. Ne pošiljaj dodatnih razlag. Ne sprašuj, zakaj ni odgovora. Pusti prostor za odločitev.</string>
+    <string name="clr_d12_msg_apology">Živjo, [Ime]. Razmišljam o tem, kar se je zgodilo, in razumem, da te je bolelo. Odgovora ne pričakujem in nočem pritiskati. Želim se le iskreno opravičiti in prevzeti odgovornost za svoj delež.</string>
+    <string name="clr_d12_msg_they_first">Živjo. Hvala za sporočilo. Lepo te je slišati. Tudi pri meni je bilo nekaj časa za razmislek in miren pogovor brez pritiska in hitenja bi mi ustrezal.</string>
+    <string name="clr_d12_msg_default">Živjo, [Ime]. V zadnjem času veliko razmišljam o tem, kar se je zgodilo, in o svojem deležu v tem. Nočem pritiskati niti prepričevati. Če bo kdaj prostor za pogovor, sem na voljo. Če ne, razumem in to spoštujem.</string>
+    <string name="clr_d12_send_p3">Poslati sporočilo pomeni odreči se nadzoru nad tem, kaj bo naprej. Tvoj del se konča, ko je sporočilo poslano.</string>
+    <string name="clr_d13_warm_title">Druga oseba sodeluje v stiku.</string>
+    <string name="clr_d13_warm_p1">Ne hiti takoj s pogovorom o razmerju.</string>
+    <string name="clr_d13_neutral_title">Odgovorila je, a nameni ostajajo nejasni.</string>
+    <string name="clr_d13_neutral_p1">Prilagodi se tempu druge osebe, namesto da ustvarjaš več bližine.</string>
+    <string name="clr_d13_cold_title">Odgovor nakazuje potrebo po večji distanci.</string>
+    <string name="clr_d13_cold_p1">Ne poskušaj hladnega odgovora spremeniti v toplega.</string>
+    <string name="clr_d13_no_title">Odgovor je jasen.</string>
+    <string name="clr_d13_no_p1">Naslednji korak je, da ga spoštuješ.</string>
+    <string name="clr_d13_silence_title">Tudi tišina je informacija.</string>
+    <string name="clr_d13_silence_p1">Ne pošiljaj novega sporočila za izsiljevanje jasnosti.</string>
+    <string name="clr_d14_warm_title">Počasi</string>
+    <string name="clr_d14_warm_p1">Znaki vzajemnega zanimanja so tu. Ne hiti nazaj v staro razmerje. Naj oba z dejanji pokažeta, ali lahko zraste kaj bolj zdravega.</string>
+    <string name="clr_d14_warm_cta">Previdno naprej</string>
+    <string name="clr_d14_neutral_title">Naj jasnost prinesejo dejanja</string>
+    <string name="clr_d14_neutral_p1">Povezava je še negotova. Prilagodi se tempu druge osebe in ne sili v takojšen pogovor o razmerju.</string>
+    <string name="clr_d14_neutral_cta">Daj temu čas</string>
+    <string name="clr_d14_cold_title">Ustvari prostor</string>
+    <string name="clr_d14_cold_p1">Odgovor pove, da zdaj ni koraka proti ponovnemu stiku. Prepričevanje ni potrebno.</string>
+    <string name="clr_d14_cold_cta">Umakni se</string>
+    <string name="clr_d14_no_title">Spoštuj odgovor</string>
+    <string name="clr_d14_no_p1">Jasnost je tu, tudi če ni taka, kot si jo želiš. Stika ne začenjaj znova.</string>
+    <string name="clr_d14_no_cta">Naprej</string>
+    <string name="clr_d14_silence_title">Ne pošlji drugega sporočila</string>
+    <string name="clr_d14_silence_p1">Tudi odsotnost odgovora je informacija. Vrni se k načrtu z 10. dne, namesto da poskušaš izvabiti še en odgovor.</string>
+    <string name="clr_d14_silence_cta">Uporabi moj načrt</string>
+    <string-array name="je_triggers">
+        <item>Srečanje</item>
+        <item>Sporočilo od nje</item>
+        <item>Osamljenost</item>
+        <item>Pogled na profil</item>
+        <item>Nekaj drugega</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Osamljenost</item>
+        <item>Tesnoba</item>
+        <item>Žalost</item>
+        <item>Jeza</item>
+        <item>Upanje</item>
+        <item>Strto srce</item>
+    </string-array>
+    <string name="je_situation_placeholder">Opolnoči je bila na spletu…</string>
+    <string name="je_thought_placeholder">Pogovarja se z nekom novim.</string>
+    <string name="safety_detail_us_988">Pokliči ali piši na 988 · 24/7 · angleško in špansko</string>
+    <string name="safety_detail_us_ctl">Pošlji HOME na 741741 · odgovori usposobljen svetovalec</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · pošlji START na 88788 · če se ob tej osebi ne počutiš varno</string>
+    <string name="safety_detail_ca_988">Pokliči ali piši na 988 · 24/7 · angleško in francosko</string>
+    <string name="safety_detail_gb_samaritans">Pokliči 116 123 · brezplačno, 24/7</string>
+    <string name="safety_detail_gb_shout">Pošlji SHOUT na 85258 · brezplačno, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · brezplačno, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Pokliči 116 123 · brezplačno, 24/7</string>
+    <string name="safety_detail_ie_text">Pošlji HELLO na 50808 · brezplačno, 24/7</string>
+    <string name="safety_detail_au_lifeline">Pokliči 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · nasilje v družini in spolno nasilje</string>
+    <string name="safety_detail_nz_1737">Pokliči ali piši na 1737 · brezplačno, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · brezplačno, 24/7</string>
+    <string name="md_coach">Trener</string>
+    <string name="md_coach_body">Spomin trenerja izhaja samo iz tega, kar je našteto zgoraj. Nič se ne prodaja. Odgovore pišejo naši ponudniki umetne inteligence, ki tvojih besed ne uporabljajo za učenje svojih modelov.</string>
+    <string name="md_how_ai_works">Kako deluje umetna inteligenca ›</string>
+    <string name="md_actions">Dejanja</string>
+    <string name="md_export">Izvozi vse</string>
+    <string name="md_export_sub">Berljiva datoteka, v nekaj minutah na tvojem e-naslovu</string>
+    <string name="md_delete_all">Izbriši vse moje podatke</string>
+    <string name="md_delete_all_sub">Tudi račun. Vpraša dvakrat. Ni mogoče razveljaviti.</string>
+    <string name="md_privacy">Pravilnik o zasebnosti · posodobljeno %1$s</string>
+    <string name="md_read">Preberi ›</string>
+    <string name="safety_quick_exit">Hiter izhod</string>
+    <string name="safety_h1">Nocoj ti tega ni treba nositi sami.</string>
+    <string name="safety_lede">Lovence je samopomoč, ne terapija. Ti ljudje so resnični, brezplačni in budni.</string>
+    <string name="safety_right_now">Prav zdaj · %1$s</string>
+    <string name="safety_text">Piši</string>
+    <string name="safety_call">Pokliči</string>
+    <string name="safety_danger">Če si v neposredni nevarnosti, pokliči %1$s.</string>
+    <string name="safety_danger_local">Če si v neposredni nevarnosti, pokliči lokalno številko za nujne primere.</string>
+    <string name="safety_right_now_anywhere">Prav zdaj</string>
+    <string name="safety_directory">Poišči telefon za pomoč</string>
+    <string name="safety_directory_sub">Svetovni imenik brezplačnih, zaupnih linij · findahelpline.com</string>
+    <string name="safety_open">Odpri</string>
+    <string name="safety_choose_country">Izberi državo</string>
+    <string name="safety_other_country">Nekje drugje</string>
+    <string name="safety_friend_draft">Hej — nocoj je težko. Me lahko pokličeš ali mi pišeš, ko boš lahko?</string>
+    <string name="safety_change_country">Nisi tukaj? Spremeni državo ›</string>
+    <string name="safety_someone">Nekdo, ki te pozna</string>
+    <string name="safety_text_friend">Piši prijateljici</string>
+    <string name="safety_text_friend_sub">Pripravimo eno iskreno vrstico — ti jo pošlješ ali pa ne</string>
+    <string name="safety_therapist">Poišči terapevta</string>
+    <string name="safety_therapist_sub">Imeniki, možnosti s prilagojeno ceno</string>
+    <string name="safety_breathe">Dihaj z mano eno minuto</string>
+    <string name="journal_h1">Daj svojim mislim prostor.</string>
+    <string name="journal_lede">Situacija → misel → občutek → preokvirjenje. Približno tri minute in si zapomni.</string>
+    <string name="journal_lede_empty">Situacija → misel → občutek → preokvirjenje. Približno tri minute.</string>
+    <string name="journal_whats_on_mind">Kaj ti je zdaj na misli?</string>
+    <string name="journal_new_entry">Nov zapis</string>
+    <string name="journal_coach_note">Trener bo to povezal s tem, kar si napisala prej — nič ne zapusti tvojega računa.</string>
+    <string name="journal_this_week">Ta teden</string>
+    <string name="journal_n_entries">Zapisov: %1$d</string>
+    <string name="journal_entries">Zapisi</string>
+    <string name="journal_all_n">Vseh %1$d ›</string>
+    <string name="journal_thought_label">Misel:</string>
+    <string name="journal_reframe_label">Preokvirjenje:</string>
+    <string name="journal_empty_h">Tu še ni ničesar — v tem je bistvo.</string>
+    <string name="journal_empty_sub">Prvi zapis je navadno najglasnejša misel večera. Vzorci se pokažejo po treh ali štirih.</string>
+    <string name="journal_private_lead">Privzeto zasebno.</string>
+    <string name="journal_private_body">Zapisi ostanejo v tvojem računu; trener jih bere le zato, da ti jih odzrcali. Karkoli lahko kadarkoli izbrišeš v Mojih podatkih.</string>
+    <string name="journal_write_first">Napiši prvega</string>
+    <string name="journal_not_now_breathe">Ne zdaj — samo dihaj</string>
+    <string name="je_step1">1 · Situacija</string>
+    <string name="je_step2">2 · Misel</string>
+    <string name="je_step3">3 · Občutek</string>
+    <string name="je_step4">4 · Preokvirjenje</string>
+    <string name="je_step5">5 · Razmislek</string>
+    <string name="je_saved">Shranjeno</string>
+    <string name="je_t1">Kaj se je zgodilo?</string>
+    <string name="je_t2">Kaj ti je šlo po glavi?</string>
+    <string name="je_t3">Kakšen je bil občutek?</string>
+    <string name="je_t4">Poglejmo si to misel še enkrat.</string>
+    <string name="je_t5">Nekaj, česar morda nisi opazila.</string>
+    <string name="je_t6">Obdržano.</string>
+    <string name="je_s1">Ena vrstica je dovolj.</string>
+    <string name="je_s2">Prva misel, neurejena. Ni ji treba biti pravična.</string>
+    <string name="je_s3">Izberi, kar se ujema. Jakost: premakni drsnik.</string>
+    <string name="je_s4">Trener poimenuje vzorec. Ti napišeš resničnejšo različico.</string>
+    <string name="je_s6">Zapis 24. Kadarkoli ga najdeš pod Zapisi.</string>
+    <string name="je_or_your_words">Ali s svojimi besedami</string>
+    <string name="je_consent_lead">Ostane v tvojem računu.</string>
+    <string name="je_consent_body">Trener to bere, da ti odzrcali — z nikomer se nič ne deli in vsak zapis lahko izbrišeš v Mojih podatkih.</string>
+    <string name="je_raw_hint">Surova različica pomaga bolj kot vljudna.</string>
+    <string name="je_how_strong">Kako močno, prav zdaj</string>
+    <string name="je_barely">komaj</string>
+    <string name="je_n_of_10">%1$d od 10</string>
+    <string name="je_all_of_me">vsa jaz</string>
+    <string name="je_truer_version">Resničnejša, prijaznejša različica</string>
+    <string name="je_starter_hint">Začetek iz tvojega preokvirjenja z dne %1$s. Prosto uredi.</string>
+    <string name="je_feeling_now">Občutek zdaj: %1$s · %2$d od 10 (bilo %3$d)</string>
+    <string name="je_scope">Samopomoč, ne terapija. Če je nocoj težje od tega — pogovori se s človekom.</string>
+    <string name="je_breathe_minute">Dihaj eno minuto</string>
+    <string name="je_breathe_minute_sub">Preden odložiš telefon</string>
+    <string name="je_log_urge">Zabeleži kot zadržan vzgib</string>
+    <string name="je_log_urge_sub">Šteje zate, nikoli proti tebi</string>
+    <string name="je_save_reframe">Shrani preokvirjenje</string>
+    <string name="je_keep_entry">Obdrži ta zapis</string>
+    <string name="je_back_to_journal">Nazaj v dnevnik</string>
+    <string name="je_skip_step">Preskoči ta korak</string>
+    <string name="pt_seg_week">Ta teden</string>
+    <string name="pt_seg_month">Mesec</string>
+    <string name="pt_seg_since">Od %1$s</string>
+    <string name="pt_h1">%1$s, s preprostimi besedami.</string>
+    <string name="pt_lede">Sestavljeno na tej napravi iz tvojih prijav, dnevnika, SOS in dnevnika Brez stika. Nič tu ni ocena.</string>
+    <string name="pt_lead_up">Mirnejši odsek, kot se je zdelo.</string>
+    <string name="pt_lead_down">Težji odsek — in vseeno si se oglašala.</string>
+    <string name="pt_lead_even">Držiš se precej enakomerno.</string>
+    <string name="pt_lead_unknown">Prvi pogled na tvoje vzorce.</string>
+    <string name="pt_lead_empty">Za branje še ni veliko.</string>
+    <string name="pt_story_sos_one">En trenutek SOS in zdržala si ga.</string>
+    <string name="pt_story_sos">Trenutkov SOS: %1$d, vsakega si zdržala.</string>
+    <string name="pt_story_sos_late">Trenutkov SOS: %1$d, večina po 22. uri — in vsakega si zdržala.</string>
+    <string name="pt_story_letter_one">Eno pismo napisano in obdržano, ne poslano.</string>
+    <string name="pt_story_letters">Pisem napisanih in obdržanih, ne poslanih: %1$d.</string>
+    <string name="pt_story_mood_up">Razpoloženje se je proti koncu dvignilo.</string>
+    <string name="pt_story_mood_down">Razpoloženje je proti koncu padlo.</string>
+    <string name="pt_story_mood_even">Razpoloženje se je držalo precej enakomerno.</string>
+    <string name="pt_story_thought">%1$s se je vrnila %2$d-krat.</string>
+    <string name="pt_story_eased">Vsakič je po preokvirjenju popustilo.</string>
+    <string name="pt_story_empty">Prijavi se na Domov ali napiši zapis v dnevnik in to se napolni s tvojimi lastnimi besedami in številkami.</string>
+    <string name="pt_when_it_hits">Kdaj udari</string>
+    <string name="pt_sos_journal_by_hour">SOS + dnevnik, po urah</string>
+    <string name="pt_quiet_legend">Tihe ure %1$s–%2$s</string>
+    <string name="pt_peak">Največ trenutkov pade med %1$s.</string>
+    <string name="pt_when_few">Zaenkrat le nekaj trenutkov — oblika bo jasnejša, ko jih bo več.</string>
+    <string name="pt_how_heart_felt">Kako je bilo tvojemu srcu</string>
+    <string name="pt_checkins">%1$d od %2$d dni</string>
+    <string name="pt_mood_empty">V tem odseku še ni prijav.</string>
+    <string name="pt_thoughts_back">Misli, ki so se vračale</string>
+    <string name="pt_journal_link">Dnevnik ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">vsakič je popustilo</string>
+    <string name="pt_space_kept">Ohranjen prostor</string>
+    <string name="pt_nocontact_link">Brez stika ›</string>
+    <string name="pt_contact_free">brez stika</string>
+    <string name="pt_urges_held">zadržanih vzgibov</string>
+    <string name="pt_letters_kept">pisem obdržanih, ne poslanih</string>
+    <string name="pt_one_thing">Ena stvar za naslednjič</string>
+    <string name="pt_try_breathe">Največ trenutkov pride okrog %1$s. Poskusi minuto dihanja ob %2$s — pred vrhom, ne med njim.</string>
+    <string name="pt_try_journal">Ko se %1$s spet pojavi, jo zapiši, preden ji odgovoriš.</string>
+    <string name="pt_try_checkin">Prijavi se na Domov enkrat na dan. Poročilo je ostrejše z vsakim zabeleženim dnem.</string>
+    <string name="pt_breathe_now">Dihaj zdaj</string>
+    <string name="pt_new_entry">Nov zapis</string>
+    <string name="pt_check_in">Prijavi se</string>
+    <string name="pt_not_now">Ne zdaj</string>
+    <string name="pt_keep_week">V redu, počaka na kdaj drugič.</string>
+    <string name="pt_undo">Razveljavi</string>
+    <string name="pt_closing">Prijavila si se %1$d od %2$d dni. To šteje več kot katerakoli številka tukaj.</string>
+    <string name="pt_closing_hard">Prijavila si se %1$d od %2$d dni, tudi v težkih. To šteje več kot katerakoli številka tukaj.</string>
+    <string name="pt_closing_none">Tudi to, da si se vrnila pogledat, šteje.</string>
+    <string name="pt_signature">— tvoj trener</string>
+    <string name="pt_scope">Del Plus · samopomoč, ne terapija.</string>
+    <string name="cs_title">Preden začneva</string>
+    <string name="cs_eyebrow">Načrt jasnosti · 14 dni</string>
+    <string name="cs_h1">Najprej ena iskrena minuta.</string>
+    <string name="cs_lede">Razmišljati o ponovni povezavi je dovoljeno. A nekaterih razmerij ne bi smeli ponovno pretehtati in raje vprašamo zdaj, kot da bi okoli takega gradili načrt.</string>
+    <string name="cs_question">Se je v tem razmerju zgodilo kaj od tega — čeprav samo enkrat?</string>
+    <string name="cs_i1">Udaril me je, brcnil, porinil ali mi fizično prizadejal bolečino</string>
+    <string name="cs_i2">Silil me je ali prisilil v spolnost</string>
+    <string name="cs_i3">Pogosto me je žalil, poniževal ali omalovaževal</string>
+    <string name="cs_i4">Bala sem se ga ali tega, kaj bo naredil</string>
+    <string name="cs_i5">Nadzoroval mi je denar, telefon ali to, s kom se vidim</string>
+    <string name="cs_i6">Grozil je, da bo prizadel mene, sebe ali koga, ki mi je pri srcu</string>
+    <string name="cs_unsure">Nisem prepričana</string>
+    <string name="cs_none">Nič od tega</string>
+    <string name="cs_warn_h">Potem ta načrt ni pravo orodje.</string>
+    <string name="cs_warn_unsure">Če nisi prepričana, se najprej o tem pogovori.</string>
+    <string name="cs_warn_body">To, kar opisuješ, je nasilje, in z jasnostjo o vrnitvi aplikacija ne bi smela pomagati. Ljudje, ki se na to dobro spoznajo, lahko — brezplačno, nocoj in brez obsojanja.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Si prav zdaj v nevarnosti? Pokliči %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Poišči brezplačno, zaupno linijo blizu sebe na findahelpline.com. Si prav zdaj v nevarnosti? Pokliči lokalno številko za nujne primere.</string>
+    <string name="cs_scope">Tega koraka ni mogoče preskočiti in vprašamo ga ob vsakem zagonu načrta. Tvoj odgovor se ne shrani.</string>
+    <string name="cs_continue">Nadaljuj na vprašanja</string>
+    <string name="cs_answer_to_continue">Za nadaljevanje odgovori zgoraj</string>
+    <string name="cq_eyebrow">Jasnost · pred načrtom</string>
+    <string name="cq_free_placeholder">Na primer: pogovarjati se brez prepirov, znova zgraditi zaupanje, spoštovati meje…</string>
+    <string name="cq_free_hint">Pomisli, kaj bi moralo biti drugače — ne kaj si želiš, da bi se zgodilo.</string>
+    <string name="cq_see_result">Poglej, kaj to pove</string>
+    <string name="cr_what_you_told">Kaj si nam povedala</string>
+    <string name="cr_your_focus">Tvoje težišče</string>
+    <string name="cr_possible_h">Vredno raziskati — počasi.</string>
+    <string name="cr_possible_lede">Razlog za pogled, ne razlog za hitenje.</string>
+    <string name="cr_possible_focus">Ali sta oba pripravljena nasloviti to, kar je bilo vzrok — ne ali drug drugega še vedno pogrešata.</string>
+    <string name="cr_notyet_h">Še ne. Najprej razdalja.</string>
+    <string name="cr_notyet_lede">Ponovna povezava od tu navadno pomeni več bolečine, ne več jasnosti.</string>
+    <string name="cr_notyet_focus">30 dni prostora, ena majhna naloga na večer. Potem se odloči z jasnejšo glavo.</string>
+    <string name="cr_notyet_comfort">Čez 30 dni lahko to ponoviš. Odgovori bodo morda drugačni.</string>
+    <string name="cr_boundary_h">Prosil je za prostor. To je odgovor.</string>
+    <string name="cr_boundary_lede">Verjeti mu je najprijaznejša poteza — zanj in zate. Ta načrt ti ne more pomagati spremeniti njegovega mnenja in se tega ne bi smel lotiti.</string>
+    <string name="cr_boundary_focus">Prostor zate, ne strategija zanj. Ena majhna naloga na večer.</string>
+    <string name="cr_boundary_comfort">To, da ti manjka, je resnično. Pri tem delu lahko pomagamo, večer za večerom.</string>
+    <string name="cr_scope_possible">To ni napoved tega, kaj bo naredil. Samopomoč, ne terapija.</string>
+    <string name="cr_scope_other">Ni se ti treba odločiti prav zdaj. Samopomoč, ne terapija.</string>
+    <string name="cr_build_plan">Sestavi moj 14-dnevni načrt jasnosti</string>
+    <string name="cr_sit_with_this">Najprej pusti, da se to usede</string>
+    <string name="cr_start_nocontact">Začni z Brez stika</string>
+    <string name="cr_text_anyway">Vseeno mu želim pisati → SOS</string>
+    <string name="cp_h1">Ugotovi, kaj si v resnici želiš — preden napišeš.</string>
+    <string name="cp_lede">14 dni, ena naloga na dan. Ne načrt, kako ga dobiti nazaj. Načrt, da se odločiš z jasno glavo. Oba odgovora sta dobra.</string>
+    <string name="cp_how_it_works">Kako deluje</string>
+    <string name="cp_day12_rule">12. dan = največ eno sporočilo</string>
+    <string name="cp_the_14_days">Teh 14 dni</string>
+    <string name="cp_scope">Vsak dan se ujema s števcem Brez stika. Prikazano je, ker je tvoj cilj „jasnost“; orodja za razdaljo ostanejo en tap stran v SOS. Samopomoč, ne terapija.</string>
+    <string name="cp_start_day1">Začni 1. dan</string>
+    <string name="cd_keep_for_day14">Obdrži za 14. dan</string>
+    <string name="cd_tonight_want">Kaj si nocoj najbolj želiš?</string>
+    <string name="cd_one_line">V eni vrstici. Prebrala jo boš znova 14. dan.</string>
+    <string name="cd_done_tonight">Za nocoj končano</string>
+    <string name="cd_sort_n">Razvrsti spomine (%1$d)</string>
+    <string name="cd_n_left">še %1$d</string>
+    <string name="cd_i_miss_this">To pogrešam</string>
+    <string name="cd_this_hurt">To je bolelo</string>
+    <string name="cd_what_you_sorted">Kaj si razvrstila</string>
+    <string name="cd_sorted_note">To, da nekoga pogrešaš, še ne pomeni, da je delovalo.</string>
+    <string name="cd_what_i_miss">Kaj pogrešam</string>
+    <string name="cd_what_hurt">Kaj je bolelo</string>
+    <string name="cd_sort_hint">Pogoste za začetek. Tapni razvrščeno, da jo vrneš nazaj.</string>
+    <string name="cd_keep_unsent">Pusti neposlano</string>
+    <string name="cd_release_hint">Shranjeno med tvoja neposlana pisma iz SOS. Bereš lahko samo ti.</string>
+    <string name="cd_never_sent_lead">Nikoli poslano, nikoli deljeno.</string>
+    <string name="cd_never_sent_body">Kadarkoli izbriši v Mojih podatkih.</string>
+    <string name="cd_what_happened">Kaj se je zgodilo</string>
+    <string name="cd_instead_of">Namesto</string>
+    <string name="cd_next_time">Naslednjič bi</string>
+    <string name="cd_keep_see_choices">Obdrži · poglej moje izbire</string>
+    <string name="cd_on_day1_you_wrote">Prvi dan si napisala</string>
+    <string name="cd_example_note">Primer — na pravi 14. dan je tu tvoja lastna vrstica.</string>
+    <string name="cd_dear_day1">Draga jaz s prvega dne,</string>
+    <string name="cd_start_anywhere">Začni kjerkoli.</string>
+    <string name="cd_next_choose">Naslednje boš izbrala: eno mirno sporočilo, več prostora ali zaključek — z zapiski načrta ob sebi.</string>
+    <string name="explore_open_clarity">Odpri načrt jasnosti (prototip) ›</string>
+    <string name="nocontact_start_h1">Vzemi si prostor, s podporo.</string>
+    <string name="nocontact_start_lede">Štejemo dneve, ko si ohranila svoj prostor — kumulativno. Spodrsljaj se zabeleži, ne kaznuje.</string>
+    <string name="nocontact_start_counter_sub">Tvoj prvi dan brez stika se začne nocoj.</string>
+    <string name="nocontact_from_onboarding">iz uvodnih vprašanj</string>
+    <string name="nocontact_profile_hint">Zabeleženo kot vzgib</string>
+    <string name="nocontact_start_tonight">Začni šteti nocoj</string>
+    <string-array name="contact_rule_names">
+        <item>Sporočila</item>
+        <item>Klici</item>
+        <item>Srečanja</item>
+        <item>Odzivanje na njegove objave</item>
+        <item>Ogledovanje njegovega profila</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Prvi korak</item>
+        <item>Teden moči</item>
+        <item>Nabiram zagon</item>
+        <item>Mesečni mejnik</item>
+        <item>Čustveno ravnovesje</item>
+        <item>Notranja rast</item>
+        <item>Novo poglavje</item>
+        <item>Močnejša kot prej</item>
+        <item>Povsem spet svoja</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d od zadnjih 30 dni · vzemi si prostor, s podporo</string>
+    <string name="milestone_recap_counts">Zadržanih vzgibov: %1$d, spodrsljajev: %2$d — in vseeno si se vračala. Prav to šteje.</string>
+    <string name="journal_week_quiet">Zaenkrat tih teden. Prvi zapis je navadno najglasnejša misel večera.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Ta teden se je vzorec pojavil enkrat — %2$s — in zapisala si resničnejšo različico. Tako se začne.</item>
+        <item quantity="two">Ta teden se je isti vzorec pojavil dvakrat — %2$s. Vsakič si zapisala resničnejšo različico. Postaja tvoj.</item>
+        <item quantity="few">Ta teden se je isti vzorec pojavil %1$d-krat — %2$s. Vsakič si zapisala resničnejšo različico. Postaja tvoj.</item>
+        <item quantity="other">Ta teden se je isti vzorec pojavil %1$d-krat — %2$s. Vsakič si zapisala resničnejšo različico. Postaja tvoj.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× ta teden</string>
+    <string name="je_distortion_explainer">„%1$s“ je ugibanje o tem, kaj se dogaja na njegovi strani. To, kar v resnici veš, je manjše — ostalo si dopolnila.</string>
+    <string name="je_reflection_with_past">%2$s se je ta teden pojavila %1$d-krat — in vsakič si si v nekaj vrsticah to izbila iz glave. Zadnjič si napisala:</string>
+    <string name="je_reflection_close">To ni naključje. To je veščina, ki nastaja.</string>
+    <string name="je_reflection_first">Prvič si tukaj poimenovala %1$s. Poimenovati to je večina dela; naslednjič bo preokvirjenje prišlo hitreje.</string>
+    <string name="je_waiting_situation">Izberi ali napiši, kaj se je zgodilo</string>
+    <string name="je_waiting_thought">Za nadaljevanje napiši misel</string>
+    <string name="md_export_sub_local">Berljivo besedilo, ki ga lahko shraniš ali pošlješ kamorkoli</string>
+    <string name="md_confirm1_title">Izbrišem vse?</string>
+    <string name="md_confirm1_body">Zapisov v dnevniku: %1$d, neposlanih pisem: %2$d, razlogov: %3$d, tvoje štetje Brez stika in tvoje nastavitve. Tega ni mogoče razveljaviti.</string>
+    <string name="md_confirm1_cta">Da, izbriši vse</string>
+    <string name="md_confirm2_title">Zadnje preverjanje.</string>
+    <string name="md_confirm2_body">Vse gre, tudi %2$d pisem, ki si jih lahko brala samo ti. Če želiš, lahko nocoj začneš znova.</string>
+    <string name="md_confirm2_cta">Izbriši, prepričana sem</string>
+    <string name="md_keep_my_data">Obdrži moje podatke</string>
+    <string name="profile_patterns_none">Ta teden še ni prijav. Prva je na Domov — en tap.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Ena prijava ta teden. Vzorce trener bere šele po treh ali štirih.</item>
+        <item quantity="two">%1$d prijavi ta teden. Kar trener prebere v njiju, pride s tedenskim poročilom.</item>
+        <item quantity="few">%1$d prijave ta teden. Kar trener prebere v njih, pride s tedenskim poročilom.</item>
+        <item quantity="other">%1$d prijav ta teden. Kar trener prebere v njih, pride s tedenskim poročilom.</item>
+    </plurals>
+    <string name="programs_lede_empty">Izberi en program. Domov bo prikazal njegovo nocojšnjo nalogo; začne se tukaj.</string>
+    <string name="programs_empty_sub">Noben program ne teče. Za začetek je eden povsem dovolj.</string>
+    <string name="programs_for_stage">Za fazo %1$s</string>
+    <string name="programs_recommended">Priporočeno</string>
+    <string name="programs_day1_tonight">Nocoj 1. dan.</string>
+    <string name="programs_start_30">Začni 30-dnevni načrt</string>
+    <string name="programs_next_step">Naslednji korak</string>
+    <string name="programs_next_prefix">Naprej:</string>
+    <string name="programs_steps_done">%1$d od %2$d korakov</string>
+    <string name="programs_day_of">Dan %1$d od %2$d</string>
+    <string name="programs_ends">Konča se %1$s</string>
+    <string name="programs_no_rush">Na premoru · brez hitenja</string>
+    <string name="programs_pause">Zaustavi program</string>
+    <string name="programs_done_skipped">%1$d opravljenih · %2$d preskočenih</string>
+    <string name="pd_start_plain">Začni</string>
+    <string name="pd_done_tonight">Za nocoj končano</string>
+    <string name="pd_do_it_anyway">Vseeno naredi</string>
+    <string name="course_n_done">%1$d od %2$d opravljenih</string>
+    <string name="course_finished">Zaključeno · nazaj na programe</string>
+    <string name="cl_taken_line">Vsak tečaj, v katerem si odprl vsaj en korak. Nadaljuj tam, kjer si ostal.</string>
+    <string name="cl_saved_line">Shranjeno za mirnejši večer. Nič ne poteče.</string>
+    <string name="cl_taken_empty_h">Še noben tečaj.</string>
+    <string name="cl_taken_empty_line">Vsak je nekaj kratkih korakov po par minut. Za začetek je dovolj eden.</string>
+    <string name="cl_saved_empty_h">Še nič ni shranjeno.</string>
+    <string name="cl_saved_empty_line">Pritisni zaznamek na tečaju, da ostane tu za pozneje.</string>
+    <string name="cl_browse">Poglej tečaje</string>
+    <string name="cl_finished">Končano</string>
+    <string name="cl_save">Shrani za pozneje</string>
+    <string name="cl_unsave">Odstrani iz shranjenih</string>
+    <string name="si_nav">Prijava</string>
+    <string name="si_title">Si kupil Lovence na spletu?</string>
+    <string name="si_note">Na ta naslov pošljemo šestmestno kodo. Uporabimo jo samo, da najdemo tvoj paket.</string>
+    <string name="si_email_hint">E-pošta</string>
+    <string name="si_code_title">Preveri e-pošto.</string>
+    <string name="si_code_sub">Šestmestno kodo smo poslali na %1$s</string>
+    <string name="si_code_hint">Ni e-pošte? Včasih traja minuto — preveri tudi vsiljeno pošto.</string>
+    <string name="si_verify">Potrdi</string>
+    <string name="si_resend">Pošlji kodo znova</string>
+    <string name="si_resend_in">Nova koda čez %1$d s</string>
+    <string name="si_err_code">Koda se ne ujema. Poskusi znova.</string>
+    <string name="si_err_attempts">Preveč poskusov. Zahtevaj novo kodo.</string>
+    <string name="si_err_network">Povezava je prekinjena. Preveri jo in poskusi znova.</string>
+    <string name="si_found">Tvoj paket je nazaj.</string>
+    <string name="si_found_line">E-pošta je povezana na tej napravi.</string>
+    <string name="si_no_plan_h">Prijavljen si.</string>
+    <string name="si_no_plan_line">S to e-pošto ni paketa. V Lovence je tako ali tako vse brezplačno.</string>
+    <string name="home_no_programs">Noben program ne teče. Izberi enega pod Vsi programi — eden je dovolj.</string>
+    <string name="home_paused_task">Na premoru — nadaljuj, kadar želiš.</string>
+    <string name="home_done_today">Danes opravljeno</string>
+    <string name="explore_no_programs">Zaenkrat nič ne teče. Izberi enega pod Vsi programi.</string>
+    <string name="ntf_channel_name">Dnevni opomnik</string>
+    <string name="ntf_channel_desc">Največ eno na dan, nikoli v tihih urah.</string>
+    <string name="ntf_push_checkin_title">Kako je danes tvojemu srcu?</string>
+    <string name="ntf_push_checkin_body">En tap. Niza, ki bi ga lahko izgubila, ni.</string>
+    <string name="ntf_push_task_title">Nocoj · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d dan brez stika</item>
+        <item quantity="two">%1$d dneva brez stika</item>
+        <item quantity="few">%1$d dnevi brez stika</item>
+        <item quantity="other">%1$d dni brez stika</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulativno. Nič se ni ponastavilo.</string>
+    <string name="ntf_push_coach_title">Tvoj teden v vzorcih</string>
+    <string name="ntf_push_coach_body">Tri prijave ali več — trener ima zate kratko opombo.</string>
+    <string name="legal_privacy">Zasebnost</string>
+    <string name="legal_terms">Pogoji</string>
+    <string name="legal_refund">Vračila</string>
+    <string name="md_privacy_short">Pravilnik o zasebnosti</string>
+    <string name="support_mail_subject">Lovence Android · podpora</string>
+    <string name="je_coach_reading">Berem tvojo misel…</string>
+    <string name="je_starter_coach">Začetek od trenerja. Prosto uredi — tvoje besede imajo prednost.</string>
+    <string name="pd_takeaways">Kaj odneseš</string>
+    <string name="pd_mission">Nocojšnja misija</string>
+    <string name="cdf_continue">Nadaljuj</string>
+    <string name="cdf_done_tonight">Za nocoj končano</string>
+    <string name="cdf_insight">Premor za uvid</string>
+    <string name="cdf_pick_up_to">Izberi največ %1$d.</string>
+    <string name="cdf_mood_title">Kako se danes počutiš glede razhoda?</string>
+    <string name="cdf_mood_line">En tap. Pridruži se tvojim prijavam.</string>
+    <string name="cdf_compare_title">Primerjaj se.</string>
+    <string name="cdf_compare_day1">Prvi dan sem se počutila</string>
+    <string name="cdf_compare_today">Dan %1$d se počutim</string>
+    <string name="cdf_no_mood_yet">Zabeležene prijave še ni.</string>
+    <string name="cdf_seconds_left">%1$d s · ostani pri tem</string>
+    <string name="cdf_timer_done">Ostala si pri tem.</string>
+    <string name="cdf_changes_title">Kaj bi naredila drugače?</string>
+    <string name="cdf_changes_line">Dopolni stavke z dejanji, ki so odvisna od tebe. Eno je dovolj.</string>
+    <string name="cdf_when">Ko…</string>
+    <string name="cdf_when_placeholder">cel dan ne odgovori</string>
+    <string name="cdf_will">bom…</string>
+    <string name="cdf_will_placeholder">počakala in ne poslala drugega sporočila</string>
+    <string name="cdf_save_changes">Shrani moje spremembe</string>
+    <string name="cdf_my_changes">Moje spremembe</string>
+    <string name="cp_finished">Nazaj na načrt</string>
+    <string name="cp_continue_day">Nadaljuj · dan %1$d</string>
+    <string name="ob_continue">Nadaljuj</string>
+    <string name="ob_see_result">Poglej, kje sem</string>
+    <string name="ob_your_goal">Tvoj cilj</string>
+    <string name="ob_eyebrow_feeling">Prav zdaj</string>
+    <string name="ob_eyebrow_loop">Zanka</string>
+    <string name="ob_eyebrow_goal">Tvoj cilj</string>
+    <string name="ob_eyebrow_time">Čas</string>
+    <string name="ob_eyebrow_nocontact">Brez stika</string>
+    <string name="ob_eyebrow_quiet">Tihe ure</string>
+    <string name="ob_feeling_title">Kako se počutiš prav zdaj?</string>
+    <string name="ob_feeling_line">Napačnih odgovorov ni. To določi le, kje začneva.</string>
+    <string name="ob_feeling_cant_accept">Še vedno ne morem sprejeti, da je konec</string>
+    <string name="ob_feeling_miss_them">Vsak dan ga pogrešam</string>
+    <string name="ob_feeling_moving_on">Trudim se iti naprej</string>
+    <string name="ob_feeling_better">Počutim se malce bolje</string>
+    <string name="ob_feeling_new_chapter">Pripravljena sem na novo poglavje</string>
+    <string name="ob_loop_title">Kaj se v težkem večeru dogaja najpogosteje?</string>
+    <string name="ob_loop_line">Izberi vse, kar ti je znano.</string>
+    <string name="ob_loop_text">Želim mu pisati</string>
+    <string name="ob_loop_profile">Preverjam njegov profil</string>
+    <string name="ob_loop_replay">Vrtim, kaj je šlo narobe</string>
+    <string name="ob_loop_blame">Krivim sebe</string>
+    <string name="ob_loop_hurts">Preprosto vse boli</string>
+    <string name="ob_goal_title">Kaj želiš od naslednjih nekaj tednov?</string>
+    <string name="ob_goal_line">To lahko kadarkoli spremeniš v razdelku Ti. Določa, kaj ti pokažemo — in česa ne.</string>
+    <string name="ob_goal_edit_line">To določa, kaj ti pokažemo — in česa ne.</string>
+    <string name="ob_time_title">Koliko časa je minilo od razhoda?</string>
+    <string name="ob_time_line">Približno je dovolj.</string>
+    <string name="ob_time_days">Dnevi</string>
+    <string name="ob_time_weeks">Nekaj tednov</string>
+    <string name="ob_time_months">Od enega do treh mesecev</string>
+    <string name="ob_time_longer">Dlje</string>
+    <string name="ob_rule_title">Kaj zate šteje kot stik?</string>
+    <string name="ob_rule_line">To je tvoje pravilo. Pozneje ga lahko urediš.</string>
+    <string name="ob_hardest_title">Kdaj je najtežje?</string>
+    <string name="ob_hardest_line">Takrat bomo nežnejši — in ponoči nikoli ne pošljemo ničesar.</string>
+    <string name="ob_hardest_night">Pozno ponoči</string>
+    <string name="ob_hardest_mornings">Zjutraj</string>
+    <string name="ob_hardest_weekends">Ob koncih tedna</string>
+    <string name="ob_hardest_post">Ko kaj objavi</string>
+    <string name="ob_result_from_answers">Iz tvojih odgovorov</string>
+    <string name="ob_result_title">Si v fazi %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, faza %2$d od %3$d</string>
+    <string name="ob_result_looks_like">Kako je videti</string>
+    <string name="ob_obs_night">Rekla si, da so pozni večeri najtežja ura.</string>
+    <string name="ob_obs_mornings">Rekla si, da so jutra najtežja — prve minute po prebujanju.</string>
+    <string name="ob_obs_weekends">Rekla si, da so najtežji konci tedna, ko imajo dnevi manj oblike.</string>
+    <string name="ob_obs_post">Rekla si, da je najtežje, ko kaj objavi. To je sprožilec, ne znamenje.</string>
+    <string name="ob_obs_text">Želja, da bi mu pisala, je najglasnejši vlek. Želeti ni isto kot storiti.</string>
+    <string name="ob_obs_profile">Preverjanje njegovega profila se zdi samodejno. To je zanka nagrade, ne šibkost.</string>
+    <string name="ob_obs_replay">Vrtenje tega, kaj je šlo narobe, je tvoj um, ki išče odgovor — ne dokaz, da si zatajila.</string>
+    <string name="ob_obs_blame">Prav zdaj se veliko kriviš. Ta del si zasluži nežnejši glas.</string>
+    <string name="ob_obs_hurts">Da boli vse naenkrat, je točno tak občutek tega odseka. Ne ostane tako glasno.</string>
+    <string name="ob_obs_stage_feel">Cilj je za zdaj majhen: prebroditi nocoj. Razumevanje pride potem.</string>
+    <string name="ob_obs_stage_understand">Začenjaš videti vzorec. Naslednje je opaziti ga, ko se pojavi.</string>
+    <string name="ob_obs_stage_rebuild">Zdaj je prostor, da znova zgradiš svoje večere — enega za drugim.</string>
+    <string name="ob_obs_stage_grow">Pripravljena si razmisliti, kaj želiš naprej — pod svojimi pogoji.</string>
+    <string name="ob_result_tonight">Ena stvar za nocoj</string>
+    <string name="ob_result_tonight_line">Vse ostalo lahko počaka.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Odloži telefon za 30 minut v drugo sobo.</string>
+    <string name="ob_task_write">Najglasnejšo misel enkrat zapiši v Dnevnik misli.</string>
+    <string name="ob_task_breathe">Pred spanjem eno minuto dihaj.</string>
+    <string name="ob_result_not_therapy">Samopomoč, ne terapija.</string>
+    <string name="ob_result_start">Začni z nocojšnjim večerom</string>
+    <string name="ob_result_skip">Za zdaj preskoči</string>
+    <string name="portrait_nav">Prihodnja ljubezen</string>
+    <string name="portrait_lead">Portret ljubezni, ki ti ustreza.</string>
+    <string name="portrait_body">Sedem vprašanj o tem, kako želiš, da ravnajo s tabo — ne o njem.</string>
+    <string name="portrait_duration">Približno 3 minute.</string>
+    <string name="portrait_what_you_get">Napisan portret enega od štirih načinov ljubezni in na kaj biti pozorna. Brez obrazov, brez domnev o spolu.</string>
+    <string name="portrait_plus_note_b">Brezplačno: naslov in prvi odstavek.</string>
+    <string name="portrait_plus_note">Celoten portret je del Plus.</string>
+    <string name="portrait_scope">Vaja za razmislek, ne napoved. Samopomoč, ne terapija.</string>
+    <string name="portrait_start">Začni vprašanja</string>
+    <string name="portrait_step_of">%1$d od %2$d</string>
+    <string name="portrait_pick_closest">Izberi najbližje.</string>
+    <string name="portrait_waiting">Za nadaljevanje izberi eno</string>
+    <string name="portrait_write">Napiši moj portret</string>
+    <string name="portrait_loading_title">Pišem tvoj portret</string>
+    <string name="portrait_loading_sub">Spreminjam sedem odgovorov v en način ljubezni…</string>
+    <string name="portrait_stage1">Razumem, kaj potrebuješ</string>
+    <string name="portrait_stage2">Oblikujem tvoj odnosni profil</string>
+    <string name="portrait_stage3">Iščem besede</string>
+    <string name="portrait_match_type">EDEN OD ŠTIRIH NAČINOV LJUBEZNI</string>
+    <string name="portrait_sec_qualities">Na kaj biti pozorna</string>
+    <string name="portrait_sec_healthy">Kakšen bo občutek zdrave ljubezni</string>
+    <string name="portrait_sec_red_flags">Česa nikoli več nočeš</string>
+    <string name="portrait_unlock_cap">To smo povedali pred kvizom. Portret zgoraj ostane tvoj tako ali tako.</string>
+    <string name="portrait_result_footer">Vaja za razmislek, sestavljena iz tvojih odgovorov — ne test, ne napoved. Kadarkoli ponovi.</string>
+    <string name="portrait_finish">Zaključi</string>
+    <string name="portrait_share">Deli portret</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Odsev, ne napoved.</string>
+    <string name="palm_body">Branje iz dlani je stara zgodba, ne napoved. Uporabljamo ga kot ogledalo: črte so iztočnice o tem, kako se povezuješ in zaupaš.</string>
+    <string name="palm_lines_caption">1 · Srčna črta — kako ljubiš.\n2 · Črta glave — kako se odločaš.\n3 · Življenjska črta — kaj te umirja.\nPo branju tapni katerokoli črto.</string>
+    <string name="palm_consent_b">Preden naložiš fotografijo:</string>
+    <string name="palm_consent">uporabi se enkrat, da najdemo črte, in se takoj zatem izbriše. Ohrani se le zapisan razmislek. Nobena tretja oseba je ne shrani.</string>
+    <string name="palm_plus_note_b">Brezplačno: kaj odseva vsaka od treh črt.</string>
+    <string name="palm_plus_note">Kako se berejo skupaj, je del Plus.</string>
+    <string name="palm_start">Razumem — fotografiraj</string>
+    <string name="palm_maybe_later">Morda pozneje</string>
+    <string name="palm_capture_lead">Postavi eno dlan v okvir.</string>
+    <string name="palm_capture_body">Mehka, enakomerna svetloba. Brez senc čez črte.</string>
+    <string name="palm_capture_hint">Sproščeni prsti, ravna dlan</string>
+    <string name="palm_left">Leva dlan</string>
+    <string name="palm_right">Desna dlan</string>
+    <string name="palm_either">Katerakoli</string>
+    <string name="palm_take_photo">Fotografiraj</string>
+    <string name="palm_choose_photo">Izberi iz knjižnice</string>
+    <string name="palm_used_once">Uporabi se enkrat za izris črt, nato se izbriše. Ohrani se le zapisan razmislek.</string>
+    <string name="palm_review_title">Preveri fotografijo</string>
+    <string name="palm_review_sub">Prepričaj se, da je vidna cela dlan.</string>
+    <string name="palm_use_photo">Uporabi to fotografijo</string>
+    <string name="palm_retake">Fotografiraj znova</string>
+    <string name="palm_loading_title">Berem tvoje črte…</string>
+    <string name="palm_loading_sub">To traja nekaj trenutkov. To je odsev, ne napoved.</string>
+    <string name="palm_cancel_delete">Prekliči — izbriši fotografijo</string>
+    <string name="palm_stage_heart">Srčna črta</string>
+    <string name="palm_stage_heart_done">Srčna črta najdena</string>
+    <string name="palm_stage_head">Črta glave</string>
+    <string name="palm_stage_head_sub">Zarisujem, kako se odločaš</string>
+    <string name="palm_stage_life">Življenjska črta</string>
+    <string name="palm_stage_deleted">Fotografija izbrisana</string>
+    <string name="palm_stage_deleted_sub">Zgodi se, preden se branje odpre</string>
+    <string name="palm_result_lead">Tri črte, tri vprašanja o tem, kako ljubiš.</string>
+    <string name="palm_result_sub">Fotografija izbrisana. Tapni črto, da prebereš, kaj odseva.</string>
+    <string name="palm_line_heart">Srčna črta — kako ljubiš</string>
+    <string name="palm_line_head">Črta glave — kako se odločaš</string>
+    <string name="palm_line_life">Življenjska črta — kaj te umirja</string>
+    <string name="palm_part_of_plus">Del Plus</string>
+    <string name="palm_plus_together">Kako se te tri črte pogovarjajo med sabo</string>
+    <string name="palm_plus_question">Eno vprašanje za ta teden</string>
+    <string name="palm_unlock">Odkleni s 3 brezplačnimi dnevi</string>
+    <string name="palm_unlock_cap">To smo povedali pred fotografijo. Branja črt zgoraj ostanejo tvoja tako ali tako.</string>
+    <string name="palm_scope">Hiromantija je zgodba, ne znanost. Uporabljamo jo kot nabor iztočnic. Samopomoč, ne terapija.</string>
+    <string name="palm_error_refused">Te fotografije nismo mogli prebrati.</string>
+    <string name="palm_error_refused_body">Poskusi jasnejšo fotografijo odprte dlani. Nič se ni ohranilo.</string>
+    <string name="palm_error_network">Povezava je bila prekinjena.</string>
+    <string name="palm_error_network_body">Nič se ni ohranilo. Preveri povezavo in poskusi znova.</string>
+    <string name="common_try_again">Poskusi znova</string>
+    <string name="fw_title">Najdi besede</string>
+    <string name="fw_history">Zgodovina</string>
+    <string name="fw_start_h1">Za kaj potrebuješ besede?</string>
+    <string name="fw_start_lede">En odgovor in možnosti za njim. Uglašeno na tvoj cilj — prav zdaj %1$s.</string>
+    <string name="fw_mode_reply">Pomagaj mi odgovoriti</string>
+    <string name="fw_mode_reply_sub">Pisal je. Ne zaženi zanke znova.</string>
+    <string name="fw_mode_sayno">Reci ne, prijazno</string>
+    <string name="fw_mode_sayno_sub">Povabilo ali „se lahko pogovoriva“.</string>
+    <string name="fw_mode_close">Zaključi pogovor</string>
+    <string name="fw_mode_close_sub">Končaj, brez prepira, brez odprtih vrat.</string>
+    <string name="fw_mode_start">Začni pogovor</string>
+    <string name="fw_mode_start_sub">Prvi se oglasiš ti. Eno sporočilo, brez pritiska.</string>
+    <string name="fw_tone_title">Kako želiš zveneti</string>
+    <string name="fw_tone_warm">Toplo</string>
+    <string name="fw_tone_plain">Preprosto</string>
+    <string name="fw_tone_firm">Odločno</string>
+    <string name="fw_tone_note">Dokler je tvoj cilj razdalja, ni „spogledljivo“ — trener ne bo pisal vabe.</string>
+    <string name="fw_add_message">Dodaj sporočilo</string>
+    <string name="fw_input_h1">Kaj je rekel?</string>
+    <string name="fw_input_lede">Posnetek zaslona pogovora. Dodaj karkoli, kar pomaga, da odgovor sede.</string>
+    <string name="fw_add_screenshot">Dodaj posnetek zaslona</string>
+    <string name="fw_screenshot_note">Prebrano enkrat, nato izbrisano</string>
+    <string name="fw_screenshots_added">Dodanih posnetkov: %1$d · preberejo se enkrat, nato izbrišejo</string>
+    <string name="fw_add_another">Dodaj še enega</string>
+    <string name="fw_their_message">Njegovo zadnje sporočilo, v besedilu (neobvezno)</string>
+    <string name="fw_their_placeholder">včasih mi to manjka</string>
+    <string name="fw_context">Kontekst (neobvezno)</string>
+    <string name="fw_context_placeholder">Kdo je, kaj se dogaja, kaj želiš doseči.</string>
+    <string name="fw_kept_note">Ohranita se le tvoja zahteva in odgovor, v Zgodovini.</string>
+    <string name="fw_cta_waiting">Dodaj njegovo sporočilo</string>
+    <string name="fw_cta">Najdi besede</string>
+    <string name="fw_loading_title">Berem sporočilo…</string>
+    <string name="fw_loading_sub">Navadno nekaj sekund. Pišem odgovore, ki zvenijo kot ti.</string>
+    <string name="fw_error_unreadable">Tega posnetka zaslona nismo mogli prebrati.</string>
+    <string name="fw_error_unreadable_body">Poskusi jasnejšo sliko ali opiši sporočilo z besedilom. Nič se ni ohranilo.</string>
+    <string name="fw_error_network">Povezava je bila prekinjena.</string>
+    <string name="fw_error_network_body">Tvoje sporočilo in kontekst sta varna na tem telefonu. Preveri povezavo in poskusi znova.</string>
+    <string name="fw_result_h1">En način, kako odgovoriti · neposlano</string>
+    <string name="fw_result_sub">Od tu se ne pošlje nič. Izberi, kar zveni kot ti.</string>
+    <string name="fw_see_more">Pokaži še %1$d</string>
+    <string name="fw_copy">Kopiraj odgovor</string>
+    <string name="fw_copied">Kopirano. Prilepi v svoj klepet.</string>
+    <string name="fw_dont_reply">Ne odgovori · zabeleži kot zadržan vzgib</string>
+    <string name="fw_history_lede">Kaj si vprašala, kaj si poslala.</string>
+    <string name="fw_history_sub">Samo zahteve in odgovori. Posnetki zaslona se niso nikoli hranili.</string>
+    <string name="fw_history_empty">Zaenkrat ni zahtev.</string>
+    <string name="fw_history_empty_body">Odgovor se tu pokaže po tvoji prvi zahtevi. Posnetki zaslona nikoli.</string>
+    <string name="fw_history_clear">Počisti…</string>
+    <string name="fw_history_clear_title">Počistim zgodovino?</string>
+    <string name="fw_history_clear_body">To izbriše vsako zahtevo in odgovor s tega telefona.</string>
+    <string name="fw_history_clear_confirm">Počisti zgodovino</string>
+    <string name="fw_history_keep">Obdrži</string>
+    <string name="fw_outcome_copied">Kopirano</string>
+    <string name="fw_outcome_not_copied">Ni kopirano</string>
+    <string name="fw_outcome_no_reply">Ni odgovorila · zabeleženo kot zadržan vzgib</string>
+    <string name="fw_find_something">Najdi besede za nekaj</string>
+    <string name="pt_share_line">Teden vzorcev, obdržan. Lovence — samopomoč po razhodu.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d dan brez stika, šteto v skupni seštevek. Lovence.</item>
+        <item quantity="two">%1$d dneva brez stika, šteto v skupni seštevek. Lovence.</item>
+        <item quantity="few">%1$d dnevi brez stika, šteto v skupni seštevek. Lovence.</item>
+        <item quantity="other">%1$d dni brez stika, šteto v skupni seštevek. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Kako deluje trener</string>
+    <string name="md_how_ai_body">Ko dokončaš zapis v dnevniku, se modelu, ki poimenuje vzorec, pošljejo le situacija, misel in občutki. Nič drugega ne zapusti telefona in noben posnetek zaslona ali fotografija se nikoli ne hrani. Najdi besede in Love Palm pošljeta sliko enkrat in obdržita samo besedilo, ki pride nazaj. Trener na strežniku o tebi ne hrani nobenega spomina.</string>
+    <string name="roadmap_lens_sheet_body">To izhaja samo iz tega, kar si izbrala pri „Kaj se v težkem večeru dogaja najpogosteje?“ — želja, da bi mu pisala, ali preverjanje njegovega profila. Oboje kaže na iskanje stika, ko nastopi tišina.</string>
+    <string name="roadmap_lens_sheet_note">Slogi navezanosti so način gledanja na vzorce bližine, ne etiketa. Terapevt lahko to s tabo razišče, kot je treba.</string>
+    <string name="cat_recovery_name">30-dnevni načrt dejanj</string>
+    <string name="cat_recovery_caption">30 dni · ena naloga na večer</string>
+    <string name="cat_recovery_about">Trideset kratkih lekcij o tem, iz česa je sestavljen vlek k bivšemu, vsaka z eno majhno misijo za večer.</string>
+    <string name="cat_recovery_tagline">Vsak večer ena naloga za 3–10 minut: telefon stran, ena dobra stvar, eno preverjanje resničnosti.</string>
+    <string name="cat_ready_name">Ko boš pripravljena</string>
+    <string name="cat_ready_caption">30 dni · kratka misija na dan</string>
+    <string name="cat_ready_about">Za čas, ko so zmenki spet na mizi: trideset majhnih misij o tem, vedeti, kaj želiš, in to povedati.</string>
+    <string name="cat_quest">Izziv</string>
+    <string name="cat_day_n">Dan %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d korakov · %2$d min</string>
+    <string name="cat_level_stabilise">Umiriti se</string>
+    <string name="cat_level_understand">Razumeti sebe</string>
+    <string name="cat_level_rebuild">Zgraditi se znova</string>
+    <string name="cat_level_forward">Iti naprej</string>
+</resources>

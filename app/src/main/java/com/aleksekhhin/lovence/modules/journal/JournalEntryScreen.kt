@@ -90,8 +90,8 @@ fun JournalEntryScreen(nav: NavigationManager = koinInject(), vm: JournalViewMod
     val feelings = rememberSaveable { mutableStateOf(setOf(0)) }
     var strength by rememberSaveable { mutableFloatStateOf(7f) }
     var reframe by rememberSaveable(stateSaver = androidx.compose.ui.text.input.TextFieldValue.Saver) { mutableStateOf(TextFieldValue()) }
-    val triggers = listOf("I saw them", "They texted me", "I felt lonely", "I checked their profile", "Something else")
-    val feelingNames = listOf("Lonely", "Anxious", "Sad", "Angry", "Hopeful", "Heartbroken")
+    val triggers = androidx.compose.ui.res.stringArrayResource(R.array.je_triggers).toList()
+    val feelingNames = androidx.compose.ui.res.stringArrayResource(R.array.je_feelings).toList()
     val pattern by vm.pattern.collectAsStateWithLifecycle()
     val feelingsChosen = feelingNames.filterIndexed { i, _ -> i in feelings.value }
     // Ask the coach as soon as the thought is written (step 2 → 3), so the answer is usually there by the Reframe step.
@@ -125,11 +125,11 @@ fun JournalEntryScreen(nav: NavigationManager = koinInject(), vm: JournalViewMod
                                 triggers.forEachIndexed { i, l -> Tag(l, if (trigger == i) TagTone.Blush else TagTone.Neutral, onClick = { trigger = i }) }
                             }
                             FieldLabel(stringResource(R.string.je_or_your_words))
-                            PaperTextField(situation, { situation = it }, label = stringResource(R.string.je_or_your_words), placeholder = "Saw they were online at midnight…", minLines = 3, maxLines = 5)
+                            PaperTextField(situation, { situation = it }, label = stringResource(R.string.je_or_your_words), placeholder = stringResource(R.string.je_situation_placeholder), minLines = 3, maxLines = 5)
                             ConsentNote(stringResource(R.string.je_consent_lead), stringResource(R.string.je_consent_body))
                         }
                         1 -> {
-                            PaperTextField(thought, { thought = it }, label = stringResource(R.string.je_t2), placeholder = "They’re talking to someone new.", minLines = 4, maxLines = 6)
+                            PaperTextField(thought, { thought = it }, label = stringResource(R.string.je_t2), placeholder = stringResource(R.string.je_thought_placeholder), minLines = 4, maxLines = 6)
                             Text(stringResource(R.string.je_raw_hint), style = t.footnote, color = c.textMuted)
                         }
                         2 -> {
@@ -165,7 +165,7 @@ fun JournalEntryScreen(nav: NavigationManager = koinInject(), vm: JournalViewMod
                             PaperTextField(reframe, { reframe = it }, label = stringResource(R.string.je_truer_version), placeholder = "", minLines = 3, maxLines = 6)
                             val starter = pattern?.reframeStarter
                             if (starter != null && pastReframe == null && reframe.text.isEmpty()) { reframe = starter.asValueAtEnd(); Text(stringResource(R.string.je_starter_coach), style = t.footnote, color = c.textMuted) }
-                            if (pastReframe != null) { if (reframe.text.isEmpty()) reframe = pastReframe.reframe.asValueAtEnd(); Text(stringResource(R.string.je_starter_hint, java.text.SimpleDateFormat("EEE d MMM", java.util.Locale.ENGLISH).format(java.util.Date(pastReframe.createdAt))), style = t.footnote, color = c.textMuted) }
+                            if (pastReframe != null) { if (reframe.text.isEmpty()) reframe = pastReframe.reframe.asValueAtEnd(); Text(stringResource(R.string.je_starter_hint, java.text.SimpleDateFormat("EEE d MMM", java.util.Locale.getDefault()).format(java.util.Date(pastReframe.createdAt))), style = t.footnote, color = c.textMuted) }
                         }
                         4 -> {
                             SurfaceCard(kind = SurfaceKind.Sage) {
@@ -183,7 +183,7 @@ fun JournalEntryScreen(nav: NavigationManager = koinInject(), vm: JournalViewMod
                         else -> {
                             Column(Modifier.fillMaxWidth().padding(vertical = 16.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                 androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(R.drawable.empty_journal), null, Modifier.size(com.aleksekhhin.lovence.ui.theme.sdp(107)))
-                                Text(java.text.SimpleDateFormat("EEE d MMM · HH:mm", java.util.Locale.ENGLISH).format(java.util.Date()) + " · " + (feelingNames.filterIndexed { i, _ -> i in feelings.value }.firstOrNull() ?: "") + " ${strength.toInt()} → $strengthAfter", style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
+                                Text(java.text.SimpleDateFormat("EEE d MMM · HH:mm", java.util.Locale.getDefault()).format(java.util.Date()) + " · " + (feelingNames.filterIndexed { i, _ -> i in feelings.value }.firstOrNull() ?: "") + " ${strength.toInt()} → $strengthAfter", style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
                             }
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 SupportRow(stringResource(R.string.je_breathe_minute), stringResource(R.string.je_breathe_minute_sub), R.drawable.fig_breathe, { nav.navigate(Route.Breathe) })

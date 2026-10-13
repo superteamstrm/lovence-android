@@ -1,0 +1,1357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">戻る</string>
+    <string name="common_clear">消去</string>
+    <string name="common_close">閉じる</string>
+    <string name="common_edit">編集</string>
+    <string name="common_done">完了</string>
+    <string name="common_delete">削除</string>
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_save">保存</string>
+    <string name="common_leave_quietly">静かに閉じる</string>
+    <string name="tab_home">ホーム</string>
+    <string name="tab_explore">見つける</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — 相手にメッセージしたい</string>
+    <string name="tab_profile">プロフィール</string>
+    <string name="welcome_title">Lovenceへようこそ。</string>
+    <string name="welcome_lede">別れのあとの日々を過ごすための、穏やかな場所です。今夜を乗り切り、パターンを理解し、また自分らしさを取り戻しましょう。</string>
+    <string name="welcome_scope">セルフケアであり、治療ではありません。初期設定で非公開です。SOSと人によるサポートはいつでも無料です。</string>
+    <string name="welcome_start">はじめる</string>
+    <string name="welcome_have_account">すでにアカウントを持っています</string>
+    <string name="safety_title">人と話す</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">ひと呼吸</string>
+    <string name="sos_pause_h1">まずは、ただ呼吸しましょう。</string>
+    <string name="sos_pause_lede">今は何も決めなくて大丈夫です。</string>
+    <string name="breath_in">吸って</string>
+    <string name="breath_hold">止めて</string>
+    <string name="breath_out">吐いて</string>
+    <string name="sos_pause_round_note">これで1回です。今どんな気持ちでも、それで大丈夫です。</string>
+    <string name="sos_pause_pause">ひと呼吸</string>
+    <string name="sos_pause_resume">再開する</string>
+    <string name="sos_pause_pause_a11y">呼吸を一時停止</string>
+    <string name="sos_pause_resume_a11y">呼吸を再開</string>
+    <string name="sos_pause_skip">呼吸をスキップ</string>
+    <string name="sos_pause_calmer">少し落ち着きました</string>
+    <string name="sos_talk_human_instead">代わりに人と話す</string>
+    <string name="human_title">人と話す</string>
+    <string name="human_lede">今夜の苦しさが失恋以上のものに感じられたら、どうか連絡してください。以下は無料で、秘密は守られます。</string>
+    <string name="human_988">988に電話またはテキスト</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · 米国、24時間365日</string>
+    <string name="human_text">741741に「HOME」とテキスト送信</string>
+    <string name="human_text_sub">Crisis Text Line · 米国</string>
+    <string name="human_local">お住まいの地域で助けを探す</string>
+    <string name="human_local_sub">あなたの国の相談窓口</string>
+    <string name="human_friend">信頼できる人にメッセージする</string>
+    <string name="human_friend_sub">友人、きょうだいなど、安心できる人なら誰でも</string>
+    <string name="human_footnote">Lovence はセルフヘルプであり、治療や緊急時の支援ではありません。表示される相談先はお使いのストアの国によって変わり、更新されることがあります。</string>
+    <string name="leave_title">手紙は大切に保管されています</string>
+    <string name="leave_body">下書きとして保存しました。次に送らない手紙を開いたときも、ここにあります。</string>
+    <string name="leave_leave">閉じる</string>
+    <string name="leave_keep_writing">書き続ける</string>
+    <string name="sos_options_h1">まだ相手にメッセージしたいですか？</string>
+    <string name="sos_options_lede">今夜助けになるものを選んでください。ここから何かが送られることはありません。</string>
+    <string name="sos_opt_write">代わりにここに書く</string>
+    <string name="sos_opt_write_sub">あなたの手元に残ります。送信されません。</string>
+    <string name="sos_opt_sim">どうなるか見てみる</string>
+    <string name="sos_opt_sim_sub">そのやりとりの、いちばんありそうな形。</string>
+    <string name="sos_opt_reasons">別れた理由を思い出す</string>
+    <string name="sos_opt_reasons_sub">落ち着いていた日の、あなた自身の言葉。</string>
+    <string name="sos_opt_breathe">もう一度呼吸する</string>
+    <string name="sos_opt_breathe_sub">もう1分、急がずに。</string>
+    <string name="sos_opt_human">人と話す</string>
+    <string name="sos_opt_human_sub">無料・秘密厳守・今すぐ。</string>
+    <string name="sos_options_footnote">セルフヘルプであって治療ではありません。ここに書いたものは一切送信されません。</string>
+    <string name="sos_vault_title">送らない手紙</string>
+    <string name="sos_vault_h1">全部、ここに書きましょう。</string>
+    <string name="sos_vault_lede">メッセージは送信されません。ただ、安心して置いておける場所があるだけです。</string>
+    <string name="sos_vault_restored">%1$sに書いた手紙はまだここにあります。</string>
+    <string name="sos_vault_start_fresh">新しく書く</string>
+    <string name="sos_vault_field_label">相手へ — 送信されません</string>
+    <string name="sos_vault_placeholder">書きはじめては消してばかりで…</string>
+    <string name="sos_vault_private">読めるのはあなただけ · 送らない手紙から削除できます</string>
+    <string name="sos_vault_cta_waiting">残すには1行書いてください</string>
+    <string name="sos_vault_cta">ここに残す</string>
+    <string-array name="sos_vault_starters">
+        <item>ずっと言えなかったけど</item>
+        <item>恋しいのは</item>
+        <item>今でもつらいのは</item>
+        <item>知っていてほしかったのは</item>
+    </string-array>
+    <string name="sos_kept_h1">よかった。送らずにおきましょう。</string>
+    <string name="sos_kept_body">反応するのではなく、立ち止まることを選びました。それには強さが必要です — 今夜も明日も、ちゃんと意味があります。</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="other">今週こらえた衝動</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="other">連絡なしの日数</item>
+    </plurals>
+    <string name="sos_kept_saved_link">送らなかった手紙に保存しました（%1$d）›</string>
+    <string name="sos_kept_done">今はここまでにする</string>
+    <string name="sos_kept_write_another">もう1通書く</string>
+    <string name="sos_kept_write_instead">代わりに書き出す</string>
+    <string name="sos_letters_title">送らない手紙</string>
+    <string name="sos_letters_h1">送らずに、残しておく。</string>
+    <string name="sos_letters_lede">読めるのはあなただけです。削除するには「編集」をタップしてください。</string>
+    <string name="sos_letters_empty">まだ何も保存されていません。</string>
+    <string name="sos_sim_title">送ったらどうなるか</string>
+    <string name="sos_sim_lede">今夜ありえる展開のひとつ。</string>
+    <string name="sos_sim_frame_label">シミュレーション · 何も送信されません</string>
+    <string name="sos_sim_frame_a11y">模擬的な会話です。何も送信されません</string>
+    <string name="sos_sim_q_title">それでも送りたいですか？</string>
+    <string name="sos_sim_q_body">この結末は、もうわかっているはずです。今夜それをもう一度味わう必要はありません。</string>
+    <string name="sos_sim_keep_unsent">いいえ — 送らずに残す</string>
+    <string name="sos_sim_talk">誰かと話したい</string>
+    <string name="sos_reasons_title">別れた理由</string>
+    <string name="sos_reasons_empty_h1">冷静なうちに書いておきましょう。</string>
+    <string name="sos_reasons_empty_lede">つらい夜には、ここであなた自身の理由を見つけられます。</string>
+    <string name="sos_reasons_h1">落ち着いていた日に、あなたが書いたことです。</string>
+    <string name="sos_reasons_lede">傷を開くためではなく — 理由があったことを思い出すために。</string>
+    <string name="sos_reasons_written">%1$sに記入</string>
+    <string name="sos_reasons_add_more">＋ 次回のためにひとつ追加</string>
+    <string name="sos_reasons_add_first">最初の理由を追加</string>
+    <string name="sos_reasons_leave">思い出しました。送らずにおきます。</string>
+    <string name="sos_reasons_add_title">理由を追加</string>
+    <string name="sos_reasons_add_hint">冷静なうちに書いておきましょう。つらい夜に、ここで見つけられます。</string>
+    <string name="sos_reasons_add_label">別れた理由</string>
+    <string name="sos_reasons_add_placeholder">忘れたくないのは…</string>
+    <string name="common_see_more">もっと見る ›</string>
+    <string name="common_see_all">すべて見る ›</string>
+    <string name="common_change">変更</string>
+    <string name="stub_line">この画面は後の工程でつくります。</string>
+    <string name="goal_distance">距離を置くこと</string>
+    <string name="goal_clarity">はっきりさせること</string>
+    <string name="goal_unsure">まだわからない</string>
+    <string name="goal_distance_title">相手と距離を置きたい</string>
+    <string name="goal_clarity_title">よりを戻すか、はっきりさせたい</string>
+    <string name="goal_unsure_title">正直、まだわからない</string>
+    <string name="goal_distance_detail">サポート、ノーコンタクト、今夜を乗り切るタスク</string>
+    <string name="goal_clarity_detail">14日間のクラリティプラン。最初に安全チェックがあります</string>
+    <string name="goal_unsure_detail">まずは今夜を乗り切ることから始めましょう</string>
+    <string name="nocontact_title">ノーコンタクト</string>
+    <string name="breathe_title">呼吸する</string>
+    <string name="roadmap_title">ロードマップ</string>
+    <string name="milestones_title">節目</string>
+    <string name="programs_title">プログラム</string>
+    <string name="course_title">コース</string>
+    <string name="journal_title">思考ジャーナル</string>
+    <string name="patterns_title">パターン</string>
+    <string name="notifications_title">通知</string>
+    <string name="mydata_title">マイデータ</string>
+    <string name="clarity_title">クラリティプラン</string>
+    <string name="later_portrait">未来の恋人のポートレート</string>
+    <string name="later_findwords">言葉を見つける</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">こんばんは、%1$sさん</string>
+    <string name="home_sub">今夜は、乗り切れればそれで十分です。</string>
+    <string name="home_stage">ステージ：%1$s</string>
+    <string name="home_programs_active">進行中のプログラム %1$d 件</string>
+    <string name="home_roadmap_link">ロードマップ ›</string>
+    <string name="home_mood_question">今日の心の調子はどうですか？</string>
+    <string name="home_mood_today">今日の心</string>
+    <string name="home_mood_change">変更</string>
+    <string name="mood_hopeful">希望</string>
+    <string name="mood_calm">穏やか</string>
+    <string name="mood_uncertain">もやもや</string>
+    <string name="mood_tired">疲れ</string>
+    <string name="mood_sad">悲しみ</string>
+    <string name="home_tonight">今夜</string>
+    <string name="home_all_programs">すべてのプログラム</string>
+    <string name="home_space_for_you">あなたのための小さな場所</string>
+    <string name="home_here_when">必要なときはここに</string>
+    <string name="explore_optional">見つける · 任意</string>
+    <string name="home_tail">あなたは、そのままで十分です。</string>
+    <string name="tool_text_your_ex">元恋人へのメッセージ</string>
+    <string name="tool_text_your_ex_sub">ひと呼吸おいて、ふさわしい言葉を</string>
+    <string name="tool_no_contact">ノーコンタクト</string>
+    <string name="tool_no_contact_sub">サポートを受けながら距離をとる</string>
+    <string name="tool_journal">思考ジャーナル</string>
+    <string name="tool_journal_sub">考えを置いておく場所 · CBT</string>
+    <string name="tool_breathe">呼吸する</string>
+    <string name="tool_breathe_sub">60秒、ボタンはひとつ</string>
+    <string name="tool_roadmap">ロードマップ</string>
+    <string name="tool_roadmap_sub">段階：感じる · いま助けになること</string>
+    <string name="tool_portrait">未来の恋人のポートレート</string>
+    <string name="tool_portrait_sub">少しだけ夢を見る時間</string>
+    <string name="tool_portrait_sub_plus">少しだけ夢を見る場所 · 結果は Plus の一部です</string>
+    <string name="tool_findwords">言葉を見つける</string>
+    <string name="tool_findwords_sub">どう返信すればいいかわからないときに</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">予言ではなく、自分を見つめるきっかけ</string>
+    <string name="explore_sub">すべて、あなたのペースで。</string>
+    <string name="explore_goal_prefix">あなたの目標に合わせています：</string>
+    <string name="explore_your_programs">あなたのプログラム</string>
+    <string name="explore_tools">ツール</string>
+    <string name="explore_mind_mood">心と気分</string>
+    <string name="explore_clarity_hidden">いまの目標では「はっきりさせる」プランは隠れています。「あなた」で目標を変えると表示されます。</string>
+    <string name="explore_tail">ここに宿題はありません。</string>
+    <string name="program_active">進行中</string>
+    <string name="program_done_today">今日は完了</string>
+    <string name="program_tonight">今夜</string>
+    <string name="profile_title">あなた</string>
+    <string name="profile_since">%1$s · %2$s から一緒に</string>
+    <string name="profile_stage_line">今は気持ちが先に立っています。いちばんつらい時期ですが、必ず過ぎていきます。</string>
+    <string name="profile_goal">目標：%1$s</string>
+    <string name="profile_change_goal">目標を変える</string>
+    <string name="profile_patterns">あなたのパターン</string>
+    <string name="profile_full_report">詳しいレポート ›</string>
+    <string name="profile_days_of_30">直近30日のうち %1$d 日が連絡なし</string>
+    <string name="profile_to_next">次まであと%1$d</string>
+    <string name="profile_courses">コース</string>
+    <string name="profile_courses_taken">受講したコース</string>
+    <string name="profile_saved">あとで見る</string>
+    <string name="profile_account">アカウント</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">利用中 · Google Play で管理</string>
+    <string name="profile_plus_inactive">未加入 · プランを見る</string>
+    <string name="profile_notifications_sub">静かな時間 22:00–08:00 · 1日1回まで</string>
+    <string name="profile_mydata_sub">書き出し、削除、各ツールが保持する期間</string>
+    <string name="profile_safety">安全のための窓口</string>
+    <string name="profile_safety_sub">人と話す · 地域の相談窓口</string>
+    <string name="profile_support">サポート</string>
+    <string name="profile_tail">セルフケアのためのもので、治療ではありません。</string>
+    <string name="common_continue">つづける</string>
+    <string name="common_n_of_m">%1$d / %2$d</string>
+    <string name="nocontact_h1">あなたは心の平穏を守っています。</string>
+    <string name="nocontact_lede">日数は通算でカウントされます。一度のことで、これまでの歩みが消えることはありません。</string>
+    <string name="nocontact_of_last_30">過去30日間のうち</string>
+    <string name="nocontact_counter_sub">連絡なし · 最長 %1$d 日 · %2$s から</string>
+    <string name="nocontact_legend_free">連絡なし</string>
+    <string name="nocontact_legend_urge">衝動をこらえた</string>
+    <string name="nocontact_legend_contact">連絡あり</string>
+    <string name="nocontact_next">次：%1$d日</string>
+    <string name="nocontact_to_go">あと%1$d</string>
+    <string name="nocontact_next_body">「%1$s」— 連続記録ではなく、合計で数えます。</string>
+    <string name="nocontact_something_happened">何かありましたか？</string>
+    <string name="nocontact_had_urge">衝動があった</string>
+    <string name="nocontact_had_contact">連絡してしまった</string>
+    <string name="nocontact_log_note">どちらでも大丈夫です。記録すると、必要ならSOSツールが開きます。こらえた衝動はあなたのプラスとしてカウントされ、マイナスになることはありません。</string>
+    <string name="nocontact_what_counts">「連絡」に含めるもの</string>
+    <string name="nocontact_rule_profile">相手のプロフィールを見ること</string>
+    <string name="nocontact_rule_note">相手のプロフィールを見ることは、連絡ではなく「衝動」として記録されます。1日目にあなたがそう決めました。</string>
+    <string name="ncs_when_h1">距離をとり始めたのはいつですか？</string>
+    <string name="ncs_when_lede">最後に連絡をとった日です。だいたいで大丈夫 — カウントは通算で、ストップウォッチではありません。</string>
+    <string name="ncs_prev_month">前の月</string>
+    <string name="ncs_next_month">次の月</string>
+    <string name="ncs_today">今日</string>
+    <string name="ncs_yesterday">昨日</string>
+    <string name="ncs_week_ago">1週間前</string>
+    <string name="ncs_month_ago">約1か月前</string>
+    <string name="ncs_dont_remember">覚えていない</string>
+    <string name="ncs_rule_h1">あなたにとって「連絡」とは何ですか？</string>
+    <string name="ncs_rule_lede">あなたのルールです。チェックを外したものは衝動として記録されます — プラスとしてカウントされ、マイナスにはなりません。</string>
+    <string name="rule_messages">メッセージ</string>
+    <string name="rule_calls">電話</string>
+    <string name="rule_meeting">直接会う</string>
+    <string name="rule_reacting">相手の投稿へのリアクション</string>
+    <string name="rule_profile">相手のプロフィールを見ること</string>
+    <string name="rule_profile_hint">多くの人はこれを衝動のままにしています</string>
+    <string name="ncs_rule_note">最初の設定から引き継いでいます。「連絡しない」画面でいつでも変更できます。</string>
+    <string name="ncs_start_counting">カウントを始める</string>
+    <string name="breathe_h1">60秒。ボタンはひとつ。</string>
+    <string name="breathe_ready">準備OK</string>
+    <string name="breathe_well_done">よくがんばりました。</string>
+    <string name="breathe_how_now">今の気分はどうですか？</string>
+    <string name="breathe_left">残り%1$d秒</string>
+    <string name="breathe_start">はじめる</string>
+    <string name="breathe_again">もう一度</string>
+    <string name="breathe_skip">スキップ</string>
+    <string name="breathe_static_version">静止版</string>
+    <string name="breathe_animated_version">アニメーション版</string>
+    <string name="roadmap_retake">撮り直す</string>
+    <string name="roadmap_h1">今いる場所を、動詞で。</string>
+    <string name="roadmap_lede">5つの状態があり、競争ではありません。1日戻ることがあっても普通のことです。</string>
+    <string name="roadmap_here_since">%1$sから</string>
+    <string name="roadmap_feel_body">いまは感情が先に立っています。通知も、思い出も、静けさも、実際より大きく響きます。あなたがおかしいわけではありません。ここがいちばんつらい区間で、必ず過ぎていきます。</string>
+    <string name="roadmap_what_helps">今役立つこと</string>
+    <string name="roadmap_tonight_task">今夜の課題 · 30日間のプラン ›</string>
+    <string name="roadmap_the_path">道のり</string>
+    <string name="roadmap_now">今</string>
+    <string name="roadmap_next">次へ</string>
+    <string name="stage_feel">感じる</string>
+    <string name="stage_feel_sub">衝動を乗り切る。今夜一晩を単位に考えましょう。</string>
+    <string name="stage_understand">理解する</string>
+    <string name="stage_understand_sub">パターンを知る：いつつらくなるのか、自分に何を言い聞かせているのか。</string>
+    <string name="stage_rebuild">立て直す</string>
+    <string name="stage_rebuild_sub">あなたの夜、あなたの場所、あなたの大切な人たち — ひとつずつ取り戻す。</string>
+    <string name="stage_grow">成長する</string>
+    <string name="stage_grow_sub">次に望むことと、受け入れないことを知る。</string>
+    <string name="stage_open">ひらく</string>
+    <string name="stage_open_sub">新しい誰かを迎える余裕を — あなたの条件で。</string>
+    <string name="stage_feel_line">今は気持ちが先に立っています。いちばんつらい時期ですが、必ず過ぎていきます。</string>
+    <string name="stage_understand_line">パターンが見えはじめています — いつつらくなるのか、自分に何を言い聞かせているのか。</string>
+    <string name="stage_rebuild_line">あなたの夜、あなたの場所、あなたの大切な人たちが、ひとつずつ戻ってきています。</string>
+    <string name="stage_grow_line">次は何を望むのか — そして何を受け入れないのかが、わかってきています。</string>
+    <string name="stage_open_line">あなたの条件で、あなたのペースで、新しい誰かを迎える余裕があります。</string>
+    <string name="roadmap_attachment">愛着のレンズ</string>
+    <string name="roadmap_hypothesis">仮説</string>
+    <string name="roadmap_attachment_body">あなたの答えは不安寄りです。静かになると安心を求めたくなる。それは型であって欠点ではありません。そして、どの課題を先に出すかを決めています。</string>
+    <string name="roadmap_how_we_read">これをどう読んでいるか ›</string>
+    <string name="roadmap_talk_human">人に相談する ›</string>
+    <string name="milestones_h1">通算でカウント。</string>
+    <plurals name="milestones_lede">
+        <item quantity="other">これまでに連絡なしの日が %1$d 日。つまずいた日はカウントが一日止まるだけで、ゼロには戻りません。</item>
+    </plurals>
+    <string name="milestones_next">次：%1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="other">%2$d 日中 %1$d 日 · あなたのペースであと %3$d 日ほど</item>
+    </plurals>
+    <string name="milestones_tail">バッジが取り上げられることはありません。</string>
+    <string-array name="milestone_copy">
+        <item>どんな道も、ひとつの選択から始まります。</item>
+        <item>まるまる一週間、自分を選びました。</item>
+        <item>できるのだと、自分自身に証明しています。</item>
+        <item>まるまる一か月を、自分の回復に使いました。</item>
+        <item>衝動ではなく、落ち着いた頭で応えることを学んでいます。</item>
+        <item>回復が毎日の一部になってきました。</item>
+        <item>これからのための、より強い土台ができました。</item>
+        <item>続けてきたことが、揺らがない力になりました。</item>
+        <item>一年、自分を選び続けました。ここまで来たのです。</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="other">%1$d 日</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s 通算でカウントされるので、この節目はずっとあなたのものです。</string>
+    <string name="milestone_since_day1">1日目から</string>
+    <string name="milestone_next_line">次は %1$s · あなたのペースで %2$d 日。</string>
+    <string name="milestone_keep_going">続ける</string>
+    <string name="milestone_share">シェアする（相手に関する数字は含みません）</string>
+    <string name="programs_h1">1日ひとつ、小さなタスクを。</string>
+    <string name="programs_lede">各プログラムがホームにタスクをひとつ届けます。タスクはここ、プログラムの中で始めます。</string>
+    <string name="programs_active">進行中</string>
+    <string name="programs_slots">%2$d 枠中 %1$d</string>
+    <string name="programs_tonight_prefix">今夜：</string>
+    <string name="programs_paused">休止中</string>
+    <string name="programs_resume">再開する</string>
+    <string name="programs_start">プログラムを始める</string>
+    <string name="programs_tail">同時に進められるのは最大3つ。少なくても大丈夫です。</string>
+    <string name="pd_why">なぜ役立つのか</string>
+    <string name="pd_how">やり方</string>
+    <string name="pd_start">はじめる · %1$d 分</string>
+    <string name="pd_not_tonight">今夜はやめておく</string>
+    <string name="course_about">概要</string>
+    <string name="course_steps">ステップ</string>
+    <string name="course_continue_step">続ける · ステップ%1$d</string>
+    <string name="lesson_done_next">完了 · 次のステップ</string>
+    <string name="ntf_h1">1日1回、夜には送りません。</string>
+    <string name="ntf_lede">これが初期設定です。もっと減らすこともできます。「継続記録が途切れそうです」といった通知は送りません — そもそも途切れる記録はありません。</string>
+    <string name="ntf_quiet_hours">おやすみ時間</string>
+    <string name="ntf_quiet_sub">この時間帯には何も届きません — 毎日のタスクも含めて</string>
+    <string name="ntf_from">開始</string>
+    <string name="ntf_until">終了</string>
+    <string name="ntf_quiet_note">あなたがいちばんつらい時間帯は 22:00–23:59 で、この設定でカバーされています。ピークはパターンレポートから。</string>
+    <string name="ntf_what_you_get">届く通知</string>
+    <string name="ntf_task">今夜のタスク</string>
+    <string name="ntf_task_sub">1行だけ、21:30 に · 進行中のプログラムから</string>
+    <string name="ntf_checkin">気分記録のリマインダー</string>
+    <string name="ntf_checkin_sub">20:00 までにアプリを開かなかったときだけ</string>
+    <string name="ntf_milestones">節目</string>
+    <string name="ntf_milestones_sub">通算の節目に達したとき</string>
+    <string name="ntf_coach">コーチのメモ</string>
+    <string name="ntf_coach_sub">あなたのパターンについての週1回のメモ、日曜の朝に</string>
+    <string name="ntf_offers">お得なお知らせ</string>
+    <string name="ntf_offers_sub">Plusの割引。初期設定はオフです。</string>
+    <string name="ntf_cap_note">上限：1日1件まで、先に来たものを優先します。節目の通知は上限に含まれません。</string>
+    <string name="ntf_tail">すべてオフにしても、Lovenceはそのまま使えます。</string>
+    <string name="md_h1">保存するデータと、その期間。</string>
+    <string name="md_lede">ここから下はすべてあなたのものです。書き出す、保持期間を短くする、削除する。ツールごとでも、まとめてでも。</string>
+    <string name="md_per_tool">ツールごと</string>
+    <string name="md_tool_note">ツールをタップすると、保持期間を短くしたり、中身を消したりできます。</string>
+    <string name="md_tool_journal">思考の記録</string>
+    <string name="md_tool_journal_sub">%1$d 件 · 削除するまで残ります</string>
+    <string name="md_tool_letters">送らない手紙（SOS）</string>
+    <string name="md_tool_letters_sub">%1$d 通 · 誰にも送られません</string>
+    <string name="md_tool_letters_sub_draft">%1$d 通、下書き 1 通 · 誰にも送られません</string>
+    <string name="md_tool_reasons">理由（なぜ終わったのか）</string>
+    <string name="md_tool_reasons_sub">%1$d 件 · つらい夜に表示されます</string>
+    <string name="md_tool_screenshots">会話のスクリーンショット（言葉を見つける）</string>
+    <string name="md_tool_screenshots_sub">処理後に削除されます</string>
+    <string name="md_tool_palm">手のひらの写真</string>
+    <string name="md_tool_palm_sub">読み取り後に削除。テキストだけ残ります</string>
+    <string name="md_tool_mood">気分とチェックイン</string>
+    <string name="md_tool_mood_sub">パターンのレポートのもとになります</string>
+    <string name="md_tool_nocontact">連絡なしの記録</string>
+    <string name="md_tool_nocontact_sub">日数、衝動、連絡 — 数だけ</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d 日、衝動 %2$d 回、連絡 %3$d 回 — 数だけ</string>
+    <string name="md_kept_forever">ずっと</string>
+    <string name="md_kept_not">保存しません</string>
+    <string name="md_kept_text_only">テキストのみ</string>
+    <string name="md_kept_12_months">12 か月</string>
+    <string name="md_export_subject">Lovence のエクスポート</string>
+    <string name="cd_d1_title">送りたい気持ちが、なぜこんなに強いのか。</string>
+    <string name="cd_d1_sub">理解のための小休止 · 2 分</string>
+    <string name="cd_d1_p1">別れのあと、あるいは曖昧な関係が終わったあと、脳は慣れていた注目や連絡、小さなごほうびを待ち続けます。それが消えると、その落差が墜落のように感じられます。</string>
+    <string name="cd_d1_p2">プロフィールを見てしまう、送りたくなる。ほとんど自動的に思えるのは、そのためです。</string>
+    <string name="cd_d1_p3">その気持ちが通り過ぎるために、行動に移す必要はありません。</string>
+    <string-array name="cd_d1_tags">
+        <item>寂しがっているか知りたい</item>
+        <item>見るのをやめたい</item>
+        <item>大丈夫でいたい</item>
+    </string-array>
+    <string name="cd_d2_title">記憶を置きなおす。</string>
+    <string name="cd_d2_sub">現実の確認 · ひとつずつ</string>
+    <string name="cd_d2_lede">頭はいい場面だけを繰り返し、痛かったところを切り落とします。ひとつずつ、本来の場所に置きましょう。</string>
+    <string-array name="cd_memories">
+        <item>日曜の朝</item>
+        <item>私の冗談に笑ってくれたこと</item>
+        <item>誰かの特別な人でいること</item>
+        <item>返事を何時間も待つこと</item>
+        <item>「重い」と言われたこと</item>
+    </string-array>
+    <string name="cd_d3_title">言えたらよかったことを、全部書く。</string>
+    <string name="cd_d3_sub">手放す手紙 · 送られません。気持ちに安全な置き場をつくります。</string>
+    <string name="cd_d4_title">やり直したい瞬間。</string>
+    <string name="cd_d4_sub">自分を責めるためではなく、次はどうするかを見るために。</string>
+    <string name="cd_d4_ph1">六通続けて送ってしまった夜…</string>
+    <string name="cd_d4_ph2">深夜までに返事を求めたこと</string>
+    <string name="cd_d4_ph3">傷ついたと一度だけ伝えて、スマホを置く</string>
+    <string name="cd_d14_title">一日目の自分への手紙。</string>
+    <string name="cd_d14_sub">一日目のあなたに、何を知っておいてほしいですか。</string>
+    <string name="cd_d14_example">まだ私のことを考えているか知りたい</string>
+    <string name="common_tonight">今夜</string>
+    <string name="common_today">今日</string>
+    <string name="cr_line_respond">いまの返し方</string>
+    <string name="cr_line_accept_no">もし断られたら</string>
+    <string name="cr_line_reason">いちばんの理由</string>
+    <string name="cr_note_respect">それを尊重することも、手放すことの一部です。</string>
+    <string name="cr_note_reaching_out">動いているのはあなたです。</string>
+    <string name="cr_note_loop">まず抜け出すのは、その輪からです。</string>
+    <string name="cr_note_four_days">計画の四日間が、まずここに使われます。</string>
+    <string name="cq_q1">別れてどれくらいですか。</string>
+    <string-array name="cq_q1_options">
+        <item>一週間以内</item>
+        <item>1〜4 週間前</item>
+        <item>1〜3 か月前</item>
+        <item>3 か月以上前</item>
+    </string-array>
+    <string name="cq_q2">どちらから終わりにしましたか。</string>
+    <string-array name="cq_q2_options">
+        <item>相手から</item>
+        <item>私から</item>
+        <item>二人で決めた</item>
+        <item>複雑です</item>
+    </string-array>
+    <string name="cq_q3">いちばんの理由は何でしたか。</string>
+    <string name="cq_q3_sub">最初に浮かんだもので。</string>
+    <string-array name="cq_q3_options">
+        <item>問題が手に負えなくなった</item>
+        <item>どちらかが近さを感じなくなった</item>
+        <item>信頼が壊れた</item>
+        <item>求めるものが違った</item>
+        <item>勢いで終わってしまった</item>
+        <item>もうよくわかりません</item>
+        <item>ほかの理由</item>
+    </string-array>
+    <string name="cq_q4">あれから、あなたの中で何が変わりましたか。</string>
+    <string name="cq_q4_sub">当てはまるものをすべて。</string>
+    <string-array name="cq_q4_options">
+        <item>まだこの関係を望んでいると気づいた</item>
+        <item>寂しいけれど戻るのは迷う</item>
+        <item>問題の見え方が変わった</item>
+        <item>罪悪感がある</item>
+        <item>いちばん強いのは孤独</item>
+        <item>正しい選択だったのか考えてしまう</item>
+    </string-array>
+    <string name="cq_q5">別れてから何がありましたか。</string>
+    <string-array name="cq_q5_options">
+        <item>何度も連絡した</item>
+        <item>もう一度のチャンスを求めた</item>
+        <item>よりを戻してまた別れた</item>
+        <item>会った、または関係を持った</item>
+        <item>相手から連絡がきた</item>
+        <item>穏やかに話せた</item>
+        <item>お互い距離を置いた</item>
+        <item>何もない — 連絡していない</item>
+    </string-array>
+    <string name="cq_q6">いま、どんなふうに返ってきますか。</string>
+    <string-array name="cq_q6_options">
+        <item>温かく、本当に関心がある</item>
+        <item>普通 — 相手からのこともある</item>
+        <item>返事はくるが、送るのは私</item>
+        <item>冷たい、距離がある</item>
+        <item>無視される</item>
+        <item>そっとしておいてと言われた</item>
+        <item>返事が来なくなった</item>
+        <item>自分から連絡しないと決めた</item>
+    </string-array>
+    <string name="cq_q7">いま、何を望んでいますか。</string>
+    <string-array name="cq_q7_options">
+        <item>関係を取り戻すこと</item>
+        <item>一度、穏やかに話すこと</item>
+        <item>謝ること</item>
+        <item>まだ可能性があるか知ること</item>
+        <item>区切りをつけること</item>
+        <item>考えるのをやめること</item>
+    </string-array>
+    <string name="cq_q8">戻る気はないと言われたら、受け止められますか。</string>
+    <string name="cq_q8_sub">正直な答えを。提案する内容が変わります。</string>
+    <string-array name="cq_q8_options">
+        <item>はい、つらくても</item>
+        <item>たぶん。でもきついと思う</item>
+        <item>わかりません</item>
+        <item>いいえ、まだ試すと思う</item>
+    </string-array>
+    <string name="cq_q9">健やかな関係になるには、何が変わる必要がありますか。</string>
+    <string name="cq_q9_sub">あなたの言葉で。</string>
+    <string name="cdf_day_eyebrow">%1$d 日目 · %2$s</string>
+    <string name="cdf_commitment_line">%1$s のときは、%2$s。</string>
+    <string-array name="cp_phase_heads">
+        <item>1〜4 日目 · 輪を断つ。</item>
+        <item>5〜9 日目 · はっきり見る。</item>
+        <item>10〜14 日目 · 選ぶ。</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>見つめるあいだは連絡しない。本当の別れに向き合い、自分の側を認める。</item>
+        <item>現実の確認、相互性、自分の意図。</item>
+        <item>沈黙に耐える。まだ望むなら一通だけ。答えを追いかけない。</item>
+    </string-array>
+    <string name="cl_phase_break">輪を断つ。</string>
+    <string name="cl_phase_see">はっきり見る。</string>
+    <string name="cl_phase_choose">選ぶ。</string>
+    <string-array name="cl_yes_no">
+        <item>はい</item>
+        <item>いいえ</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>はい</item>
+        <item>わかりません</item>
+        <item>いいえ</item>
+    </string-array>
+    <string name="cl_d1_title">連絡の輪を断つ</string>
+    <string name="cl_d1_sub">送りたい気持ちが、なぜこんなに強いのか</string>
+    <string name="cl_d2_title">本当の別れに向き合う</string>
+    <string name="cl_d3_title">愛か、恐れか</string>
+    <string name="cl_d4_title">自分の側を認める</string>
+    <string name="cl_d5_title">境界を尊重する</string>
+    <string name="cl_d5_q1">距離を置きたい、連絡をやめてほしいと言われましたか。</string>
+    <string-array name="cl_d5_q1_options">
+        <item>はい</item>
+        <item>いいえ</item>
+        <item>わかりません</item>
+    </string-array>
+    <string name="cl_d5_q2">いまブロックされていますか。</string>
+    <string name="cl_d5_q3">関係は終わりだと、はっきり言われましたか。</string>
+    <string-array name="cl_d5_q3_options">
+        <item>はい</item>
+        <item>いいえ</item>
+        <item>はっきりしなかった</item>
+    </string-array>
+    <string name="cl_d5_insight">不安は確かさを欲しがります。</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>拒絶と不確かさは拒絶への敏感さを強め、答えが今すぐ必要なものに思わせます。</item>
+        <item>頭はこう言うかもしれません。「あとひとつ説明できれば…」</item>
+        <item>けれど、もう一通で相互の関心は生まれません。境界は、あなたが解くべき問題ではありません。</item>
+    </string-array>
+    <string name="cl_d5_done">5 日目を終えました</string>
+    <string name="cl_d5_done_body">境界がどこにあるかを知ることが、それを尊重する最初の一歩です。</string>
+    <string name="cl_d6_title">変化を具体にする</string>
+    <string name="cl_d6_insight">「変わるから」は計画ではありません。</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>本当の変化は具体的です。</item>
+        <item>まるで別人になると約束するのではなく、同じ状況が来たときに実際に何をするかを決めましょう。</item>
+    </string-array>
+    <string name="cl_d6_done">6 日目を終えました</string>
+    <string name="cl_d6_done_body">「変わるから」を、実際にやり方を変えられる何かにしました。</string>
+    <string name="cl_d7_title">はじめての現実の確認</string>
+    <string name="cl_d7_q1">いまもこの関係そのものを取り戻したいですか。</string>
+    <string name="cl_d7_q2">考えを変えさせようとせずに「いいえ」を受け止められますか。</string>
+    <string name="cl_d7_insight">距離は、寂しがらせるための手ではありません。</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>連絡を絶つと、感情が落ち着く時間ができ、関係がはっきり見えてきます。</item>
+        <item>目的は「どうすれば戻ってくるか」ではありません。</item>
+        <item>「次の決断を、慌てずにできるか」です。</item>
+    </string-array>
+    <string name="cl_d7_done">7 日目を終えました</string>
+    <string name="cl_d7_done_body">一週間。望みではなく、実際に変わったものが見えてきました。</string>
+    <string name="cl_d8_title">相互性を見る</string>
+    <string name="cl_d8_q1">別れてから、相手は…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>先に連絡してきた</item>
+        <item>私の近況を尋ねた</item>
+        <item>会話を続けた</item>
+        <item>会おうと言った</item>
+        <item>温かく返した</item>
+        <item>短く返した</item>
+        <item>無視した</item>
+        <item>連絡しないでと言った</item>
+    </string-array>
+    <string name="cl_d8_insight">希望は気持ち。相互性は行動です。</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>曖昧な関係のあとは特にそうです。不確かさ自体が、つながりを異様に強く感じさせます。</item>
+        <item>「本当はまだ好きなのでは」と問う代わりに\n見てください。誰が先に動く？ 誰が尋ねる？ 誰が予定を立てる？ 誰がつながりを保つ？</item>
+        <item>相互の関心は、いずれ行動に表れます。</item>
+    </string-array>
+    <string name="cl_d8_done">8 日目を終えました</string>
+    <string name="cl_d8_done_body">希望で答えを手に入れようとせず、行動を読むことを学んでいます。</string>
+    <string name="cl_d9_title">意図を確かめる</string>
+    <string name="cl_d9_q1">なぜ連絡したいのですか。</string>
+    <string-array name="cl_d9_q1_options">
+        <item>もう一度つながりたい</item>
+        <item>謝りたい</item>
+        <item>区切りが必要</item>
+        <item>寂しがっているか知りたい</item>
+        <item>もう一度チャンスがほしい</item>
+        <item>相手から連絡がきた</item>
+    </string-array>
+    <string name="cl_d9_q2">読んだあと、相手に何を感じてほしいですか。</string>
+    <string-array name="cl_d9_q2_options">
+        <item>安心して返せる</item>
+        <item>興味</item>
+        <item>愛情</item>
+        <item>罪悪感</item>
+        <item>私を失う怖さ</item>
+        <item>わかってもらえた感じ</item>
+    </string-array>
+    <string name="cl_d9_q3">読まれて、返事がなくても大丈夫ですか。</string>
+    <string name="cl_d9_insight">穏やかに見えるメッセージでも、圧になることがあります。</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>圧は、罪悪感や感情の取引、あなたの気持ちの責任を相手に負わせることから生まれます。</item>
+        <item>安全な試みは、ひとつの可能性に場所を残します。相手は戻らないことを選べる、という可能性です。</item>
+    </string-array>
+    <string name="cl_d9_done">9 日目を終えました</string>
+    <string name="cl_d9_done_body">いま意図を確かめることが、送ったあとの後悔を減らします。</string>
+    <string name="cl_d10_title">沈黙に耐える</string>
+    <string name="cl_d10_timer">90 秒、何もしないでください。</string>
+    <string name="cl_d10_timer_sub">居心地の悪さを、直そうとせずそのままにしておきます。</string>
+    <string name="cl_d10_q1">居心地の悪さを、どこで強く感じますか。</string>
+    <string-array name="cl_d10_q1_options">
+        <item>胸</item>
+        <item>お腹</item>
+        <item>喉</item>
+        <item>全身</item>
+        <item>わかりません</item>
+    </string-array>
+    <string name="cl_d10_q2">連絡せずに衝動をやり過ごすには、何が助けになりますか。</string>
+    <string name="cl_d10_q2_sub">実際にやることを選んでください。</string>
+    <string-array name="cl_d10_q2_options">
+        <item>スマホを遠ざける</item>
+        <item>散歩に出る</item>
+        <item>音楽をかける</item>
+        <item>代わりに友だちに連絡する</item>
+        <item>「送らない手紙」に書く</item>
+        <item>SOS を開く</item>
+        <item>シャワーを浴びる</item>
+        <item>確認せずに眠る</item>
+    </string-array>
+    <string name="cl_d10_insight">沈黙は情報の空白をつくります。脳は空白が苦手です。</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>大切な相手から返事がないと、不確かさが反すうを呼びます。何度も確認し、分析し、理由を想像してしまう。</item>
+        <item>もう一通の返事は、その不安を一時的に静めるだけです。</item>
+        <item>わからないまま居られるようになると、主導権が戻ってきます。</item>
+    </string-array>
+    <string name="cl_d10_done">10 日目を終えました</string>
+    <string name="cl_d10_done_body">大丈夫でいるために返事を必要とせず、沈黙を越えました。</string>
+    <string name="cl_d11_title">準備はできていますか</string>
+    <string name="cl_d11_q1">連絡しないでほしいと言われましたか。</string>
+    <string name="cl_d11_q2">ブロックされていますか。</string>
+    <string name="cl_d11_q3">返事がなくても受け止められますか。</string>
+    <string name="cl_d11_q4">はっきり「いいえ」と言われても受け止められますか。</string>
+    <string name="cl_d11_q5">一通で止められますか。</string>
+    <string name="cl_d11_q6">つながるために送りますか。それとも不安を静めるためですか。</string>
+    <string-array name="cl_d11_q6_options">
+        <item>つながるため</item>
+        <item>主に楽になるため</item>
+        <item>わかりません</item>
+    </string-array>
+    <string name="cl_d11_insight">準備ができているとは、怖くないという意味ではありません。</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>特定の返事がなくても大丈夫でいられる状態で連絡できる、という意味です。</item>
+        <item>もう一度つながるには、二人ともがそれを自由に選べる必要があります。</item>
+    </string-array>
+    <string name="cl_d11_done">11 日目を終えました</string>
+    <string name="cl_d11_done_body">連絡する準備ができているかどうか、正直にわかりました。</string>
+    <string name="cl_d12_title">一通だけ。それで終わり。</string>
+    <string name="cl_d12_sub">1〜11 日目がいまも「はい」と言う場合にかぎり</string>
+    <string name="cl_d12_done">12 日目を終えました</string>
+    <string name="cl_d12_done_body">この日がどう転んでも、あなたの分は終わりました。</string>
+    <string name="cl_d13_title">答えを追いかけない</string>
+    <string name="cl_d13_q1">何がありましたか。</string>
+    <string-array name="cl_d13_q1_options">
+        <item>温かい返事がきた</item>
+        <item>そっけない返事がきた</item>
+        <item>冷たい返事がきた</item>
+        <item>連絡は望まないと言われた</item>
+        <item>返事はない</item>
+    </string-array>
+    <string name="cl_d13_insight">頭は、手がかりを答えに変えたがります。</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>別れのあと、とくに曖昧な関係のあとは、小さな合図が実際よりずっと大きく見えます。</item>
+        <item>どうしてこんなに遅いの。なぜあの絵文字。どうして私のことは何も聞かないの。</item>
+        <item>不確かさを消そうとする脳の働きです。手がかりではなく、パターンを見てください。</item>
+    </string-array>
+    <string name="cl_d13_done">13 日目を終えました</string>
+    <string name="cl_d13_done_body">もっとはっきりした答えを追わず、状況を読みました。</string>
+    <string name="cl_d14_title">この先を選ぶ</string>
+    <string name="clr_d3_fear_title">失う怖さ</string>
+    <string name="clr_d3_fear_p1">あなたを引き戻しているのは、その人への愛よりも、手放すことが何を意味するかへの怖さに見えます。ひとりになること、やり直すこと、思い描いた未来を失うこと。</string>
+    <string name="clr_d3_love_title">情緒的な結びつき</string>
+    <string name="clr_d3_love_p1">取り戻したい理由には、本物の愛とつながりがあります。ただ、結びつきは脅かされたときにこそ強くなりがちです。結びつきだけでなく、関係そのものが機能していたかを確かめる価値があります。</string>
+    <string name="clr_d3_mixed_title">愛と怖さが混ざっています</string>
+    <string name="clr_d3_mixed_p1">いまは両方がほぼ同じ強さで引いています。本物の愛と、失うことへの怖さ。これからの数日は、それをほどくためにあります。</string>
+    <string name="clr_d5_clear_title">境界ははっきりしています。</string>
+    <string name="clr_d5_clear_p1">もう一度送っても、近づきは生まれません。いまの敬意ある一歩は、距離を差し出すことです。</string>
+    <string name="clr_d5_open_title">連絡を禁じる明確な線はありません。</string>
+    <string name="clr_d5_open_p1">いますぐ送るべきという意味ではありません。連絡が二人にとって健やかかどうか、決める時間はまだあります。</string>
+    <string name="clr_d8_strong_title">相互性のはっきりした兆し</string>
+    <string name="clr_d8_strong_p1">言葉だけでなく行動に表れています。先に動き、尋ね、関わっています。</string>
+    <string name="clr_d8_low_title">いまは相互性が乏しい</string>
+    <string name="clr_d8_low_p1">いま見えているものは相互の関心には見えません。これは情報であって、あなたへの評価ではありません。</string>
+    <string name="clr_d8_mixed_title">入り混じった合図</string>
+    <string name="clr_d8_mixed_p1">関わりはありますが、はっきりした相互性と読むにはまだ安定していません。</string>
+    <string name="clr_d9_pressure_title">メッセージで決心が変わると期待しているかもしれません。</string>
+    <string name="clr_d9_pressure_p1">書く前に気づいておく価値があります。考えを変えさせるための一通は、相手に安全には届きません。</string>
+    <string name="clr_d9_connection_title">つながりを求めています。</string>
+    <string name="clr_d9_connection_p1">多くの場合より、健やかな出発点です。</string>
+    <string name="clr_d9_reassurance_title">まだ安心がほしいのかもしれません。</string>
+    <string name="clr_d9_reassurance_p1">別れのあとなら自然なことです。いま本当に必要なものについて、自分に正直でいてください。</string>
+    <string name="clr_d11_ready_title">敬意ある一度の試みに、準備ができているかもしれません。</string>
+    <string name="clr_d11_ready_p1">準備とは怖くないことではなく、特定の返事がなくても大丈夫でいられる状態で連絡できることです。</string>
+    <string name="clr_d11_notready_title">まだ連絡する準備はできていません。</string>
+    <string name="clr_d11_notready_boundary">距離を求められたか、ブロックされています。これは迂回するものではなく、はっきりした合図です。</string>
+    <string name="clr_d11_notready_silence">沈黙はまだ、あなたが直すべきもののように感じられています。</string>
+    <string name="clr_d12_hold_title">送らないことも、ひとつの選択</string>
+    <string name="clr_d12_hold_boundary">いまは連絡が歓迎されないという明確な合図があります。送ることは近づきではなく、すでに引かれた線を越えることになります。</string>
+    <string name="clr_d12_hold_notready">どんな返事が来ても大丈夫、とまではなっていません。その準備の前に送ると、たいてい明確さではなく不安が増えます。</string>
+    <string name="clr_d12_hold_p2">機を待つのは逃げではありません。自分の不安を鎮めるために送った一通は、相手には穏やかに届きません。</string>
+    <string name="clr_d12_send_title">一通だけ。それで終わり。</string>
+    <string name="clr_d12_send_p1">一通だけ送ってください。すぐに電話しない。追加の説明を送らない。なぜ返事がないのか尋ねない。決める余白を残してください。</string>
+    <string name="clr_d12_msg_apology">こんにちは、[お名前]。あのとき起きたことを考えて、あなたを傷つけたとわかりました。返事は期待していませんし、急かすつもりもありません。ただ心から謝り、自分の側を引き受けたかっただけです。</string>
+    <string name="clr_d12_msg_they_first">こんにちは。連絡をありがとう。声を聞けてうれしいです。私も考える時間がありました。急がず、穏やかに話すことには前向きです。</string>
+    <string name="clr_d12_msg_default">こんにちは、[お名前]。あのとき起きたことと、自分の側について考える時間を取りました。急かすつもりも、気持ちを変えさせるつもりもありません。いつか話してもいいと思えたら、私はいつでも。そうでなければ、理解して尊重します。</string>
+    <string name="clr_d12_send_p3">送るということは、そのあと何が起きるかの主導権を手放すということです。あなたの分は、送った時点で終わります。</string>
+    <string name="clr_d13_warm_title">つながりに応えています。</string>
+    <string name="clr_d13_warm_p1">関係の話にすぐ飛び込まないでください。</string>
+    <string name="clr_d13_neutral_title">返事はありましたが、意図はまだはっきりしません。</string>
+    <string name="clr_d13_neutral_p1">近さをつくろうとせず、相手のペースに合わせてください。</string>
+    <string name="clr_d13_cold_title">返し方は、もっと距離が必要だと伝えています。</string>
+    <string name="clr_d13_cold_p1">冷たい返事を温かい返事に変えようとしないでください。</string>
+    <string name="clr_d13_no_title">はっきりした答えをもらいました。</string>
+    <string name="clr_d13_no_p1">それを尊重することが、次の一歩です。</string>
+    <string name="clr_d13_silence_title">沈黙も情報です。</string>
+    <string name="clr_d13_silence_p1">はっきりさせるために、もう一通送らないでください。</string>
+    <string name="clr_d14_warm_title">ゆっくり進む</string>
+    <string name="clr_d14_warm_p1">相互の関心の兆しがあります。前の関係に駆け戻らないでください。健やかなものが育つかどうかは、お互いの行動が示します。</string>
+    <string name="clr_d14_warm_cta">慎重に続ける</string>
+    <string name="clr_d14_neutral_title">行動に明確さをつくらせる</string>
+    <string name="clr_d14_neutral_p1">つながりはまだ不確かです。相手のペースに合わせ、関係の話を急がないでください。</string>
+    <string name="clr_d14_neutral_cta">時間をかける</string>
+    <string name="clr_d14_cold_title">余白をつくる</string>
+    <string name="clr_d14_cold_p1">いま近づきはないと、返事が伝えています。誰かを説得する必要はありません。</string>
+    <string name="clr_d14_cold_cta">一歩引く</string>
+    <string name="clr_d14_no_title">答えを尊重する</string>
+    <string name="clr_d14_no_p1">望んだ答えではなくても、はっきりしました。もう一度こちらから連絡しないでください。</string>
+    <string name="clr_d14_no_cta">前へ進む</string>
+    <string name="clr_d14_silence_title">二通目を送らない</string>
+    <string name="clr_d14_silence_p1">返事がないことも情報です。もう一つの答えを探すより、10 日目に作った計画に戻ってください。</string>
+    <string name="clr_d14_silence_cta">計画を開く</string>
+    <string-array name="je_triggers">
+        <item>見かけた</item>
+        <item>連絡がきた</item>
+        <item>寂しくなった</item>
+        <item>プロフィールを見た</item>
+        <item>ほかのこと</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>さみしい</item>
+        <item>不安</item>
+        <item>かなしい</item>
+        <item>怒り</item>
+        <item>希望</item>
+        <item>打ちのめされた</item>
+    </string-array>
+    <string name="je_situation_placeholder">深夜にオンラインなのを見た…</string>
+    <string name="je_thought_placeholder">新しい誰かと話している。</string>
+    <string name="safety_detail_us_988">988 に電話またはメッセージ · 24 時間 · 英語とスペイン語</string>
+    <string name="safety_detail_us_ctl">741741 に HOME と送信 · 訓練を受けた相談員が応じます</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 88788 に START と送信 · 相手といて安全でないと感じるとき</string>
+    <string name="safety_detail_ca_988">988 に電話またはメッセージ · 24 時間 · 英語とフランス語</string>
+    <string name="safety_detail_gb_samaritans">116 123 に電話 · 無料、24 時間</string>
+    <string name="safety_detail_gb_shout">85258 に SHOUT と送信 · 無料、24 時間</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · 無料、24 時間</string>
+    <string name="safety_detail_ie_samaritans">116 123 に電話 · 無料、24 時間</string>
+    <string name="safety_detail_ie_text">50808 に HELLO と送信 · 無料、24 時間</string>
+    <string name="safety_detail_au_lifeline">13 11 14 に電話 · 24 時間</string>
+    <string name="safety_detail_au_respect">1800 737 732 · 家庭内・家族間・性暴力</string>
+    <string name="safety_detail_nz_1737">1737 に電話またはメッセージ · 無料、24 時間</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · 無料、24 時間</string>
+    <string name="md_coach">コーチ</string>
+    <string name="md_coach_body">コーチが覚えているのは上に挙げたものだけです。何も販売されません。返答を書いているのは当社の AI 提供事業者で、あなたの言葉をモデルの学習には使いません。</string>
+    <string name="md_how_ai_works">AI のしくみ ›</string>
+    <string name="md_actions">操作</string>
+    <string name="md_export">すべて書き出す</string>
+    <string name="md_export_sub">読める形式のファイルを、数分でメールに送ります</string>
+    <string name="md_delete_all">すべてのデータを削除</string>
+    <string name="md_delete_all_sub">アカウントも削除されます。2回確認します。元に戻せません。</string>
+    <string name="md_privacy">プライバシーポリシー · %1$s 更新</string>
+    <string name="md_read">読む ›</string>
+    <string name="safety_quick_exit">すぐに閉じる</string>
+    <string name="safety_h1">今夜、ひとりで抱えこまなくていいのです。</string>
+    <string name="safety_lede">Lovenceはセルフケアのためのもので、治療ではありません。ここにいるのは実在の人たちで、無料で、今も対応しています。</string>
+    <string name="safety_right_now">今すぐ · %1$s</string>
+    <string name="safety_text">テキスト</string>
+    <string name="safety_call">電話</string>
+    <string name="safety_danger">差し迫った危険がある場合は、%1$sに電話してください。</string>
+    <string name="safety_danger_local">差し迫った危険がある場合は、お住まいの地域の緊急通報番号に電話してください。</string>
+    <string name="safety_right_now_anywhere">今すぐ</string>
+    <string name="safety_directory">相談窓口を探す</string>
+    <string name="safety_directory_sub">無料・秘密厳守の相談窓口の世界的な一覧 · findahelpline.com</string>
+    <string name="safety_open">ひらく</string>
+    <string name="safety_choose_country">国を選ぶ</string>
+    <string name="safety_other_country">その他の国</string>
+    <string name="safety_friend_draft">ねえ — 今夜はちょっとつらくて。都合のいいときに電話かメッセージもらえる？</string>
+    <string name="safety_change_country">ここではない？ 国を変える ›</string>
+    <string name="safety_someone">あなたを知っている人</string>
+    <string name="safety_text_friend">友人にメッセージする</string>
+    <string name="safety_text_friend_sub">正直な一文を下書きします。送るかどうかはあなた次第</string>
+    <string name="safety_therapist">セラピストを探す</string>
+    <string name="safety_therapist_sub">相談先リスト、所得に応じた料金の選択肢</string>
+    <string name="safety_breathe">1分間、一緒に呼吸しましょう</string>
+    <string name="journal_h1">考えを置いておく場所をつくりましょう。</string>
+    <string name="journal_lede">状況 → 考え → 気持ち → 捉え直し。約3分で、ジャーナルが覚えていてくれます。</string>
+    <string name="journal_lede_empty">状況 → 考え → 気持ち → 捉え直し。約3分。</string>
+    <string name="journal_whats_on_mind">今、何を考えていますか？</string>
+    <string name="journal_new_entry">新しい記録</string>
+    <string name="journal_coach_note">コーチが以前書いたこととつなげます。アカウントの外には何も出ません。</string>
+    <string name="journal_this_week">今週</string>
+    <string name="journal_n_entries">%1$d件の記録</string>
+    <string name="journal_entries">記録</string>
+    <string name="journal_all_n">%1$d 件すべて ›</string>
+    <string name="journal_thought_label">考え：</string>
+    <string name="journal_reframe_label">捉え直し：</string>
+    <string name="journal_empty_h">まだ何もありません — それでいいのです。</string>
+    <string name="journal_empty_sub">最初の記録は、たいていその夜いちばん大きな考えです。3〜4件書くとパターンが見えてきます。</string>
+    <string name="journal_private_lead">はじめから非公開です。</string>
+    <string name="journal_private_body">記録はあなたのアカウントに残ります。コーチは映し返すためだけに読みます。「マイデータ」でいつでも好きなものを削除できます。</string>
+    <string name="journal_write_first">最初の記録を書く</string>
+    <string name="journal_not_now_breathe">今はやめて — ただ呼吸する</string>
+    <string name="je_step1">1 · 状況</string>
+    <string name="je_step2">2 · 考え</string>
+    <string name="je_step3">3 · 気持ち</string>
+    <string name="je_step4">4 · 捉え直し</string>
+    <string name="je_step5">5 · 振り返り</string>
+    <string name="je_saved">保存済み</string>
+    <string name="je_t1">何がありましたか？</string>
+    <string name="je_t2">どんな考えが頭をよぎりましたか？</string>
+    <string name="je_t3">どんな気持ちでしたか？</string>
+    <string name="je_t4">その考えを、もう一度見てみましょう。</string>
+    <string name="je_t5">気づいていなかったかもしれないこと。</string>
+    <string name="je_t6">残しました。</string>
+    <string name="je_s1">1行で十分です。</string>
+    <string name="je_s2">最初に浮かんだ考えを、そのまま。公平でなくてもかまいません。</string>
+    <string name="je_s3">当てはまるものを選んで、強さはスライドで。</string>
+    <string name="je_s4">コーチがパターンに名前をつけます。あなたは、より本当に近い考え方を書きます。</string>
+    <string name="je_s6">記録 24。「記録」からいつでも見つけられます。</string>
+    <string name="je_or_your_words">または自分の言葉で</string>
+    <string name="je_consent_lead">あなたのアカウントに残ります。</string>
+    <string name="je_consent_body">コーチは映し返すために読みます。誰とも共有されず、どの記録も「マイデータ」から削除できます。</string>
+    <string name="je_raw_hint">きれいな言葉より、ありのままの言葉のほうが役に立ちます。</string>
+    <string name="je_how_strong">今の強さ</string>
+    <string name="je_barely">ほとんどない</string>
+    <string name="je_n_of_10">%1$d / 10</string>
+    <string name="je_all_of_me">全身で</string>
+    <string name="je_truer_version">より本当に近い、やさしい考え方</string>
+    <string name="je_starter_hint">%1$sにあなたが書いた捉え直しをもとにした書き出しです。自由に編集してください。</string>
+    <string name="je_feeling_now">今の気持ち：%1$s · %2$d / 10（前は%3$d）</string>
+    <string name="je_scope">セルフヘルプであって治療ではありません。今夜がそれより重いなら、人に話してください。</string>
+    <string name="je_breathe_minute">1分間呼吸する</string>
+    <string name="je_breathe_minute_sub">スマホを置く前に</string>
+    <string name="je_log_urge">こらえた衝動として記録する</string>
+    <string name="je_log_urge_sub">プラスとしてカウントされ、マイナスにはなりません</string>
+    <string name="je_save_reframe">捉え直しを保存</string>
+    <string name="je_keep_entry">この記録を残す</string>
+    <string name="je_back_to_journal">ジャーナルに戻る</string>
+    <string name="je_skip_step">このステップをスキップ</string>
+    <string name="pt_seg_week">今週</string>
+    <string name="pt_seg_month">1か月</string>
+    <string name="pt_seg_since">%1$sから</string>
+    <string name="pt_h1">%1$sを、わかりやすい言葉で。</string>
+    <string name="pt_lede">気分の記録、ジャーナル、SOS、ノーコンタクトの記録をもとに、このデバイス上でまとめています。これは成績ではありません。</string>
+    <string name="pt_lead_up">感じていたよりも、安定した期間でした。</string>
+    <string name="pt_lead_down">重たい期間でした — それでも、あなたは続けてきました。</string>
+    <string name="pt_lead_even">おおむね安定しています。</string>
+    <string name="pt_lead_unknown">あなたのパターンを初めて見てみましょう。</string>
+    <string name="pt_lead_empty">まだ読み取れることはあまりありません。</string>
+    <string name="pt_story_sos_one">SOSの瞬間が1回、そしてあなたはこらえました。</string>
+    <string name="pt_story_sos">SOSの瞬間が%1$d回、そのすべてをこらえました。</string>
+    <string name="pt_story_sos_late">SOSの瞬間が%1$d回、ほとんどが夜10時以降 — そのすべてをこらえました。</string>
+    <string name="pt_story_letter_one">手紙を1通書いて、送らずに残しました。</string>
+    <string name="pt_story_letters">手紙を%1$d通書いて、送らずに残しました。</string>
+    <string name="pt_story_mood_up">終わりにかけて気分が上向きました。</string>
+    <string name="pt_story_mood_down">終わりにかけて気分が沈みました。</string>
+    <string name="pt_story_mood_even">気分はおおむね一定でした。</string>
+    <string name="pt_story_thought">%1$sが%2$d回戻ってきました。</string>
+    <string name="pt_story_eased">そのたびに、捉え直しのあとで和らぎました。</string>
+    <string name="pt_story_empty">ホームで気分を記録するかジャーナルを書くと、ここがあなた自身の言葉と数字で埋まっていきます。</string>
+    <string name="pt_when_it_hits">つらくなる時間帯</string>
+    <string name="pt_sos_journal_by_hour">SOS＋ジャーナル、時間別</string>
+    <string name="pt_quiet_legend">静かな時間 %1$s–%2$s</string>
+    <string name="pt_peak">多くは%1$sの間に訪れます。</string>
+    <string name="pt_when_few">まだ数が少ないです — 増えるほど傾向がはっきりします。</string>
+    <string name="pt_how_heart_felt">心の調子</string>
+    <string name="pt_checkins">%1$d / %2$d日</string>
+    <string name="pt_mood_empty">この期間の気分の記録はまだありません。</string>
+    <string name="pt_thoughts_back">繰り返し浮かんだ考え</string>
+    <string name="pt_journal_link">ジャーナル ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d回</string>
+    <string name="pt_eased_tag">毎回和らいだ</string>
+    <string name="pt_space_kept">守れた距離</string>
+    <string name="pt_nocontact_link">連絡しない ›</string>
+    <string name="pt_contact_free">連絡なし</string>
+    <string name="pt_urges_held">こらえた衝動</string>
+    <string name="pt_letters_kept">送らずに残した手紙</string>
+    <string name="pt_one_thing">次に試してみたいこと</string>
+    <string name="pt_try_breathe">多くは%1$sごろに訪れます。%2$sに1分間の呼吸を試してみましょう — ピークの最中ではなく、その前に。</string>
+    <string name="pt_try_journal">次に%1$sが浮かんだら、反応する前に書き出してみましょう。</string>
+    <string name="pt_try_checkin">1日1回、ホームで気分を記録しましょう。記録する日が増えるほど、レポートが正確になります。</string>
+    <string name="pt_breathe_now">今すぐ呼吸する</string>
+    <string name="pt_new_entry">新しい記録</string>
+    <string name="pt_check_in">記録する</string>
+    <string name="pt_not_now">今はしない</string>
+    <string name="pt_keep_week">わかりました、またの機会にとっておきます。</string>
+    <string name="pt_undo">取り消す</string>
+    <string name="pt_closing">%2$d日のうち%1$d日、気分を記録しました。それはここにあるどの数字よりも大きな意味があります。</string>
+    <string name="pt_closing_hard">つらい日も含めて、%2$d日のうち%1$d日、気分を記録しました。それはここにあるどの数字よりも大きな意味があります。</string>
+    <string name="pt_closing_none">こうして見に戻ってくることにも、意味があります。</string>
+    <string name="pt_signature">— あなたのコーチ</string>
+    <string name="pt_scope">Plusの機能 · セルフケアであり、治療ではありません。</string>
+    <string name="cs_title">始める前に</string>
+    <string name="cs_eyebrow">クラリティプラン · 14日間</string>
+    <string name="cs_h1">まず、1分だけ正直に。</string>
+    <string name="cs_lede">よりを戻すことを考えるのは自由です。でも、見直すべきではない関係もあります。そうした関係を前提にプランを作るより、今ここで確認させてください。</string>
+    <string name="cs_question">その関係の中で、次のようなことが一度でもありましたか？</string>
+    <string name="cs_i1">叩かれた、蹴られた、押された、または身体的に傷つけられた</string>
+    <string name="cs_i2">性行為を強要された、または無理やりされた</string>
+    <string name="cs_i3">頻繁に侮辱されたり、恥をかかされたり、見下されたりした</string>
+    <string name="cs_i4">相手のことや、相手が何をするかが怖かった</string>
+    <string name="cs_i5">お金やスマホ、会う人を相手に管理されていた</string>
+    <string name="cs_i6">私や相手自身、私の大切な人を傷つけると脅された</string>
+    <string name="cs_unsure">わからない</string>
+    <string name="cs_none">どれも当てはまらない</string>
+    <string name="cs_warn_h">それなら、このプランは適したツールではありません。</string>
+    <string name="cs_warn_unsure">よくわからないなら、まず誰かと話してみてください。</string>
+    <string name="cs_warn_body">あなたが話してくれたことは虐待にあたります。元に戻るかどうかを見極める手伝いは、アプリがすべきことではありません。こうしたことに詳しい人たちなら力になれます — 無料で、今夜すぐに、あなたを責めることなく。</string>
+    <string name="cs_warn_lines">%1$s：%2$s。いま危険が迫っていますか？ %3$s に電話してください。</string>
+    <string name="cs_warn_lines_anywhere">お近くの無料・秘密厳守の相談窓口は findahelpline.com で探せます。いま危険が迫っていますか？ お住まいの地域の緊急番号に電話してください。</string>
+    <string name="cs_scope">このステップはスキップできず、プランを始めるたびにお聞きします。回答は保存されません。</string>
+    <string name="cs_continue">質問に進む</string>
+    <string name="cs_answer_to_continue">続けるには上の質問に答えてください</string>
+    <string name="cq_eyebrow">クラリティ · プランの前に</string>
+    <string name="cq_free_placeholder">たとえば：けんかせずに話せること、信頼を取り戻すこと、境界を尊重すること…</string>
+    <string name="cq_free_hint">起きてほしいことではなく、何が変わっている必要があるかを考えてみてください。</string>
+    <string name="cq_see_result">結果を見る</string>
+    <string name="cr_what_you_told">あなたが教えてくれたこと</string>
+    <string name="cr_your_focus">あなたのテーマ</string>
+    <string name="cr_possible_h">見極める価値あり — ゆっくりと。</string>
+    <string name="cr_possible_lede">向き合う理由であって、急ぐ理由ではありません。</string>
+    <string name="cr_possible_focus">大切なのは、まだお互いを恋しく思っているかではなく — 別れの原因に二人とも向き合う気があるかどうかです。</string>
+    <string name="cr_notyet_h">今はまだ。まず距離を。</string>
+    <string name="cr_notyet_lede">今の状態でよりを戻そうとすると、たいていは明確さよりも傷が増えます。</string>
+    <string name="cr_notyet_focus">30日間距離を置き、毎晩小さなタスクをひとつ。それから落ち着いた頭で決めましょう。</string>
+    <string name="cr_notyet_comfort">30日後にもう一度やり直せます。答えは違って見えるかもしれません。</string>
+    <string name="cr_boundary_h">相手は距離を求めました。それが答えです。</string>
+    <string name="cr_boundary_lede">その言葉を信じることが、相手にとってもあなたにとってもいちばんやさしい選択です。このプランで相手の気持ちを変えることはできませんし、そうしようとすべきでもありません。</string>
+    <string name="cr_boundary_focus">相手への作戦ではなく、あなたのための距離を。毎晩小さなタスクをひとつ。</string>
+    <string name="cr_boundary_comfort">恋しい気持ちは本物です。その部分なら、ひと晩ずつ手助けできます。</string>
+    <string name="cr_scope_possible">相手がどうするかの予測ではありません。セルフケアであり、治療ではありません。</string>
+    <string name="cr_scope_other">今すぐ何かを決める必要はありません。セルフケアであり、治療ではありません。</string>
+    <string name="cr_build_plan">14日間のクラリティプランを作る</string>
+    <string name="cr_sit_with_this">まずはこの結果と向き合う</string>
+    <string name="cr_start_nocontact">ノーコンタクトから始める</string>
+    <string name="cr_text_anyway">それでも相手にメッセージしたい → SOS</string>
+    <string name="cp_h1">メッセージを送る前に — 本当に望んでいることを見つけましょう。</string>
+    <string name="cp_lede">14日間、1日ひとつのタスク。相手を取り戻すためのプランではありません。落ち着いた頭で決めるためのプランです。どちらの答えも、よい答えです。</string>
+    <string name="cp_how_it_works">進め方</string>
+    <string name="cp_day12_rule">12日目 = メッセージは最大1通</string>
+    <string name="cp_the_14_days">14日間</string>
+    <string name="cp_scope">どの日も「連絡しない」カウンターと連動します。目標が「はっきりさせる」なので表示されています。距離を取るためのツールは SOS からワンタップで使えます。セルフヘルプであって治療ではありません。</string>
+    <string name="cp_start_day1">1日目を始める</string>
+    <string name="cd_keep_for_day14">14日目まで取っておく</string>
+    <string name="cd_tonight_want">今夜、いちばん望んでいることは？</string>
+    <string name="cd_one_line">ひと言で。14日目にもう一度読みます。</string>
+    <string name="cd_done_tonight">今夜はここまで</string>
+    <string name="cd_sort_n">%1$d 件の思い出を仕分ける</string>
+    <string name="cd_n_left">残り%1$d</string>
+    <string name="cd_i_miss_this">これが恋しい</string>
+    <string name="cd_this_hurt">これはつらかった</string>
+    <string name="cd_what_you_sorted">仕分けたもの</string>
+    <string name="cd_sorted_note">誰かが恋しいからといって、それがうまくいっていたとは限りません。</string>
+    <string name="cd_what_i_miss">恋しいこと</string>
+    <string name="cd_what_hurt">つらかったこと</string>
+    <string name="cd_sort_hint">まずはよくあるものから。仕分けたものをタップすると戻せます。</string>
+    <string name="cd_keep_unsent">送らずに残す</string>
+    <string name="cd_release_hint">SOS の「送らなかった手紙」と一緒に保存されます。読めるのはあなただけです。</string>
+    <string name="cd_never_sent_lead">一度も送らず、誰とも共有していません。</string>
+    <string name="cd_never_sent_body">「マイデータ」からいつでも削除できます。</string>
+    <string name="cd_what_happened">起きたこと</string>
+    <string name="cd_instead_of">こうする代わりに</string>
+    <string name="cd_next_time">次はこうする</string>
+    <string name="cd_keep_see_choices">取っておく · 選択肢を見る</string>
+    <string name="cd_on_day1_you_wrote">1日目にあなたはこう書きました</string>
+    <string name="cd_example_note">これは例です。本当の14日目には、ここにあなた自身の言葉が入ります。</string>
+    <string name="cd_dear_day1">1日目のわたしへ、</string>
+    <string name="cd_start_anywhere">どこから始めても大丈夫。</string>
+    <string name="cd_next_choose">次に選びます：落ち着いたメッセージを1通、もっと距離を取る、あるいは区切りをつける。プランのメモを横に置きながら。</string>
+    <string name="explore_open_clarity">「はっきりさせる」プランを開く（試作）›</string>
+    <string name="nocontact_start_h1">支えを受けながら、距離を取る。</string>
+    <string name="nocontact_start_lede">距離を保てた日を数えます。合計で積み上がります。つまずきは記録しますが、罰にはしません。</string>
+    <string name="nocontact_start_counter_sub">連絡なしの初日は今夜から始まります。</string>
+    <string name="nocontact_from_onboarding">最初の設定から</string>
+    <string name="nocontact_profile_hint">代わりに「衝動」として記録されます</string>
+    <string name="nocontact_start_tonight">今夜から数えはじめる</string>
+    <string-array name="contact_rule_names">
+        <item>メッセージ</item>
+        <item>電話</item>
+        <item>直接会う</item>
+        <item>相手の投稿へのリアクション</item>
+        <item>相手のプロフィールを見る</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>最初の一歩</item>
+        <item>1週間達成</item>
+        <item>勢いがついてきた</item>
+        <item>1か月の節目</item>
+        <item>心のバランス</item>
+        <item>内面の成長</item>
+        <item>新しい章</item>
+        <item>以前より強く</item>
+        <item>自分を取り戻した</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">直近30日のうち %1$d 日 · 支えを受けながら距離を取る</string>
+    <string name="milestone_recap_counts">衝動を %1$d 回こらえ、%2$d 回つまずき、それでも戻ってきました。意味があるのはそこです。</string>
+    <string name="journal_week_quiet">ここまでは静かな一週間。最初の記録は、たいてい夜のいちばん大きな考えです。</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="other">今週は同じ癖が %1$d 回出てきました — %2$s。そのたびに、より本当に近い書き方をしました。自分のものになりつつあります。</item>
+    </plurals>
+    <string name="je_nth_time">今週 %1$d 回目</string>
+    <string name="je_distortion_explainer">「%1$s」は、相手の側で起きていることについての推測です。本当にわかっていることはそれより少なく、残りはあなたが埋めました。</string>
+    <string name="je_reflection_with_past">%2$s は今週 %1$d 回戻ってきました。そのたびに、数行のうちに自分で手放せています。前回はこう書いていました：</string>
+    <string name="je_reflection_close">偶然ではありません。スキルが身についてきているのです。</string>
+    <string name="je_reflection_first">ここで %1$s に名前をつけたのは初めてです。名前をつけることが仕事のほとんどで、次はもっと早く言い換えが出てきます。</string>
+    <string name="je_waiting_situation">何があったかを選ぶか、書いてください</string>
+    <string name="je_waiting_thought">続けるには、その考えを書いてください</string>
+    <string name="md_export_sub_local">保存したり、どこへでも送れる読める形式のテキスト</string>
+    <string name="md_confirm1_title">すべて削除しますか？</string>
+    <string name="md_confirm1_body">ジャーナル %1$d 件、送らなかった手紙 %2$d 通、理由 %3$d 件、「連絡しない」のカウント、そして設定。元には戻せません。</string>
+    <string name="md_confirm1_cta">はい、すべて削除</string>
+    <string name="md_confirm2_title">最後の確認です。</string>
+    <string name="md_confirm2_body">すべて消えます。あなただけが読めた %2$d 通の手紙も含めて。よければ今夜からまた始められます。</string>
+    <string name="md_confirm2_cta">削除します</string>
+    <string name="md_keep_my_data">データを残す</string>
+    <string name="profile_patterns_none">今週はまだ記録がありません。最初の1回はホームから、タップひとつです。</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="other">今週の記録は %1$d 回。コーチがそこから読み取ったことは、週のまとめで届きます。</item>
+    </plurals>
+    <string name="programs_lede_empty">プログラムをひとつ選んでください。ホームに今夜の課題が出ます。開始はここで行います。</string>
+    <string name="programs_empty_sub">進行中のプログラムはありません。始めはひとつで十分です。</string>
+    <string name="programs_for_stage">「%1$s」ステージ向け</string>
+    <string name="programs_recommended">おすすめ</string>
+    <string name="programs_day1_tonight">今夜は1日目。</string>
+    <string name="programs_start_30">30日間のプランを始める</string>
+    <string name="programs_next_step">次のステップ</string>
+    <string name="programs_next_prefix">次：</string>
+    <string name="programs_steps_done">%1$d / %2$d ステップ</string>
+    <string name="programs_day_of">%1$d日目 / %2$d日</string>
+    <string name="programs_ends">%1$s に終了</string>
+    <string name="programs_no_rush">休止中 · 急がなくて大丈夫</string>
+    <string name="programs_pause">プログラムを休止する</string>
+    <string name="programs_done_skipped">完了 %1$d · スキップ %2$d</string>
+    <string name="pd_start_plain">はじめる</string>
+    <string name="pd_done_tonight">今夜はここまで</string>
+    <string name="pd_do_it_anyway">それでもやる</string>
+    <string name="course_n_done">%1$d / %2$d 完了</string>
+    <string name="course_finished">修了 · プログラム一覧へ</string>
+    <string name="cl_taken_line">ステップを一つでも開いたコースすべて。中断したところから続けられます。</string>
+    <string name="cl_saved_line">静かな夜のために取っておいたもの。期限はありません。</string>
+    <string name="cl_taken_empty_h">まだ始めたコースはありません。</string>
+    <string name="cl_taken_empty_line">どれも数分の短いステップがいくつかあるだけ。はじめは一つで十分です。</string>
+    <string name="cl_saved_empty_h">まだ保存したものはありません。</string>
+    <string name="cl_saved_empty_line">コースのブックマークを押すと、あとで読むためにここに残ります。</string>
+    <string name="cl_browse">コースを見る</string>
+    <string name="cl_finished">修了</string>
+    <string name="cl_save">あとで読むために保存</string>
+    <string name="cl_unsave">保存から外す</string>
+    <string name="si_nav">サインイン</string>
+    <string name="si_title">Lovence をウェブで購入しましたか。</string>
+    <string name="si_note">このアドレスに6桁のコードを送ります。プランを探すためだけに使います。</string>
+    <string name="si_email_hint">メール</string>
+    <string name="si_code_title">メールを確認してください。</string>
+    <string name="si_code_sub">%1$s に6桁のコードを送りました</string>
+    <string name="si_code_hint">届かない場合、1分ほどかかることがあります。迷惑メールも確認してください。</string>
+    <string name="si_verify">確認する</string>
+    <string name="si_resend">コードを再送</string>
+    <string name="si_resend_in">再送まで %1$d 秒</string>
+    <string name="si_err_code">コードが一致しません。もう一度お試しください。</string>
+    <string name="si_err_attempts">試行回数が多すぎます。新しいコードを請求してください。</string>
+    <string name="si_err_network">接続が切れました。確認してもう一度お試しください。</string>
+    <string name="si_found">プランが戻りました。</string>
+    <string name="si_found_line">この端末でメールが紐づきました。</string>
+    <string name="si_no_plan_h">サインインしました。</string>
+    <string name="si_no_plan_line">このメールにプランはありません。Lovence はいずれにせよすべて無料です。</string>
+    <string name="home_no_programs">進行中のプログラムはありません。「すべてのプログラム」からひとつ選んでください。ひとつで十分です。</string>
+    <string name="home_paused_task">休止中 — 好きなときに再開してください。</string>
+    <string name="home_done_today">今日は完了</string>
+    <string name="explore_no_programs">まだ何も進んでいません。「すべてのプログラム」からひとつ選んでください。</string>
+    <string name="ntf_channel_name">毎日のひと押し</string>
+    <string name="ntf_channel_desc">多くても1日1回、静かな時間には届きません。</string>
+    <string name="ntf_push_checkin_title">今日の心の調子はどうですか？</string>
+    <string name="ntf_push_checkin_body">タップひとつ。失う連続記録はありません。</string>
+    <string name="ntf_push_task_title">今夜 · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="other">連絡なし %1$d 日</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">積み上げ式です。何もリセットされていません。</string>
+    <string name="ntf_push_coach_title">パターンで見る今週</string>
+    <string name="ntf_push_coach_body">記録が3回以上 — コーチから短いメモがあります。</string>
+    <string name="legal_privacy">プライバシー</string>
+    <string name="legal_terms">利用規約</string>
+    <string name="legal_refund">返金</string>
+    <string name="md_privacy_short">プライバシーポリシー</string>
+    <string name="support_mail_subject">Lovence Android · サポート</string>
+    <string name="je_coach_reading">あなたの考えを読んでいます…</string>
+    <string name="je_starter_coach">コーチからの書き出しです。自由に直してください。あなたの言葉が優先です。</string>
+    <string name="pd_takeaways">持ち帰るもの</string>
+    <string name="pd_mission">今夜のミッション</string>
+    <string name="cdf_continue">つづける</string>
+    <string name="cdf_done_tonight">今夜はここまで</string>
+    <string name="cdf_insight">気づきのひととき</string>
+    <string name="cdf_pick_up_to">最大 %1$d 個まで選べます。</string>
+    <string name="cdf_mood_title">今日、別れについてどう感じていますか？</string>
+    <string name="cdf_mood_line">ワンタップで。気分の記録に追加されます。</string>
+    <string name="cdf_compare_title">自分と比べてみましょう。</string>
+    <string name="cdf_compare_day1">1日目の気持ち</string>
+    <string name="cdf_compare_today">%1$d日目の気持ち</string>
+    <string name="cdf_no_mood_yet">まだ記録がありません。</string>
+    <string name="cdf_seconds_left">%1$d 秒 · そのままでいて</string>
+    <string name="cdf_timer_done">最後まで向き合えました。</string>
+    <string name="cdf_changes_title">次は何を変えますか？</string>
+    <string name="cdf_changes_line">自分次第でできる行動で、文章を完成させてください。ひとつで十分です。</string>
+    <string name="cdf_when">こうなったら…</string>
+    <string name="cdf_when_placeholder">丸一日返信がないとき</string>
+    <string name="cdf_will">わたしは…</string>
+    <string name="cdf_will_placeholder">待って、2通目は送らない</string>
+    <string name="cdf_save_changes">変えることを保存</string>
+    <string name="cdf_my_changes">わたしの変更</string>
+    <string name="cp_finished">プランに戻る</string>
+    <string name="cp_continue_day">続ける · %1$d日目</string>
+    <string name="ob_continue">つづける</string>
+    <string name="ob_see_result">今の自分を見る</string>
+    <string name="ob_your_goal">あなたの目標</string>
+    <string name="ob_eyebrow_feeling">今すぐ</string>
+    <string name="ob_eyebrow_loop">繰り返すこと</string>
+    <string name="ob_eyebrow_goal">あなたの目標</string>
+    <string name="ob_eyebrow_time">時間</string>
+    <string name="ob_eyebrow_nocontact">ノーコンタクト</string>
+    <string name="ob_eyebrow_quiet">おやすみ時間</string>
+    <string name="ob_feeling_title">今、どんな気持ちですか？</string>
+    <string name="ob_feeling_line">正解はありません。どこから始めるかを決めるためだけに使います。</string>
+    <string name="ob_feeling_cant_accept">まだ終わったことを受け入れられない</string>
+    <string name="ob_feeling_miss_them">毎日相手が恋しい</string>
+    <string name="ob_feeling_moving_on">前に進もうとしている</string>
+    <string name="ob_feeling_better">少し気持ちが楽になってきた</string>
+    <string name="ob_feeling_new_chapter">新しい一歩を踏み出す準備ができている</string>
+    <string name="ob_loop_title">つらい夜、いちばんよく起きることは？</string>
+    <string name="ob_loop_line">思い当たるものをすべて選んでください。</string>
+    <string name="ob_loop_text">連絡したくなる</string>
+    <string name="ob_loop_profile">相手のプロフィールを見てしまう</string>
+    <string name="ob_loop_replay">何がいけなかったのか思い返してしまう</string>
+    <string name="ob_loop_blame">自分を責めてしまう</string>
+    <string name="ob_loop_hurts">とにかく何もかもがつらい</string>
+    <string name="ob_goal_title">これからの数週間に、何を望みますか？</string>
+    <string name="ob_goal_line">「あなた」タブからいつでも変更できます。何を表示し、何を表示しないかがこれで決まります。</string>
+    <string name="ob_goal_edit_line">何を表示し、何を表示しないかがこれで決まります。</string>
+    <string name="ob_time_title">別れてからどのくらい経ちますか？</string>
+    <string name="ob_time_line">だいたいで大丈夫です。</string>
+    <string name="ob_time_days">日</string>
+    <string name="ob_time_weeks">数週間</string>
+    <string name="ob_time_months">1〜3か月</string>
+    <string name="ob_time_longer">それ以上</string>
+    <string name="ob_rule_title">あなたにとって「連絡」とは何ですか？</string>
+    <string name="ob_rule_line">これはあなたのルールです。あとから編集できます。</string>
+    <string name="ob_hardest_title">いちばんつらいのはいつですか？</string>
+    <string name="ob_hardest_line">その時間はよりやさしく寄り添います — そして夜には何も送りません。</string>
+    <string name="ob_hardest_night">深夜</string>
+    <string name="ob_hardest_mornings">朝</string>
+    <string name="ob_hardest_weekends">週末</string>
+    <string name="ob_hardest_post">相手が何か投稿したとき</string>
+    <string name="ob_result_from_answers">あなたの回答から</string>
+    <string name="ob_result_title">あなたは今「%1$s」のステージにいます。</string>
+    <string name="ob_result_stage_of">%1$s、ステージ %2$d / %3$d</string>
+    <string name="ob_result_looks_like">今の様子</string>
+    <string name="ob_obs_night">夜遅い時間がいちばんつらいとのことでした。</string>
+    <string name="ob_obs_mornings">朝がいちばんつらいとのことでした — 目覚めてすぐの数分間。</string>
+    <string name="ob_obs_weekends">週末がいちばんつらいとのことでした。予定の少ない日は、輪郭がぼやけがちです。</string>
+    <string name="ob_obs_post">相手が何か投稿したときがいちばんつらいとのことでした。それはきっかけであって、サインではありません。</string>
+    <string name="ob_obs_text">相手にメッセージしたい気持ちが、いちばん強い引力です。したいと思うことと、実際にすることは同じではありません。</string>
+    <string name="ob_obs_profile">相手のプロフィールを見るのが習慣のようになっています。それは報酬のループであって、弱さではありません。</string>
+    <string name="ob_obs_replay">何がいけなかったのか思い返すのは、心が答えを探しているからです — 失敗した証拠ではありません。</string>
+    <string name="ob_obs_blame">今、自分をとても責めています。その部分には、もっとやさしい声が必要です。</string>
+    <string name="ob_obs_hurts">何もかもが一度につらいのは、この時期ならではの感覚です。ずっとこの強さが続くわけではありません。</string>
+    <string name="ob_obs_stage_feel">今の目標は小さくていいのです。今夜を乗り切ること。理解はそのあとについてきます。</string>
+    <string name="ob_obs_stage_understand">パターンが見えはじめています。次は、それが現れたときに気づくことです。</string>
+    <string name="ob_obs_stage_rebuild">今なら夜の過ごし方を立て直す余裕があります — ひと晩ずつ。</string>
+    <string name="ob_obs_stage_grow">次に何を望むのかを考える準備ができています — あなたの条件で。</string>
+    <string name="ob_result_tonight">今夜のひとつ</string>
+    <string name="ob_result_tonight_line">ほかのことは、あとでいいのです。</string>
+    <string name="ob_result_minutes">%1$d分</string>
+    <string name="ob_task_phone">30分間、スマホを別の部屋に置く。</string>
+    <string name="ob_task_write">いちばん大きな考えを、思考ジャーナルに一度書き出す。</string>
+    <string name="ob_task_breathe">寝る前に1分間呼吸する。</string>
+    <string name="ob_result_not_therapy">セルフケアのためのもので、治療ではありません。</string>
+    <string name="ob_result_start">今夜から始める</string>
+    <string name="ob_result_skip">今はスキップ</string>
+    <string name="portrait_nav">未来の恋人</string>
+    <string name="portrait_lead">あなたに合う愛のかたちを描きます。</string>
+    <string name="portrait_body">どう大切にされたいかについての7つの質問です — 相手についてではありません。</string>
+    <string name="portrait_duration">約3分。</string>
+    <string name="portrait_what_you_get">4つの愛し方のうちのひとつを文章で描き、相手に何を求めるとよいかをお伝えします。顔や性別は想定しません。</string>
+    <string name="portrait_plus_note_b">無料：見出しと最初の段落。</string>
+    <string name="portrait_plus_note">全文は Plus の一部です。</string>
+    <string name="portrait_scope">予言ではなく、振り返りのためのワークです。セルフケアであり、治療ではありません。</string>
+    <string name="portrait_start">質問を始める</string>
+    <string name="portrait_step_of">%1$d / %2$d</string>
+    <string name="portrait_pick_closest">いちばん近いものを選んでください。</string>
+    <string name="portrait_waiting">続けるにはひとつ選んでください</string>
+    <string name="portrait_write">ポートレートを作成</string>
+    <string name="portrait_loading_title">あなたの肖像を書いています</string>
+    <string name="portrait_loading_sub">7つの答えを、ひとつの愛し方に変えています…</string>
+    <string name="portrait_stage1">あなたが求めているものを理解しています</string>
+    <string name="portrait_stage2">関係性のプロフィールを形づくっています</string>
+    <string name="portrait_stage3">言葉を探しています</string>
+    <string name="portrait_match_type">4つの愛し方のうちのひとつ</string>
+    <string name="portrait_sec_qualities">見ておきたいこと</string>
+    <string name="portrait_sec_healthy">健やかな愛の感覚</string>
+    <string name="portrait_sec_red_flags">二度と望まないこと</string>
+    <string name="portrait_unlock_cap">診断の前にお伝えしていました。上の肖像はどちらにしてもあなたのものです。</string>
+    <string name="portrait_result_footer">あなたの回答から作られた振り返りのワークです — テストでも予言でもありません。いつでもやり直せます。</string>
+    <string name="portrait_finish">完了</string>
+    <string name="portrait_share">ポートレートを共有する</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">予言ではなく、自分を見つめるきっかけ。</string>
+    <string name="palm_body">手相は古い物語であって、予言ではありません。鏡として使います。線は、あなたがどうつながり、どう信じるかを考えるきっかけです。</string>
+    <string name="palm_lines_caption">1 · 感情線 — どう愛するか\n2 · 頭脳線 — どう決めるか\n3 · 生命線 — 何があなたを支えるか\n読み取りのあと、どの線でもタップしてください。</string>
+    <string name="palm_consent_b">アップロードの前に：</string>
+    <string name="palm_consent">写真は線を見つけるために一度だけ使い、その直後に削除します。残るのは書かれた読み取りだけです。第三者が保存することはありません。</string>
+    <string name="palm_plus_note_b">無料：3本の線それぞれが映すもの。</string>
+    <string name="palm_plus_note">3本をあわせてどう読むかは Plus の一部です。</string>
+    <string name="palm_start">わかりました — 撮影する</string>
+    <string name="palm_maybe_later">あとで</string>
+    <string name="palm_capture_lead">片方の手のひらを枠の中に入れてください。</string>
+    <string name="palm_capture_body">やわらかく均一な光で。線に影がかからないようにしましょう。</string>
+    <string name="palm_capture_hint">指の力を抜いて、手のひらを平らに</string>
+    <string name="palm_left">左手</string>
+    <string name="palm_right">右手</string>
+    <string name="palm_either">どちらでも</string>
+    <string name="palm_take_photo">写真を撮る</string>
+    <string name="palm_choose_photo">ライブラリから選ぶ</string>
+    <string name="palm_used_once">線をなぞるために一度だけ使い、その後削除します。残るのは書かれた読み取りだけです。</string>
+    <string name="palm_review_title">写真を確認</string>
+    <string name="palm_review_sub">手のひら全体が写っているか確認してください。</string>
+    <string name="palm_use_photo">この写真を使う</string>
+    <string name="palm_retake">撮り直す</string>
+    <string name="palm_loading_title">あなたの線を読んでいます…</string>
+    <string name="palm_loading_sub">少し時間がかかります。これは映し返しであって、予言ではありません。</string>
+    <string name="palm_cancel_delete">中止 — 写真を削除</string>
+    <string name="palm_stage_heart">感情線</string>
+    <string name="palm_stage_heart_done">感情線が見つかりました</string>
+    <string name="palm_stage_head">頭脳線</string>
+    <string name="palm_stage_head_sub">どう決めるかを読み取っています</string>
+    <string name="palm_stage_life">生命線</string>
+    <string name="palm_stage_deleted">写真を削除しました</string>
+    <string name="palm_stage_deleted_sub">読み取りが開く前に行われます</string>
+    <string name="palm_result_lead">3本の線、愛し方についての3つの問い。</string>
+    <string name="palm_result_sub">写真は削除しました。線をタップすると、それが映すものを読めます。</string>
+    <string name="palm_line_heart">感情線 — どう愛するか</string>
+    <string name="palm_line_head">頭脳線 — どう決めるか</string>
+    <string name="palm_line_life">生命線 — 何があなたを支えるか</string>
+    <string name="palm_part_of_plus">Plus の一部</string>
+    <string name="palm_plus_together">3本の線がどう語り合うか</string>
+    <string name="palm_plus_question">今週のあいだ抱えておく問い</string>
+    <string name="palm_unlock">3日間無料で解放する</string>
+    <string name="palm_unlock_cap">写真の前にお伝えしていました。上の線の読み取りはどちらにしてもあなたのものです。</string>
+    <string name="palm_scope">手相は物語であって科学ではありません。問いの集まりとして使っています。セルフヘルプであって治療ではありません。</string>
+    <string name="palm_error_refused">この写真は読み取れませんでした。</string>
+    <string name="palm_error_refused_body">開いた手のひらの、もう少しはっきりした写真でお試しください。何も保存していません。</string>
+    <string name="palm_error_network">接続が途切れました。</string>
+    <string name="palm_error_network_body">何も保存していません。接続を確認してもう一度お試しください。</string>
+    <string name="common_try_again">もう一度試す</string>
+    <string name="fw_title">言葉を見つける</string>
+    <string name="fw_history">履歴</string>
+    <string name="fw_start_h1">どんな言葉が必要ですか？</string>
+    <string name="fw_start_lede">返信をひとつと、その背景にある選択肢。あなたの目標に合わせています。いまは %1$s。</string>
+    <string name="fw_mode_reply">返信を手伝って</string>
+    <string name="fw_mode_reply_sub">相手から連絡が来ました。ループを再開させないように。</string>
+    <string name="fw_mode_sayno">やさしく断る</string>
+    <string name="fw_mode_sayno_sub">誘い、あるいは「話せる？」への返事。</string>
+    <string name="fw_mode_close">会話を終える</string>
+    <string name="fw_mode_close_sub">けんかにせず、含みも残さずに終える。</string>
+    <string name="fw_mode_start">会話を始める</string>
+    <string name="fw_mode_start_sub">最初に連絡するのはあなた。メッセージは一通、無理はしない。</string>
+    <string name="fw_tone_title">どんな印象で伝えたいか</string>
+    <string name="fw_tone_warm">あたたかく</string>
+    <string name="fw_tone_plain">そのまま</string>
+    <string name="fw_tone_firm">きっぱり</string>
+    <string name="fw_tone_note">目標が距離を置くことである間は「思わせぶり」は使いません。コーチは誘い水を書きません。</string>
+    <string name="fw_add_message">メッセージを追加</string>
+    <string name="fw_input_h1">相手は何と言いましたか？</string>
+    <string name="fw_input_lede">会話のスクリーンショット。返信がうまく届くのに役立つことがあれば書き足してください。</string>
+    <string name="fw_add_screenshot">スクリーンショットを追加</string>
+    <string name="fw_screenshot_note">一度だけ読み、その後削除します</string>
+    <string name="fw_screenshots_added">スクリーンショットを %1$d 枚追加 · 一度だけ読み、その後削除します</string>
+    <string name="fw_add_another">もう1枚追加</string>
+    <string name="fw_their_message">相手の最後のメッセージ（任意）</string>
+    <string name="fw_their_placeholder">ときどきこれが恋しくなる</string>
+    <string name="fw_context">背景（任意）</string>
+    <string name="fw_context_placeholder">相手は誰か、いま何が起きているか、どうしたいか。</string>
+    <string name="fw_kept_note">保存されるのはあなたの依頼と返信だけで、「履歴」に残ります。</string>
+    <string name="fw_cta_waiting">相手のメッセージを追加してください</string>
+    <string name="fw_cta">言葉を見つける</string>
+    <string name="fw_loading_title">メッセージを読んでいます…</string>
+    <string name="fw_loading_sub">たいてい数秒です。あなたらしく聞こえる返信を書いています。</string>
+    <string name="fw_error_unreadable">このスクリーンショットは読み取れませんでした。</string>
+    <string name="fw_error_unreadable_body">もう少しはっきりした画像でお試しいただくか、メッセージを文章で書いてください。何も保存していません。</string>
+    <string name="fw_error_network">接続が途切れました。</string>
+    <string name="fw_error_network_body">メッセージと背景はこの端末に残っています。接続を確認してもう一度お試しください。</string>
+    <string name="fw_result_h1">ひとつの返し方 · 未送信</string>
+    <string name="fw_result_sub">ここからは何も送信されません。あなたらしいものを選んでください。</string>
+    <string name="fw_see_more">さらに%1$d件を見る</string>
+    <string name="fw_copy">返信をコピー</string>
+    <string name="fw_copied">コピーしました。チャットに貼り付けてください。</string>
+    <string name="fw_dont_reply">返さない · こらえた衝動として記録する</string>
+    <string name="fw_history_lede">相談したことと、送ったこと。</string>
+    <string name="fw_history_sub">依頼と返信だけです。スクリーンショットは一度も保存されていません。</string>
+    <string name="fw_history_empty">まだ依頼はありません。</string>
+    <string name="fw_history_empty_body">最初の依頼のあと、ここに返信が表示されます。スクリーンショットは決して残りません。</string>
+    <string name="fw_history_clear">消去…</string>
+    <string name="fw_history_clear_title">履歴を消去しますか？</string>
+    <string name="fw_history_clear_body">この端末から、すべての依頼と返信を削除します。</string>
+    <string name="fw_history_clear_confirm">履歴を消去</string>
+    <string name="fw_history_keep">残しておく</string>
+    <string name="fw_outcome_copied">コピー済み</string>
+    <string name="fw_outcome_not_copied">コピーしていません</string>
+    <string name="fw_outcome_no_reply">返信しなかった · こらえた衝動として記録</string>
+    <string name="fw_find_something">何かのための言葉を探す</string>
+    <string name="pt_share_line">一週間分のパターン、残しました。Lovence — 別れたあとのセルフヘルプ。</string>
+    <plurals name="milestone_share_line">
+        <item quantity="other">連絡なし %1$d 日、合計に加算。Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">コーチのしくみ</string>
+    <string name="md_how_ai_body">ジャーナルを書き終えると、パターンに名前をつけるモデルに送られるのは、状況・考え・感情だけです。それ以外は端末から出ませんし、スクリーンショットや写真が保存されることは一切ありません。「言葉を探す」と Love Palm は画像を一度だけ送り、返ってきた文章だけを残します。コーチはサーバー上にあなたの記憶を持ちません。</string>
+    <string name="roadmap_lens_sheet_body">これは「つらい夜にいちばん起きやすいことは？」で選んだ内容だけから来ています。相手に連絡したくなる、あるいはプロフィールを見てしまう。どちらも、静かになったときに接触を求めることを示しています。</string>
+    <string name="roadmap_lens_sheet_note">愛着スタイルは、親密さにおけるパターンを見るためのひとつの視点であって、レッテルではありません。セラピストと一緒なら、きちんと掘り下げることができます。</string>
+    <string name="cat_recovery_name">30日間のアクションプラン</string>
+    <string name="cat_recovery_caption">30日間 · 毎晩ひとつの課題</string>
+    <string name="cat_recovery_about">元恋人に引かれる気持ちが何でできているかを扱う30本の短いレッスン。それぞれに夜の小さなミッションが付いています。</string>
+    <string name="cat_recovery_tagline">毎晩3〜10分の課題をひとつ。スマホを遠ざけ、よかったことをひとつ、現実をひとつ確かめる。</string>
+    <string name="cat_ready_name">あなたの準備ができたときに</string>
+    <string name="cat_ready_caption">30日間 · 1日1つの短いミッション</string>
+    <string name="cat_ready_about">また誰かと出会うことを考えられるようになったら。自分が何を望むかを知り、それを言葉にするための30の小さなミッション。</string>
+    <string name="cat_quest">クエスト</string>
+    <string name="cat_day_n">%1$d日目</string>
+    <string name="cat_minutes">%1$d分</string>
+    <string name="cat_steps_minutes">%1$dステップ · %2$d分</string>
+    <string name="cat_level_stabilise">立て直す</string>
+    <string name="cat_level_understand">自分を理解する</string>
+    <string name="cat_level_rebuild">自分を立て直す</string>
+    <string name="cat_level_forward">前へ進む</string>
+</resources>

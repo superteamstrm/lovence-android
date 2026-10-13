@@ -1,0 +1,1357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kembali</string>
+    <string name="common_clear">Hapus</string>
+    <string name="common_close">Tutup</string>
+    <string name="common_edit">Ubah</string>
+    <string name="common_done">Selesai</string>
+    <string name="common_delete">Hapus</string>
+    <string name="common_cancel">Batal</string>
+    <string name="common_save">Simpan</string>
+    <string name="common_leave_quietly">Keluar diam-diam</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_explore">Jelajahi</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — aku ingin mengirim pesan padanya</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Selamat datang di Lovence.</string>
+    <string name="welcome_lede">Tempat yang tenang untuk minggu-minggu setelah putus cinta: lewati malam ini, pahami polanya, jadi dirimu lagi.</string>
+    <string name="welcome_scope">Bantuan diri, bukan terapi. Pribadi secara default. SOS dan bantuan dari manusia selalu gratis.</string>
+    <string name="welcome_start">Mulai</string>
+    <string name="welcome_have_account">Saya sudah punya akun</string>
+    <string name="safety_title">Bicara dengan seseorang</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Jeda</string>
+    <string name="sos_pause_h1">Mari bernapas dulu.</string>
+    <string name="sos_pause_lede">Kamu tidak perlu memutuskan apa pun sekarang.</string>
+    <string name="breath_in">Tarik napas</string>
+    <string name="breath_hold">Tahan</string>
+    <string name="breath_out">Embuskan</string>
+    <string name="sos_pause_round_note">Itu satu putaran. Apa pun yang kamu rasakan sekarang, tidak apa-apa.</string>
+    <string name="sos_pause_pause">Jeda</string>
+    <string name="sos_pause_resume">Lanjutkan</string>
+    <string name="sos_pause_pause_a11y">Jeda latihan napas</string>
+    <string name="sos_pause_resume_a11y">Lanjutkan latihan napas</string>
+    <string name="sos_pause_skip">Lewati latihan napas</string>
+    <string name="sos_pause_calmer">Aku merasa sedikit lebih tenang</string>
+    <string name="sos_talk_human_instead">Bicara dengan seseorang saja</string>
+    <string name="human_title">Bicara dengan seseorang</string>
+    <string name="human_lede">Jika malam ini terasa lebih berat dari sekadar putus cinta, tolong hubungi seseorang. Layanan ini gratis dan rahasia.</string>
+    <string name="human_988">Telepon atau SMS 988</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · AS, 24/7</string>
+    <string name="human_text">Kirim SMS HOME ke 741741</string>
+    <string name="human_text_sub">Crisis Text Line · AS</string>
+    <string name="human_local">Cari bantuan di tempatmu</string>
+    <string name="human_local_sub">Layanan lokal di negaramu</string>
+    <string name="human_friend">Kirim pesan ke orang yang kamu percaya</string>
+    <string name="human_friend_sub">Teman, saudara, siapa pun yang aman</string>
+    <string name="human_footnote">Lovence adalah swabantu, bukan terapi atau layanan darurat. Sumber yang ditampilkan bergantung pada toko aplikasimu dan bisa berubah.</string>
+    <string name="leave_title">Suratmu aman</string>
+    <string name="leave_body">Surat ini tersimpan sebagai draf. Ia akan ada di sini saat kamu membuka Tak terkirim lagi.</string>
+    <string name="leave_leave">Keluar</string>
+    <string name="leave_keep_writing">Lanjut menulis</string>
+    <string name="sos_options_h1">Masih ingin mengirim pesan padanya?</string>
+    <string name="sos_options_lede">Pilih apa pun yang membantu malam ini. Tidak ada yang terkirim dari sini.</string>
+    <string name="sos_opt_write">Tulis di sini saja</string>
+    <string name="sos_opt_write_sub">Tetap bersamamu. Tak pernah terkirim.</string>
+    <string name="sos_opt_sim">Lihat bagaimana jadinya</string>
+    <string name="sos_opt_sim_sub">Versi paling mungkin dari percakapan itu.</string>
+    <string name="sos_opt_reasons">Ingatkan aku mengapa ini berakhir</string>
+    <string name="sos_opt_reasons_sub">Kata-katamu sendiri, dari hari yang lebih jernih.</string>
+    <string name="sos_opt_breathe">Bernapas lagi</string>
+    <string name="sos_opt_breathe_sub">Satu menit lagi, tanpa terburu-buru.</string>
+    <string name="sos_opt_human">Bicara dengan seseorang</string>
+    <string name="sos_opt_human_sub">Gratis, rahasia, sekarang juga.</string>
+    <string name="sos_options_footnote">Swabantu, bukan terapi. Apa pun yang kamu tulis di sini tidak dikirim.</string>
+    <string name="sos_vault_title">Tak terkirim</string>
+    <string name="sos_vault_h1">Ungkapkan semuanya. Di sini.</string>
+    <string name="sos_vault_lede">Pesanmu tidak akan terkirim. Ia hanya mendapat tempat yang aman untuk ada.</string>
+    <string name="sos_vault_restored">Suratmu dari %1$s masih ada di sini.</string>
+    <string name="sos_vault_start_fresh">Mulai dari awal</string>
+    <string name="sos_vault_field_label">Untuknya — tak pernah terkirim</string>
+    <string name="sos_vault_placeholder">Aku terus memulai ini lalu menghapusnya…</string>
+    <string name="sos_vault_private">Hanya kamu yang bisa membacanya · hapus di Surat tak terkirim</string>
+    <string name="sos_vault_cta_waiting">Tulis satu baris untuk menyimpannya</string>
+    <string name="sos_vault_cta">Simpan di sini</string>
+    <string-array name="sos_vault_starters">
+        <item>Aku tak pernah bilang padamu</item>
+        <item>Aku rindu</item>
+        <item>Masih menyakitkan bahwa</item>
+        <item>Andai kamu tahu</item>
+    </string-array>
+    <string name="sos_kept_h1">Bagus. Sekarang jangan kirim.</string>
+    <string name="sos_kept_body">Kamu memilih berhenti sejenak daripada bereaksi. Itu butuh kekuatan — dan itu berarti, malam ini dan esok.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="other">dorongan tertahan minggu ini</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="other">hari tanpa kontak</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Disimpan ke surat-suratmu yang tak terkirim (%1$d) ›</string>
+    <string name="sos_kept_done">Untuk saat ini cukup</string>
+    <string name="sos_kept_write_another">Tulis lagi</string>
+    <string name="sos_kept_write_instead">Tuliskan saja</string>
+    <string name="sos_letters_title">Surat tak terkirim</string>
+    <string name="sos_letters_h1">Disimpan, tidak dikirim.</string>
+    <string name="sos_letters_lede">Hanya kamu yang bisa membacanya. Ketuk Edit untuk menghapus salah satunya.</string>
+    <string name="sos_letters_empty">Belum ada yang disimpan.</string>
+    <string name="sos_sim_title">Bagaimana jadinya</string>
+    <string name="sos_sim_lede">Satu kemungkinan jalannya malam ini.</string>
+    <string name="sos_sim_frame_label">Simulasi · tidak ada yang terkirim</string>
+    <string name="sos_sim_frame_a11y">Percakapan simulasi, tidak ada yang dikirim</string>
+    <string name="sos_sim_q_title">Masih ingin mengirimnya?</string>
+    <string name="sos_sim_q_body">Kamu sudah tahu akhirnya. Kamu tidak perlu mengalaminya lagi malam ini.</string>
+    <string name="sos_sim_keep_unsent">Tidak — biarkan tak terkirim</string>
+    <string name="sos_sim_talk">Aku perlu bicara dengan seseorang</string>
+    <string name="sos_reasons_title">Mengapa berakhir</string>
+    <string name="sos_reasons_empty_h1">Tuliskan selagi pikiranmu jernih.</string>
+    <string name="sos_reasons_empty_lede">Di malam-malam yang lebih berat, di sinilah kamu akan menemukan alasanmu sendiri.</string>
+    <string name="sos_reasons_h1">Kamu menulis ini di hari yang lebih jernih.</string>
+    <string name="sos_reasons_lede">Bukan untuk membuka luka lama — tapi untuk mengingat bahwa kamu punya alasan.</string>
+    <string name="sos_reasons_written">Ditulis %1$s</string>
+    <string name="sos_reasons_add_more">+ Tambahkan satu untuk lain kali</string>
+    <string name="sos_reasons_add_first">Tambahkan alasan pertamamu</string>
+    <string name="sos_reasons_leave">Aku ingat. Aku akan melepaskannya.</string>
+    <string name="sos_reasons_add_title">Tambahkan alasan</string>
+    <string name="sos_reasons_add_hint">Tuliskan selagi pikiranmu jernih. Kamu akan menemukannya di sini di malam-malam yang lebih berat.</string>
+    <string name="sos_reasons_add_label">Alasan hubungan ini berakhir</string>
+    <string name="sos_reasons_add_placeholder">Yang tidak ingin aku lupakan adalah…</string>
+    <string name="common_see_more">Lihat lainnya ›</string>
+    <string name="common_see_all">Lihat semua ›</string>
+    <string name="common_change">ubah</string>
+    <string name="stub_line">Layar ini akan dibuat nanti.</string>
+    <string name="goal_distance">jarak</string>
+    <string name="goal_clarity">kejelasan</string>
+    <string name="goal_unsure">belum yakin</string>
+    <string name="goal_distance_title">Aku ingin menjaga jarak darinya</string>
+    <string name="goal_clarity_title">Aku ingin kejelasan soal kembali bersama</string>
+    <string name="goal_unsure_title">Jujur, aku belum tahu</string>
+    <string name="goal_distance_detail">Dukungan, tanpa kontak, tugas untuk melewati malam ini dulu</string>
+    <string name="goal_clarity_detail">Rencana kejelasan 14 hari, dengan cek keamanan terlebih dahulu</string>
+    <string name="goal_unsure_detail">Kita mulai dengan melewati malam ini</string>
+    <string name="nocontact_title">Tanpa Kontak</string>
+    <string name="breathe_title">Bernapas</string>
+    <string name="roadmap_title">Peta jalan</string>
+    <string name="milestones_title">Pencapaian</string>
+    <string name="programs_title">Program</string>
+    <string name="course_title">Kursus</string>
+    <string name="journal_title">Jurnal Pikiran</string>
+    <string name="patterns_title">Pola</string>
+    <string name="notifications_title">Notifikasi</string>
+    <string name="mydata_title">Dataku</string>
+    <string name="clarity_title">Rencana kejelasan</string>
+    <string name="later_portrait">Potret Cinta Masa Depanmu</string>
+    <string name="later_findwords">Temukan kata-kata</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Selamat malam, %1$s</string>
+    <string name="home_sub">Malam ini, cukup lalui saja.</string>
+    <string name="home_stage">Tahap: %1$s</string>
+    <string name="home_programs_active">%1$d program aktif</string>
+    <string name="home_roadmap_link">Peta jalan ›</string>
+    <string name="home_mood_question">Bagaimana perasaan hatimu hari ini?</string>
+    <string name="home_mood_today">Hatimu hari ini</string>
+    <string name="home_mood_change">ubah</string>
+    <string name="mood_hopeful">Harapan</string>
+    <string name="mood_calm">Tenang</string>
+    <string name="mood_uncertain">Ragu</string>
+    <string name="mood_tired">Lelah</string>
+    <string name="mood_sad">Sedih</string>
+    <string name="home_tonight">Malam ini</string>
+    <string name="home_all_programs">Semua program</string>
+    <string name="home_space_for_you">Sedikit ruang untukmu</string>
+    <string name="home_here_when">Ada saat kamu membutuhkan kami</string>
+    <string name="explore_optional">Jelajahi · opsional</string>
+    <string name="home_tail">Kamu sudah cukup.</string>
+    <string name="tool_text_your_ex">Pesan untuk Mantan</string>
+    <string name="tool_text_your_ex_sub">Berhenti sejenak dan temukan kata yang tepat</string>
+    <string name="tool_no_contact">Tanpa Kontak</string>
+    <string name="tool_no_contact_sub">Ambil jarak, dengan dukungan</string>
+    <string name="tool_journal">Jurnal Pikiran</string>
+    <string name="tool_journal_sub">Beri ruang untuk pikiranmu · CBT</string>
+    <string name="tool_breathe">Bernapas</string>
+    <string name="tool_breathe_sub">60 detik, satu tombol</string>
+    <string name="tool_roadmap">Peta jalan</string>
+    <string name="tool_roadmap_sub">Tahap: Merasakan · apa yang membantu sekarang</string>
+    <string name="tool_portrait">Potret Cinta Masa Depanmu</string>
+    <string name="tool_portrait_sub">Sedikit ruang untuk bermimpi</string>
+    <string name="tool_portrait_sub_plus">Sedikit ruang untuk bermimpi · hasilnya bagian dari Plus</string>
+    <string name="tool_findwords">Temukan kata-kata</string>
+    <string name="tool_findwords_sub">Saat kamu tak tahu harus membalas apa</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Sebuah refleksi, bukan ramalan</string>
+    <string name="explore_sub">Semuanya di sini, sesuai iramamu.</string>
+    <string name="explore_goal_prefix">Disusun untuk tujuanmu:</string>
+    <string name="explore_your_programs">Programmu</string>
+    <string name="explore_tools">Alat</string>
+    <string name="explore_mind_mood">Pikiran &amp; Suasana Hati</string>
+    <string name="explore_clarity_hidden">Rencana Kejelasan disembunyikan untuk tujuanmu. Ubah tujuanmu di «Kamu» untuk melihatnya.</string>
+    <string name="explore_tail">Tidak ada yang menjadi PR di sini.</string>
+    <string name="program_active">Aktif</string>
+    <string name="program_done_today">Selesai hari ini</string>
+    <string name="program_tonight">Malam ini</string>
+    <string name="profile_title">Kamu</string>
+    <string name="profile_since">%1$s · bersama kami sejak %2$s</string>
+    <string name="profile_stage_line">Perasaan sedang memimpin saat ini. Ini masa tersulit, dan ini akan berlalu.</string>
+    <string name="profile_goal">Tujuan: %1$s</string>
+    <string name="profile_change_goal">ubah tujuan</string>
+    <string name="profile_patterns">Polamu</string>
+    <string name="profile_full_report">Laporan lengkap ›</string>
+    <string name="profile_days_of_30">%1$d hari tanpa kontak dari 30 hari terakhir</string>
+    <string name="profile_to_next">%1$d lagi ke berikutnya</string>
+    <string name="profile_courses">Kursus</string>
+    <string name="profile_courses_taken">Kursus yang diambil</string>
+    <string name="profile_saved">Disimpan untuk nanti</string>
+    <string name="profile_account">Akun</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktif · kelola di Google Play</string>
+    <string name="profile_plus_inactive">Tidak aktif · lihat paket</string>
+    <string name="profile_notifications_sub">Jam tenang 22:00–08:00 · satu per hari</string>
+    <string name="profile_mydata_sub">Ekspor, hapus, berapa lama tiap alat menyimpan sesuatu</string>
+    <string name="profile_safety">Sumber bantuan keselamatan</string>
+    <string name="profile_safety_sub">Bicara dengan seseorang · layanan lokal</string>
+    <string name="profile_support">Dukungan</string>
+    <string name="profile_tail">Bantuan diri, bukan terapi.</string>
+    <string name="common_continue">Lanjutkan</string>
+    <string name="common_n_of_m">%1$d dari %2$d</string>
+    <string name="nocontact_h1">Kamu sedang melindungi ketenanganmu.</string>
+    <string name="nocontact_lede">Hari dihitung secara kumulatif. Satu momen tidak menghapus kemajuanmu.</string>
+    <string name="nocontact_of_last_30">dari 30 hari terakhir</string>
+    <string name="nocontact_counter_sub">tanpa kontak · rentetan terpanjang %1$d hari · sejak %2$s</string>
+    <string name="nocontact_legend_free">tanpa kontak</string>
+    <string name="nocontact_legend_urge">dorongan, tertahan</string>
+    <string name="nocontact_legend_contact">kontak</string>
+    <string name="nocontact_next">Berikutnya: %1$d hari</string>
+    <string name="nocontact_to_go">%1$d lagi</string>
+    <string name="nocontact_next_body">„%1$s” — dihitung dari total, bukan dari rentetan.</string>
+    <string name="nocontact_something_happened">Ada yang terjadi?</string>
+    <string name="nocontact_had_urge">Aku merasakan dorongan</string>
+    <string name="nocontact_had_contact">Aku Melakukan Kontak</string>
+    <string name="nocontact_log_note">Apa pun itu: tidak apa-apa. Mencatatnya akan membuka alat SOS jika kamu mau. Dorongan yang kamu tahan dihitung untukmu, tidak pernah melawanmu.</string>
+    <string name="nocontact_what_counts">Yang dihitung sebagai kontak</string>
+    <string name="nocontact_rule_profile">Mengecek profil mereka</string>
+    <string name="nocontact_rule_note">Melihat profil mereka dicatat sebagai dorongan, bukan kontak — kamu memilih itu di hari ke-1.</string>
+    <string name="ncs_when_h1">Kapan jarakmu dimulai?</string>
+    <string name="ncs_when_lede">Terakhir kali kalian berhubungan. Kira-kira saja tidak apa-apa — hitungannya kumulatif, bukan stopwatch.</string>
+    <string name="ncs_prev_month">Bulan sebelumnya</string>
+    <string name="ncs_next_month">Bulan berikutnya</string>
+    <string name="ncs_today">Hari ini</string>
+    <string name="ncs_yesterday">Kemarin</string>
+    <string name="ncs_week_ago">Seminggu lalu</string>
+    <string name="ncs_month_ago">Sekitar sebulan</string>
+    <string name="ncs_dont_remember">Tidak ingat</string>
+    <string name="ncs_rule_h1">Apa yang dianggap kontak bagimu?</string>
+    <string name="ncs_rule_lede">Aturanmu sendiri. Semua yang tidak dicentang dicatat sebagai dorongan — dihitung untukmu, tidak pernah melawanmu.</string>
+    <string name="rule_messages">Pesan</string>
+    <string name="rule_calls">Panggilan</string>
+    <string name="rule_meeting">Bertemu</string>
+    <string name="rule_reacting">Bereaksi pada unggahannya</string>
+    <string name="rule_profile">Mengecek profil mereka</string>
+    <string name="rule_profile_hint">Kebanyakan orang menganggap ini dorongan</string>
+    <string name="ncs_rule_note">Diambil dari pengaturan awal. Bisa diubah kapan saja dari layar Tanpa Kontak.</string>
+    <string name="ncs_start_counting">Mulai menghitung</string>
+    <string name="breathe_h1">Enam puluh detik. Satu tombol.</string>
+    <string name="breathe_ready">Siap</string>
+    <string name="breathe_well_done">Kerja bagus.</string>
+    <string name="breathe_how_now">Bagaimana rasanya sekarang?</string>
+    <string name="breathe_left">Sisa %1$d dtk</string>
+    <string name="breathe_start">Mulai</string>
+    <string name="breathe_again">Lagi</string>
+    <string name="breathe_skip">Lewati</string>
+    <string name="breathe_static_version">Versi statis</string>
+    <string name="breathe_animated_version">Versi animasi</string>
+    <string name="roadmap_retake">Ulangi</string>
+    <string name="roadmap_h1">Posisimu, dalam kata kerja.</string>
+    <string name="roadmap_lede">Lima keadaan, bukan perlombaan. Mundur sehari itu wajar.</string>
+    <string name="roadmap_here_since">di sini sejak %1$s</string>
+    <string name="roadmap_feel_body">Sekarang perasaanlah yang memimpin. Notifikasi, kenangan, dan keheningan terdengar lebih keras daripada kenyataannya. Tidak ada yang salah denganmu — ini bagian tersulit, dan ia akan lewat.</string>
+    <string name="roadmap_what_helps">Apa yang membantu sekarang</string>
+    <string name="roadmap_tonight_task">Tugas malam ini · rencana 30 hari ›</string>
+    <string name="roadmap_the_path">Jalurnya</string>
+    <string name="roadmap_now">Sekarang</string>
+    <string name="roadmap_next">Berikutnya</string>
+    <string name="stage_feel">Merasakan</string>
+    <string name="stage_feel_sub">Lewati dorongan itu. Malam ini adalah satuan waktunya.</string>
+    <string name="stage_understand">Memahami</string>
+    <string name="stage_understand_sub">Lihat polanya: kapan datangnya, apa yang kamu katakan pada dirimu sendiri.</string>
+    <string name="stage_rebuild">Membangun kembali</string>
+    <string name="stage_rebuild_sub">Malam-malammu, tempat-tempatmu, orang-orangmu — kembali satu per satu.</string>
+    <string name="stage_grow">Bertumbuh</string>
+    <string name="stage_grow_sub">Ketahui apa yang kamu inginkan lain kali, dan apa yang tidak akan kamu terima.</string>
+    <string name="stage_open">Membuka diri</string>
+    <string name="stage_open_sub">Ruang untuk seseorang yang baru — dengan caramu.</string>
+    <string name="stage_feel_line">Perasaan sedang memimpin saat ini. Ini masa tersulit, dan ini akan berlalu.</string>
+    <string name="stage_understand_line">Kamu mulai melihat polanya — kapan datangnya, apa yang kamu katakan pada dirimu sendiri.</string>
+    <string name="stage_rebuild_line">Malam-malammu, tempat-tempatmu, orang-orangmu mulai kembali satu per satu.</string>
+    <string name="stage_grow_line">Kamu lebih tahu apa yang kamu inginkan lain kali — dan apa yang tidak akan kamu terima.</string>
+    <string name="stage_open_line">Ada ruang untuk seseorang yang baru, dengan caramu dan sesuai iramamu.</string>
+    <string name="roadmap_attachment">Lensa kelekatan</string>
+    <string name="roadmap_hypothesis">Hipotesis</string>
+    <string name="roadmap_attachment_body">Jawabanmu condong ke cemas: kamu mencari kepastian ketika suasana jadi sepi. Itu gaya, bukan cacat — dan itu menentukan tugas mana yang kami tawarkan lebih dulu.</string>
+    <string name="roadmap_how_we_read">Cara kami membacanya ›</string>
+    <string name="roadmap_talk_human">Bicara dengan manusia ›</string>
+    <string name="milestones_h1">Dihitung dari total.</string>
+    <plurals name="milestones_lede">
+        <item quantity="other">%1$d hari tanpa kontak sejauh ini. Satu kali tergelincir hanya menjeda hitungan sehari — tidak pernah mengembalikanmu ke nol.</item>
+    </plurals>
+    <string name="milestones_next">Berikutnya: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="other">%1$d dari %2$d · sekitar %3$d hari dengan ritmemu</item>
+    </plurals>
+    <string name="milestones_tail">Tak satu pun lencana akan diambil kembali.</string>
+    <string-array name="milestone_copy">
+        <item>Setiap jalan dimulai dari satu pilihan.</item>
+        <item>Satu minggu penuh memilih dirimu sendiri.</item>
+        <item>Kamu sedang membuktikan pada dirimu bahwa kamu bisa.</item>
+        <item>Satu bulan penuh untuk pemulihanmu.</item>
+        <item>Kamu belajar menanggapi dengan jernih, bukan dari dorongan.</item>
+        <item>Pemulihan menjadi bagian dari harimu.</item>
+        <item>Kamu membangun pijakan yang lebih kuat untuk masa depan.</item>
+        <item>Ketekunanmu berubah jadi kekuatan yang bertahan.</item>
+        <item>Satu tahun memilih dirimu sendiri. Lihat sejauh apa kamu sudah melangkah.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Dihitung dari total, jadi yang ini milikmu selamanya.</string>
+    <string name="milestone_since_day1">Sejak hari pertama</string>
+    <string name="milestone_next_line">Berikutnya: %1$s · %2$d hari dengan kecepatanmu.</string>
+    <string name="milestone_keep_going">Terus lanjutkan</string>
+    <string name="milestone_share">Bagikan (tanpa angka tentang dia)</string>
+    <string name="programs_h1">Satu tugas kecil sehari.</string>
+    <string name="programs_lede">Setiap program memberi satu tugas untuk Beranda. Tugas dimulai di sini, di dalam program.</string>
+    <string name="programs_active">Aktif</string>
+    <string name="programs_slots">%1$d dari %2$d slot</string>
+    <string name="programs_tonight_prefix">Malam ini:</string>
+    <string name="programs_paused">Dijeda</string>
+    <string name="programs_resume">Lanjutkan</string>
+    <string name="programs_start">Mulai program</string>
+    <string name="programs_tail">Maksimal tiga yang aktif. Lebih sedikit juga tidak apa-apa.</string>
+    <string name="pd_why">Mengapa ini membantu</string>
+    <string name="pd_how">Caranya</string>
+    <string name="pd_start">Mulai · %1$d mnt</string>
+    <string name="pd_not_tonight">Jangan malam ini</string>
+    <string name="course_about">Tentang</string>
+    <string name="course_steps">Langkah</string>
+    <string name="course_continue_step">Lanjutkan · Langkah %1$d</string>
+    <string name="lesson_done_next">Selesai · langkah berikutnya</string>
+    <string name="ntf_h1">Satu sehari, tidak pernah di malam hari.</string>
+    <string name="ntf_lede">Itu pengaturan default. Kamu bisa memilih lebih sedikit. Kami tidak pernah mengirim “rentetanmu akan terputus” — tidak ada rentetan yang bisa hilang.</string>
+    <string name="ntf_quiet_hours">Jam tenang</string>
+    <string name="ntf_quiet_sub">Tidak ada yang masuk di rentang waktu ini — termasuk tugas harian</string>
+    <string name="ntf_from">Dari</string>
+    <string name="ntf_until">Hingga</string>
+    <string name="ntf_quiet_note">Jam tersulitmu adalah 22:00–23:59 — rentang itu sudah mencakupnya. Puncak dari laporan polamu.</string>
+    <string name="ntf_what_you_get">Yang kamu terima</string>
+    <string name="ntf_task">Tugas malam ini</string>
+    <string name="ntf_task_sub">Satu baris, pukul 21:30 · dari program aktifmu</string>
+    <string name="ntf_checkin">Pengingat check-in</string>
+    <string name="ntf_checkin_sub">Hanya kalau kamu belum membuka aplikasi sampai pukul 20:00</string>
+    <string name="ntf_milestones">Pencapaian</string>
+    <string name="ntf_milestones_sub">Saat pencapaian kumulatif tercapai</string>
+    <string name="ntf_coach">Catatan pelatih</string>
+    <string name="ntf_coach_sub">Catatan mingguan tentang polamu, Minggu pagi</string>
+    <string name="ntf_offers">Penawaran</string>
+    <string name="ntf_offers_sub">Diskon Plus. Nonaktif secara default.</string>
+    <string name="ntf_cap_note">Batas: satu notifikasi per hari, mana yang lebih dulu. Pencapaian tidak dihitung dalam batas ini.</string>
+    <string name="ntf_tail">Kamu bisa mematikan semuanya dan Lovence tetap berfungsi.</string>
+    <string name="md_h1">Apa yang kami simpan, dan berapa lama.</string>
+    <string name="md_lede">Semua yang ada di bawah ini milikmu. Ekspor, perpendek, atau hapus — per alat atau sekaligus.</string>
+    <string name="md_per_tool">Per alat</string>
+    <string name="md_tool_note">Ketuk sebuah alat untuk memperpendek berapa lama ia menyimpan sesuatu, atau untuk mengosongkannya.</string>
+    <string name="md_tool_journal">Jurnal pikiran</string>
+    <string name="md_tool_journal_sub">%1$d catatan · tersimpan sampai kamu hapus</string>
+    <string name="md_tool_letters">Surat yang tak dikirim (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d surat · tidak pernah dikirim ke siapa pun</string>
+    <string name="md_tool_letters_sub_draft">%1$d surat, 1 draf · tidak pernah dikirim ke siapa pun</string>
+    <string name="md_tool_reasons">Alasan (kenapa berakhir)</string>
+    <string name="md_tool_reasons_sub">%1$d alasan · muncul di malam yang lebih berat</string>
+    <string name="md_tool_screenshots">Tangkapan layar obrolan (Menemukan kata)</string>
+    <string name="md_tool_screenshots_sub">Diproses, lalu dihapus</string>
+    <string name="md_tool_palm">Foto telapak tangan</string>
+    <string name="md_tool_palm_sub">Dihapus setelah dibaca; hanya teks yang tersisa</string>
+    <string name="md_tool_mood">Suasana hati dan catatan</string>
+    <string name="md_tool_mood_sub">Menjadi bahan laporan polamu</string>
+    <string name="md_tool_nocontact">Catatan Tanpa kontak</string>
+    <string name="md_tool_nocontact_sub">Hari, dorongan, kontak — hanya angka</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d hari, %2$d dorongan, %3$d kontak — hanya angka</string>
+    <string name="md_kept_forever">Selamanya</string>
+    <string name="md_kept_not">Tidak disimpan</string>
+    <string name="md_kept_text_only">Teks saja</string>
+    <string name="md_kept_12_months">12 bulan</string>
+    <string name="md_export_subject">Ekspor Lovence</string>
+    <string name="cd_d1_title">Kenapa dorongan untuk mengirim pesan terasa begitu kuat.</string>
+    <string name="cd_d1_sub">Jeda untuk memahami · 2 mnt</string>
+    <string name="cd_d1_p1">Setelah putus — atau setelah hubungan yang tak jelas berakhir — otakmu masih menunggu perhatian, pesan, dan hadiah kecil yang sudah jadi kebiasaan. Saat semua itu hilang, bedanya terasa seperti jatuh.</string>
+    <string name="cd_d1_p2">Itu salah satu sebab membuka profilnya atau ingin menulis terasa hampir otomatis.</string>
+    <string name="cd_d1_p3">Kamu tidak harus menuruti perasaan itu agar ia berlalu.</string>
+    <string-array name="cd_d1_tags">
+        <item>Tahu apakah dia rindu</item>
+        <item>Berhenti mengecek</item>
+        <item>Merasa baik-baik saja</item>
+    </string-array>
+    <string name="cd_d2_title">Tata kembali kenangannya.</string>
+    <string name="cd_d2_sub">Uji kenyataan · satu kenangan tiap kali</string>
+    <string name="cd_d2_lede">Kepalamu memutar ulang bagian indahnya dan memotong yang menyakitkan. Letakkan setiap kenangan di tempatnya yang sebenarnya.</string>
+    <string-array name="cd_memories">
+        <item>Pagi hari Minggu</item>
+        <item>Caranya tertawa pada leluconku</item>
+        <item>Jadi orang yang berarti bagi seseorang</item>
+        <item>Menunggu balasan berjam-jam</item>
+        <item>Dibilang «terlalu berlebihan»</item>
+    </string-array>
+    <string name="cd_d3_title">Tulis semua yang ingin kamu katakan.</string>
+    <string name="cd_d3_sub">Surat pelepasan · tidak akan dikirim. Ia memberi perasaanmu tempat yang aman.</string>
+    <string name="cd_d4_title">Satu momen yang ingin kamu ulang.</string>
+    <string name="cd_d4_sub">Bukan untuk menyalahkan diri. Untuk melihat apa yang akan kamu lakukan berbeda.</string>
+    <string name="cd_d4_ph1">Malam saat aku mengirim enam pesan beruntun…</string>
+    <string name="cd_d4_ph2">Menuntut jawaban sebelum tengah malam</string>
+    <string name="cd_d4_ph3">Bilang sekali bahwa aku terluka — lalu menaruh ponsel</string>
+    <string name="cd_d14_title">Surat untuk dirimu di hari pertama.</string>
+    <string name="cd_d14_sub">Apa yang ingin kamu sampaikan pada dirimu di hari pertama?</string>
+    <string name="cd_d14_example">Tahu apakah dia masih memikirkanku</string>
+    <string name="common_tonight">Malam ini</string>
+    <string name="common_today">Hari ini</string>
+    <string name="cr_line_respond">Bagaimana dia membalas sekarang</string>
+    <string name="cr_line_accept_no">Kalau dia bilang tidak</string>
+    <string name="cr_line_reason">Alasan utamanya</string>
+    <string name="cr_note_respect">Menghormati itu adalah bagian dari melepaskan.</string>
+    <string name="cr_note_reaching_out">Kamulah yang memulai.</string>
+    <string name="cr_note_loop">Itulah lingkaran yang pertama harus kamu tinggalkan.</string>
+    <string name="cr_note_four_days">Empat hari dari rencana lebih dulu untuk ini.</string>
+    <string name="cq_q1">Sudah berapa lama kalian putus?</string>
+    <string-array name="cq_q1_options">
+        <item>Kurang dari seminggu</item>
+        <item>1–4 minggu lalu</item>
+        <item>1–3 bulan lalu</item>
+        <item>Lebih dari 3 bulan</item>
+    </string-array>
+    <string name="cq_q2">Siapa yang mengakhiri?</string>
+    <string-array name="cq_q2_options">
+        <item>Dia</item>
+        <item>Aku</item>
+        <item>Kami memutuskan bersama</item>
+        <item>Rumit</item>
+    </string-array>
+    <string name="cq_q3">Apa alasan utamanya?</string>
+    <string name="cq_q3_sub">Yang pertama terlintas.</string>
+    <string-array name="cq_q3_options">
+        <item>Masalah kami terlalu besar</item>
+        <item>Salah satu berhenti merasa dekat</item>
+        <item>Kepercayaan rusak</item>
+        <item>Kami menginginkan hal berbeda</item>
+        <item>Berakhir saat emosi memuncak</item>
+        <item>Aku sudah tidak yakin</item>
+        <item>Hal lain</item>
+    </string-array>
+    <string name="cq_q4">Apa yang berubah untukmu sejak itu?</string>
+    <string name="cq_q4_sub">Pilih semua yang benar.</string>
+    <string-array name="cq_q4_options">
+        <item>Aku sadar masih menginginkan hubungan ini</item>
+        <item>Aku rindu tapi ragu untuk kembali</item>
+        <item>Sekarang aku melihat masalah kami berbeda</item>
+        <item>Aku merasa bersalah</item>
+        <item>Yang paling terasa adalah kesepian</item>
+        <item>Aku bertanya-tanya apakah itu pilihan yang tepat</item>
+    </string-array>
+    <string name="cq_q5">Apa yang terjadi sejak putus?</string>
+    <string-array name="cq_q5_options">
+        <item>Aku berkali-kali mengirim pesan atau menelepon</item>
+        <item>Aku minta kesempatan lagi</item>
+        <item>Kami balikan lalu putus lagi</item>
+        <item>Kami bertemu atau tidur bersama</item>
+        <item>Dia yang menghubungi lebih dulu</item>
+        <item>Kami sempat bicara dengan tenang</item>
+        <item>Kami berdua menjaga jarak</item>
+        <item>Tidak ada — kami tidak berhubungan</item>
+    </string-array>
+    <string name="cq_q6">Bagaimana dia menanggapimu sekarang?</string>
+    <string-array name="cq_q6_options">
+        <item>Hangat dan benar-benar tertarik</item>
+        <item>Biasa — kadang dia yang memulai</item>
+        <item>Dia membalas, tapi aku yang menulis</item>
+        <item>Dingin atau menjaga jarak</item>
+        <item>Dia mengabaikanku</item>
+        <item>Dia minta ditinggalkan sendiri</item>
+        <item>Dia berhenti membalas</item>
+        <item>Aku sendiri memilih tidak berhubungan</item>
+    </string-array>
+    <string name="cq_q7">Apa yang kamu harapkan sekarang?</string>
+    <string-array name="cq_q7_options">
+        <item>Hubungan itu kembali</item>
+        <item>Satu percakapan yang tenang</item>
+        <item>Minta maaf</item>
+        <item>Tahu apakah masih ada peluang</item>
+        <item>Penutup</item>
+        <item>Berhenti memikirkannya</item>
+    </string-array>
+    <string name="cq_q8">Kalau dia bilang tidak ingin kembali — bisakah kamu menerimanya?</string>
+    <string name="cq_q8_sub">Jawaban jujur. Itu mengubah saran kami.</string>
+    <string-array name="cq_q8_options">
+        <item>Ya, meski akan menyakitkan</item>
+        <item>Kurasa bisa, tapi berat</item>
+        <item>Aku tidak yakin</item>
+        <item>Tidak, aku akan terus mencoba</item>
+    </string-array>
+    <string name="cq_q9">Apa yang harus berubah agar ini sehat?</string>
+    <string name="cq_q9_sub">Dengan kata-katamu sendiri.</string>
+    <string name="cdf_day_eyebrow">Hari %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Saat %1$s, aku akan %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Hari 1–4 · Putus lingkarannya.</item>
+        <item>Hari 5–9 · Lihat dengan jernih.</item>
+        <item>Hari 10–14 · Memilih.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Tanpa kontak selama kamu melihat. Menghadapi perpisahan yang sebenarnya, mengakui bagianmu.</item>
+        <item>Uji kenyataan, timbal balik, niatmu.</item>
+        <item>Bertahan dalam diam, satu pesan kalau kamu masih mau, jangan kejar jawabannya.</item>
+    </string-array>
+    <string name="cl_phase_break">Putus lingkarannya.</string>
+    <string name="cl_phase_see">Lihat dengan jernih.</string>
+    <string name="cl_phase_choose">Memilih.</string>
+    <string-array name="cl_yes_no">
+        <item>Ya</item>
+        <item>Tidak</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Ya</item>
+        <item>Aku tidak yakin</item>
+        <item>Tidak</item>
+    </string-array>
+    <string name="cl_d1_title">Putuskan lingkaran kontak</string>
+    <string name="cl_d1_sub">Kenapa dorongan untuk mengirim pesan begitu kuat</string>
+    <string name="cl_d2_title">Hadapi perpisahan yang sebenarnya</string>
+    <string name="cl_d3_title">Cinta atau takut?</string>
+    <string name="cl_d4_title">Akui bagianmu</string>
+    <string name="cl_d5_title">Hormati batasnya</string>
+    <string name="cl_d5_q1">Apakah dia minta ruang atau minta kamu berhenti menghubunginya?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Ya</item>
+        <item>Tidak</item>
+        <item>Aku tidak yakin</item>
+    </string-array>
+    <string name="cl_d5_q2">Apakah kamu sedang diblokir?</string>
+    <string name="cl_d5_q3">Apakah dia menyatakan dengan jelas hubungan sudah selesai?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Ya</item>
+        <item>Tidak</item>
+        <item>Tidak jelas</item>
+    </string-array>
+    <string name="cl_d5_insight">Kecemasan menginginkan kepastian.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Penolakan dan ketidakpastian bisa menajamkan kepekaan terhadap penolakan, sehingga sebuah jawaban terasa mendesak.</item>
+        <item>Kepalamu mungkin berkata: \"Kalau saja aku bisa menjelaskan satu hal lagi…\"</item>
+        <item>Tapi satu pesan lagi tidak menciptakan minat timbal balik. Batas bukan soal yang harus kamu pecahkan.</item>
+    </string-array>
+    <string name="cl_d5_done">Hari 5 selesai</string>
+    <string name="cl_d5_done_body">Tahu di mana batasnya adalah langkah pertama untuk menghormatinya.</string>
+    <string name="cl_d6_title">Jadikan perubahan nyata</string>
+    <string name="cl_d6_insight">\"Aku akan berubah\" bukan rencana.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Perubahan nyata itu konkret.</item>
+        <item>Alih-alih berjanji menjadi orang yang sama sekali lain, tentukan apa yang benar-benar akan kamu lakukan saat situasi yang sama kembali.</item>
+    </string-array>
+    <string name="cl_d6_done">Hari 6 selesai</string>
+    <string name="cl_d6_done_body">Kamu mengubah \"aku akan berubah\" menjadi sesuatu yang benar-benar bisa dilakukan berbeda.</string>
+    <string name="cl_d7_title">Uji kenyataan pertamamu</string>
+    <string name="cl_d7_q1">Apakah kamu masih ingin hubungan yang persis ini kembali?</string>
+    <string name="cl_d7_q2">Bisakah kamu menerima \"tidak\" tanpa berusaha mengubah pikirannya?</string>
+    <string name="cl_d7_insight">Jarak bukan trik agar seseorang merindukanmu.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Tanpa kontak memberi sistem emosimu waktu untuk reda, supaya kamu melihat hubungan lebih jernih.</item>
+        <item>Tujuannya bukan: \"Bagaimana membuatnya kembali?\"</item>
+        <item>Melainkan: \"Bisakah aku mengambil keputusan berikutnya tanpa panik?\"</item>
+    </string-array>
+    <string name="cl_d7_done">Hari 7 selesai</string>
+    <string name="cl_d7_done_body">Seminggu berlalu — kamu melihat apa yang benar-benar berubah, bukan hanya yang kamu harapkan.</string>
+    <string name="cl_d8_title">Cari timbal balik</string>
+    <string name="cl_d8_q1">Sejak putus, apakah dia…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Menghubungi lebih dulu</item>
+        <item>Menanyakan kabarku</item>
+        <item>Menjaga obrolan tetap berjalan</item>
+        <item>Mengajak bertemu</item>
+        <item>Membalas dengan hangat</item>
+        <item>Membalas singkat</item>
+        <item>Mengabaikanku</item>
+        <item>Meminta aku tidak menghubunginya</item>
+    </string-array>
+    <string name="cl_d8_insight">Harapan itu perasaan. Timbal balik itu perilaku.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Ini penting terutama setelah hubungan yang tak jelas, di mana ketidakpastian sendiri membuat ikatan terasa luar biasa kuat.</item>
+        <item>Alih-alih bertanya: \"Apa dia diam-diam masih sayang?\"\nlihatlah: siapa yang memulai? Siapa yang bertanya? Siapa yang mengajak? Siapa yang menjaga ikatan tetap hidup?</item>
+        <item>Minat timbal balik pada akhirnya terlihat dalam perilaku.</item>
+    </string-array>
+    <string name="cl_d8_done">Hari 8 selesai</string>
+    <string name="cl_d8_done_body">Kamu belajar membaca perilaku, bukan menyusun jawaban dari harapan.</string>
+    <string name="cl_d9_title">Periksa niatmu</string>
+    <string name="cl_d9_q1">Kenapa kamu ingin menghubunginya?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Aku ingin tersambung lagi</item>
+        <item>Aku ingin minta maaf</item>
+        <item>Aku butuh penutup</item>
+        <item>Aku ingin tahu apakah dia rindu</item>
+        <item>Aku ingin kesempatan lagi</item>
+        <item>Dia menghubungi lebih dulu</item>
+    </string-array>
+    <string name="cl_d9_q2">Apa yang kamu ingin dia rasakan setelah membaca pesanmu?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Aman untuk membalas</item>
+        <item>Penasaran</item>
+        <item>Dicintai</item>
+        <item>Bersalah</item>
+        <item>Takut kehilangan aku</item>
+        <item>Dimengerti</item>
+    </string-array>
+    <string name="cl_d9_q3">Apakah kamu baik-baik saja jika dia membaca dan tidak pernah membalas?</string>
+    <string name="cl_d9_insight">Pesan bisa terlihat tenang dan tetap membawa tekanan.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Tekanan bisa muncul lewat rasa bersalah, tawar-menawar emosional, atau membuat seseorang bertanggung jawab atas perasaanmu.</item>
+        <item>Percobaan yang aman menyisakan ruang untuk satu kemungkinan: dia bisa memilih untuk tidak kembali.</item>
+    </string-array>
+    <string name="cl_d9_done">Hari 9 selesai</string>
+    <string name="cl_d9_done_body">Memeriksa niat sekarang berarti lebih sedikit penyesalan atas apa yang kamu kirim nanti.</string>
+    <string name="cl_d10_title">Bertahan dalam diam</string>
+    <string name="cl_d10_timer">Jangan lakukan apa pun selama 90 detik.</string>
+    <string name="cl_d10_timer_sub">Biarkan rasa tidak nyaman itu ada tanpa berusaha memperbaikinya.</string>
+    <string name="cl_d10_q1">Di mana rasa tidak nyaman paling terasa?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Dada</item>
+        <item>Perut</item>
+        <item>Tenggorokan</item>
+        <item>Di mana-mana</item>
+        <item>Aku tidak yakin</item>
+    </string-array>
+    <string name="cl_d10_q2">Apa yang membantumu melewati dorongan tanpa menghubunginya?</string>
+    <string name="cl_d10_q2_sub">Pilih yang benar-benar akan kamu lakukan.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Menjauhkan ponsel</item>
+        <item>Keluar berjalan</item>
+        <item>Memutar musik</item>
+        <item>Menghubungi teman saja</item>
+        <item>Menulis di Pesan tak terkirim</item>
+        <item>Membuka SOS</item>
+        <item>Mandi</item>
+        <item>Tidur tanpa mengecek lagi</item>
+    </string-array>
+    <string name="cl_d10_insight">Diam menciptakan celah informasi. Dan otak benci celah.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Ketika orang yang penting secara emosional tidak membalas, ketidakpastian bisa memicu perenungan berulang — terus mengecek, menganalisis, mengarang penjelasan.</item>
+        <item>Satu balasan lagi hanya menenangkan kecemasan itu sebentar.</item>
+        <item>Belajar menahan ketidaktahuan mengembalikan kendali padamu.</item>
+    </string-array>
+    <string name="cl_d10_done">Hari 10 selesai</string>
+    <string name="cl_d10_done_body">Kamu melewati keheningan tanpa butuh balasan lain untuk merasa baik.</string>
+    <string name="cl_d11_title">Sudah siap?</string>
+    <string name="cl_d11_q1">Apakah dia minta kamu tidak menghubunginya?</string>
+    <string name="cl_d11_q2">Apakah kamu diblokir?</string>
+    <string name="cl_d11_q3">Bisakah kamu menerima tidak ada balasan?</string>
+    <string name="cl_d11_q4">Bisakah kamu menerima \"tidak\" secara langsung?</string>
+    <string name="cl_d11_q5">Bisakah kamu berhenti setelah satu pesan?</string>
+    <string name="cl_d11_q6">Kamu menghubungi untuk tersambung — atau untuk meredakan cemas?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Untuk tersambung</item>
+        <item>Terutama agar merasa lebih baik</item>
+        <item>Aku tidak yakin</item>
+    </string-array>
+    <string name="cl_d11_insight">Siap bukan berarti tidak takut.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Artinya kamu bisa menghubungi tanpa butuh balasan tertentu untuk merasa baik.</item>
+        <item>Tersambung kembali butuh dua orang yang sama-sama bebas memilihnya.</item>
+    </string-array>
+    <string name="cl_d11_done">Hari 11 selesai</string>
+    <string name="cl_d11_done_body">Sekarang kamu tahu dengan jujur apakah kamu siap menghubunginya.</string>
+    <string name="cl_d12_title">Satu pesan. Itu saja.</string>
+    <string name="cl_d12_sub">Hanya jika hari 1–11 masih berkata ya</string>
+    <string name="cl_d12_done">Hari 12 selesai</string>
+    <string name="cl_d12_done_body">Ke mana pun hari ini berjalan, bagianmu sudah selesai.</string>
+    <string name="cl_d13_title">Jangan kejar jawabannya</string>
+    <string name="cl_d13_q1">Apa yang terjadi?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Dia membalas hangat</item>
+        <item>Dia membalas datar</item>
+        <item>Dia membalas dingin</item>
+        <item>Dia bilang tidak ingin berhubungan</item>
+        <item>Dia tidak membalas</item>
+    </string-array>
+    <string name="cl_d13_insight">Kepalamu ingin mengubah petunjuk menjadi jawaban.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Setelah putus — apalagi setelah hubungan yang tak jelas — sinyal kecil bisa terasa jauh lebih besar dari sebenarnya.</item>
+        <item>Kenapa lama sekali? Kenapa emoji itu? Kenapa dia tidak menanyakan apa pun tentangku?</item>
+        <item>Itu otakmu yang berusaha menghapus ketidakpastian. Carilah pola, bukan petunjuk.</item>
+    </string-array>
+    <string name="cl_d13_done">Hari 13 selesai</string>
+    <string name="cl_d13_done_body">Kamu membaca keadaan, bukan mengejar jawaban yang lebih jelas.</string>
+    <string name="cl_d14_title">Pilih apa yang terjadi selanjutnya</string>
+    <string name="clr_d3_fear_title">Takut kehilangan</string>
+    <string name="clr_d3_fear_p1">Yang menarikmu kembali lebih mirip takut pada arti melepaskan daripada cinta pada dirinya — sendirian, memulai lagi, atau kehilangan masa depan yang kamu bayangkan.</string>
+    <string name="clr_d3_love_title">Keterikatan emosional</string>
+    <string name="clr_d3_love_p1">Ada cinta dan ikatan yang nyata dalam keinginanmu — tapi keterikatan sering menguat justru saat terancam, jadi layak diperiksa apakah hubungannya sendiri yang berjalan, bukan hanya ikatannya.</string>
+    <string name="clr_d3_mixed_title">Cinta dan takut bercampur</string>
+    <string name="clr_d3_mixed_p1">Sekarang keduanya menarik hampir sama kuat — cinta yang tulus, dan takut pada arti kehilangan. Hari-hari ke depan untuk mengurainya.</string>
+    <string name="clr_d5_clear_title">Batasnya jelas.</string>
+    <string name="clr_d5_clear_p1">Menghubungi lagi tidak akan menciptakan kedekatan. Sekarang langkah yang menghormati adalah memberi ruang.</string>
+    <string name="clr_d5_open_title">Tidak ada larangan kontak yang tegas.</string>
+    <string name="clr_d5_open_p1">Bukan berarti kamu harus menghubunginya sekarang. Masih ada waktu untuk memutuskan apakah kontak akan sehat bagi kalian berdua.</string>
+    <string name="clr_d8_strong_title">Tanda timbal balik yang kuat</string>
+    <string name="clr_d8_strong_p1">Terlihat dari perilaku, bukan hanya kata — dia memulai, bertanya, terlibat.</string>
+    <string name="clr_d8_low_title">Timbal baliknya sedikit saat ini</string>
+    <string name="clr_d8_low_p1">Yang kamu lihat sekarang tidak tampak seperti minat timbal balik — itu informasi, bukan penilaian atas dirimu.</string>
+    <string name="clr_d8_mixed_title">Sinyal campur aduk</string>
+    <string name="clr_d8_mixed_p1">Ada keterlibatan, tapi belum cukup ajek untuk dibaca sebagai timbal balik yang jelas.</string>
+    <string name="clr_d9_pressure_title">Mungkin kamu berharap pesan itu mengubah keputusannya.</string>
+    <string name="clr_d9_pressure_p1">Layak disadari sebelum menulis — pesan yang ditujukan untuk mengubah pikiran jarang terasa aman.</string>
+    <string name="clr_d9_connection_title">Kamu mencari koneksi.</string>
+    <string name="clr_d9_connection_p1">Itu titik awal yang lebih sehat dibanding kebanyakan.</string>
+    <string name="clr_d9_reassurance_title">Mungkin kamu masih mencari ketenangan.</string>
+    <string name="clr_d9_reassurance_p1">Itu wajar setelah putus — jujurlah pada dirimu tentang apa yang sebenarnya kamu butuhkan sekarang.</string>
+    <string name="clr_d11_ready_title">Mungkin kamu siap untuk satu percobaan yang menghormati.</string>
+    <string name="clr_d11_ready_p1">Siap bukan berarti tanpa takut — artinya kamu bisa menghubungi tanpa butuh balasan tertentu untuk merasa baik.</string>
+    <string name="clr_d11_notready_title">Kamu belum siap menghubunginya.</string>
+    <string name="clr_d11_notready_boundary">Dia minta ruang, atau kamu diblokir — itu sinyal jelas, bukan rintangan untuk diakali.</string>
+    <string name="clr_d11_notready_silence">Keheningan masih terasa seperti sesuatu yang harus kamu perbaiki.</string>
+    <string name="clr_d12_hold_title">Tidak mengirim juga sebuah pilihan</string>
+    <string name="clr_d12_hold_boundary">Saat ini ada sinyal jelas bahwa kontak tidak diinginkan. Sebuah pesan bukan kedekatan — itu melangkahi batas yang sudah dibuat.</string>
+    <string name="clr_d12_hold_notready">Kamu belum sepenuhnya siap untuk jawaban apa pun yang datang. Mengirim sebelum kesiapan itu biasanya menambah cemas, bukan menambah jelas.</string>
+    <string name="clr_d12_hold_p2">Menunggu saat yang tepat bukan menghindar. Pesan yang dikirim untuk meredakan cemasmu sendiri jarang terbaca tenang di sisi lain.</string>
+    <string name="clr_d12_send_title">Satu pesan. Itu saja.</string>
+    <string name="clr_d12_send_p1">Kirim satu pesan. Jangan menelepon setelahnya. Jangan mengirim penjelasan tambahan. Jangan tanya kenapa dia belum membalas. Beri ruang untuk memutuskan.</string>
+    <string name="clr_d12_msg_apology">Hai, [Nama]. Aku sudah memikirkan apa yang terjadi, dan aku paham aku menyakitimu. Aku tidak menunggu balasan dan tidak ingin menekanmu. Aku hanya ingin minta maaf dengan tulus dan mengakui bagianku.</string>
+    <string name="clr_d12_msg_they_first">Hai. Terima kasih sudah menghubungi. Senang mendengar kabarmu. Aku juga sempat berpikir, dan aku terbuka untuk bicara dengan tenang, tanpa tekanan atau terburu-buru.</string>
+    <string name="clr_d12_msg_default">Hai, [Nama]. Aku mengambil waktu untuk memikirkan apa yang terjadi dan bagianku di dalamnya. Aku tidak ingin menekanmu atau mengubah pikiranmu. Kalau suatu saat kamu terbuka untuk bicara, aku juga. Kalau tidak, aku mengerti dan akan menghormatinya.</string>
+    <string name="clr_d12_send_p3">Mengirim pesan berarti melepas kendali atas apa yang terjadi selanjutnya. Bagianmu selesai saat pesan terkirim.</string>
+    <string name="clr_d13_warm_title">Dia menanggapi koneksinya.</string>
+    <string name="clr_d13_warm_p1">Jangan langsung masuk ke pembicaraan soal hubungan.</string>
+    <string name="clr_d13_neutral_title">Dia membalas, tapi niatnya masih belum jelas.</string>
+    <string name="clr_d13_neutral_p1">Ikuti ritmenya, bukan berusaha menciptakan kedekatan lebih.</string>
+    <string name="clr_d13_cold_title">Balasannya menunjukkan dia butuh jarak lebih.</string>
+    <string name="clr_d13_cold_p1">Jangan mencoba mengubah balasan dingin jadi hangat.</string>
+    <string name="clr_d13_no_title">Dia memberimu jawaban yang jelas.</string>
+    <string name="clr_d13_no_p1">Menghormatinya adalah langkah berikutnya.</string>
+    <string name="clr_d13_silence_title">Diam juga informasi.</string>
+    <string name="clr_d13_silence_p1">Jangan kirim pesan lagi untuk memaksa kejelasan.</string>
+    <string name="clr_d14_warm_title">Pelan-pelan saja</string>
+    <string name="clr_d14_warm_p1">Ada tanda minat timbal balik. Jangan berlari kembali ke hubungan yang lama. Biarkan tindakan kalian menunjukkan apakah sesuatu yang lebih sehat bisa tumbuh.</string>
+    <string name="clr_d14_warm_cta">Lanjut dengan hati-hati</string>
+    <string name="clr_d14_neutral_title">Biarkan tindakan yang memberi kejelasan</string>
+    <string name="clr_d14_neutral_p1">Ikatannya masih belum pasti. Ikuti ritmenya dan jangan memaksakan pembicaraan soal hubungan sekarang.</string>
+    <string name="clr_d14_neutral_cta">Beri waktu</string>
+    <string name="clr_d14_cold_title">Beri ruang</string>
+    <string name="clr_d14_cold_p1">Balasannya memberitahumu bahwa sekarang tidak ada pendekatan. Kamu tidak perlu meyakinkan siapa pun.</string>
+    <string name="clr_d14_cold_cta">Mundur sejenak</string>
+    <string name="clr_d14_no_title">Hormati jawabannya</string>
+    <string name="clr_d14_no_p1">Kamu mendapat kejelasan, meski bukan jawaban yang kamu harapkan. Jangan memulai kontak lagi.</string>
+    <string name="clr_d14_no_cta">Melangkah maju</string>
+    <string name="clr_d14_silence_title">Jangan kirim pesan kedua</string>
+    <string name="clr_d14_silence_p1">Tidak ada balasan juga informasi. Kembalilah ke rencana yang kamu buat di hari ke-10 daripada mencari jawaban lain.</string>
+    <string name="clr_d14_silence_cta">Buka rencanaku</string>
+    <string-array name="je_triggers">
+        <item>Aku melihatnya</item>
+        <item>Dia mengirim pesan</item>
+        <item>Aku merasa sepi</item>
+        <item>Aku membuka profilnya</item>
+        <item>Hal lain</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Sepi</item>
+        <item>Cemas</item>
+        <item>Sedih</item>
+        <item>Marah</item>
+        <item>Berharap</item>
+        <item>Patah hati</item>
+    </string-array>
+    <string name="je_situation_placeholder">Melihatnya online tengah malam…</string>
+    <string name="je_thought_placeholder">Dia sedang bicara dengan orang baru.</string>
+    <string name="safety_detail_us_988">Telepon atau kirim pesan ke 988 · 24/7 · Inggris dan Spanyol</string>
+    <string name="safety_detail_us_ctl">Kirim HOME ke 741741 · dijawab konselor terlatih</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · kirim START ke 88788 · jika kamu merasa tidak aman bersamanya</string>
+    <string name="safety_detail_ca_988">Telepon atau kirim pesan ke 988 · 24/7 · Inggris dan Prancis</string>
+    <string name="safety_detail_gb_samaritans">Telepon 116 123 · gratis, 24/7</string>
+    <string name="safety_detail_gb_shout">Kirim SHOUT ke 85258 · gratis, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · gratis, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Telepon 116 123 · gratis, 24/7</string>
+    <string name="safety_detail_ie_text">Kirim HELLO ke 50808 · gratis, 24/7</string>
+    <string name="safety_detail_au_lifeline">Telepon 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · kekerasan dalam rumah tangga, keluarga, dan seksual</string>
+    <string name="safety_detail_nz_1737">Telepon atau kirim pesan ke 1737 · gratis, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, 24/7</string>
+    <string name="md_coach">Pelatih</string>
+    <string name="md_coach_body">Ingatan pelatih hanya berasal dari yang tercantum di atas. Tidak ada yang dijual. Jawabannya ditulis oleh penyedia AI kami, yang tidak memakai kata-katamu untuk melatih model mereka.</string>
+    <string name="md_how_ai_works">Cara kerja AI ›</string>
+    <string name="md_actions">Tindakan</string>
+    <string name="md_export">Ekspor semuanya</string>
+    <string name="md_export_sub">Berkas yang bisa dibaca, dikirim ke emailmu dalam beberapa menit</string>
+    <string name="md_delete_all">Hapus semua dataku</string>
+    <string name="md_delete_all_sub">Termasuk akun. Dikonfirmasi dua kali. Tidak bisa dibatalkan.</string>
+    <string name="md_privacy">Kebijakan privasi · diperbarui %1$s</string>
+    <string name="md_read">Baca ›</string>
+    <string name="safety_quick_exit">Keluar cepat</string>
+    <string name="safety_h1">Kamu tidak harus menanggung ini sendirian malam ini.</string>
+    <string name="safety_lede">Lovence adalah alat bantuan diri, bukan terapi. Orang-orang ini nyata, gratis, dan siap sekarang.</string>
+    <string name="safety_right_now">Sekarang juga · %1$s</string>
+    <string name="safety_text">SMS</string>
+    <string name="safety_call">Telepon</string>
+    <string name="safety_danger">Jika kamu dalam bahaya langsung, hubungi %1$s.</string>
+    <string name="safety_danger_local">Jika kamu dalam bahaya langsung, hubungi nomor darurat setempat.</string>
+    <string name="safety_right_now_anywhere">Sekarang juga</string>
+    <string name="safety_directory">Cari saluran bantuan</string>
+    <string name="safety_directory_sub">Direktori global saluran gratis dan rahasia · findahelpline.com</string>
+    <string name="safety_open">Membuka diri</string>
+    <string name="safety_choose_country">Pilih negara</string>
+    <string name="safety_other_country">Tempat lain</string>
+    <string name="safety_friend_draft">Hai — malam ini berat buatku. Bisa telepon atau kirim pesan ke aku kalau sempat?</string>
+    <string name="safety_change_country">Bukan di sini? Ganti negara ›</string>
+    <string name="safety_someone">Seseorang yang mengenalmu</string>
+    <string name="safety_text_friend">Kirim pesan ke teman</string>
+    <string name="safety_text_friend_sub">Kami menyusun satu kalimat jujur — kamu yang mengirimnya, atau tidak</string>
+    <string name="safety_therapist">Cari terapis</string>
+    <string name="safety_therapist_sub">Direktori, opsi biaya yang menyesuaikan</string>
+    <string name="safety_breathe">Bernapaslah bersamaku sebentar</string>
+    <string name="journal_h1">Beri ruang untuk pikiranmu.</string>
+    <string name="journal_lede">Situasi → pikiran → perasaan → sudut pandang baru. Sekitar tiga menit, dan jurnal ini mengingatnya.</string>
+    <string name="journal_lede_empty">Situasi → pikiran → perasaan → sudut pandang baru. Sekitar tiga menit.</string>
+    <string name="journal_whats_on_mind">Apa yang sedang kamu pikirkan?</string>
+    <string name="journal_new_entry">Entri baru</string>
+    <string name="journal_coach_note">Pelatih akan menghubungkannya dengan yang kamu tulis sebelumnya — tidak ada yang keluar dari akunmu.</string>
+    <string name="journal_this_week">Minggu ini</string>
+    <string name="journal_n_entries">%1$d catatan</string>
+    <string name="journal_entries">Catatan</string>
+    <string name="journal_all_n">Semua %1$d ›</string>
+    <string name="journal_thought_label">Pikiran:</string>
+    <string name="journal_reframe_label">Sudut pandang baru:</string>
+    <string name="journal_empty_h">Belum ada apa-apa di sini — memang begitu awalnya.</string>
+    <string name="journal_empty_sub">Catatan pertama biasanya adalah pikiran paling riuh malam itu. Pola mulai terlihat setelah tiga atau empat catatan.</string>
+    <string name="journal_private_lead">Privat secara bawaan.</string>
+    <string name="journal_private_body">Catatan tetap di akunmu; pelatih membacanya hanya untuk memantulkan kembali. Hapus apa pun, kapan pun, di Data saya.</string>
+    <string name="journal_write_first">Tulis yang pertama</string>
+    <string name="journal_not_now_breathe">Jangan sekarang — bernapas saja</string>
+    <string name="je_step1">1 · Situasi</string>
+    <string name="je_step2">2 · Pikiran</string>
+    <string name="je_step3">3 · Perasaan</string>
+    <string name="je_step4">4 · Sudut pandang baru</string>
+    <string name="je_step5">5 · Refleksi</string>
+    <string name="je_saved">Tersimpan</string>
+    <string name="je_t1">Apa yang terjadi?</string>
+    <string name="je_t2">Apa yang terlintas di pikiranmu?</string>
+    <string name="je_t3">Bagaimana rasanya?</string>
+    <string name="je_t4">Mari lihat pikiran itu sekali lagi.</string>
+    <string name="je_t5">Sesuatu yang mungkin belum kamu sadari.</string>
+    <string name="je_t6">Tersimpan.</string>
+    <string name="je_s1">Satu baris sudah cukup.</string>
+    <string name="je_s2">Pikiran pertama, tanpa disunting. Tidak harus adil.</string>
+    <string name="je_s3">Pilih yang sesuai. Intensitas: geser.</string>
+    <string name="je_s4">Pelatih mengenali polanya. Kamu menulis versi yang lebih jujur.</string>
+    <string name="je_s6">Catatan 24. Kamu bisa menemukannya di Catatan kapan saja.</string>
+    <string name="je_or_your_words">Atau dengan kata-katamu</string>
+    <string name="je_consent_lead">Tetap di akunmu.</string>
+    <string name="je_consent_body">Pelatih membacanya untuk memantulkan kembali — tidak dibagikan ke siapa pun, dan kamu bisa menghapus catatan mana pun di Data saya.</string>
+    <string name="je_raw_hint">Versi mentah lebih membantu daripada versi yang sopan.</string>
+    <string name="je_how_strong">Seberapa kuat, saat ini</string>
+    <string name="je_barely">nyaris tidak</string>
+    <string name="je_n_of_10">%1$d dari 10</string>
+    <string name="je_all_of_me">seluruh diriku</string>
+    <string name="je_truer_version">Versi yang lebih jujur dan lembut</string>
+    <string name="je_starter_hint">Awalan dari sudut pandang barumu pada %1$s. Ubah sesukamu.</string>
+    <string name="je_feeling_now">Perasaan sekarang: %1$s · %2$d dari 10 (sebelumnya %3$d)</string>
+    <string name="je_scope">Swabantu, bukan terapi. Kalau malam ini terasa lebih berat dari itu — bicaralah dengan manusia.</string>
+    <string name="je_breathe_minute">Bernapas sejenak</string>
+    <string name="je_breathe_minute_sub">Sebelum kamu meletakkan ponsel</string>
+    <string name="je_log_urge">Catat sebagai dorongan yang kamu tahan</string>
+    <string name="je_log_urge_sub">Dihitung untukmu, tidak pernah melawanmu</string>
+    <string name="je_save_reframe">Simpan sudut pandang baru</string>
+    <string name="je_keep_entry">Simpan catatan ini</string>
+    <string name="je_back_to_journal">Kembali ke jurnal</string>
+    <string name="je_skip_step">Lewati langkah ini</string>
+    <string name="pt_seg_week">Minggu ini</string>
+    <string name="pt_seg_month">Bulan</string>
+    <string name="pt_seg_since">Sejak %1$s</string>
+    <string name="pt_h1">%1$s, dengan kata-kata sederhana.</string>
+    <string name="pt_lede">Disusun di perangkat ini dari check-in, jurnal, SOS, dan catatan Tanpa Kontak-mu. Tidak ada nilai di sini.</string>
+    <string name="pt_lead_up">Masa yang lebih stabil dari yang terasa.</string>
+    <string name="pt_lead_down">Masa yang lebih berat — dan kamu terus hadir.</string>
+    <string name="pt_lead_even">Cukup stabil.</string>
+    <string name="pt_lead_unknown">Pandangan pertama pada polamu.</string>
+    <string name="pt_lead_empty">Belum banyak yang bisa dibaca.</string>
+    <string name="pt_story_sos_one">Satu momen SOS, dan kamu bertahan.</string>
+    <string name="pt_story_sos">%1$d momen SOS, masing-masing berhasil kamu tahan.</string>
+    <string name="pt_story_sos_late">%1$d momen SOS, kebanyakan setelah pukul 22.00 — masing-masing berhasil kamu tahan.</string>
+    <string name="pt_story_letter_one">Satu surat ditulis dan disimpan, tidak dikirim.</string>
+    <string name="pt_story_letters">%1$d surat ditulis dan disimpan, tidak dikirim.</string>
+    <string name="pt_story_mood_up">Suasana hati membaik menjelang akhir.</string>
+    <string name="pt_story_mood_down">Suasana hati menurun menjelang akhir.</string>
+    <string name="pt_story_mood_even">Suasana hati cukup stabil.</string>
+    <string name="pt_story_thought">%1$s muncul kembali %2$d kali.</string>
+    <string name="pt_story_eased">Setiap kali, rasanya mereda setelah melihat dari sudut pandang baru.</string>
+    <string name="pt_story_empty">Lakukan check-in di Beranda atau tulis catatan jurnal, dan bagian ini akan terisi dengan kata-kata dan angkamu sendiri.</string>
+    <string name="pt_when_it_hits">Kapan datangnya</string>
+    <string name="pt_sos_journal_by_hour">SOS + jurnal, per jam</string>
+    <string name="pt_quiet_legend">Jam tenang %1$s–%2$s</string>
+    <string name="pt_peak">Sebagian besar momen terjadi antara %1$s.</string>
+    <string name="pt_when_few">Baru sedikit momen sejauh ini — polanya akan makin jelas seiring waktu.</string>
+    <string name="pt_how_heart_felt">Bagaimana perasaan hatimu</string>
+    <string name="pt_checkins">%1$d dari %2$d hari</string>
+    <string name="pt_mood_empty">Belum ada check-in di rentang ini.</string>
+    <string name="pt_thoughts_back">Pikiran yang datang kembali</string>
+    <string name="pt_journal_link">Jurnal ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">mereda setiap kali</string>
+    <string name="pt_space_kept">Jarak yang terjaga</string>
+    <string name="pt_nocontact_link">Tanpa Kontak ›</string>
+    <string name="pt_contact_free">tanpa kontak</string>
+    <string name="pt_urges_held">dorongan tertahan</string>
+    <string name="pt_letters_kept">surat disimpan, tidak dikirim</string>
+    <string name="pt_one_thing">Satu hal untuk dicoba berikutnya</string>
+    <string name="pt_try_breathe">Sebagian besar momen terjadi sekitar %1$s. Coba bernapas satu menit pada %2$s — sebelum puncaknya, bukan saat itu.</string>
+    <string name="pt_try_journal">Lain kali %1$s muncul, tuliskan sebelum kamu menanggapinya.</string>
+    <string name="pt_try_checkin">Lakukan check-in di Beranda sekali sehari. Laporannya makin tajam setiap hari kamu mencatat.</string>
+    <string name="pt_breathe_now">Bernapas sekarang</string>
+    <string name="pt_new_entry">Entri baru</string>
+    <string name="pt_check_in">Check-in</string>
+    <string name="pt_not_now">Jangan sekarang</string>
+    <string name="pt_keep_week">Oke, bisa dilakukan lain kali.</string>
+    <string name="pt_undo">Urungkan</string>
+    <string name="pt_closing">Kamu check-in %1$d dari %2$d hari. Itu lebih berarti daripada angka mana pun di sini.</string>
+    <string name="pt_closing_hard">Kamu check-in %1$d dari %2$d hari, termasuk hari-hari yang berat. Itu lebih berarti daripada angka mana pun di sini.</string>
+    <string name="pt_closing_none">Kembali untuk melihat ini juga berarti.</string>
+    <string name="pt_signature">— pelatihmu</string>
+    <string name="pt_scope">Bagian dari Plus · bantuan diri, bukan terapi.</string>
+    <string name="cs_title">Sebelum kita mulai</string>
+    <string name="cs_eyebrow">Rencana kejelasan · 14 hari</string>
+    <string name="cs_h1">Pertama, satu menit yang jujur.</string>
+    <string name="cs_lede">Memikirkan untuk kembali bersama itu boleh. Tetapi ada hubungan yang sebaiknya tidak dipertimbangkan lagi, dan kami lebih memilih bertanya sekarang daripada menyusun rencana di sekitarnya.</string>
+    <string name="cs_question">Dalam hubungan itu, apakah salah satu dari hal ini pernah terjadi — meski hanya sekali?</string>
+    <string name="cs_i1">Dia memukul, menendang, mendorong, atau menyakitiku secara fisik</string>
+    <string name="cs_i2">Dia menekan atau memaksaku berhubungan seks</string>
+    <string name="cs_i3">Dia sering menghina, mempermalukan, atau merendahkanku</string>
+    <string name="cs_i4">Aku takut padanya, atau pada apa yang akan dia lakukan</string>
+    <string name="cs_i5">Dia mengendalikan uangku, ponselku, atau siapa yang kutemui</string>
+    <string name="cs_i6">Dia mengancam akan menyakitiku, dirinya sendiri, atau orang yang kusayangi</string>
+    <string name="cs_unsure">Aku tidak yakin</string>
+    <string name="cs_none">Tidak satu pun</string>
+    <string name="cs_warn_h">Kalau begitu, rencana ini bukan alat yang tepat.</string>
+    <string name="cs_warn_unsure">Jika kamu tidak yakin, bicarakan dulu dengan seseorang.</string>
+    <string name="cs_warn_body">Yang kamu gambarkan adalah kekerasan, dan kejelasan untuk kembali bukanlah hal yang seharusnya dibantu oleh sebuah aplikasi. Orang-orang yang memahami hal ini bisa membantu — gratis, malam ini juga, dan tanpa menghakimimu.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Sedang dalam bahaya sekarang? Telepon %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Cari saluran bantuan gratis dan rahasia di dekatmu di findahelpline.com. Sedang dalam bahaya sekarang? Telepon nomor darurat setempat.</string>
+    <string name="cs_scope">Langkah ini tidak bisa dilewati dan kami menanyakannya setiap kali rencana dimulai. Jawabanmu tidak disimpan.</string>
+    <string name="cs_continue">Lanjut ke pertanyaan</string>
+    <string name="cs_answer_to_continue">Jawab pertanyaan di atas untuk melanjutkan</string>
+    <string name="cq_eyebrow">Kejelasan · sebelum rencana</string>
+    <string name="cq_free_placeholder">Misalnya: bicara tanpa bertengkar, membangun kembali kepercayaan, menghormati batasan…</string>
+    <string name="cq_free_hint">Pikirkan apa yang harus berbeda — bukan apa yang kamu harap terjadi.</string>
+    <string name="cq_see_result">Lihat hasilnya</string>
+    <string name="cr_what_you_told">Yang kamu ceritakan</string>
+    <string name="cr_your_focus">Fokusmu</string>
+    <string name="cr_possible_h">Layak dijajaki — perlahan.</string>
+    <string name="cr_possible_lede">Alasan untuk melihat, bukan alasan untuk terburu-buru.</string>
+    <string name="cr_possible_focus">Apakah kalian berdua bersedia mengatasi penyebabnya — bukan apakah kalian masih saling merindukan.</string>
+    <string name="cr_notyet_h">Belum saatnya. Jaga jarak dulu.</string>
+    <string name="cr_notyet_lede">Kembali berhubungan dari titik ini biasanya berarti lebih banyak luka, bukan lebih banyak kejelasan.</string>
+    <string name="cr_notyet_focus">30 hari memberi ruang, satu tugas kecil setiap malam. Lalu putuskan dengan kepala yang lebih jernih.</string>
+    <string name="cr_notyet_comfort">Kamu bisa mengulanginya 30 hari lagi. Jawabannya mungkin terlihat berbeda.</string>
+    <string name="cr_boundary_h">Dia meminta ruang. Itu sebuah jawaban.</string>
+    <string name="cr_boundary_lede">Memercayainya adalah langkah paling baik — untuknya dan untukmu. Rencana ini tidak bisa membantumu mengubah pikirannya, dan memang tidak seharusnya mencoba.</string>
+    <string name="cr_boundary_focus">Ruang untukmu, bukan strategi untuknya. Satu tugas kecil setiap malam.</string>
+    <string name="cr_boundary_comfort">Rasa rindu itu nyata. Kami bisa membantu di bagian itu, satu malam setiap kali.</string>
+    <string name="cr_scope_possible">Bukan ramalan tentang apa yang akan dia lakukan. Bantuan diri, bukan terapi.</string>
+    <string name="cr_scope_other">Kamu tidak perlu mengambil keputusan sekarang. Bantuan diri, bukan terapi.</string>
+    <string name="cr_build_plan">Susun rencana kejelasan 14 hariku</string>
+    <string name="cr_sit_with_this">Renungkan ini dulu</string>
+    <string name="cr_start_nocontact">Mulai dengan Tanpa Kontak</string>
+    <string name="cr_text_anyway">Aku tetap ingin mengirim pesan padanya → SOS</string>
+    <string name="cp_h1">Cari tahu apa yang sebenarnya kamu inginkan — sebelum mengirim pesan.</string>
+    <string name="cp_lede">14 hari, satu tugas sehari. Bukan rencana untuk mendapatkannya kembali. Rencana untuk memutuskan dengan kepala jernih. Jawaban apa pun adalah jawaban yang baik.</string>
+    <string name="cp_how_it_works">Cara kerjanya</string>
+    <string name="cp_day12_rule">Hari ke-12 = maksimal satu pesan</string>
+    <string name="cp_the_14_days">14 hari</string>
+    <string name="cp_scope">Setiap hari terhubung dengan penghitung Tanpa Kontak. Ditampilkan karena tujuanmu „kejelasan”; alat untuk menjaga jarak tetap satu ketukan jauhnya di SOS. Swabantu, bukan terapi.</string>
+    <string name="cp_start_day1">Mulai Hari 1</string>
+    <string name="cd_keep_for_day14">Simpan untuk hari ke-14</string>
+    <string name="cd_tonight_want">Malam ini, apa yang paling kamu inginkan?</string>
+    <string name="cd_one_line">Dalam satu baris. Kamu akan membacanya lagi di hari ke-14.</string>
+    <string name="cd_done_tonight">Selesai untuk malam ini</string>
+    <string name="cd_sort_n">Pilah %1$d kenangan</string>
+    <string name="cd_n_left">Sisa %1$d</string>
+    <string name="cd_i_miss_this">Ini yang kurindukan</string>
+    <string name="cd_this_hurt">Ini menyakitkan</string>
+    <string name="cd_what_you_sorted">Yang sudah kamu pilah</string>
+    <string name="cd_sorted_note">Merindukan seseorang tidak otomatis berarti hubungan itu berjalan baik.</string>
+    <string name="cd_what_i_miss">Yang kurindukan</string>
+    <string name="cd_what_hurt">Yang menyakitkan</string>
+    <string name="cd_sort_hint">Beberapa yang umum untuk memulai. Ketuk yang sudah dipilah untuk mengembalikannya.</string>
+    <string name="cd_keep_unsent">Simpan tanpa dikirim</string>
+    <string name="cd_release_hint">Disimpan bersama surat-surat tak terkirimmu dari SOS. Hanya kamu yang bisa membacanya.</string>
+    <string name="cd_never_sent_lead">Tidak pernah dikirim, tidak pernah dibagikan.</string>
+    <string name="cd_never_sent_body">Hapus kapan saja di Data saya.</string>
+    <string name="cd_what_happened">Apa yang terjadi</string>
+    <string name="cd_instead_of">Alih-alih</string>
+    <string name="cd_next_time">Lain kali aku akan</string>
+    <string name="cd_keep_see_choices">Simpan · lihat pilihanku</string>
+    <string name="cd_on_day1_you_wrote">Di hari ke-1 kamu menulis</string>
+    <string name="cd_example_note">Contoh — di hari ke-14 yang sebenarnya, di sini akan ada kalimatmu sendiri.</string>
+    <string name="cd_dear_day1">Untuk aku di hari ke-1,</string>
+    <string name="cd_start_anywhere">Mulai dari mana saja.</string>
+    <string name="cd_next_choose">Berikutnya kamu akan memilih: satu pesan yang tenang, lebih banyak ruang, atau penutupan — dengan catatan rencana di sampingmu.</string>
+    <string name="explore_open_clarity">Buka rencana Kejelasan (prototipe) ›</string>
+    <string name="nocontact_start_h1">Ambil ruang, dengan dukungan.</string>
+    <string name="nocontact_start_lede">Kami menghitung hari-hari saat kamu menjaga ruangmu — secara kumulatif. Tergelincir dicatat, bukan dihukum.</string>
+    <string name="nocontact_start_counter_sub">Hari tanpa kontak pertamamu dimulai malam ini.</string>
+    <string name="nocontact_from_onboarding">dari pengaturan awal</string>
+    <string name="nocontact_profile_hint">Dicatat sebagai dorongan saja</string>
+    <string name="nocontact_start_tonight">Mulai menghitung malam ini</string>
+    <string-array name="contact_rule_names">
+        <item>Pesan</item>
+        <item>Telepon</item>
+        <item>Bertemu</item>
+        <item>Bereaksi pada unggahannya</item>
+        <item>Mengecek profilnya</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Langkah Pertama</item>
+        <item>Kuat Selama Seminggu</item>
+        <item>Membangun Momentum</item>
+        <item>Pencapaian Satu Bulan</item>
+        <item>Keseimbangan Emosi</item>
+        <item>Pertumbuhan Batin</item>
+        <item>Babak Baru</item>
+        <item>Lebih Kuat dari Sebelumnya</item>
+        <item>Sepenuhnya Kembali</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d dari 30 hari terakhir · ambil ruang, dengan dukungan</string>
+    <string name="milestone_recap_counts">%1$d dorongan ditahan, %2$d kali tergelincir — dan kamu terus kembali. Itulah bagian yang dihitung.</string>
+    <string name="journal_week_quiet">Minggu yang tenang sejauh ini. Catatan pertama biasanya pikiran paling berisik di malam hari.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="other">Minggu ini pola yang sama muncul %1$d kali — %2$s. Tiap kali kamu menulis versi yang lebih jujur. Itu mulai jadi milikmu.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× minggu ini</string>
+    <string name="je_distortion_explainer">„%1$s” adalah dugaan tentang apa yang terjadi di pihak mereka. Yang benar-benar kamu tahu lebih sedikit dari itu — sisanya kamu isi sendiri.</string>
+    <string name="je_reflection_with_past">%2$s muncul lagi %1$d kali minggu ini — dan setiap kali kamu berhasil keluar darinya dalam beberapa baris. Terakhir kali kamu menulis:</string>
+    <string name="je_reflection_close">Itu bukan kebetulan. Itu keterampilan yang sedang terbentuk.</string>
+    <string name="je_reflection_first">Ini pertama kalinya kamu menamai %1$s di sini. Menamainya adalah sebagian besar pekerjaannya; lain kali versi barunya akan datang lebih cepat.</string>
+    <string name="je_waiting_situation">Pilih atau tulis apa yang terjadi</string>
+    <string name="je_waiting_thought">Tulis pikirannya untuk melanjutkan</string>
+    <string name="md_export_sub_local">Teks yang bisa dibaca, bisa kamu simpan atau kirim ke mana saja</string>
+    <string name="md_confirm1_title">Hapus semuanya?</string>
+    <string name="md_confirm1_body">%1$d catatan jurnal, %2$d surat tak terkirim, %3$d alasan, hitungan Tanpa Kontak, dan pengaturanmu. Ini tidak bisa dibatalkan.</string>
+    <string name="md_confirm1_cta">Ya, hapus semuanya</string>
+    <string name="md_confirm2_title">Pemeriksaan terakhir.</string>
+    <string name="md_confirm2_body">Semuanya hilang, termasuk %2$d surat yang hanya bisa kamu baca. Kamu bisa mulai lagi malam ini kalau mau.</string>
+    <string name="md_confirm2_cta">Hapus, saya yakin</string>
+    <string name="md_keep_my_data">Simpan data saya</string>
+    <string name="profile_patterns_none">Belum ada check-in minggu ini. Yang pertama ada di Beranda — satu ketukan.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="other">%1$d check-in minggu ini. Apa yang dibaca Pelatih di dalamnya datang bersama ringkasan mingguan.</item>
+    </plurals>
+    <string name="programs_lede_empty">Pilih satu program. Beranda akan menampilkan tugasnya untuk malam ini; memulai dilakukan di sini.</string>
+    <string name="programs_empty_sub">Tidak ada program yang berjalan. Satu sudah cukup untuk memulai.</string>
+    <string name="programs_for_stage">Untuk tahap %1$s</string>
+    <string name="programs_recommended">Direkomendasikan</string>
+    <string name="programs_day1_tonight">Hari ke-1 malam ini.</string>
+    <string name="programs_start_30">Mulai rencana 30 hari</string>
+    <string name="programs_next_step">Langkah berikutnya</string>
+    <string name="programs_next_prefix">Berikutnya:</string>
+    <string name="programs_steps_done">%1$d dari %2$d langkah</string>
+    <string name="programs_day_of">Hari %1$d dari %2$d</string>
+    <string name="programs_ends">Berakhir %1$s</string>
+    <string name="programs_no_rush">Dijeda · tidak perlu buru-buru</string>
+    <string name="programs_pause">Jeda program</string>
+    <string name="programs_done_skipped">%1$d selesai · %2$d dilewati</string>
+    <string name="pd_start_plain">Mulai</string>
+    <string name="pd_done_tonight">Selesai untuk malam ini</string>
+    <string name="pd_do_it_anyway">Tetap lakukan</string>
+    <string name="course_n_done">%1$d dari %2$d selesai</string>
+    <string name="course_finished">Selesai · kembali ke program</string>
+    <string name="cl_taken_line">Setiap kursus yang sudah kamu buka langkahnya. Lanjutkan dari tempat kamu berhenti.</string>
+    <string name="cl_saved_line">Disimpan untuk malam yang lebih tenang. Tidak ada yang kedaluwarsa.</string>
+    <string name="cl_taken_empty_h">Belum ada kursus yang dimulai.</string>
+    <string name="cl_taken_empty_line">Setiap kursus terdiri dari beberapa langkah pendek dua menit. Satu saja sudah cukup untuk mulai.</string>
+    <string name="cl_saved_empty_h">Belum ada yang disimpan.</string>
+    <string name="cl_saved_empty_line">Ketuk penanda pada sebuah kursus agar tersimpan di sini untuk nanti.</string>
+    <string name="cl_browse">Lihat kursus</string>
+    <string name="cl_finished">Selesai</string>
+    <string name="cl_save">Simpan untuk nanti</string>
+    <string name="cl_unsave">Hapus dari simpanan</string>
+    <string name="si_nav">Masuk</string>
+    <string name="si_title">Beli Lovence lewat web?</string>
+    <string name="si_note">Kami mengirim kode enam digit ke alamat ini. Hanya dipakai untuk menemukan paketmu.</string>
+    <string name="si_email_hint">Email</string>
+    <string name="si_code_title">Cek emailmu.</string>
+    <string name="si_code_sub">Kami mengirim kode enam digit ke %1$s</string>
+    <string name="si_code_hint">Belum ada email? Bisa butuh semenit — cek juga folder spam.</string>
+    <string name="si_verify">Verifikasi</string>
+    <string name="si_resend">Kirim ulang kode</string>
+    <string name="si_resend_in">Kode baru dalam %1$d dtk</string>
+    <string name="si_err_code">Kode tidak cocok. Coba lagi.</string>
+    <string name="si_err_attempts">Terlalu banyak percobaan. Minta kode baru.</string>
+    <string name="si_err_network">Koneksi terputus. Periksa lalu coba lagi.</string>
+    <string name="si_found">Paketmu kembali.</string>
+    <string name="si_found_line">Email sudah terhubung di perangkat ini.</string>
+    <string name="si_no_plan_h">Berhasil masuk.</string>
+    <string name="si_no_plan_line">Tidak ada paket yang terkait dengan email ini. Di Lovence semuanya memang gratis.</string>
+    <string name="home_no_programs">Tidak ada program yang berjalan. Pilih satu di Semua program — satu saja sudah cukup.</string>
+    <string name="home_paused_task">Dijeda — lanjutkan kapan pun kamu mau.</string>
+    <string name="home_done_today">Selesai hari ini</string>
+    <string name="explore_no_programs">Belum ada yang berjalan. Pilih satu di Semua program.</string>
+    <string name="ntf_channel_name">Dorongan harian</string>
+    <string name="ntf_channel_desc">Paling banyak satu per hari, tidak pernah di jam tenang.</string>
+    <string name="ntf_push_checkin_title">Bagaimana hatimu hari ini?</string>
+    <string name="ntf_push_checkin_body">Satu ketukan. Tidak ada rentetan yang bisa hilang.</string>
+    <string name="ntf_push_task_title">Malam ini · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="other">%1$d hari tanpa kontak</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulatif. Tidak ada yang direset.</string>
+    <string name="ntf_push_coach_title">Mingguanmu dalam pola</string>
+    <string name="ntf_push_coach_body">Tiga check-in atau lebih — pelatih punya catatan singkat untukmu.</string>
+    <string name="legal_privacy">Privasi</string>
+    <string name="legal_terms">Ketentuan</string>
+    <string name="legal_refund">Pengembalian dana</string>
+    <string name="md_privacy_short">Kebijakan Privasi</string>
+    <string name="support_mail_subject">Lovence Android · dukungan</string>
+    <string name="je_coach_reading">Membaca pikiranmu…</string>
+    <string name="je_starter_coach">Awalan dari pelatih. Ubah sesukamu — kata-katamu yang menang.</string>
+    <string name="pd_takeaways">Yang perlu dibawa pulang</string>
+    <string name="pd_mission">Misi malam ini</string>
+    <string name="cdf_continue">Lanjutkan</string>
+    <string name="cdf_done_tonight">Selesai untuk malam ini</string>
+    <string name="cdf_insight">Jeda wawasan</string>
+    <string name="cdf_pick_up_to">Pilih maksimal %1$d.</string>
+    <string name="cdf_mood_title">Bagaimana perasaanmu tentang perpisahan ini hari ini?</string>
+    <string name="cdf_mood_line">Satu ketukan. Ini masuk ke check-in-mu.</string>
+    <string name="cdf_compare_title">Bandingkan dirimu.</string>
+    <string name="cdf_compare_day1">Di Hari 1 aku merasa</string>
+    <string name="cdf_compare_today">Di Hari %1$d aku merasa</string>
+    <string name="cdf_no_mood_yet">Belum ada check-in yang tercatat.</string>
+    <string name="cdf_seconds_left">%1$d dtk · tetaplah di situ</string>
+    <string name="cdf_timer_done">Kamu tetap bertahan.</string>
+    <string name="cdf_changes_title">Apa yang akan kamu lakukan secara berbeda?</string>
+    <string name="cdf_changes_line">Lengkapi kalimatnya dengan tindakan yang bergantung padamu. Satu sudah cukup.</string>
+    <string name="cdf_when">Ketika…</string>
+    <string name="cdf_when_placeholder">mereka tidak membalas seharian</string>
+    <string name="cdf_will">Aku akan…</string>
+    <string name="cdf_will_placeholder">menunggu, dan tidak mengirim pesan kedua</string>
+    <string name="cdf_save_changes">Simpan perubahanku</string>
+    <string name="cdf_my_changes">Perubahanku</string>
+    <string name="cp_finished">Kembali ke rencana</string>
+    <string name="cp_continue_day">Lanjutkan · Hari %1$d</string>
+    <string name="ob_continue">Lanjutkan</string>
+    <string name="ob_see_result">Lihat posisiku</string>
+    <string name="ob_your_goal">Tujuanmu</string>
+    <string name="ob_eyebrow_feeling">Sekarang juga</string>
+    <string name="ob_eyebrow_loop">Lingkarannya</string>
+    <string name="ob_eyebrow_goal">Tujuanmu</string>
+    <string name="ob_eyebrow_time">Waktu</string>
+    <string name="ob_eyebrow_nocontact">Tanpa Kontak</string>
+    <string name="ob_eyebrow_quiet">Jam tenang</string>
+    <string name="ob_feeling_title">Bagaimana perasaanmu saat ini?</string>
+    <string name="ob_feeling_line">Tidak ada jawaban yang salah. Ini hanya menentukan dari mana kita mulai.</string>
+    <string name="ob_feeling_cant_accept">Aku masih belum bisa menerima bahwa ini sudah berakhir</string>
+    <string name="ob_feeling_miss_them">Aku merindukannya setiap hari</string>
+    <string name="ob_feeling_moving_on">Aku sedang berusaha melangkah maju</string>
+    <string name="ob_feeling_better">Aku merasa sedikit lebih baik</string>
+    <string name="ob_feeling_new_chapter">Aku siap untuk babak baru</string>
+    <string name="ob_loop_title">Apa yang paling sering terjadi di malam yang berat?</string>
+    <string name="ob_loop_line">Pilih semua yang terdengar familier.</string>
+    <string name="ob_loop_text">Aku ingin mengiriminya pesan</string>
+    <string name="ob_loop_profile">Aku mengecek profilnya</string>
+    <string name="ob_loop_replay">Aku terus mengulang apa yang salah</string>
+    <string name="ob_loop_blame">Aku menyalahkan diriku sendiri</string>
+    <string name="ob_loop_hurts">Semuanya terasa sakit</string>
+    <string name="ob_goal_title">Apa yang kamu inginkan dari beberapa minggu ke depan?</string>
+    <string name="ob_goal_line">Kamu bisa mengubahnya kapan saja di Kamu. Ini menentukan apa yang kami tampilkan — dan apa yang tidak.</string>
+    <string name="ob_goal_edit_line">Ini menentukan apa yang kami tampilkan — dan apa yang tidak.</string>
+    <string name="ob_time_title">Sudah berapa lama sejak putus?</string>
+    <string name="ob_time_line">Kira-kira saja tidak apa-apa.</string>
+    <string name="ob_time_days">Hari</string>
+    <string name="ob_time_weeks">Beberapa minggu</string>
+    <string name="ob_time_months">Satu hingga tiga bulan</string>
+    <string name="ob_time_longer">Lebih lama</string>
+    <string name="ob_rule_title">Apa yang dianggap kontak bagimu?</string>
+    <string name="ob_rule_line">Ini aturanmu sendiri. Kamu bisa mengubahnya nanti.</string>
+    <string name="ob_hardest_title">Kapan rasanya paling berat?</string>
+    <string name="ob_hardest_line">Kami akan lebih lembut di saat itu — dan tidak pernah mengirim apa pun di malam hari.</string>
+    <string name="ob_hardest_night">Larut malam</string>
+    <string name="ob_hardest_mornings">Pagi hari</string>
+    <string name="ob_hardest_weekends">Akhir pekan</string>
+    <string name="ob_hardest_post">Saat dia mengunggah sesuatu</string>
+    <string name="ob_result_from_answers">Dari jawabanmu</string>
+    <string name="ob_result_title">Kamu berada di tahap %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, tahap %2$d dari %3$d</string>
+    <string name="ob_result_looks_like">Gambarannya</string>
+    <string name="ob_obs_night">Kamu bilang larut malam adalah jam paling berat.</string>
+    <string name="ob_obs_mornings">Kamu bilang pagi hari paling berat — menit-menit pertama setelah bangun.</string>
+    <string name="ob_obs_weekends">Kamu bilang akhir pekan paling berat, saat hari-hari terasa kurang terarah.</string>
+    <string name="ob_obs_post">Kamu bilang paling berat saat dia mengunggah sesuatu. Itu pemicu, bukan pertanda.</string>
+    <string name="ob_obs_text">Keinginan untuk mengirim pesan padanya adalah tarikan terkuat. Ingin tidak sama dengan melakukan.</string>
+    <string name="ob_obs_profile">Mengecek profilnya terasa otomatis. Itu lingkaran hadiah di otak, bukan kelemahan.</string>
+    <string name="ob_obs_replay">Mengulang apa yang salah adalah pikiranmu yang mencari jawaban — bukan bukti bahwa kamu gagal.</string>
+    <string name="ob_obs_blame">Kamu banyak menyalahkan dirimu sendiri saat ini. Bagian itu layak mendapat suara yang lebih lembut.</string>
+    <string name="ob_obs_hurts">Semuanya terasa sakit sekaligus — begitulah rasanya masa ini. Rasa itu tidak akan sekeras ini selamanya.</string>
+    <string name="ob_obs_stage_feel">Tujuan untuk sekarang itu kecil: lewati malam ini. Pemahaman datang setelahnya.</string>
+    <string name="ob_obs_stage_understand">Kamu mulai melihat polanya. Berikutnya adalah menyadarinya saat ia muncul.</string>
+    <string name="ob_obs_stage_rebuild">Sekarang ada ruang untuk membangun kembali malam-malammu — satu per satu.</string>
+    <string name="ob_obs_stage_grow">Kamu siap memikirkan apa yang kamu inginkan berikutnya — dengan caramu.</string>
+    <string name="ob_result_tonight">Satu hal untuk malam ini</string>
+    <string name="ob_result_tonight_line">Yang lainnya bisa menunggu.</string>
+    <string name="ob_result_minutes">%1$d mnt</string>
+    <string name="ob_task_phone">Taruh ponsel di ruangan lain selama 30 menit.</string>
+    <string name="ob_task_write">Tuliskan pikiran yang paling riuh sekali saja, di Jurnal Pikiran.</string>
+    <string name="ob_task_breathe">Bernapaslah selama satu menit sebelum tidur.</string>
+    <string name="ob_result_not_therapy">Bantuan diri, bukan terapi.</string>
+    <string name="ob_result_start">Mulai dengan malam ini</string>
+    <string name="ob_result_skip">Lewati dulu</string>
+    <string name="portrait_nav">Cinta Masa Depan</string>
+    <string name="portrait_lead">Potret cinta yang cocok untukmu.</string>
+    <string name="portrait_body">Tujuh pertanyaan tentang bagaimana kamu ingin diperlakukan — bukan tentang dia.</string>
+    <string name="portrait_duration">Sekitar 3 menit.</string>
+    <string name="portrait_what_you_get">Potret tertulis tentang salah satu dari empat cara mencintai, dan apa yang perlu dicari. Tanpa wajah, tanpa asumsi gender.</string>
+    <string name="portrait_plus_note_b">Gratis: judul dan paragraf pertama.</string>
+    <string name="portrait_plus_note">Potret lengkapnya bagian dari Plus.</string>
+    <string name="portrait_scope">Latihan refleksi, bukan ramalan. Bantuan diri, bukan terapi.</string>
+    <string name="portrait_start">Mulai pertanyaan</string>
+    <string name="portrait_step_of">%1$d dari %2$d</string>
+    <string name="portrait_pick_closest">Pilih yang paling mendekati.</string>
+    <string name="portrait_waiting">Pilih satu untuk melanjutkan</string>
+    <string name="portrait_write">Tulis potretku</string>
+    <string name="portrait_loading_title">Menulis potretmu</string>
+    <string name="portrait_loading_sub">Mengubah tujuh jawaban menjadi satu cara mencintai…</string>
+    <string name="portrait_stage1">Memahami apa yang kamu butuhkan</string>
+    <string name="portrait_stage2">Membentuk profil hubunganmu</string>
+    <string name="portrait_stage3">Mencari kata-katanya</string>
+    <string name="portrait_match_type">SATU DARI EMPAT CARA MENCINTAI</string>
+    <string name="portrait_sec_qualities">Apa yang perlu dicari</string>
+    <string name="portrait_sec_healthy">Bagaimana rasanya cinta yang sehat</string>
+    <string name="portrait_sec_red_flags">Yang tidak pernah kamu inginkan lagi</string>
+    <string name="portrait_unlock_cap">Kami sudah bilang sebelum kuis. Potret di atas tetap milikmu.</string>
+    <string name="portrait_result_footer">Latihan refleksi yang disusun dari jawabanmu — bukan tes, bukan ramalan. Ulangi kapan saja.</string>
+    <string name="portrait_finish">Selesai</string>
+    <string name="portrait_share">Bagikan potret</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Sebuah refleksi, bukan ramalan.</string>
+    <string name="palm_body">Membaca garis tangan adalah cerita lama, bukan ramalan. Kami memakainya sebagai cermin: garis-garis itu adalah pemantik tentang bagaimana kamu terhubung dan percaya.</string>
+    <string name="palm_lines_caption">1 · Garis hati — bagaimana kamu mencintai.\n2 · Garis kepala — bagaimana kamu memutuskan.\n3 · Garis kehidupan — apa yang menopangmu.\nKetuk garis mana pun setelah pembacaan.</string>
+    <string name="palm_consent_b">Sebelum mengunggah:</string>
+    <string name="palm_consent">foto dipakai satu kali untuk menemukan garisnya lalu langsung dihapus. Hanya pembacaan tertulis yang disimpan. Tidak ada pihak ketiga yang menyimpannya.</string>
+    <string name="palm_plus_note_b">Gratis: apa yang dipantulkan masing-masing dari tiga garis itu.</string>
+    <string name="palm_plus_note">Bagaimana ketiganya dibaca bersama adalah bagian dari Plus.</string>
+    <string name="palm_start">Aku mengerti — ambil foto</string>
+    <string name="palm_maybe_later">Mungkin nanti</string>
+    <string name="palm_capture_lead">Letakkan satu telapak tangan di dalam bingkai.</string>
+    <string name="palm_capture_body">Cahaya lembut dan merata. Tanpa bayangan di atas garis tangan.</string>
+    <string name="palm_capture_hint">Jari rileks, telapak rata</string>
+    <string name="palm_left">Telapak kiri</string>
+    <string name="palm_right">Telapak kanan</string>
+    <string name="palm_either">Terserah</string>
+    <string name="palm_take_photo">Ambil foto</string>
+    <string name="palm_choose_photo">Pilih dari galeri</string>
+    <string name="palm_used_once">Dipakai sekali untuk menelusuri garisnya, lalu dihapus. Hanya pembacaan tertulis yang disimpan.</string>
+    <string name="palm_review_title">Periksa fotomu</string>
+    <string name="palm_review_sub">Pastikan seluruh telapak tangan terlihat.</string>
+    <string name="palm_use_photo">Gunakan foto ini</string>
+    <string name="palm_retake">Ulangi</string>
+    <string name="palm_loading_title">Membaca garis-garismu…</string>
+    <string name="palm_loading_sub">Ini butuh beberapa saat. Ini pantulan, bukan ramalan.</string>
+    <string name="palm_cancel_delete">Batal — hapus fotonya</string>
+    <string name="palm_stage_heart">Garis hati</string>
+    <string name="palm_stage_heart_done">Garis hati ditemukan</string>
+    <string name="palm_stage_head">Garis kepala</string>
+    <string name="palm_stage_head_sub">Memetakan bagaimana kamu memutuskan</string>
+    <string name="palm_stage_life">Garis kehidupan</string>
+    <string name="palm_stage_deleted">Foto dihapus</string>
+    <string name="palm_stage_deleted_sub">Terjadi sebelum pembacaan terbuka</string>
+    <string name="palm_result_lead">Tiga garis, tiga pertanyaan tentang bagaimana kamu mencintai.</string>
+    <string name="palm_result_sub">Foto dihapus. Ketuk sebuah garis untuk membaca apa yang dipantulkannya.</string>
+    <string name="palm_line_heart">Garis hati — bagaimana kamu mencintai</string>
+    <string name="palm_line_head">Garis kepala — bagaimana kamu memutuskan</string>
+    <string name="palm_line_life">Garis kehidupan — apa yang menopangmu</string>
+    <string name="palm_part_of_plus">Bagian dari Plus</string>
+    <string name="palm_plus_together">Bagaimana ketiga garis itu saling bicara</string>
+    <string name="palm_plus_question">Satu pertanyaan untuk minggu ini</string>
+    <string name="palm_unlock">Buka dengan 3 hari gratis</string>
+    <string name="palm_unlock_cap">Kami sudah bilang sebelum fotonya. Pembacaan garis di atas tetap milikmu.</string>
+    <string name="palm_scope">Membaca garis tangan adalah cerita, bukan ilmu. Kami memakainya sebagai kumpulan pemantik. Swabantu, bukan terapi.</string>
+    <string name="palm_error_refused">Kami tidak bisa membaca foto ini.</string>
+    <string name="palm_error_refused_body">Coba foto telapak tangan terbuka yang lebih jelas. Tidak ada yang disimpan.</string>
+    <string name="palm_error_network">Koneksi terputus.</string>
+    <string name="palm_error_network_body">Tidak ada yang disimpan. Periksa koneksimu dan coba lagi.</string>
+    <string name="common_try_again">Coba lagi</string>
+    <string name="fw_title">Temukan kata-kata</string>
+    <string name="fw_history">Riwayat</string>
+    <string name="fw_start_h1">Kamu butuh kata-kata untuk apa?</string>
+    <string name="fw_start_lede">Satu balasan dan pilihan di baliknya. Disesuaikan dengan tujuanmu — saat ini, %1$s.</string>
+    <string name="fw_mode_reply">Bantu aku membalas</string>
+    <string name="fw_mode_reply_sub">Mereka mengirim pesan. Jangan mulai lagi lingkarannya.</string>
+    <string name="fw_mode_sayno">Menolak dengan baik</string>
+    <string name="fw_mode_sayno_sub">Sebuah ajakan atau „bisa kita bicara”.</string>
+    <string name="fw_mode_close">Menutup percakapan</string>
+    <string name="fw_mode_close_sub">Mengakhirinya, tanpa pertengkaran dan tanpa pintu yang dibiarkan terbuka.</string>
+    <string name="fw_mode_start">Memulai percakapan</string>
+    <string name="fw_mode_start_sub">Kamu yang memulai. Satu pesan, tanpa paksaan.</string>
+    <string name="fw_tone_title">Kesan yang ingin kamu sampaikan</string>
+    <string name="fw_tone_warm">Hangat</string>
+    <string name="fw_tone_plain">Lugas</string>
+    <string name="fw_tone_firm">Tegas</string>
+    <string name="fw_tone_note">Tidak ada nada „menggoda” selama tujuanmu adalah jarak — pelatih tidak akan menulis umpan.</string>
+    <string name="fw_add_message">Tambahkan pesannya</string>
+    <string name="fw_input_h1">Apa yang mereka katakan?</string>
+    <string name="fw_input_lede">Tangkapan layar percakapannya. Tambahkan apa pun yang membantu balasannya tepat sasaran.</string>
+    <string name="fw_add_screenshot">Tambahkan tangkapan layar</string>
+    <string name="fw_screenshot_note">Dibaca sekali, lalu dihapus</string>
+    <string name="fw_screenshots_added">%1$d tangkapan layar ditambahkan · dibaca sekali, lalu dihapus</string>
+    <string name="fw_add_another">Tambah satu lagi</string>
+    <string name="fw_their_message">Pesan terakhir mereka, dalam teks (opsional)</string>
+    <string name="fw_their_placeholder">kadang aku merindukan ini</string>
+    <string name="fw_context">Konteks (opsional)</string>
+    <string name="fw_context_placeholder">Siapa mereka, apa yang sedang terjadi, apa yang ingin kamu capai.</string>
+    <string name="fw_kept_note">Hanya permintaanmu dan balasannya yang disimpan, di Riwayat.</string>
+    <string name="fw_cta_waiting">Tambahkan pesannya</string>
+    <string name="fw_cta">Temukan kata-kata</string>
+    <string name="fw_loading_title">Membaca pesannya…</string>
+    <string name="fw_loading_sub">Biasanya beberapa detik. Menulis balasan yang terdengar seperti kamu.</string>
+    <string name="fw_error_unreadable">Kami tidak bisa membaca tangkapan layar ini.</string>
+    <string name="fw_error_unreadable_body">Coba gambar yang lebih jelas, atau tuliskan pesannya dalam teks. Tidak ada yang disimpan.</string>
+    <string name="fw_error_network">Koneksi terputus.</string>
+    <string name="fw_error_network_body">Pesan dan konteksmu aman di ponsel ini. Periksa koneksimu dan coba lagi.</string>
+    <string name="fw_result_h1">Satu cara membalas · belum dikirim</string>
+    <string name="fw_result_sub">Tidak ada yang dikirim dari sini. Pilih yang terasa seperti kamu.</string>
+    <string name="fw_see_more">Lihat %1$d lainnya</string>
+    <string name="fw_copy">Salin balasan</string>
+    <string name="fw_copied">Tersalin. Tempel di obrolanmu.</string>
+    <string name="fw_dont_reply">Jangan balas · catat sebagai dorongan yang ditahan</string>
+    <string name="fw_history_lede">Apa yang kamu tanyakan, apa yang kamu kirim.</string>
+    <string name="fw_history_sub">Hanya permintaan dan balasan. Tangkapan layar tidak pernah disimpan.</string>
+    <string name="fw_history_empty">Belum ada permintaan.</string>
+    <string name="fw_history_empty_body">Balasannya muncul di sini setelah permintaan pertamamu. Tangkapan layar tidak pernah.</string>
+    <string name="fw_history_clear">Bersihkan…</string>
+    <string name="fw_history_clear_title">Bersihkan riwayat?</string>
+    <string name="fw_history_clear_body">Ini menghapus setiap permintaan dan balasan dari ponsel ini.</string>
+    <string name="fw_history_clear_confirm">Bersihkan riwayat</string>
+    <string name="fw_history_keep">Simpan saja</string>
+    <string name="fw_outcome_copied">Tersalin</string>
+    <string name="fw_outcome_not_copied">Tidak disalin</string>
+    <string name="fw_outcome_no_reply">Tidak membalas · dicatat sebagai dorongan yang ditahan</string>
+    <string name="fw_find_something">Cari kata-kata untuk sesuatu</string>
+    <string name="pt_share_line">Seminggu pola, tersimpan. Lovence — swabantu setelah putus.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="other">%1$d hari tanpa kontak, dihitung ke total. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Cara kerja pelatih</string>
+    <string name="md_how_ai_body">Saat kamu menyelesaikan catatan jurnal, hanya situasi, pikiran, dan perasaan yang dikirim ke model yang menamai polanya. Tidak ada lagi yang keluar dari ponsel, dan tidak ada tangkapan layar atau foto yang pernah disimpan. Cari kata-kata dan Love Palm mengirim gambar sekali dan hanya menyimpan teks yang kembali. Pelatih tidak menyimpan ingatan apa pun tentangmu di server.</string>
+    <string name="roadmap_lens_sheet_body">Ini hanya berasal dari pilihanmu pada „Apa yang paling sering terjadi di malam yang berat?” — ingin mengirim pesan ke mereka, atau melihat profil mereka. Keduanya menunjuk ke arah mencari kontak saat suasana jadi sepi.</string>
+    <string name="roadmap_lens_sheet_note">Gaya kelekatan adalah cara melihat pola dalam kedekatan, bukan label. Seorang terapis bisa menelusurinya bersamamu dengan lebih tepat.</string>
+    <string name="cat_recovery_name">Rencana aksi 30 hari</string>
+    <string name="cat_recovery_caption">30 hari · satu tugas tiap malam</string>
+    <string name="cat_recovery_about">Tiga puluh pelajaran singkat tentang apa yang menyusun tarikan ke mantanmu, masing-masing dengan satu misi kecil untuk malam hari.</string>
+    <string name="cat_recovery_tagline">Tiap malam satu tugas 3–10 menit: ponsel dijauhkan, satu hal baik, satu pemeriksaan kenyataan.</string>
+    <string name="cat_ready_name">Siap saat kamu siap</string>
+    <string name="cat_ready_caption">30 hari · satu misi singkat tiap hari</string>
+    <string name="cat_ready_about">Untuk saat berkencan kembali jadi pilihan: tiga puluh misi kecil tentang tahu apa yang kamu mau dan mengatakannya.</string>
+    <string name="cat_quest">Misi</string>
+    <string name="cat_day_n">Hari %1$d</string>
+    <string name="cat_minutes">%1$d mnt</string>
+    <string name="cat_steps_minutes">%1$d langkah · %2$d mnt</string>
+    <string name="cat_level_stabilise">Menstabilkan diri</string>
+    <string name="cat_level_understand">Memahami diri</string>
+    <string name="cat_level_rebuild">Membangun diri kembali</string>
+    <string name="cat_level_forward">Melangkah maju</string>
+</resources>

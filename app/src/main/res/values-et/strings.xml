@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Tagasi</string>
+    <string name="common_clear">Tühjenda</string>
+    <string name="common_close">Sulge</string>
+    <string name="common_edit">Muuda</string>
+    <string name="common_done">Valmis</string>
+    <string name="common_delete">Kustuta</string>
+    <string name="common_cancel">Loobu</string>
+    <string name="common_save">Salvesta</string>
+    <string name="common_leave_quietly">Lahku vaikselt</string>
+    <string name="tab_home">Avaleht</string>
+    <string name="tab_explore">Avasta</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — tahan talle kirjutada</string>
+    <string name="tab_profile">Profiil</string>
+    <string name="welcome_title">Tere tulemast Lovence\'isse.</string>
+    <string name="welcome_lede">Rahulik koht lahkuminekujärgseteks nädalateks: elada tänane õhtu üle, mõista mustrit, saada taas iseendaks.</string>
+    <string name="welcome_scope">Eneseabi, mitte teraapia. Vaikimisi privaatne. SOS ja inimabi on alati tasuta.</string>
+    <string name="welcome_start">Alusta</string>
+    <string name="welcome_have_account">Mul on juba konto</string>
+    <string name="safety_title">Räägi inimesega</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Paus</string>
+    <string name="sos_pause_h1">Kõigepealt hingame lihtsalt.</string>
+    <string name="sos_pause_lede">Praegu ei pea sa midagi otsustama.</string>
+    <string name="breath_in">Sisse</string>
+    <string name="breath_hold">Hoia</string>
+    <string name="breath_out">Välja</string>
+    <string name="sos_pause_round_note">See oli üks ring. Mida iganes sa praegu tunned, on hästi.</string>
+    <string name="sos_pause_pause">Paus</string>
+    <string name="sos_pause_resume">Jätka</string>
+    <string name="sos_pause_pause_a11y">Peata hingamine</string>
+    <string name="sos_pause_resume_a11y">Jätka hingamist</string>
+    <string name="sos_pause_skip">Jäta hingamine vahele</string>
+    <string name="sos_pause_calmer">Tunnen end veidi rahulikumana</string>
+    <string name="sos_talk_human_instead">Räägi parem inimesega</string>
+    <string name="human_title">Räägi inimesega</string>
+    <string name="human_lede">Kui tänane õhtu on raskem kui lahkuminek, võta kellegagi ühendust. See on tasuta ja konfidentsiaalne.</string>
+    <string name="human_988">Helista või kirjuta numbrile 988</string>
+    <string name="human_988_sub">Kriisiliin · USA, ööpäev läbi</string>
+    <string name="human_text">Saada HOME numbrile 741741</string>
+    <string name="human_text_sub">Crisis Text Line · USA</string>
+    <string name="human_local">Leia abi sealt, kus sa elad</string>
+    <string name="human_local_sub">Kohalikud liinid sinu riigis</string>
+    <string name="human_friend">Kirjuta kellelegi, keda usaldad</string>
+    <string name="human_friend_sub">Sõbrannale, õele või vennale, kellele tahes, kelle kõrval on turvaline</string>
+    <string name="human_footnote">Lovence on eneseabi, mitte teraapia ega hädaabi. Kuvatavad ressursid sõltuvad sinu poe riigist ja võivad muutuda.</string>
+    <string name="leave_title">Sinu kiri on turvaliselt hoiul</string>
+    <string name="leave_body">See on salvestatud mustandina ja ootab sind Saatmata kirjade all.</string>
+    <string name="leave_leave">Lahku</string>
+    <string name="leave_keep_writing">Kirjuta edasi</string>
+    <string name="sos_options_h1">Kas tahad talle ikka kirjutada?</string>
+    <string name="sos_options_lede">Vali, mis täna aitab. Siit ei saadeta midagi välja.</string>
+    <string name="sos_opt_write">Kirjuta see parem siia</string>
+    <string name="sos_opt_write_sub">Jääb sinu juurde. Ei saadeta kunagi.</string>
+    <string name="sos_opt_sim">Vaata, kuidas see lõppeks</string>
+    <string name="sos_opt_sim_sub">Selle vestluse kõige tõenäolisem versioon.</string>
+    <string name="sos_opt_reasons">Tuleta meelde, miks see lõppes</string>
+    <string name="sos_opt_reasons_sub">Sinu enda sõnad, selgemalt päevalt.</string>
+    <string name="sos_opt_breathe">Hinga uuesti</string>
+    <string name="sos_opt_breathe_sub">Veel üks minut, kiirustamata.</string>
+    <string name="sos_opt_human">Räägi inimesega</string>
+    <string name="sos_opt_human_sub">Tasuta, konfidentsiaalselt, kohe praegu.</string>
+    <string name="sos_options_footnote">Eneseabi, mitte teraapia. Mitte midagi, mida siia kirjutad, ei saadeta.</string>
+    <string name="sos_vault_title">Saatmata</string>
+    <string name="sos_vault_h1">Ütle kõik välja. Siin.</string>
+    <string name="sos_vault_lede">Sinu sõnumit ei saadeta. See saab lihtsalt turvalise koha, kus olla.</string>
+    <string name="sos_vault_restored">Sinu kiri kuupäevast %1$s on endiselt siin.</string>
+    <string name="sos_vault_start_fresh">Alusta otsast</string>
+    <string name="sos_vault_field_label">Temale — ei saadeta kunagi</string>
+    <string name="sos_vault_placeholder">Aina alustan ja kustutan…</string>
+    <string name="sos_vault_private">Ainult sina saad seda lugeda · kustuta Saatmata kirjade all</string>
+    <string name="sos_vault_cta_waiting">Kirjuta rida, et see salvestuks</string>
+    <string name="sos_vault_cta">Jäta see siia</string>
+    <string-array name="sos_vault_starters">
+        <item>Ma ei öelnud sulle kunagi</item>
+        <item>Ma igatsen</item>
+        <item>Mul on endiselt valus, et</item>
+        <item>Ma soovin, et sa teaksid</item>
+    </string-array>
+    <string name="sos_kept_h1">Hästi. Ära seda nüüd saada.</string>
+    <string name="sos_kept_body">Valisid pausi reageerimise asemel. See nõuab jõudu — ja see loeb, täna ja homme.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">tagasi hoitud tung sel nädalal</item>
+        <item quantity="other">tagasi hoitud tungi sel nädalal</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">päev kontaktita</item>
+        <item quantity="other">päeva kontaktita</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Salvestatud sinu saatmata kirjade hulka (%1$d) ›</string>
+    <string name="sos_kept_done">Tänaseks aitab</string>
+    <string name="sos_kept_write_another">Kirjuta veel üks</string>
+    <string name="sos_kept_write_instead">Kirjuta see parem üles</string>
+    <string name="sos_letters_title">Saatmata kirjad</string>
+    <string name="sos_letters_h1">Alles hoitud, saatmata.</string>
+    <string name="sos_letters_lede">Ainult sina saad neid lugeda. Puuduta Muuda, et mõni kustutada.</string>
+    <string name="sos_letters_empty">Veel pole midagi alles.</string>
+    <string name="sos_sim_title">Kuidas see lõppeks</string>
+    <string name="sos_sim_lede">Üks viis, kuidas tänane õhtu võiks minna.</string>
+    <string name="sos_sim_frame_label">Simulatsioon · midagi ei saadeta</string>
+    <string name="sos_sim_frame_a11y">Simuleeritud vestlus, midagi ei saadeta</string>
+    <string name="sos_sim_q_title">Kas tahad ikka saata?</string>
+    <string name="sos_sim_q_body">Sa juba tead, kuidas see lõppeb. Sa ei pea seda täna õhtul uuesti läbi elama.</string>
+    <string name="sos_sim_keep_unsent">Ei — jäägu saatmata</string>
+    <string name="sos_sim_talk">Mul on vaja kellegagi rääkida</string>
+    <string name="sos_reasons_title">Miks see lõppes</string>
+    <string name="sos_reasons_empty_h1">Kirjuta üles, kuni on selge.</string>
+    <string name="sos_reasons_empty_lede">Raskematel õhtutel leiad siit oma põhjused.</string>
+    <string name="sos_reasons_h1">Selle kirjutasid sa selgemal päeval.</string>
+    <string name="sos_reasons_lede">Mitte selleks, et haavu avada — selleks, et mäletaksid, et sul olid põhjused.</string>
+    <string name="sos_reasons_written">Kirjutatud %1$s</string>
+    <string name="sos_reasons_add_more">+ Lisa järgmiseks korraks veel üks</string>
+    <string name="sos_reasons_add_first">Lisa oma esimene põhjus</string>
+    <string name="sos_reasons_leave">Mäletan. Jätan nii.</string>
+    <string name="sos_reasons_add_title">Lisa põhjus</string>
+    <string name="sos_reasons_add_hint">Kirjuta üles, kuni on selge. Leiad selle siit raskematel õhtutel.</string>
+    <string name="sos_reasons_add_label">Põhjus, miks see lõppes</string>
+    <string name="sos_reasons_add_placeholder">See, mida ma ei taha unustada, on…</string>
+    <string name="common_see_more">Vaata rohkem ›</string>
+    <string name="common_see_all">Vaata kõiki ›</string>
+    <string name="common_change">muuda</string>
+    <string name="stub_line">See ekraan valmib hiljem.</string>
+    <string name="goal_distance">distants</string>
+    <string name="goal_clarity">selgus</string>
+    <string name="goal_unsure">ma ei tea veel</string>
+    <string name="goal_distance_title">Tahan temast distantsi</string>
+    <string name="goal_clarity_title">Tahan selgust, kas tagasi minna</string>
+    <string name="goal_unsure_title">Ausalt öeldes ma veel ei tea</string>
+    <string name="goal_distance_detail">Tugi, kontaktita, ülesanded tänaseks õhtuks</string>
+    <string name="goal_clarity_detail">Neljateistkümnepäevane selguse plaan, kõigepealt turvakontroll</string>
+    <string name="goal_unsure_detail">Alustame sellest, et elaksid tänase õhtu üle</string>
+    <string name="nocontact_title">Kontaktita</string>
+    <string name="breathe_title">Hinga</string>
+    <string name="roadmap_title">Teekond</string>
+    <string name="milestones_title">Verstapostid</string>
+    <string name="programs_title">Programmid</string>
+    <string name="course_title">Kursus</string>
+    <string name="journal_title">Mõttepäevik</string>
+    <string name="patterns_title">Mustrid</string>
+    <string name="notifications_title">Teavitused</string>
+    <string name="mydata_title">Minu andmed</string>
+    <string name="clarity_title">Selguse plaan</string>
+    <string name="later_portrait">Sinu tulevase armastuse portree</string>
+    <string name="later_findwords">Leia sõnad</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Tere õhtust, %1$s</string>
+    <string name="home_sub">Täna piisab sellest, et see lihtsalt läbi elada.</string>
+    <string name="home_stage">Etapp: %1$s</string>
+    <string name="home_programs_active">Aktiivseid programme: %1$d</string>
+    <string name="home_roadmap_link">Teekond ›</string>
+    <string name="home_mood_question">Kuidas su süda täna on?</string>
+    <string name="home_mood_today">Sinu süda täna</string>
+    <string name="home_mood_change">muuda</string>
+    <string name="mood_hopeful">Lootus</string>
+    <string name="mood_calm">Rahulik</string>
+    <string name="mood_uncertain">Ebakindel</string>
+    <string name="mood_tired">Väsinud</string>
+    <string name="mood_sad">Kurb</string>
+    <string name="home_tonight">Täna õhtul</string>
+    <string name="home_all_programs">Kõik programmid</string>
+    <string name="home_space_for_you">Veidi ruumi sinu jaoks</string>
+    <string name="home_here_when">Oleme siin, kui meid vajad</string>
+    <string name="explore_optional">AVASTA · VABATAHTLIK</string>
+    <string name="home_tail">Sa oled piisav.</string>
+    <string name="tool_text_your_ex">Kirjuta eksile</string>
+    <string name="tool_text_your_ex_sub">Peatu ja leia õiged sõnad</string>
+    <string name="tool_no_contact">Kontaktita</string>
+    <string name="tool_no_contact_sub">Võta ruumi, toetusega</string>
+    <string name="tool_journal">Mõttepäevik</string>
+    <string name="tool_journal_sub">Anna mõtetele ruumi · KKT</string>
+    <string name="tool_breathe">Hinga</string>
+    <string name="tool_breathe_sub">60 sekundit, üks nupp</string>
+    <string name="tool_roadmap">Teekond</string>
+    <string name="tool_roadmap_sub">Etapp: Tunda · mis praegu aitab</string>
+    <string name="tool_portrait">Sinu tulevase armastuse portree</string>
+    <string name="tool_portrait_sub">Veidi ruumi unistamiseks</string>
+    <string name="tool_portrait_sub_plus">Veidi ruumi unistamiseks · tulemus kuulub Plussi</string>
+    <string name="tool_findwords">Leia sõnad</string>
+    <string name="tool_findwords_sub">Kui sa ei tea, mida vastata</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Peegeldus, mitte ennustus</string>
+    <string name="explore_sub">Kõik siin, sinu tempos.</string>
+    <string name="explore_goal_prefix">Järjestatud sinu eesmärgi järgi:</string>
+    <string name="explore_your_programs">Sinu programmid</string>
+    <string name="explore_tools">Tööriistad</string>
+    <string name="explore_mind_mood">Meel ja meeleolu</string>
+    <string name="explore_clarity_hidden">Selguse plaan on sinu eesmärgi juures peidetud. Muuda eesmärki jaotises Sina, et seda näha.</string>
+    <string name="explore_tail">Miski siin pole kodutöö.</string>
+    <string name="program_active">Aktiivne</string>
+    <string name="program_done_today">Täna tehtud</string>
+    <string name="program_tonight">Täna õhtul</string>
+    <string name="profile_title">Sina</string>
+    <string name="profile_since">%1$s · meiega alates %2$s</string>
+    <string name="profile_stage_line">Praegu juhivad tunded. See on raskeim lõik ja see möödub.</string>
+    <string name="profile_goal">Eesmärk: %1$s</string>
+    <string name="profile_change_goal">muuda eesmärki</string>
+    <string name="profile_patterns">Sinu mustrid</string>
+    <string name="profile_full_report">Täielik ülevaade ›</string>
+    <string name="profile_days_of_30">Kontaktita päevi viimasest 30-st: %1$d</string>
+    <string name="profile_to_next">Järgmiseni: %1$d</string>
+    <string name="profile_courses">Kursused</string>
+    <string name="profile_courses_taken">Läbitud kursused</string>
+    <string name="profile_saved">Salvestatud hilisemaks</string>
+    <string name="profile_account">Konto</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktiivne · halda Google Plays</string>
+    <string name="profile_plus_inactive">Mitteaktiivne · vaata pakette</string>
+    <string name="profile_notifications_sub">Vaiksed tunnid 22.00–08.00 · üks päevas</string>
+    <string name="profile_mydata_sub">Eksport, kustutamine ja kui kaua iga tööriist asju hoiab</string>
+    <string name="profile_safety">Abiressursid</string>
+    <string name="profile_safety_sub">Räägi inimesega · kohalikud liinid</string>
+    <string name="profile_support">Tugi</string>
+    <string name="profile_tail">Eneseabi, mitte teraapia.</string>
+    <string name="common_continue">Jätka</string>
+    <string name="common_n_of_m">%1$d / %2$d</string>
+    <string name="nocontact_h1">Sa kaitsed oma rahu.</string>
+    <string name="nocontact_lede">Päevi loetakse kumulatiivselt. Üks hetk ei kustuta sinu edasiminekut.</string>
+    <string name="nocontact_of_last_30">viimasest 30 päevast</string>
+    <string name="nocontact_counter_sub">kontaktita · pikim järjest %1$d päeva · alates %2$s</string>
+    <string name="nocontact_legend_free">kontaktita</string>
+    <string name="nocontact_legend_urge">tung, tagasi hoitud</string>
+    <string name="nocontact_legend_contact">kontakt</string>
+    <string name="nocontact_next">Järgmine: %1$d päeva</string>
+    <string name="nocontact_to_go">veel %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — loetakse kogusummast, mitte järjest.</string>
+    <string name="nocontact_something_happened">Kas midagi juhtus?</string>
+    <string name="nocontact_had_urge">Mul oli tung</string>
+    <string name="nocontact_had_contact">Mul oli kontakt</string>
+    <string name="nocontact_log_note">Kummalgi juhul on kõik hästi. Märkimine avab SOS-tööriistad, kui soovid. Tagasi hoitud tungid loevad sinu kasuks, mitte kunagi sinu vastu.</string>
+    <string name="nocontact_what_counts">Mis loeb kontaktiks</string>
+    <string name="nocontact_rule_profile">Tema profiili vaatamine</string>
+    <string name="nocontact_rule_note">Tema profiili vaatamine märgitakse tungina, mitte kontaktina — nii sa esimesel päeval valisid.</string>
+    <string name="ncs_when_h1">Millal su distants algas?</string>
+    <string name="ncs_when_lede">Viimane kord, kui olite kontaktis. Umbkaudu piisab — loendus on kumulatiivne, mitte stopper.</string>
+    <string name="ncs_prev_month">Eelmine kuu</string>
+    <string name="ncs_next_month">Järgmine kuu</string>
+    <string name="ncs_today">Täna</string>
+    <string name="ncs_yesterday">Eile</string>
+    <string name="ncs_week_ago">Nädal tagasi</string>
+    <string name="ncs_month_ago">Umbes kuu</string>
+    <string name="ncs_dont_remember">Ma ei mäleta</string>
+    <string name="ncs_rule_h1">Mis loeb sinu jaoks kontaktiks?</string>
+    <string name="ncs_rule_lede">Sinu reegel. Kõik märkimata jäänu kirjendatakse tungina — sinu kasuks, mitte kunagi vastu.</string>
+    <string name="rule_messages">Sõnumid</string>
+    <string name="rule_calls">Kõned</string>
+    <string name="rule_meeting">Kohtumine</string>
+    <string name="rule_reacting">Tema postitustele reageerimine</string>
+    <string name="rule_profile">Tema profiili vaatamine</string>
+    <string name="rule_profile_hint">Enamik jätab selle tungiks</string>
+    <string name="ncs_rule_note">Võetud sissejuhatavatest küsimustest. Saad seda igal ajal muuta ekraanil Kontaktita.</string>
+    <string name="ncs_start_counting">Alusta loendamist</string>
+    <string name="breathe_h1">Kuuskümmend sekundit. Üks nupp.</string>
+    <string name="breathe_ready">Valmis</string>
+    <string name="breathe_well_done">Tubli.</string>
+    <string name="breathe_how_now">Kuidas nüüd on?</string>
+    <string name="breathe_left">jäänud %1$d s</string>
+    <string name="breathe_start">Alusta</string>
+    <string name="breathe_again">Uuesti</string>
+    <string name="breathe_skip">Jäta vahele</string>
+    <string name="breathe_static_version">Staatiline versioon</string>
+    <string name="breathe_animated_version">Animeeritud versioon</string>
+    <string name="roadmap_retake">Tee uuesti</string>
+    <string name="roadmap_h1">Kus sa oled, tegusõnades.</string>
+    <string name="roadmap_lede">Viis seisundit, mitte võidusõit. Üheks päevaks samm tagasi on täiesti tavaline.</string>
+    <string name="roadmap_here_since">siin alates %1$s</string>
+    <string name="roadmap_feel_body">Praegu juhivad tunded. Teavitused, mälestused ja vaikus kõlavad valjemini, kui nad tegelikult on. Sinuga pole midagi valesti — see on raskeim lõik ja see möödub.</string>
+    <string name="roadmap_what_helps">Mis praegu aitab</string>
+    <string name="roadmap_tonight_task">Tänane ülesanne · 30-päevane plaan ›</string>
+    <string name="roadmap_the_path">Teekond</string>
+    <string name="roadmap_now">Praegu</string>
+    <string name="roadmap_next">Järgmine</string>
+    <string name="stage_feel">Tunda</string>
+    <string name="stage_feel_sub">Tungist läbi saada. Ajaühik on tänane õhtu.</string>
+    <string name="stage_understand">Mõista</string>
+    <string name="stage_understand_sub">Näha mustrit: millal see tabab ja mida sa endale räägid.</string>
+    <string name="stage_rebuild">Üles ehitada</string>
+    <string name="stage_rebuild_sub">Sinu õhtud, sinu kohad, sinu inimesed — ükshaaval tagasi.</string>
+    <string name="stage_grow">Kasvada</string>
+    <string name="stage_grow_sub">Teada, mida sa järgmisel korral tahad ja mida enam vastu ei võta.</string>
+    <string name="stage_open">Avaneda</string>
+    <string name="stage_open_sub">Ruum kellelegi uuele — sinu tingimustel.</string>
+    <string name="stage_feel_line">Praegu juhivad tunded. See on raskeim lõik ja see möödub.</string>
+    <string name="stage_understand_line">Sa hakkad mustrit nägema — millal see tabab ja mida sa endale räägid.</string>
+    <string name="stage_rebuild_line">Sinu õhtud, sinu kohad ja sinu inimesed tulevad ükshaaval tagasi.</string>
+    <string name="stage_grow_line">Sa tead rohkem sellest, mida järgmisel korral tahad — ja mida vastu ei võta.</string>
+    <string name="stage_open_line">Ruum kellelegi uuele on olemas, sinu tingimustel ja sinu tempos.</string>
+    <string name="roadmap_attachment">Vaade kiindumuse kaudu</string>
+    <string name="roadmap_hypothesis">Hüpotees</string>
+    <string name="roadmap_attachment_body">Sinu vastused kalduvad ärevale: kui saabub vaikus, otsid kinnitust. See on stiil, mitte viga — ja see määrab, milliseid ülesandeid esimesena pakume.</string>
+    <string name="roadmap_how_we_read">Kuidas me seda loeme ›</string>
+    <string name="roadmap_talk_human">Räägi inimesega ›</string>
+    <string name="milestones_h1">Loetakse kogusummast.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Seni %1$d päev kontaktita. Libastumine peatab loenduse üheks päevaks — see ei vii sind kunagi nulli tagasi.</item>
+        <item quantity="other">Seni %1$d päeva kontaktita. Libastumine peatab loenduse üheks päevaks — see ei vii sind kunagi nulli tagasi.</item>
+    </plurals>
+    <string name="milestones_next">Järgmine: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d / %2$d · umbes %3$d päev sinu tempos</item>
+        <item quantity="other">%1$d / %2$d · umbes %3$d päeva sinu tempos</item>
+    </plurals>
+    <string name="milestones_tail">Ühtki verstaposti ei võeta kunagi ära.</string>
+    <string-array name="milestone_copy">
+        <item>Iga teekond algab ühestainsast valikust.</item>
+        <item>Terve nädal iseenda valimist.</item>
+        <item>Sa tõestad endale, et saad sellega hakkama.</item>
+        <item>Terve kuu keskendunud sinu paranemisele.</item>
+        <item>Sa õpid vastama selge peaga, mitte impulsist.</item>
+        <item>Paranemine on saamas osaks sinu igapäevast.</item>
+        <item>Oled ehitanud oma tulevikule tugevama aluse.</item>
+        <item>Sinu järjepidevus on muutunud püsivaks vastupidavuseks.</item>
+        <item>Aasta iseenda valimist. Vaata, kui kaugele oled jõudnud.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d päev</item>
+        <item quantity="other">%1$d päeva</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Loetakse kogusummast, nii et see on sinu oma igaveseks.</string>
+    <string name="milestone_since_day1">Alates esimesest päevast</string>
+    <string name="milestone_next_line">Järgmine: %1$s · %2$d päeva sinu tempos.</string>
+    <string name="milestone_keep_going">Jätka</string>
+    <string name="milestone_share">Jaga (ilma temaga seotud numbriteta)</string>
+    <string name="programs_h1">Üks väike ülesanne päevas.</string>
+    <string name="programs_lede">Iga programm annab Avalehele ühe ülesande. Ülesande alustamine toimub siin, programmi sees.</string>
+    <string name="programs_active">Aktiivne</string>
+    <string name="programs_slots">%1$d / %2$d kohast</string>
+    <string name="programs_tonight_prefix">Täna õhtul:</string>
+    <string name="programs_paused">Pausil</string>
+    <string name="programs_resume">Jätka</string>
+    <string name="programs_start">Alusta programmi</string>
+    <string name="programs_tail">Kõige rohkem kolm korraga. Vähem on täiesti hea.</string>
+    <string name="pd_why">Miks see aitab</string>
+    <string name="pd_how">Kuidas</string>
+    <string name="pd_start">Alusta · %1$d min</string>
+    <string name="pd_not_tonight">Täna mitte</string>
+    <string name="course_about">Kursusest</string>
+    <string name="course_steps">Sammud</string>
+    <string name="course_continue_step">Jätka · samm %1$d</string>
+    <string name="lesson_done_next">Valmis · järgmine samm</string>
+    <string name="ntf_h1">Üks päevas, mitte kunagi öösel.</string>
+    <string name="ntf_lede">See on vaikeseade. Võib ka vähem olla. Me ei saada kunagi „kohe kaotad oma seeria“ — siin pole seeriat, mida kaotada.</string>
+    <string name="ntf_quiet_hours">Vaiksed tunnid</string>
+    <string name="ntf_quiet_sub">Selle akna sees ei saabu midagi — ka mitte päevane ülesanne</string>
+    <string name="ntf_from">Alates</string>
+    <string name="ntf_until">Kuni</string>
+    <string name="ntf_quiet_note">Sinu raskeim tund on 22.00–23.59 — aken katab selle. Tipp sinu mustrite ülevaatest.</string>
+    <string name="ntf_what_you_get">Mida sa saad</string>
+    <string name="ntf_task">Tänane ülesanne</string>
+    <string name="ntf_task_sub">Üks rida kell 21.30 · sinu aktiivsetest programmidest</string>
+    <string name="ntf_checkin">Meeldetuletus sisse vaadata</string>
+    <string name="ntf_checkin_sub">Ainult siis, kui sa pole rakendust kella 20.00-ks avanud</string>
+    <string name="ntf_milestones">Verstapostid</string>
+    <string name="ntf_milestones_sub">Kui kumulatiivne verstapost on saavutatud</string>
+    <string name="ntf_coach">Treeneri mõtted</string>
+    <string name="ntf_coach_sub">Iganädalane märkus mustritest, pühapäeva hommikul</string>
+    <string name="ntf_offers">Pakkumised</string>
+    <string name="ntf_offers_sub">Plussi soodustused. Vaikimisi välja lülitatud.</string>
+    <string name="ntf_cap_note">Piirang: üks teavitus päevas, kumb enne tuleb. Verstapostid piirangu sisse ei lähe.</string>
+    <string name="ntf_tail">Võid kõik välja lülitada ja Lovence töötab ikka.</string>
+    <string name="md_h1">Mida me hoiame ja kui kaua.</string>
+    <string name="md_lede">Kõik allpool on sinu. Ekspordi see, lühenda või kustuta — tööriistade kaupa või korraga.</string>
+    <string name="md_per_tool">Tööriista kaupa</string>
+    <string name="md_tool_note">Puuduta tööriista, et lühendada, kui kaua see asju hoiab, või et see tühjendada.</string>
+    <string name="md_tool_journal">Mõttepäevik</string>
+    <string name="md_tool_journal_sub">%1$d sissekannet · alles, kuni ise kustutad</string>
+    <string name="md_tool_letters">Saatmata kirjad (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d kirja · ei saadeta kunagi kellelegi</string>
+    <string name="md_tool_letters_sub_draft">%1$d kirja, 1 mustand · ei saadeta kunagi kellelegi</string>
+    <string name="md_tool_reasons">Põhjused (Miks see lõppes)</string>
+    <string name="md_tool_reasons_sub">%1$d põhjust · näidatakse raskematel õhtutel</string>
+    <string name="md_tool_screenshots">Vestluse ekraanipildid (Leia sõnad)</string>
+    <string name="md_tool_screenshots_sub">Töödeldud, siis kustutatud</string>
+    <string name="md_tool_palm">Peopesa fotod</string>
+    <string name="md_tool_palm_sub">Kustutatakse pärast lugemist; alles jääb ainult tekst</string>
+    <string name="md_tool_mood">Meeleolu ja sissevaated</string>
+    <string name="md_tool_mood_sub">Toidab sinu mustrite ülevaadet</string>
+    <string name="md_tool_nocontact">Kontaktita logi</string>
+    <string name="md_tool_nocontact_sub">Päevad, tungid, kontakt — ainult arvud</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d päeva, %2$d tungi, %3$d kontakti — ainult arvud</string>
+    <string name="md_kept_forever">Igavesti</string>
+    <string name="md_kept_not">Ei hoita</string>
+    <string name="md_kept_text_only">Ainult tekst</string>
+    <string name="md_kept_12_months">12 kuud</string>
+    <string name="md_export_subject">Lovence\'i eksport</string>
+    <string name="cd_d1_title">Miks tung kirjutada tundub nii tugev.</string>
+    <string name="cd_d1_sub">Paus mõistmiseks · 2 min</string>
+    <string name="cd_d1_p1">Pärast lahkuminekut — või määratlemata suhte lõppu — ootab aju endiselt tähelepanu, sõnumeid ja väikesi tasusid, millega ta harjus. Kui need kaovad, tundub vahe nagu kukkumine.</string>
+    <string name="cd_d1_p2">See on üks põhjus, miks tema profiili vaatamine või soov kirjutada võib tunduda peaaegu automaatne.</string>
+    <string name="cd_d1_p3">Sa ei pea tunde järgi tegutsema, et see mööduks.</string>
+    <string-array name="cd_d1_tags">
+        <item>Et teada, kas ta igatseb mind</item>
+        <item>Et lõpetada kontrollimine</item>
+        <item>Et end hästi tunda</item>
+    </string-array>
+    <string name="cd_d2_title">Sorteeri mälestused.</string>
+    <string name="cd_d2_sub">Reaalsuskontroll · üks mälestus korraga</string>
+    <string name="cd_d2_lede">Mõistus mängib head osa uuesti ja lõikab valusa välja. Pane iga mälestus sinna, kuhu see tegelikult kuulub.</string>
+    <string-array name="cd_memories">
+        <item>Pühapäevahommikud</item>
+        <item>Kuidas ta mu naljade peale naeris</item>
+        <item>Olla kellegi inimene</item>
+        <item>Tunde vastust oodata</item>
+        <item>Kui mulle öeldi, et olen „liiga palju“</item>
+    </string-array>
+    <string name="cd_d3_title">Kirjuta kõik, mida sooviksid öelda.</string>
+    <string name="cd_d3_sub">Vabastav sõnum · seda ei saadeta. See annab tundele turvalise koha olla.</string>
+    <string name="cd_d4_title">Üks hetk, mida sooviksid ümber teha.</string>
+    <string name="cd_d4_sub">Mitte selleks, et end süüdistada. Selleks, et näha, mida teeksid teisiti.</string>
+    <string name="cd_d4_ph1">Õhtu, mil saatsin kuus sõnumit järjest…</string>
+    <string name="cd_d4_ph2">Nõudsin vastust enne keskööd</string>
+    <string name="cd_d4_ph3">Ütlen üks kord, et mul on valus — ja panen telefoni käest</string>
+    <string name="cd_d14_title">Kiri iseendale esimesest päevast.</string>
+    <string name="cd_d14_sub">Mida tahad, et esimese päeva sina teaks?</string>
+    <string name="cd_d14_example">Et teada, kas ta mõtleb ikka minu peale</string>
+    <string name="common_tonight">Täna õhtul</string>
+    <string name="common_today">Täna</string>
+    <string name="cr_line_respond">Kuidas ta praegu vastab</string>
+    <string name="cr_line_accept_no">Kui ta ütleks ei</string>
+    <string name="cr_line_reason">Peamine põhjus</string>
+    <string name="cr_note_respect">Selle austamine on osa lahtilaskmisest.</string>
+    <string name="cr_note_reaching_out">Sina oled see, kes ühendust võtab.</string>
+    <string name="cr_note_loop">Sellest ringist tasub kõigepealt välja astuda.</string>
+    <string name="cr_note_four_days">Neli plaani päeva lähevad kõigepealt sellele.</string>
+    <string name="cq_q1">Kui kaua aega tagasi te lahku läksite?</string>
+    <string-array name="cq_q1_options">
+        <item>Vähem kui nädal tagasi</item>
+        <item>1–4 nädalat tagasi</item>
+        <item>1–3 kuud tagasi</item>
+        <item>Rohkem kui 3 kuud tagasi</item>
+    </string-array>
+    <string name="cq_q2">Kes selle lõpetas?</string>
+    <string-array name="cq_q2_options">
+        <item>Tema</item>
+        <item>Mina</item>
+        <item>Otsustasime koos</item>
+        <item>See on keeruline</item>
+    </string-array>
+    <string name="cq_q3">Mis oli peamine põhjus?</string>
+    <string name="cq_q3_sub">See, mis esimesena pähe tuleb.</string>
+    <string-array name="cq_q3_options">
+        <item>Probleemid kasvasid meist üle</item>
+        <item>Üks meist ei tundnud enam lähedust</item>
+        <item>Usaldus sai rikutud</item>
+        <item>Tahtsime erinevaid asju</item>
+        <item>See lõppes hetke ajel</item>
+        <item>Ma ei tea enam</item>
+        <item>Midagi muud</item>
+    </string-array>
+    <string name="cq_q4">Mis on sellest ajast sinu jaoks muutunud?</string>
+    <string name="cq_q4_sub">Vali kõik, mis paika peab.</string>
+    <string-array name="cq_q4_options">
+        <item>Sain aru, et tahan seda suhet ikka</item>
+        <item>Igatsen teda, aga ei tea, kas tahan tagasi</item>
+        <item>Näen meie probleeme nüüd teisiti</item>
+        <item>Tunnen süüd</item>
+        <item>Tunnen enamasti üksindust</item>
+        <item>Kahtlen, kas see oli õige valik</item>
+    </string-array>
+    <string name="cq_q5">Mis on pärast lahkuminekut juhtunud?</string>
+    <string-array name="cq_q5_options">
+        <item>Kirjutasin või helistasin talle korduvalt</item>
+        <item>Palusin veel üht võimalust</item>
+        <item>Saime kokku tagasi ja läksime uuesti lahku</item>
+        <item>Kohtusime või magasime koos</item>
+        <item>Tema võttis esimesena ühendust</item>
+        <item>Oleme rahulikult rääkinud</item>
+        <item>Oleme mõlemad hoidnud veidi distantsi</item>
+        <item>Mitte midagi — me pole suhelnud</item>
+    </string-array>
+    <string name="cq_q6">Kuidas ta sulle praegu vastab?</string>
+    <string-array name="cq_q6_options">
+        <item>Soojalt ja siira huviga</item>
+        <item>Tavaliselt — vahel alustab ise</item>
+        <item>Vastab, aga ühendust võtan mina</item>
+        <item>Külmalt või kaugelt</item>
+        <item>Ta eirab mind</item>
+        <item>Ta on palunud mul ta rahule jätta</item>
+        <item>Ta on lõpetanud vastamise</item>
+        <item>Olen ise otsustanud mitte suhelda</item>
+    </string-array>
+    <string name="cq_q7">Mida sa praegu loodad?</string>
+    <string-array name="cq_q7_options">
+        <item>Suhet tagasi</item>
+        <item>Üht rahulikku vestlust</item>
+        <item>Vabandada</item>
+        <item>Teada, kas võimalus on veel alles</item>
+        <item>Lõpetust</item>
+        <item>Lõpetada tema peale mõtlemine</item>
+    </string-array>
+    <string name="cq_q8">Kui ta ütleks, et ei taha kokku saada — kas suudaksid sellega leppida?</string>
+    <string name="cq_q8_sub">Aus vastus. See muudab seda, mida soovitame.</string>
+    <string-array name="cq_q8_options">
+        <item>Jah, kuigi see teeks haiget</item>
+        <item>Arvan küll, aga see oleks raske</item>
+        <item>Ma ei tea</item>
+        <item>Ei, ma prooviksin edasi</item>
+    </string-array>
+    <string name="cq_q9">Mis peaks muutuma, et see oleks terve?</string>
+    <string name="cq_q9_sub">Sinu enda sõnadega.</string>
+    <string name="cdf_day_eyebrow">%1$d. päev · %2$s</string>
+    <string name="cdf_commitment_line">Kui %1$s, siis ma %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1.–4. päev · Katkesta ring.</item>
+        <item>5.–9. päev · Näe seda selgelt.</item>
+        <item>10.–14. päev · Vali.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Kontaktita, kuni vaatad. Vaata päris lahkuminekule otsa, võta oma osa omaks.</item>
+        <item>Reaalsuskontrollid, vastastikkus, sinu kavatsused.</item>
+        <item>Ela vaikus üle, üks sõnum, kui ikka tahad, ära jahi vastust.</item>
+    </string-array>
+    <string name="cl_phase_break">Katkesta ring.</string>
+    <string name="cl_phase_see">Näe seda selgelt.</string>
+    <string name="cl_phase_choose">Vali.</string>
+    <string-array name="cl_yes_no">
+        <item>Jah</item>
+        <item>Ei</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Jah</item>
+        <item>Ma ei tea</item>
+        <item>Ei</item>
+    </string-array>
+    <string name="cl_d1_title">Katkesta kontaktiring</string>
+    <string name="cl_d1_sub">Miks tung kirjutada tundub nii tugev</string>
+    <string name="cl_d2_title">Vaata päris lahkuminekule otsa</string>
+    <string name="cl_d3_title">Armastus või hirm?</string>
+    <string name="cl_d4_title">Võta oma osa omaks</string>
+    <string name="cl_d5_title">Austa piiri</string>
+    <string name="cl_d5_q1">Kas su eks on palunud sul anda talle ruumi või ühendust mitte võtta?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Jah</item>
+        <item>Ei</item>
+        <item>Ma ei tea</item>
+    </string-array>
+    <string name="cl_d5_q2">Kas sa oled praegu blokeeritud?</string>
+    <string name="cl_d5_q3">Kas ta on sulle selgelt öelnud, et suhe on läbi?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Jah</item>
+        <item>Ei</item>
+        <item>See jäi ebaselgeks</item>
+    </string-array>
+    <string name="cl_d5_insight">Ärevus tahab kindlust.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Tõrjutus ja ebakindlus võivad käivitada tõrjumistundlikkuse, mille tõttu tundub vastus just praegu hädavajalik.</item>
+        <item>Aju võib sulle öelda: „Kui ma saaksin veel ühe asja ära seletada…“</item>
+        <item>Aga järgmine sõnum ei suuda luua vastastikust huvi. Piir ei ole miski, mille sa pead ära lahendama.</item>
+    </string-array>
+    <string name="cl_d5_done">5. päev tehtud</string>
+    <string name="cl_d5_done_body">Teadmine, kus piir on, on esimene samm selle austamise poole.</string>
+    <string name="cl_d6_title">Tee muutus päriseks</string>
+    <string name="cl_d6_insight">„Ma muutun“ ei ole plaan.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Päris muutus on konkreetne.</item>
+        <item>Selle asemel et lubada saada hoopis teiseks inimeseks, otsusta, mida sa tegelikult teed, kui samad olukorrad uuesti juhtuvad.</item>
+    </string-array>
+    <string name="cl_d6_done">6. päev tehtud</string>
+    <string name="cl_d6_done_body">Sa muutsid „ma muutun“ millekski, mida saaksid päriselt teisiti teha.</string>
+    <string name="cl_d7_title">Sinu esimene reaalsuskontroll</string>
+    <string name="cl_d7_q1">Kas sa tahad just seda suhet ikka tagasi?</string>
+    <string name="cl_d7_q2">Kas suudaksid vastu võtta „ei“, püüdmata tema meelt muuta?</string>
+    <string name="cl_d7_insight">Distants ei ole trikk, mis paneks kedagi sind igatsema.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Kontaktita aeg annab tunnetele võimaluse settida, et näeksid suhet selgemini.</item>
+        <item>Eesmärk ei ole: „Kuidas ma ta tagasi saan?“</item>
+        <item>Vaid: „Kas ma suudan teha järgmise otsuse ilma paanikata?“</item>
+    </string-array>
+    <string name="cl_d7_done">7. päev tehtud</string>
+    <string name="cl_d7_done_body">Nädal täis — sa näed, mis on tegelikult muutunud, mitte ainult seda, mida loodad.</string>
+    <string name="cl_d8_title">Otsi vastastikkust</string>
+    <string name="cl_d8_q1">Kas ta on pärast lahkuminekut…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Võtnud esimesena ühendust</item>
+        <item>Küsinud mu elu kohta</item>
+        <item>Hoidnud vestlust käimas</item>
+        <item>Pakkunud kohtumist</item>
+        <item>Vastanud soojalt</item>
+        <item>Vastanud napilt</item>
+        <item>Mind eiranud</item>
+        <item>Palunud mul ühendust mitte võtta</item>
+    </string-array>
+    <string name="cl_d8_insight">Lootus on tunne. Vastastikkus on käitumine.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>See on eriti oluline pärast määratlemata suhet, kus just ebakindlus ise võib muuta sideme ebatavaliselt intensiivseks.</item>
+        <item>Selle asemel et küsida: „Kas ta salamisi ikka armastab mind?“\nvaata: Kes alustab? Kes küsib küsimusi? Kes teeb plaane? Kes hoiab sidet elus?</item>
+        <item>Vastastikune huvi tuleb lõpuks käitumises välja.</item>
+    </string-array>
+    <string name="cl_d8_done">8. päev tehtud</string>
+    <string name="cl_d8_done_body">Sa õpid lugema käitumist, selle asemel et lootusega vastuseni jõuda.</string>
+    <string name="cl_d9_title">Kontrolli oma kavatsusi</string>
+    <string name="cl_d9_q1">Miks sa tahad ühendust võtta?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Tahan sidet taastada</item>
+        <item>Tahan vabandada</item>
+        <item>Vajan lõpetust</item>
+        <item>Tahan teada, kas ta igatseb mind</item>
+        <item>Tahan veel üht võimalust</item>
+        <item>Tema võttis esimesena ühendust</item>
+    </string-array>
+    <string name="cl_d9_q2">Mida sa tahad, et ta sinu sõnumit lugedes tunneks?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Et on turvaline vastata</item>
+        <item>Uudishimu</item>
+        <item>Armastatust</item>
+        <item>Süüd</item>
+        <item>Hirmu mind kaotada</item>
+        <item>Mõistetust</item>
+    </string-array>
+    <string name="cl_d9_q3">Kas sul oleks hea, kui ta loeks seda ega vastaks kunagi?</string>
+    <string name="cl_d9_insight">Sõnum võib näida rahulik ja kanda ikkagi survet.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Surve võib tulla süütundest, tunnetega kauplemisest või sellest, et teed teise vastutavaks oma enesetunde eest.</item>
+        <item>Turvaline katse sidet taastada jätab ruumi ühele võimalusele: ta võib otsustada seda mitte taastada.</item>
+    </string-array>
+    <string name="cl_d9_done">9. päev tehtud</string>
+    <string name="cl_d9_done_body">Kavatsuste kontrollimine praegu tähendab hiljem vähem kahetsust selle üle, mille saatsid.</string>
+    <string name="cl_d10_title">Ela vaikus üle</string>
+    <string name="cl_d10_timer">Ära tee 90 sekundi jooksul midagi.</string>
+    <string name="cl_d10_timer_sub">Lase ebamugavusel lihtsalt olla, püüdmata seda ära parandada.</string>
+    <string name="cl_d10_q1">Kus sa ebamugavust kõige rohkem tunned?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Rinnus</item>
+        <item>Kõhus</item>
+        <item>Kurgus</item>
+        <item>Igal pool</item>
+        <item>Ma ei tea</item>
+    </string-array>
+    <string name="cl_d10_q2">Mis aitaks sul tungist üle saada, ilma et ühendust võtaksid?</string>
+    <string name="cl_d10_q2_sub">Vali see, mida sa päriselt teeksid.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Panen telefoni käest</item>
+        <item>Lähen jalutama</item>
+        <item>Kuulan muusikat</item>
+        <item>Kirjutan hoopis sõbrale</item>
+        <item>Kirjutan Saatmata sõnumitesse</item>
+        <item>Kasutan SOS-i</item>
+        <item>Käin duši all</item>
+        <item>Lähen magama ilma uuesti vaatamata</item>
+    </string-array>
+    <string name="cl_d10_insight">Vaikus jätab infosse augu. Ja aju vihkab infoauke.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Kui emotsionaalselt oluline inimene ei vasta, võib ebakindlus käivitada juurdlemise — pideva kontrollimise, analüüsimise ja seletuste väljamõtlemise.</item>
+        <item>Veel ühe vastuse välja pressimine võib seda ärevust ajutiselt vaigistada.</item>
+        <item>Teadmatusega leppima õppimine annab kontrolli sulle tagasi.</item>
+    </string-array>
+    <string name="cl_d10_done">10. päev tehtud</string>
+    <string name="cl_d10_done_body">Sa said vaikusest läbi, ilma et oleksid heaks enesetundeks vajanud uut vastust.</string>
+    <string name="cl_d11_title">Kas oled valmis?</string>
+    <string name="cl_d11_q1">Kas ta on palunud sul ühendust mitte võtta?</string>
+    <string name="cl_d11_q2">Kas sa oled blokeeritud?</string>
+    <string name="cl_d11_q3">Kas suudaksid leppida sellega, et vastust ei tule?</string>
+    <string name="cl_d11_q4">Kas suudaksid vastu võtta otsese „ei“?</string>
+    <string name="cl_d11_q5">Kas suudaksid pärast üht sõnumit lõpetada?</string>
+    <string name="cl_d11_q6">Kas võtad ühendust selleks, et olla lähedal — või selleks, et oma ärevust vaigistada?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Et olla lähedal</item>
+        <item>Enamasti selleks, et end paremini tunda</item>
+        <item>Ma ei tea</item>
+    </string-array>
+    <string name="cl_d11_insight">Ühenduse võtmiseks valmis olemine ei tähenda kartmatust.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>See tähendab, et suudad ühendust võtta, ilma et vajaksid heaks enesetundeks kindlat vastust.</item>
+        <item>Sideme taastamiseks on vaja kahte inimest, kes mõlemad saavad seda vabalt valida.</item>
+    </string-array>
+    <string name="cl_d11_done">11. päev tehtud</string>
+    <string name="cl_d11_done_body">Nüüd sa tead ausalt, kas oled valmis ühendust võtma.</string>
+    <string name="cl_d12_title">Üks sõnum. Ongi kõik.</string>
+    <string name="cl_d12_sub">Ainult siis, kui päevad 1–11 ütlevad endiselt jah</string>
+    <string name="cl_d12_done">12. päev tehtud</string>
+    <string name="cl_d12_done_body">Ükskõik kuhu see päev välja viis, sinu osa selles on tehtud.</string>
+    <string name="cl_d13_title">Ära jahi vastust</string>
+    <string name="cl_d13_q1">Mis juhtus?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Ta vastas soojalt</item>
+        <item>Ta vastas neutraalselt</item>
+        <item>Ta vastas külmalt</item>
+        <item>Ta ütles, et ei soovi kontakti</item>
+        <item>Ta pole vastanud</item>
+    </string-array>
+    <string name="cl_d13_insight">Aju tahab vihjetest vastuseid teha.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Pärast lahkuminekut — eriti pärast ebamäärast määratlemata suhet — võivad väikesed märgid tunduda palju suuremad, kui nad tegelikult on.</item>
+        <item>Miks tal nii kaua läks? Miks ta kasutas just seda emotikoni? Miks ta minu kohta midagi ei küsinud?</item>
+        <item>See on aju katse ebakindlus ära lahendada. Otsi mustreid, mitte vihjeid.</item>
+    </string-array>
+    <string name="cl_d13_done">13. päev tehtud</string>
+    <string name="cl_d13_done_body">Sa lugesid olukorda, selle asemel et selgemat vastust taga ajada.</string>
+    <string name="cl_d14_title">Vali, mis edasi saab</string>
+    <string name="clr_d3_fear_title">Hirm kaotuse ees</string>
+    <string name="clr_d3_fear_p1">See, mis sind tagasi tõmbab, näeb vähem välja nagu armastus tema vastu ja rohkem nagu hirm selle ees, mida lahtilaskmine tähendaks — üksi jäämine, otsast alustamine või kujutletud tuleviku kaotamine.</string>
+    <string name="clr_d3_love_title">Emotsionaalne kiindumus</string>
+    <string name="clr_d3_love_p1">Selles, miks sa seda tagasi tahad, on päris armastust ja lähedust — aga kiindumus kasvab sageli kõige tugevamaks just siis, kui see on ohus, nii et tasub vaadata, kas toimis suhe ise, mitte ainult side.</string>
+    <string name="clr_d3_mixed_title">Armastus ja hirm on segunenud</string>
+    <string name="clr_d3_mixed_p1">Praegu tõmbavad mõlemad umbes võrdselt — päris armastus tema vastu ja hirm selle ees, mida tema kaotamine tähendaks. Järgmised päevad ongi nende lahti harutamiseks.</string>
+    <string name="clr_d5_clear_title">Tema piir on selge.</string>
+    <string name="clr_d5_clear_p1">Uuesti ühenduse võtmine ei looks lähedust. Praegu on austav järgmine samm anda talle ruumi.</string>
+    <string name="clr_d5_open_title">Selget kontaktikeeldu pole.</string>
+    <string name="clr_d5_open_p1">See ei tähenda, et pead kohe ühendust võtma. Sul on veel aega otsustada, kas kontakt oleks teile mõlemale hea.</string>
+    <string name="clr_d8_strong_title">Tugevad märgid vastastikkusest</string>
+    <string name="clr_d8_strong_p1">Ta näitab seda käitumisega, mitte ainult sõnadega — alustab, küsib, on kohal.</string>
+    <string name="clr_d8_low_title">Vastastikkust on praegu vähe</string>
+    <string name="clr_d8_low_p1">See, mida sa praegu näed, ei näe välja nagu vastastikune huvi — see on info, mitte otsus sinu kohta.</string>
+    <string name="clr_d8_mixed_title">Vastuolulised märgid</string>
+    <string name="clr_d8_mixed_p1">Mingi kontakt on olemas, aga see pole veel piisavalt püsiv, et lugeda seda selgeks vastastikkuseks.</string>
+    <string name="clr_d9_pressure_title">Sa võid loota, et sõnum muudab tema otsust.</string>
+    <string name="clr_d9_pressure_p1">Seda tasub enne kirjutamist tähele panna — sõnum, mis on mõeldud kellegi meelt muutma, mõjub talle harva turvalisena.</string>
+    <string name="clr_d9_connection_title">Sa otsid lähedust.</string>
+    <string name="clr_d9_connection_p1">Sealt ühendust võtta on tervem kui enamikul.</string>
+    <string name="clr_d9_reassurance_title">Sa võid ikka veel otsida kinnitust.</string>
+    <string name="clr_d9_reassurance_p1">See on pärast lahkuminekut tavaline — ole lihtsalt enda vastu aus selles, mida sa praegu päriselt vajad.</string>
+    <string name="clr_d11_ready_title">Sa võid olla valmis üheks lugupidavaks katseks.</string>
+    <string name="clr_d11_ready_p1">Valmis olemine ei tähenda kartmatust — see tähendab, et suudad ühendust võtta, ilma et vajaksid heaks enesetundeks kindlat vastust.</string>
+    <string name="clr_d11_notready_title">Sa pole veel valmis ühendust võtma.</string>
+    <string name="clr_d11_notready_boundary">Ta on palunud ruumi või sa oled blokeeritud — see on selge märk, mitte takistus, millest mööda hiilida.</string>
+    <string name="clr_d11_notready_silence">Vaikus tundub ikka veel millegina, mida sa peaksid ära parandama.</string>
+    <string name="clr_d12_hold_title">Mitte saata on ka valik</string>
+    <string name="clr_d12_hold_boundary">Praegu on selge märk, et kontakt pole teretulnud. Sõnumi saatmine ei oleks lähenemine — see oleks tema juba seatud piiri eiramine.</string>
+    <string name="clr_d12_hold_notready">Sa pole veel päris valmis selleks, milline vastus ka ei tuleks. Sõnumi saatmine enne seda valmisolekut tekitab tavaliselt rohkem ärevust, mitte rohkem selgust.</string>
+    <string name="clr_d12_hold_p2">Õige hetke ootamine ei ole põgenemine. Sõnum, mis saadetakse oma ärevuse leevendamiseks, mõjub teisele harva rahulikuna.</string>
+    <string name="clr_d12_send_title">Üks sõnum. Ongi kõik.</string>
+    <string name="clr_d12_send_p1">Saada üks sõnum. Ära helista kohe pärast. Ära saada järgmist seletust. Ära küsi, miks ta pole vastanud. Anna talle ruumi otsustada.</string>
+    <string name="clr_d12_msg_apology">Tere, [Nimi]. Olen mõelnud sellele, mis juhtus, ja saan aru, et tegin sulle haiget. Ma ei oota vastust ega taha sind survestada. Tahtsin lihtsalt siiralt vabandada ja võtta vastutuse oma osa eest.</string>
+    <string name="clr_d12_msg_they_first">Tere. Aitäh, et kirjutasid. Hea on sinust kuulda. Ka minul on olnud aega mõelda ja oleksin valmis rahulikult rääkima, ilma surveta ja kuhugi kiirustamata.</string>
+    <string name="clr_d12_msg_default">Tere, [Nimi]. Olen võtnud aega, et mõelda sellele, mis juhtus, ja oma osale selles. Ma ei taha sind survestada ega su meelt muuta. Kui sa kunagi tahaksid rääkida, oleksin ka mina valmis. Kui ei, siis saan aru ja austan seda.</string>
+    <string name="clr_d12_send_p3">Sõnumi saatmine tähendab kontrolli loovutamist selle üle, mis edasi juhtub. Sinu osa lõpeb siis, kui sõnum on saadetud.</string>
+    <string name="clr_d13_warm_title">Ta tuleb sidemega kaasa.</string>
+    <string name="clr_d13_warm_p1">Ära kiirusta kohe suhtest rääkima.</string>
+    <string name="clr_d13_neutral_title">Ta vastas, aga tema kavatsused on veel ebaselged.</string>
+    <string name="clr_d13_neutral_p1">Käi tema tempos, selle asemel et püüda rohkem lähedust luua.</string>
+    <string name="clr_d13_cold_title">Tema vastus viitab, et ta vajab rohkem distantsi.</string>
+    <string name="clr_d13_cold_p1">Ära püüa külma vastust soojaks pöörata.</string>
+    <string name="clr_d13_no_title">Ta on andnud sulle selge vastuse.</string>
+    <string name="clr_d13_no_p1">Selle austamine on järgmine samm.</string>
+    <string name="clr_d13_silence_title">Vaikus on samuti info.</string>
+    <string name="clr_d13_silence_p1">Ära saada selguse pärast uut sõnumit.</string>
+    <string name="clr_d14_warm_title">Võta rahulikult</string>
+    <string name="clr_d14_warm_p1">Vastastikusest huvist on märke. Ära kiirusta vanasse suhtesse tagasi. Las te mõlemad näitate tegudega, kas midagi tervemat saab kasvada.</string>
+    <string name="clr_d14_warm_cta">Jätka ettevaatlikult</string>
+    <string name="clr_d14_neutral_title">Las tema teod loovad selguse</string>
+    <string name="clr_d14_neutral_p1">Side on endiselt ebakindel. Käi tema tempos ja ära nõua kohe suhtevestlust.</string>
+    <string name="clr_d14_neutral_cta">Anna aega</string>
+    <string name="clr_d14_cold_title">Loo ruumi</string>
+    <string name="clr_d14_cold_p1">Tema vastus ütleb sulle, et ta ei liigu praegu lähenemise poole. Sa ei pea teda veenma.</string>
+    <string name="clr_d14_cold_cta">Astu tagasi</string>
+    <string name="clr_d14_no_title">Austa vastust</string>
+    <string name="clr_d14_no_p1">Said selguse, isegi kui see polnud vastus, mida lootsid. Ära võta enam ise ühendust.</string>
+    <string name="clr_d14_no_cta">Liigu edasi</string>
+    <string name="clr_d14_silence_title">Ära saada sõnumit nr 2</string>
+    <string name="clr_d14_silence_p1">Vastuse puudumine on samuti info. Mine tagasi plaani juurde, mille koostasid 10. päeval, selle asemel et püüda uut vastust välja meelitada.</string>
+    <string name="clr_d14_silence_cta">Kasuta mu plaani</string>
+    <string-array name="je_triggers">
+        <item>Nägin teda</item>
+        <item>Ta kirjutas mulle</item>
+        <item>Tundsin end üksildasena</item>
+        <item>Vaatasin tema profiili</item>
+        <item>Midagi muud</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Üksildane</item>
+        <item>Ärev</item>
+        <item>Kurb</item>
+        <item>Vihane</item>
+        <item>Lootusrikas</item>
+        <item>Murtud</item>
+    </string-array>
+    <string name="je_situation_placeholder">Nägin, et ta oli keskööl võrgus…</string>
+    <string name="je_thought_placeholder">Ta räägib kellegi uuega.</string>
+    <string name="safety_detail_us_988">Helista või saada sõnum numbrile 988 · 24/7 · inglise ja hispaania keeles</string>
+    <string name="safety_detail_us_ctl">Saada HOME numbrile 741741 · vastab koolitatud nõustaja</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · saada START numbrile 88788 · kui sa ei tunne end temaga turvaliselt</string>
+    <string name="safety_detail_ca_988">Helista või saada sõnum numbrile 988 · 24/7 · inglise ja prantsuse keeles</string>
+    <string name="safety_detail_gb_samaritans">Helista 116 123 · tasuta, 24/7</string>
+    <string name="safety_detail_gb_shout">Saada SHOUT numbrile 85258 · tasuta, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · tasuta, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Helista 116 123 · tasuta, 24/7</string>
+    <string name="safety_detail_ie_text">Saada HELLO numbrile 50808 · tasuta, 24/7</string>
+    <string name="safety_detail_au_lifeline">Helista 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · lähisuhte-, pere- ja seksuaalvägivald</string>
+    <string name="safety_detail_nz_1737">Helista või saada sõnum numbrile 1737 · tasuta, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · tasuta, 24/7</string>
+    <string name="md_coach">Treener</string>
+    <string name="md_coach_body">Treeneri mälu tuleb ainult sellest, mis on ülal loetletud. Midagi ei müüda. Vastused kirjutavad meie AI-teenusepakkujad, kes ei kasuta sinu sõnu oma mudelite treenimiseks.</string>
+    <string name="md_how_ai_works">Kuidas AI töötab ›</string>
+    <string name="md_actions">Tegevused</string>
+    <string name="md_export">Ekspordi kõik</string>
+    <string name="md_export_sub">Loetav fail, mõne minuti pärast sinu e-posti</string>
+    <string name="md_delete_all">Kustuta kõik mu andmed</string>
+    <string name="md_delete_all_sub">Ka konto. Küsib kaks korda. Ei saa tagasi võtta.</string>
+    <string name="md_privacy">Privaatsuspoliitika · uuendatud %1$s</string>
+    <string name="md_read">Loe ›</string>
+    <string name="safety_quick_exit">Kiire väljapääs</string>
+    <string name="safety_h1">Sa ei pea seda täna õhtul üksi kandma.</string>
+    <string name="safety_lede">Lovence on eneseabi, mitte teraapia. Need inimesed on päris, tasuta ja ärkvel.</string>
+    <string name="safety_right_now">Just praegu · %1$s</string>
+    <string name="safety_text">Kirjuta</string>
+    <string name="safety_call">Helista</string>
+    <string name="safety_danger">Kui oled vahetus ohus, helista %1$s.</string>
+    <string name="safety_danger_local">Kui oled vahetus ohus, helista kohalikule hädaabinumbrile.</string>
+    <string name="safety_right_now_anywhere">Just praegu</string>
+    <string name="safety_directory">Leia abitelefon</string>
+    <string name="safety_directory_sub">Ülemaailmne tasuta ja konfidentsiaalsete liinide kataloog · findahelpline.com</string>
+    <string name="safety_open">Ava</string>
+    <string name="safety_choose_country">Vali riik</string>
+    <string name="safety_other_country">Kuskil mujal</string>
+    <string name="safety_friend_draft">Kuule — tänane õhtu on raske. Kas sa saaksid mulle helistada või kirjutada, kui saad?</string>
+    <string name="safety_change_country">Pole siin? Muuda riiki ›</string>
+    <string name="safety_someone">Keegi, kes sind tunneb</string>
+    <string name="safety_text_friend">Kirjuta sõbrannale</string>
+    <string name="safety_text_friend_sub">Koostame ühe ausa rea — sina saadad selle või mitte</string>
+    <string name="safety_therapist">Leia terapeut</string>
+    <string name="safety_therapist_sub">Kataloogid, paindliku hinnaga võimalused</string>
+    <string name="safety_breathe">Hinga minut aega koos minuga</string>
+    <string name="journal_h1">Tee oma mõtetele ruumi.</string>
+    <string name="journal_lede">Olukord → mõte → tunne → ümbersõnastus. Umbes kolm minutit ja see jätab meelde.</string>
+    <string name="journal_lede_empty">Olukord → mõte → tunne → ümbersõnastus. Umbes kolm minutit.</string>
+    <string name="journal_whats_on_mind">Mis sul praegu mõttes on?</string>
+    <string name="journal_new_entry">Uus sissekanne</string>
+    <string name="journal_coach_note">Treener seob selle sellega, mida sa varem kirjutasid — miski ei lahku sinu kontolt.</string>
+    <string name="journal_this_week">Sel nädalal</string>
+    <string name="journal_n_entries">Sissekandeid: %1$d</string>
+    <string name="journal_entries">Sissekanded</string>
+    <string name="journal_all_n">Kõik %1$d ›</string>
+    <string name="journal_thought_label">Mõte:</string>
+    <string name="journal_reframe_label">Ümbersõnastus:</string>
+    <string name="journal_empty_h">Siin pole veel midagi — just see ongi mõte.</string>
+    <string name="journal_empty_sub">Esimene sissekanne on tavaliselt õhtu kõige valjem mõte. Mustrid ilmuvad pärast kolme-nelja.</string>
+    <string name="journal_private_lead">Vaikimisi privaatne.</string>
+    <string name="journal_private_body">Sissekanded jäävad sinu kontole; treener loeb neid ainult selleks, et peegeldada. Kustuta mida iganes, millal iganes, jaotises Minu andmed.</string>
+    <string name="journal_write_first">Kirjuta esimene</string>
+    <string name="journal_not_now_breathe">Mitte praegu — lihtsalt hinga</string>
+    <string name="je_step1">1 · Olukord</string>
+    <string name="je_step2">2 · Mõte</string>
+    <string name="je_step3">3 · Tunne</string>
+    <string name="je_step4">4 · Ümbersõnastus</string>
+    <string name="je_step5">5 · Peegeldus</string>
+    <string name="je_saved">Salvestatud</string>
+    <string name="je_t1">Mis juhtus?</string>
+    <string name="je_t2">Mis sul läbi pea käis?</string>
+    <string name="je_t3">Milline tunne see oli?</string>
+    <string name="je_t4">Vaatame seda mõtet uuesti.</string>
+    <string name="je_t5">Midagi, mida sa ei pruukinud märgata.</string>
+    <string name="je_t6">Alles.</string>
+    <string name="je_s1">Ühest reast piisab.</string>
+    <string name="je_s2">Esimene mõte, toimetamata. See ei pea olema õiglane.</string>
+    <string name="je_s3">Vali, mis sobib. Tugevus: liiguta liugurit.</string>
+    <string name="je_s4">Treener nimetab mustri. Sina kirjutad tõesema versiooni.</string>
+    <string name="je_s6">Sissekanne 24. Leiad selle igal ajal Sissekannete alt.</string>
+    <string name="je_or_your_words">Või oma sõnadega</string>
+    <string name="je_consent_lead">Jääb sinu kontole.</string>
+    <string name="je_consent_body">Treener loeb seda, et peegeldada — midagi ei jagata kellegagi ja iga sissekande saad kustutada jaotises Minu andmed.</string>
+    <string name="je_raw_hint">Toores versioon aitab rohkem kui viisakas.</string>
+    <string name="je_how_strong">Kui tugevalt, just praegu</string>
+    <string name="je_barely">vaevu</string>
+    <string name="je_n_of_10">%1$d / 10</string>
+    <string name="je_all_of_me">kogu mina</string>
+    <string name="je_truer_version">Tõesem, lahkem versioon</string>
+    <string name="je_starter_hint">Algus sinu enda ümbersõnastusest kuupäeval %1$s. Muuda vabalt.</string>
+    <string name="je_feeling_now">Tunne praegu: %1$s · %2$d / 10 (oli %3$d)</string>
+    <string name="je_scope">Eneseabi, mitte teraapia. Kui tänane õhtu on sellest raskem — räägi inimesega.</string>
+    <string name="je_breathe_minute">Hinga minut aega</string>
+    <string name="je_breathe_minute_sub">Enne kui telefoni käest paned</string>
+    <string name="je_log_urge">Märgi see tagasi hoitud tungina</string>
+    <string name="je_log_urge_sub">Loeb sinu kasuks, mitte kunagi vastu</string>
+    <string name="je_save_reframe">Salvesta ümbersõnastus</string>
+    <string name="je_keep_entry">Hoia see sissekanne alles</string>
+    <string name="je_back_to_journal">Tagasi päevikusse</string>
+    <string name="je_skip_step">Jäta see samm vahele</string>
+    <string name="pt_seg_week">Sel nädalal</string>
+    <string name="pt_seg_month">Kuu</string>
+    <string name="pt_seg_since">Alates %1$s</string>
+    <string name="pt_h1">%1$s, lihtsate sõnadega.</string>
+    <string name="pt_lede">Koostatud selles seadmes sinu sissevaadetest, päevikust, SOS-ist ja Kontaktita logist. Miski siin pole hinne.</string>
+    <string name="pt_lead_up">Rahulikum lõik, kui tundus.</string>
+    <string name="pt_lead_down">Raskem lõik — ja sa tulid ikka kohale.</string>
+    <string name="pt_lead_even">Püsid üsna stabiilselt.</string>
+    <string name="pt_lead_unknown">Esimene pilk sinu mustritele.</string>
+    <string name="pt_lead_empty">Lugemiseks pole veel palju.</string>
+    <string name="pt_story_sos_one">Üks SOS-hetk ja sa pidasid vastu.</string>
+    <string name="pt_story_sos">SOS-hetki: %1$d, igaühele pidasid vastu.</string>
+    <string name="pt_story_sos_late">SOS-hetki: %1$d, enamik pärast kella 22 — ja igaühele pidasid vastu.</string>
+    <string name="pt_story_letter_one">Üks kiri kirjutatud ja alles hoitud, saatmata.</string>
+    <string name="pt_story_letters">Kirju kirjutatud ja alles hoitud, saatmata: %1$d.</string>
+    <string name="pt_story_mood_up">Meeleolu tõusis lõpu poole.</string>
+    <string name="pt_story_mood_down">Meeleolu langes lõpu poole.</string>
+    <string name="pt_story_mood_even">Meeleolu püsis üsna ühtlane.</string>
+    <string name="pt_story_thought">%1$s tuli tagasi %2$d korda.</string>
+    <string name="pt_story_eased">Iga kord läks pärast ümbersõnastust kergemaks.</string>
+    <string name="pt_story_empty">Vaata Avalehel sisse või kirjuta päevikusse sissekanne ja see täitub sinu enda sõnade ja numbritega.</string>
+    <string name="pt_when_it_hits">Millal see tabab</string>
+    <string name="pt_sos_journal_by_hour">SOS + päevik, tundide kaupa</string>
+    <string name="pt_quiet_legend">Vaiksed tunnid %1$s–%2$s</string>
+    <string name="pt_peak">Enamik hetki jääb vahemikku %1$s.</string>
+    <string name="pt_when_few">Seni vaid mõni hetk — muster selgineb, kui neid on rohkem.</string>
+    <string name="pt_how_heart_felt">Kuidas su süda tundis</string>
+    <string name="pt_checkins">%1$d / %2$d päevast</string>
+    <string name="pt_mood_empty">Selles lõigus pole veel sissevaateid.</string>
+    <string name="pt_thoughts_back">Mõtted, mis tulid tagasi</string>
+    <string name="pt_journal_link">Päevik ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">läks iga kord kergemaks</string>
+    <string name="pt_space_kept">Hoitud ruum</string>
+    <string name="pt_nocontact_link">Kontaktita ›</string>
+    <string name="pt_contact_free">kontaktita</string>
+    <string name="pt_urges_held">tagasi hoitud tungi</string>
+    <string name="pt_letters_kept">kirja alles hoitud, saatmata</string>
+    <string name="pt_one_thing">Üks asi, mida järgmisena proovida</string>
+    <string name="pt_try_breathe">Enamik hetki tuleb umbes %1$s. Proovi minut hingamist kell %2$s — enne tippu, mitte selle ajal.</string>
+    <string name="pt_try_journal">Kui %1$s järgmine kord ilmub, kirjuta see üles, enne kui sellele vastad.</string>
+    <string name="pt_try_checkin">Vaata Avalehel sisse kord päevas. Ülevaade muutub teravamaks iga märgitud päevaga.</string>
+    <string name="pt_breathe_now">Hinga nüüd</string>
+    <string name="pt_new_entry">Uus sissekanne</string>
+    <string name="pt_check_in">Vaata sisse</string>
+    <string name="pt_not_now">Mitte praegu</string>
+    <string name="pt_keep_week">Hästi, jääb teiseks korraks.</string>
+    <string name="pt_undo">Võta tagasi</string>
+    <string name="pt_closing">Vaatasid sisse %1$d päeval %2$d-st. See loeb rohkem kui ükski number siin.</string>
+    <string name="pt_closing_hard">Vaatasid sisse %1$d päeval %2$d-st, ka rasketel. See loeb rohkem kui ükski number siin.</string>
+    <string name="pt_closing_none">Ka see, et tulid seda vaatama, loeb.</string>
+    <string name="pt_signature">— sinu treener</string>
+    <string name="pt_scope">Osa Plussist · eneseabi, mitte teraapia.</string>
+    <string name="cs_title">Enne kui alustame</string>
+    <string name="cs_eyebrow">Selguse plaan · 14 päeva</string>
+    <string name="cs_h1">Kõigepealt üks aus minut.</string>
+    <string name="cs_lede">Taasühendumisele mõtlemine on lubatud. Kuid mõnda suhet ei tohiks uuesti kaaluda ja me küsime pigem nüüd, kui ehitame plaani ühe sellise ümber.</string>
+    <string name="cs_question">Kas selles suhtes juhtus midagi sellist — kas või korra?</string>
+    <string name="cs_i1">Ta lõi, jalaga lõi, lükkas või tegi mulle füüsiliselt haiget</string>
+    <string name="cs_i2">Ta survestas või sundis mind seksile</string>
+    <string name="cs_i3">Ta solvas, alandas või tegi mind sageli maha</string>
+    <string name="cs_i4">Ma kartsin teda või seda, mida ta teeks</string>
+    <string name="cs_i5">Ta kontrollis mu raha, telefoni või seda, kellega ma kohtusin</string>
+    <string name="cs_i6">Ta ähvardas teha haiget mulle, endale või kellelegi, kes on mulle kallis</string>
+    <string name="cs_unsure">Ma pole kindel</string>
+    <string name="cs_none">Mitte midagi sellist</string>
+    <string name="cs_warn_h">Siis pole see plaan õige tööriist.</string>
+    <string name="cs_warn_unsure">Kui sa pole kindel, räägi sellest kõigepealt kellegagi.</string>
+    <string name="cs_warn_body">See, mida sa kirjeldad, on vägivald, ja tagasimineku selgusega ei peaks rakendus aitama. Inimesed, kes seda hästi tunnevad, saavad — tasuta, täna õhtul ja sind hukka mõistmata.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Oled just praegu ohus? Helista %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Leia tasuta konfidentsiaalne liin enda lähedal aadressil findahelpline.com. Oled just praegu ohus? Helista kohalikule hädaabinumbrile.</string>
+    <string name="cs_scope">Seda sammu ei saa vahele jätta ja me küsime seda iga kord, kui plaan käivitatakse. Sinu vastust ei salvestata.</string>
+    <string name="cs_continue">Jätka küsimuste juurde</string>
+    <string name="cs_answer_to_continue">Jätkamiseks vasta ülal</string>
+    <string name="cq_eyebrow">Selgus · enne plaani</string>
+    <string name="cq_free_placeholder">Näiteks: rääkida ilma tülitsemata, taastada usaldus, austada piire…</string>
+    <string name="cq_free_hint">Mõtle, mis peaks olema teisiti — mitte sellele, mida sa sooviksid, et juhtuks.</string>
+    <string name="cq_see_result">Vaata, mida see ütleb</string>
+    <string name="cr_what_you_told">Mida sa meile rääkisid</string>
+    <string name="cr_your_focus">Sinu fookus</string>
+    <string name="cr_possible_h">Tasub uurida — aeglaselt.</string>
+    <string name="cr_possible_lede">Põhjus vaadata, mitte põhjus kiirustada.</string>
+    <string name="cr_possible_focus">Kas te mõlemad olete valmis tegelema sellega, mis selle põhjustas — mitte kas te teineteist endiselt igatsete.</string>
+    <string name="cr_notyet_h">Veel mitte. Kõigepealt distants.</string>
+    <string name="cr_notyet_lede">Taasühendumine siit tähendab tavaliselt rohkem valu, mitte rohkem selgust.</string>
+    <string name="cr_notyet_focus">30 päeva ruumi, üks väike ülesanne õhtus. Siis otsusta selgema peaga.</string>
+    <string name="cr_notyet_comfort">Saad seda 30 päeva pärast korrata. Vastused võivad teistsugused olla.</string>
+    <string name="cr_boundary_h">Ta palus ruumi. See on vastus.</string>
+    <string name="cr_boundary_lede">Teda uskuda on kõige lahkem samm — temale ja sulle. See plaan ei saa aidata sul tema meelt muuta ja ei peakski proovima.</string>
+    <string name="cr_boundary_focus">Ruum sinu jaoks, mitte strateegia tema jaoks. Üks väike ülesanne õhtus.</string>
+    <string name="cr_boundary_comfort">See, et sa teda igatsed, on päris. Selle osaga saame aidata, õhtu kaupa.</string>
+    <string name="cr_scope_possible">See pole ennustus, mida ta teeb. Eneseabi, mitte teraapia.</string>
+    <string name="cr_scope_other">Sa ei pea just praegu otsustama. Eneseabi, mitte teraapia.</string>
+    <string name="cr_build_plan">Koosta mu 14-päevane selguse plaan</string>
+    <string name="cr_sit_with_this">Lase sel kõigepealt settida</string>
+    <string name="cr_start_nocontact">Alusta Kontaktitaga</string>
+    <string name="cr_text_anyway">Tahan talle ikkagi kirjutada → SOS</string>
+    <string name="cp_h1">Saa teada, mida sa tegelikult tahad — enne kui kirjutad.</string>
+    <string name="cp_lede">14 päeva, üks ülesanne päevas. Mitte plaan teda tagasi saada. Plaan otsustada selge peaga. Mõlemad vastused on head.</string>
+    <string name="cp_how_it_works">Kuidas see töötab</string>
+    <string name="cp_day12_rule">12. päev = kõige rohkem üks sõnum</string>
+    <string name="cp_the_14_days">Need 14 päeva</string>
+    <string name="cp_scope">Iga päev käib käsikäes Kontaktita loenduriga. Näidatakse, sest sinu eesmärk on „selgus“; distantsi tööriistad jäävad SOS-is ühe puudutuse kaugusele. Eneseabi, mitte teraapia.</string>
+    <string name="cp_start_day1">Alusta 1. päeva</string>
+    <string name="cd_keep_for_day14">Hoia see 14. päevaks</string>
+    <string name="cd_tonight_want">Mida sa täna õhtul kõige rohkem tahad?</string>
+    <string name="cd_one_line">Ühe reaga. Loed seda uuesti 14. päeval.</string>
+    <string name="cd_done_tonight">Tänaseks valmis</string>
+    <string name="cd_sort_n">Sorteeri mälestusi (%1$d)</string>
+    <string name="cd_n_left">jäänud %1$d</string>
+    <string name="cd_i_miss_this">Seda ma igatsen</string>
+    <string name="cd_this_hurt">See tegi haiget</string>
+    <string name="cd_what_you_sorted">Mida sa sorteerisid</string>
+    <string name="cd_sorted_note">See, et sa kedagi igatsed, ei tähenda automaatselt, et see toimis.</string>
+    <string name="cd_what_i_miss">Mida ma igatsen</string>
+    <string name="cd_what_hurt">Mis tegi haiget</string>
+    <string name="cd_sort_hint">Tavalised alustuseks. Puuduta sorteeritut, et see tagasi panna.</string>
+    <string name="cd_keep_unsent">Jäta saatmata</string>
+    <string name="cd_release_hint">Salvestatud sinu saatmata kirjade juurde SOS-ist. Ainult sina saad seda lugeda.</string>
+    <string name="cd_never_sent_lead">Kunagi saadetud, kunagi jagatud.</string>
+    <string name="cd_never_sent_body">Kustuta see igal ajal jaotises Minu andmed.</string>
+    <string name="cd_what_happened">Mis juhtus</string>
+    <string name="cd_instead_of">Selle asemel</string>
+    <string name="cd_next_time">Järgmisel korral ma</string>
+    <string name="cd_keep_see_choices">Hoia alles · vaata mu valikuid</string>
+    <string name="cd_on_day1_you_wrote">1. päeval kirjutasid sa</string>
+    <string name="cd_example_note">Näide — päris 14. päeval on siin sinu enda rida.</string>
+    <string name="cd_dear_day1">Kallis mina esimesest päevast,</string>
+    <string name="cd_start_anywhere">Alusta kust tahes.</string>
+    <string name="cd_next_choose">Järgmisena valid: üks rahulik sõnum, rohkem ruumi või lõpetus — plaani märkmed kõrval.</string>
+    <string name="explore_open_clarity">Ava selguse plaan (prototüüp) ›</string>
+    <string name="nocontact_start_h1">Võta ruumi, toetusega.</string>
+    <string name="nocontact_start_lede">Loeme päevi, mil sa oma ruumi hoidsid — kumulatiivselt. Komistus märgitakse, mitte ei karistata.</string>
+    <string name="nocontact_start_counter_sub">Sinu esimene kontaktita päev algab täna õhtul.</string>
+    <string name="nocontact_from_onboarding">sissejuhatavatest küsimustest</string>
+    <string name="nocontact_profile_hint">Märgitud hoopis tungina</string>
+    <string name="nocontact_start_tonight">Alusta loendamist täna õhtul</string>
+    <string-array name="contact_rule_names">
+        <item>Sõnumid</item>
+        <item>Kõned</item>
+        <item>Kohtumised</item>
+        <item>Tema postitustele reageerimine</item>
+        <item>Tema profiili vaatamine</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Esimene samm</item>
+        <item>Nädal tugev</item>
+        <item>Hoogu kogumas</item>
+        <item>Ühe kuu verstapost</item>
+        <item>Emotsionaalne tasakaal</item>
+        <item>Sisemine kasv</item>
+        <item>Uus peatükk</item>
+        <item>Tugevam kui varem</item>
+        <item>Täiesti tagasi enda juures</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d viimasest 30 päevast · võta ruumi, toetusega</string>
+    <string name="milestone_recap_counts">Tagasi hoitud tunge: %1$d, komistusi: %2$d — ja sa tulid ikka tagasi. Just see loeb.</string>
+    <string name="journal_week_quiet">Seni vaikne nädal. Esimene sissekanne on tavaliselt õhtu kõige valjem mõte.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Sel nädalal tuli muster korra — %2$s — ja sa kirjutasid tõesema versiooni. Nii see algabki.</item>
+        <item quantity="other">Sel nädalal tuli sama muster %1$d korda — %2$s. Iga kord kirjutasid tõesema versiooni. See hakkab sinu omaks saama.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× sel nädalal</string>
+    <string name="je_distortion_explainer">„%1$s“ on oletus selle kohta, mis toimub tema poolel. See, mida sa tegelikult tead, on väiksem — ülejäänu täitsid sa ise.</string>
+    <string name="je_reflection_with_past">%2$s on sel nädalal esile tulnud %1$d korda — ja iga kord rääkisid sa end sellest mõne reaga välja. Viimati kirjutasid:</string>
+    <string name="je_reflection_close">See pole juhus. See on oskus, mis kujuneb.</string>
+    <string name="je_reflection_first">Esimest korda nimetasid sa siin %1$s. Selle nimetamine on suurem osa tööst; järgmisel korral tuleb ümbersõnastus kiiremini.</string>
+    <string name="je_waiting_situation">Vali või kirjuta, mis juhtus</string>
+    <string name="je_waiting_thought">Jätkamiseks kirjuta mõte</string>
+    <string name="md_export_sub_local">Loetav tekst, mille saad salvestada või kuhu iganes saata</string>
+    <string name="md_confirm1_title">Kustutame kõik?</string>
+    <string name="md_confirm1_body">Päeviku sissekandeid: %1$d, saatmata kirju: %2$d, põhjuseid: %3$d, sinu Kontaktita loendus ja sinu seaded. Seda ei saa tagasi võtta.</string>
+    <string name="md_confirm1_cta">Jah, kustuta kõik</string>
+    <string name="md_confirm2_title">Viimane kontroll.</string>
+    <string name="md_confirm2_body">Kõik läheb, sealhulgas %2$d kirja, mida ainult sina said lugeda. Kui tahad, saad täna õhtul uuesti alustada.</string>
+    <string name="md_confirm2_cta">Kustuta, olen kindel</string>
+    <string name="md_keep_my_data">Hoia mu andmed alles</string>
+    <string name="profile_patterns_none">Sel nädalal pole veel sissevaateid. Esimene on Avalehel — üks puudutus.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Üks sissevaade sel nädalal. Mustreid loeb treener alles kolmest-neljast alates.</item>
+        <item quantity="other">%1$d sissevaadet sel nädalal. See, mida treener neist loeb, tuleb koos nädalakokkuvõttega.</item>
+    </plurals>
+    <string name="programs_lede_empty">Vali üks programm. Avaleht näitab selle tänast ülesannet; alustamine toimub siin.</string>
+    <string name="programs_empty_sub">Ühtegi programmi ei käi. Alustuseks piisab täiesti ühest.</string>
+    <string name="programs_for_stage">Etapi %1$s jaoks</string>
+    <string name="programs_recommended">Soovitatud</string>
+    <string name="programs_day1_tonight">Täna õhtul 1. päev.</string>
+    <string name="programs_start_30">Alusta 30-päevast plaani</string>
+    <string name="programs_next_step">Järgmine samm</string>
+    <string name="programs_next_prefix">Järgmine:</string>
+    <string name="programs_steps_done">%1$d / %2$d sammust</string>
+    <string name="programs_day_of">Päev %1$d / %2$d</string>
+    <string name="programs_ends">Lõpeb %1$s</string>
+    <string name="programs_no_rush">Pausil · kiiret pole</string>
+    <string name="programs_pause">Pane programm pausile</string>
+    <string name="programs_done_skipped">%1$d tehtud · %2$d vahele jäetud</string>
+    <string name="pd_start_plain">Alusta</string>
+    <string name="pd_done_tonight">Tänaseks valmis</string>
+    <string name="pd_do_it_anyway">Tee ikkagi ära</string>
+    <string name="course_n_done">%1$d / %2$d tehtud</string>
+    <string name="course_finished">Lõpetatud · tagasi programmide juurde</string>
+    <string name="cl_taken_line">Iga kursus, mille mõne sammu oled avanud. Jätka sealt, kuhu pooleli jäid.</string>
+    <string name="cl_saved_line">Hoitud rahulikuma õhtu jaoks. Miski ei aegu.</string>
+    <string name="cl_taken_empty_h">Ühtegi kursust pole veel alustatud.</string>
+    <string name="cl_taken_empty_line">Iga kursus on paar lühikest, mõneminutilist sammu. Alustuseks piisab ühest.</string>
+    <string name="cl_saved_empty_h">Veel pole midagi salvestatud.</string>
+    <string name="cl_saved_empty_line">Puuduta kursusel järjehoidjat, et see siia hiljemaks jääks.</string>
+    <string name="cl_browse">Sirvi kursusi</string>
+    <string name="cl_finished">Lõpetatud</string>
+    <string name="cl_save">Salvesta hiljemaks</string>
+    <string name="cl_unsave">Eemalda salvestatutest</string>
+    <string name="si_nav">Logi sisse</string>
+    <string name="si_title">Ostsid Lovence’i veebist?</string>
+    <string name="si_note">Saadame sellele aadressile kuuekohalise koodi. Seda kasutatakse ainult sinu paketi leidmiseks.</string>
+    <string name="si_email_hint">E-post</string>
+    <string name="si_code_title">Vaata oma e-posti.</string>
+    <string name="si_code_sub">Saatsime kuuekohalise koodi aadressile %1$s</string>
+    <string name="si_code_hint">Kirja pole? See võib võtta minuti — vaata ka rämpsposti.</string>
+    <string name="si_verify">Kinnita</string>
+    <string name="si_resend">Saada kood uuesti</string>
+    <string name="si_resend_in">Uus kood %1$d s pärast</string>
+    <string name="si_err_code">Kood ei klapi. Proovi uuesti.</string>
+    <string name="si_err_attempts">Liiga palju katseid. Küsi uus kood.</string>
+    <string name="si_err_network">Ühendus katkes. Kontrolli seda ja proovi uuesti.</string>
+    <string name="si_found">Sinu pakett on tagasi.</string>
+    <string name="si_found_line">E-post on selles seadmes seotud.</string>
+    <string name="si_no_plan_h">Oled sisse logitud.</string>
+    <string name="si_no_plan_line">Selle e-postiga pole paketti seotud. Lovence’is on niikuinii kõik tasuta.</string>
+    <string name="home_no_programs">Ühtegi programmi ei käi. Vali üks jaotisest Kõik programmid — ühest piisab.</string>
+    <string name="home_paused_task">Pausil — võta uuesti ette, millal soovid.</string>
+    <string name="home_done_today">Täna tehtud</string>
+    <string name="explore_no_programs">Veel ei käi midagi. Vali üks jaotisest Kõik programmid.</string>
+    <string name="ntf_channel_name">Igapäevane meeldetuletus</string>
+    <string name="ntf_channel_desc">Kõige rohkem üks päevas, mitte kunagi vaiksetel tundidel.</string>
+    <string name="ntf_push_checkin_title">Kuidas su süda täna on?</string>
+    <string name="ntf_push_checkin_body">Üks puudutus. Siin pole seeriat, mida kaotada.</string>
+    <string name="ntf_push_task_title">Täna õhtul · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d päev kontaktita</item>
+        <item quantity="other">%1$d päeva kontaktita</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulatiivne. Midagi ei lähtestatud.</string>
+    <string name="ntf_push_coach_title">Sinu nädal mustrites</string>
+    <string name="ntf_push_coach_body">Kolm sissevaadet või rohkem — treeneril on sulle lühike märkus.</string>
+    <string name="legal_privacy">Privaatsus</string>
+    <string name="legal_terms">Tingimused</string>
+    <string name="legal_refund">Tagasimaksed</string>
+    <string name="md_privacy_short">Privaatsuspoliitika</string>
+    <string name="support_mail_subject">Lovence Android · tugi</string>
+    <string name="je_coach_reading">Loen sinu mõtet…</string>
+    <string name="je_starter_coach">Algus treenerilt. Muuda vabalt — sinu sõnad võidavad.</string>
+    <string name="pd_takeaways">Mida kaasa võtta</string>
+    <string name="pd_mission">Tänane missioon</string>
+    <string name="cdf_continue">Jätka</string>
+    <string name="cdf_done_tonight">Tänaseks valmis</string>
+    <string name="cdf_insight">Paus mõistmiseks</string>
+    <string name="cdf_pick_up_to">Vali kuni %1$d.</string>
+    <string name="cdf_mood_title">Mida sa täna lahkumineku suhtes tunned?</string>
+    <string name="cdf_mood_line">Üks puudutus. See liitub sinu sissevaadetega.</string>
+    <string name="cdf_compare_title">Võrdle ennast.</string>
+    <string name="cdf_compare_day1">1. päeval tundsin end</string>
+    <string name="cdf_compare_today">%1$d. päeval tunnen end</string>
+    <string name="cdf_no_mood_yet">Ühtegi sissevaadet pole veel salvestatud.</string>
+    <string name="cdf_seconds_left">%1$d s · jää selle juurde</string>
+    <string name="cdf_timer_done">Sa jäid selle juurde.</string>
+    <string name="cdf_changes_title">Mida sa teeksid teisiti?</string>
+    <string name="cdf_changes_line">Täienda lauseid tegudega, mis sõltuvad sinust. Ühest piisab.</string>
+    <string name="cdf_when">Kui…</string>
+    <string name="cdf_when_placeholder">ta terve päeva ei vasta</string>
+    <string name="cdf_will">siis ma…</string>
+    <string name="cdf_will_placeholder">ootan ega saada teist sõnumit</string>
+    <string name="cdf_save_changes">Salvesta mu muudatused</string>
+    <string name="cdf_my_changes">Minu muudatused</string>
+    <string name="cp_finished">Tagasi plaani juurde</string>
+    <string name="cp_continue_day">Jätka · päev %1$d</string>
+    <string name="ob_continue">Jätka</string>
+    <string name="ob_see_result">Vaata, kus ma olen</string>
+    <string name="ob_your_goal">Sinu eesmärk</string>
+    <string name="ob_eyebrow_feeling">Just praegu</string>
+    <string name="ob_eyebrow_loop">Ring</string>
+    <string name="ob_eyebrow_goal">Sinu eesmärk</string>
+    <string name="ob_eyebrow_time">Aeg</string>
+    <string name="ob_eyebrow_nocontact">Kontaktita</string>
+    <string name="ob_eyebrow_quiet">Vaiksed tunnid</string>
+    <string name="ob_feeling_title">Kuidas sa end just praegu tunned?</string>
+    <string name="ob_feeling_line">Valesid vastuseid pole. See kujundab vaid seda, kust alustame.</string>
+    <string name="ob_feeling_cant_accept">Ma ei suuda ikka veel leppida, et see on läbi</string>
+    <string name="ob_feeling_miss_them">Igatsen teda iga päev</string>
+    <string name="ob_feeling_moving_on">Üritan edasi minna</string>
+    <string name="ob_feeling_better">Tunnen end veidi paremini</string>
+    <string name="ob_feeling_new_chapter">Olen valmis uueks peatükiks</string>
+    <string name="ob_loop_title">Mis juhtub raskel õhtul kõige sagedamini?</string>
+    <string name="ob_loop_line">Vali kõik, mis tuttav tundub.</string>
+    <string name="ob_loop_text">Tahan talle kirjutada</string>
+    <string name="ob_loop_profile">Vaatan tema profiili</string>
+    <string name="ob_loop_replay">Kerin uuesti läbi, mis valesti läks</string>
+    <string name="ob_loop_blame">Süüdistan iseennast</string>
+    <string name="ob_loop_hurts">Lihtsalt kõik teeb haiget</string>
+    <string name="ob_goal_title">Mida sa järgmistelt nädalatelt tahad?</string>
+    <string name="ob_goal_line">Saad seda igal ajal muuta jaotises Sina. See otsustab, mida me sulle näitame — ja mida mitte.</string>
+    <string name="ob_goal_edit_line">See otsustab, mida me sulle näitame — ja mida mitte.</string>
+    <string name="ob_time_title">Kui kaua on lahkuminekust möödas?</string>
+    <string name="ob_time_line">Umbkaudu piisab.</string>
+    <string name="ob_time_days">Päevi</string>
+    <string name="ob_time_weeks">Paar nädalat</string>
+    <string name="ob_time_months">Üks kuni kolm kuud</string>
+    <string name="ob_time_longer">Kauem</string>
+    <string name="ob_rule_title">Mis loeb sinu jaoks kontaktiks?</string>
+    <string name="ob_rule_line">See on sinu reegel. Saad seda hiljem muuta.</string>
+    <string name="ob_hardest_title">Millal on kõige raskem?</string>
+    <string name="ob_hardest_line">Siis oleme õrnemad — ja me ei saada kunagi öösel midagi.</string>
+    <string name="ob_hardest_night">Hilisõhtul</string>
+    <string name="ob_hardest_mornings">Hommikuti</string>
+    <string name="ob_hardest_weekends">Nädalavahetustel</string>
+    <string name="ob_hardest_post">Kui ta midagi postitab</string>
+    <string name="ob_result_from_answers">Sinu vastustest</string>
+    <string name="ob_result_title">Sa oled etapis %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, etapp %2$d / %3$d</string>
+    <string name="ob_result_looks_like">Kuidas see välja näeb</string>
+    <string name="ob_obs_night">Sa ütlesid, et hilisõhtud on raskeim tund.</string>
+    <string name="ob_obs_mornings">Sa ütlesid, et hommikud on kõige raskemad — esimesed minutid pärast ärkamist.</string>
+    <string name="ob_obs_weekends">Sa ütlesid, et nädalavahetused on kõige raskemad, kui päevadel on vähem kuju.</string>
+    <string name="ob_obs_post">Sa ütlesid, et kõige raskem on siis, kui ta midagi postitab. See on vallandaja, mitte märk.</string>
+    <string name="ob_obs_text">Soov talle kirjutada on kõige valjem tõmme. Tahtmine pole sama mis tegemine.</string>
+    <string name="ob_obs_profile">Tema profiili vaatamine tundub automaatne. See on tasuring, mitte nõrkus.</string>
+    <string name="ob_obs_replay">See, et kerid läbi, mis valesti läks, on sinu meel, mis otsib vastust — mitte tõend, et sa läbi kukkusid.</string>
+    <string name="ob_obs_blame">Sa süüdistad end praegu palju. See osa väärib õrnemat häält.</string>
+    <string name="ob_obs_hurts">See, et kõik korraga haiget teeb, ongi selle lõigu tunne. Nii valjuks see ei jää.</string>
+    <string name="ob_obs_stage_feel">Eesmärk on praegu väike: elada tänane õhtu üle. Mõistmine tuleb järgmisena.</string>
+    <string name="ob_obs_stage_understand">Sa hakkad mustrit nägema. Järgmisena märka seda, kui see ilmub.</string>
+    <string name="ob_obs_stage_rebuild">Nüüd on ruumi oma õhtuid uuesti üles ehitada — ükshaaval.</string>
+    <string name="ob_obs_stage_grow">Oled valmis mõtlema, mida sa järgmisena tahad — oma tingimustel.</string>
+    <string name="ob_result_tonight">Üks asi tänaseks õhtuks</string>
+    <string name="ob_result_tonight_line">Kõik muu võib oodata.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Pane telefon 30 minutiks teise tuppa.</string>
+    <string name="ob_task_write">Kirjuta kõige valjem mõte üks kord Mõttepäevikusse.</string>
+    <string name="ob_task_breathe">Hinga enne magamaminekut minut aega.</string>
+    <string name="ob_result_not_therapy">Eneseabi, mitte teraapia.</string>
+    <string name="ob_result_start">Alusta tänasest õhtust</string>
+    <string name="ob_result_skip">Jäta praegu vahele</string>
+    <string name="portrait_nav">Tulevane armastus</string>
+    <string name="portrait_lead">Portree armastusest, mis sulle sobib.</string>
+    <string name="portrait_body">Seitse küsimust selle kohta, kuidas sa tahad, et sinuga käitutaks — mitte tema kohta.</string>
+    <string name="portrait_duration">Umbes 3 minutit.</string>
+    <string name="portrait_what_you_get">Kirjapandud portree ühest neljast armastamise viisist ja sellest, mida otsida. Ilma nägude ja soooletusteta.</string>
+    <string name="portrait_plus_note_b">Tasuta: pealkiri ja esimene lõik.</string>
+    <string name="portrait_plus_note">Täielik portree kuulub Plussi.</string>
+    <string name="portrait_scope">Mõtteharjutus, mitte ennustus. Eneseabi, mitte teraapia.</string>
+    <string name="portrait_start">Alusta küsimustega</string>
+    <string name="portrait_step_of">%1$d / %2$d</string>
+    <string name="portrait_pick_closest">Vali kõige lähedasem.</string>
+    <string name="portrait_waiting">Jätkamiseks vali üks</string>
+    <string name="portrait_write">Kirjuta minu portree</string>
+    <string name="portrait_loading_title">Kirjutan sinu portreed</string>
+    <string name="portrait_loading_sub">Muudan seitse vastust üheks armastamise viisiks…</string>
+    <string name="portrait_stage1">Mõistan, mida sa vajad</string>
+    <string name="portrait_stage2">Kujundan sinu suhteprofiili</string>
+    <string name="portrait_stage3">Otsin sõnu</string>
+    <string name="portrait_match_type">ÜKS NELJAST ARMASTAMISE VIISIST</string>
+    <string name="portrait_sec_qualities">Mida otsida</string>
+    <string name="portrait_sec_healthy">Milline terve armastus tundub</string>
+    <string name="portrait_sec_red_flags">Mida sa enam kunagi ei taha</string>
+    <string name="portrait_unlock_cap">Ütlesime seda enne küsimustikku. Ülalolev portree jääb sinu omaks nii või teisiti.</string>
+    <string name="portrait_result_footer">Sinu vastustest koostatud mõtteharjutus — mitte test, mitte ennustus. Korda igal ajal.</string>
+    <string name="portrait_finish">Lõpeta</string>
+    <string name="portrait_share">Jaga portreed</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Peegeldus, mitte ennustus.</string>
+    <string name="palm_body">Peopesalt lugemine on vana lugu, mitte ennustus. Me kasutame seda peeglina: jooned on ajendid selle kohta, kuidas sa lähened ja usaldad.</string>
+    <string name="palm_lines_caption">1 · Südamejoon — kuidas sa armastad.\n2 · Peajoon — kuidas sa otsustad.\n3 · Elujoon — mis sind tasakaalus hoiab.\nPuuduta pärast lugemist mis tahes joont.</string>
+    <string name="palm_consent_b">Enne kui foto üles laadid:</string>
+    <string name="palm_consent">seda kasutatakse üks kord joonte leidmiseks ja kustutatakse kohe pärast. Alles jääb ainult kirjapandud peegeldus. Ükski kolmas osapool seda ei säilita.</string>
+    <string name="palm_plus_note_b">Tasuta: mida iga kolmest joonest peegeldab.</string>
+    <string name="palm_plus_note">Kuidas neid koos lugeda, kuulub Plussi.</string>
+    <string name="palm_start">Saan aru — tee foto</string>
+    <string name="palm_maybe_later">Võib-olla hiljem</string>
+    <string name="palm_capture_lead">Aseta üks peopesa raami sisse.</string>
+    <string name="palm_capture_body">Pehme ühtlane valgus. Ilma varjudeta joonte peal.</string>
+    <string name="palm_capture_hint">Sõrmed lõdvad, peopesa lame</string>
+    <string name="palm_left">Vasak peopesa</string>
+    <string name="palm_right">Parem peopesa</string>
+    <string name="palm_either">Kumb tahes</string>
+    <string name="palm_take_photo">Tee foto</string>
+    <string name="palm_choose_photo">Vali galeriist</string>
+    <string name="palm_used_once">Kasutatakse üks kord joonte jälgimiseks, siis kustutatakse. Alles jääb ainult kirjapandud peegeldus.</string>
+    <string name="palm_review_title">Kontrolli fotot</string>
+    <string name="palm_review_sub">Veendu, et kogu peopesa on näha.</string>
+    <string name="palm_use_photo">Kasuta seda fotot</string>
+    <string name="palm_retake">Tee uuesti</string>
+    <string name="palm_loading_title">Loen sinu jooni…</string>
+    <string name="palm_loading_sub">See võtab hetke. See on peegeldus, mitte ennustus.</string>
+    <string name="palm_cancel_delete">Loobu — kustuta foto</string>
+    <string name="palm_stage_heart">Südamejoon</string>
+    <string name="palm_stage_heart_done">Südamejoon leitud</string>
+    <string name="palm_stage_head">Peajoon</string>
+    <string name="palm_stage_head_sub">Kaardistan, kuidas sa otsustad</string>
+    <string name="palm_stage_life">Elujoon</string>
+    <string name="palm_stage_deleted">Foto kustutatud</string>
+    <string name="palm_stage_deleted_sub">Juhtub enne, kui lugemine avaneb</string>
+    <string name="palm_result_lead">Kolm joont, kolm küsimust selle kohta, kuidas sa armastad.</string>
+    <string name="palm_result_sub">Foto kustutatud. Puuduta joont, et lugeda, mida see peegeldab.</string>
+    <string name="palm_line_heart">Südamejoon — kuidas sa armastad</string>
+    <string name="palm_line_head">Peajoon — kuidas sa otsustad</string>
+    <string name="palm_line_life">Elujoon — mis sind tasakaalus hoiab</string>
+    <string name="palm_part_of_plus">Osa Plussist</string>
+    <string name="palm_plus_together">Kuidas need kolm joont omavahel räägivad</string>
+    <string name="palm_plus_question">Üks küsimus selleks nädalaks</string>
+    <string name="palm_unlock">Ava 3 tasuta päevaga</string>
+    <string name="palm_unlock_cap">Ütlesime seda enne fotot. Ülalolevad joonte lugemised jäävad sinu omaks nii või teisiti.</string>
+    <string name="palm_scope">Käejoonte lugemine on lugu, mitte teadus. Me kasutame seda ajendite kogumina. Eneseabi, mitte teraapia.</string>
+    <string name="palm_error_refused">Me ei suutnud seda fotot lugeda.</string>
+    <string name="palm_error_refused_body">Proovi selgemat fotot avatud peopesast. Midagi ei säilitatud.</string>
+    <string name="palm_error_network">Ühendus katkes.</string>
+    <string name="palm_error_network_body">Midagi ei säilitatud. Kontrolli ühendust ja proovi uuesti.</string>
+    <string name="common_try_again">Proovi uuesti</string>
+    <string name="fw_title">Leia sõnad</string>
+    <string name="fw_history">Ajalugu</string>
+    <string name="fw_start_h1">Milleks sul sõnu vaja on?</string>
+    <string name="fw_start_lede">Üks vastus ja selle taga olevad valikud. Häälestatud sinu eesmärgi järgi — praegu %1$s.</string>
+    <string name="fw_mode_reply">Aita mul vastata</string>
+    <string name="fw_mode_reply_sub">Ta kirjutas. Ära käivita ringi uuesti.</string>
+    <string name="fw_mode_sayno">Ütle ei, lahkelt</string>
+    <string name="fw_mode_sayno_sub">Kutse või „kas saame rääkida“.</string>
+    <string name="fw_mode_close">Lõpeta vestlus</string>
+    <string name="fw_mode_close_sub">Lõpeta see, ilma tülita, ilma lahtise uksena.</string>
+    <string name="fw_mode_start">Alusta vestlust</string>
+    <string name="fw_mode_start_sub">Sina võtad esimesena ühendust. Üks sõnum, ilma surveta.</string>
+    <string name="fw_tone_title">Kuidas sa tahad kõlada</string>
+    <string name="fw_tone_warm">Soojalt</string>
+    <string name="fw_tone_plain">Lihtsalt</string>
+    <string name="fw_tone_firm">Kindlalt</string>
+    <string name="fw_tone_note">„Flirtivat“ pole, kuni sinu eesmärk on distants — treener ei kirjuta sööta.</string>
+    <string name="fw_add_message">Lisa sõnum</string>
+    <string name="fw_input_h1">Mida ta ütles?</string>
+    <string name="fw_input_lede">Ekraanipilt vestlusest. Lisa kõik, mis aitab vastusel õigesti kohale jõuda.</string>
+    <string name="fw_add_screenshot">Lisa ekraanipilt</string>
+    <string name="fw_screenshot_note">Loetakse üks kord, siis kustutatakse</string>
+    <string name="fw_screenshots_added">Lisatud ekraanipilte: %1$d · loetakse üks kord, siis kustutatakse</string>
+    <string name="fw_add_another">Lisa veel üks</string>
+    <string name="fw_their_message">Tema viimane sõnum tekstina (valikuline)</string>
+    <string name="fw_their_placeholder">vahel igatsen seda</string>
+    <string name="fw_context">Kontekst (valikuline)</string>
+    <string name="fw_context_placeholder">Kes ta on, mis toimub, mida sa saavutada tahad.</string>
+    <string name="fw_kept_note">Alles jäävad ainult sinu päring ja vastus, Ajaloos.</string>
+    <string name="fw_cta_waiting">Lisa tema sõnum</string>
+    <string name="fw_cta">Leia sõnad</string>
+    <string name="fw_loading_title">Loen sõnumit…</string>
+    <string name="fw_loading_sub">Tavaliselt mõni sekund. Kirjutan vastuseid, mis kõlavad nagu sina.</string>
+    <string name="fw_error_unreadable">Me ei suutnud seda ekraanipilti lugeda.</string>
+    <string name="fw_error_unreadable_body">Proovi selgemat pilti või kirjelda sõnumit tekstiga. Midagi ei säilitatud.</string>
+    <string name="fw_error_network">Ühendus katkes.</string>
+    <string name="fw_error_network_body">Sinu sõnum ja kontekst on selles telefonis turvaliselt. Kontrolli ühendust ja proovi uuesti.</string>
+    <string name="fw_result_h1">Üks viis vastata · saatmata</string>
+    <string name="fw_result_sub">Siit ei saadeta midagi. Vali see, mis tundub sinu moodi.</string>
+    <string name="fw_see_more">Vaata veel %1$d</string>
+    <string name="fw_copy">Kopeeri vastus</string>
+    <string name="fw_copied">Kopeeritud. Kleebi see oma vestlusse.</string>
+    <string name="fw_dont_reply">Ära vasta · märgi tagasi hoitud tungina</string>
+    <string name="fw_history_lede">Mida sa küsisid, mida sa saatsid.</string>
+    <string name="fw_history_sub">Ainult päringud ja vastused. Ekraanipilte ei ole kunagi säilitatud.</string>
+    <string name="fw_history_empty">Päringuid veel pole.</string>
+    <string name="fw_history_empty_body">Vastus ilmub siia pärast sinu esimest päringut. Ekraanipildid mitte kunagi.</string>
+    <string name="fw_history_clear">Tühjenda…</string>
+    <string name="fw_history_clear_title">Tühjendame ajaloo?</string>
+    <string name="fw_history_clear_body">See kustutab sellest telefonist iga päringu ja vastuse.</string>
+    <string name="fw_history_clear_confirm">Tühjenda ajalugu</string>
+    <string name="fw_history_keep">Jäta alles</string>
+    <string name="fw_outcome_copied">Kopeeritud</string>
+    <string name="fw_outcome_not_copied">Pole kopeeritud</string>
+    <string name="fw_outcome_no_reply">Ei vastanud · märgitud tagasi hoitud tungina</string>
+    <string name="fw_find_something">Leia millegi jaoks sõnad</string>
+    <string name="pt_share_line">Nädal mustreid, alles hoitud. Lovence — eneseabi pärast lahkuminekut.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d päev kontaktita, loeb kogusummasse. Lovence.</item>
+        <item quantity="other">%1$d päeva kontaktita, loeb kogusummasse. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Kuidas treener töötab</string>
+    <string name="md_how_ai_body">Kui lõpetad päeviku sissekande, saadetakse mustrit nimetavale mudelile ainult olukord, mõte ja tunded. Midagi muud telefonist ei lahku ning ühtegi ekraanipilti ega fotot ei säilitata. Leia sõnad ja Love Palm saadavad pildi üks kord ja hoiavad alles ainult tagasi tuleva teksti. Treener ei hoia serveris sinu kohta mingit mälu.</string>
+    <string name="roadmap_lens_sheet_body">See tuleb ainult sellest, mida sa valisid küsimuse „Mis juhtub raskel õhtul kõige sagedamini?“ juures — soov talle kirjutada või tema profiili vaatamine. Mõlemad viitavad kontakti otsimisele, kui saabub vaikus.</string>
+    <string name="roadmap_lens_sheet_note">Kiindumusstiilid on viis vaadata lähedusmustreid, mitte silt. Terapeut saab seda sinuga korralikult uurida.</string>
+    <string name="cat_recovery_name">30-päevane tegevusplaan</string>
+    <string name="cat_recovery_caption">30 päeva · üks ülesanne õhtus</string>
+    <string name="cat_recovery_about">Kolmkümmend lühikest õppetundi sellest, millest eksi poole tõmbamine koosneb, igaühega üks väike missioon õhtuks.</string>
+    <string name="cat_recovery_tagline">Igal õhtul üks 3–10-minutiline ülesanne: telefon eemale, üks hea asi, üks reaalsuskontroll.</string>
+    <string name="cat_ready_name">Kui sa valmis oled</string>
+    <string name="cat_ready_caption">30 päeva · lühike missioon päevas</string>
+    <string name="cat_ready_about">Ajaks, mil kohtingud on jälle laual: kolmkümmend väikest missiooni sellest, kuidas teada, mida sa tahad, ja seda välja öelda.</string>
+    <string name="cat_quest">Väljakutse</string>
+    <string name="cat_day_n">Päev %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d sammu · %2$d min</string>
+    <string name="cat_level_stabilise">Stabiliseeru</string>
+    <string name="cat_level_understand">Mõista iseennast</string>
+    <string name="cat_level_rebuild">Ehita end üles</string>
+    <string name="cat_level_forward">Liigu edasi</string>
+</resources>

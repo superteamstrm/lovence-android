@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Prapa</string>
+    <string name="common_clear">Pastro</string>
+    <string name="common_close">Mbyll</string>
+    <string name="common_edit">Redakto</string>
+    <string name="common_done">U krye</string>
+    <string name="common_delete">Fshij</string>
+    <string name="common_cancel">Anulo</string>
+    <string name="common_save">Ruaj</string>
+    <string name="common_leave_quietly">Dil në qetësi</string>
+    <string name="tab_home">Kryefaqja</string>
+    <string name="tab_explore">Eksploro</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — dua t\'i shkruaj</string>
+    <string name="tab_profile">Profili</string>
+    <string name="welcome_title">Mirë se erdhe në Lovence.</string>
+    <string name="welcome_lede">Një vend i qetë për javët pas ndarjes: ta kalosh këtë mbrëmje, ta kuptosh modelin, të bëhesh sërish vetvetja.</string>
+    <string name="welcome_scope">Vetëndihmë, jo terapi. Private si parazgjedhje. SOS dhe ndihma njerëzore janë gjithmonë falas.</string>
+    <string name="welcome_start">Fillo</string>
+    <string name="welcome_have_account">Kam tashmë një llogari</string>
+    <string name="safety_title">Fol me një njeri</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pauzë</string>
+    <string name="sos_pause_h1">Së pari le të marrim thjesht frymë.</string>
+    <string name="sos_pause_lede">Tani për tani nuk ke pse vendos asgjë.</string>
+    <string name="breath_in">Merr frymë</string>
+    <string name="breath_hold">Mbaje</string>
+    <string name="breath_out">Nxirr frymën</string>
+    <string name="sos_pause_round_note">Ky ishte një cikël. Çfarëdo që ndien tani, është në rregull.</string>
+    <string name="sos_pause_pause">Pauzë</string>
+    <string name="sos_pause_resume">Vazhdo</string>
+    <string name="sos_pause_pause_a11y">Ndal frymëmarrjen</string>
+    <string name="sos_pause_resume_a11y">Vazhdo frymëmarrjen</string>
+    <string name="sos_pause_skip">Kalo frymëmarrjen</string>
+    <string name="sos_pause_calmer">Ndihem pak më e qetë</string>
+    <string name="sos_talk_human_instead">Më mirë fol me një njeri</string>
+    <string name="human_title">Fol me një njeri</string>
+    <string name="human_lede">Nëse kjo mbrëmje është më e rëndë se vetë ndarja, kontakto dikë. Është falas dhe konfidenciale.</string>
+    <string name="human_988">Telefono ose shkruaj në 988</string>
+    <string name="human_988_sub">Linjë krize · SHBA, 24 orë</string>
+    <string name="human_text">Dërgo HOME në 741741</string>
+    <string name="human_text_sub">Crisis Text Line · SHBA</string>
+    <string name="human_local">Gjej ndihmë aty ku jeton</string>
+    <string name="human_local_sub">Linja vendore në vendin tënd</string>
+    <string name="human_friend">Shkruaji dikujt që i beson</string>
+    <string name="human_friend_sub">Një shoqeje, një vëllai a motre, kujtdo pranë të cilit je e sigurt</string>
+    <string name="human_footnote">Lovence është vetëndihmë, jo terapi apo shërbim urgjence. Burimet e shfaqura varen nga shteti i dyqanit tënd dhe mund të ndryshojnë.</string>
+    <string name="leave_title">Letra jote është e sigurt</string>
+    <string name="leave_body">Është ruajtur si skicë dhe të pret te Të padërguarat.</string>
+    <string name="leave_leave">Dil</string>
+    <string name="leave_keep_writing">Vazhdo të shkruash</string>
+    <string name="sos_options_h1">Ende do t\'i shkruash?</string>
+    <string name="sos_options_lede">Zgjidh çfarë ndihmon sot. Nga këtu nuk dërgohet asgjë.</string>
+    <string name="sos_opt_write">Më mirë shkruaje këtu</string>
+    <string name="sos_opt_write_sub">Mbetet te ti. Nuk dërgohet kurrë.</string>
+    <string name="sos_opt_sim">Shih si do të përfundonte</string>
+    <string name="sos_opt_sim_sub">Versioni më i mundshëm i asaj bisede.</string>
+    <string name="sos_opt_reasons">Më kujto pse mbaroi</string>
+    <string name="sos_opt_reasons_sub">Fjalët e tua, nga një ditë më e qartë.</string>
+    <string name="sos_opt_breathe">Merr frymë sërish</string>
+    <string name="sos_opt_breathe_sub">Edhe një minutë, pa nxitim.</string>
+    <string name="sos_opt_human">Fol me një njeri</string>
+    <string name="sos_opt_human_sub">Falas, konfidenciale, tani menjëherë.</string>
+    <string name="sos_options_footnote">Vetëndihmë, jo terapi. Asgjë që shkruan këtu nuk dërgohet.</string>
+    <string name="sos_vault_title">E padërguar</string>
+    <string name="sos_vault_h1">Thuaje të gjithën. Këtu.</string>
+    <string name="sos_vault_lede">Mesazhi yt nuk do të dërgohet. Thjesht merr një vend të sigurt ku të ekzistojë.</string>
+    <string name="sos_vault_restored">Letra jote e datës %1$s është ende këtu.</string>
+    <string name="sos_vault_start_fresh">Fillo nga e para</string>
+    <string name="sos_vault_field_label">Për të — nuk dërgohet kurrë</string>
+    <string name="sos_vault_placeholder">Vazhdoj ta filloj dhe ta fshij…</string>
+    <string name="sos_vault_private">Vetëm ti mund ta lexosh · fshije te Letrat e padërguara</string>
+    <string name="sos_vault_cta_waiting">Shkruaj një rresht që të ruhet</string>
+    <string name="sos_vault_cta">Lëre këtu</string>
+    <string-array name="sos_vault_starters">
+        <item>Nuk ta thashë kurrë</item>
+        <item>Më mungon</item>
+        <item>Ende dhemb që</item>
+        <item>Do të doja ta dije</item>
+    </string-array>
+    <string name="sos_kept_h1">Mirë. Tani mos e dërgo.</string>
+    <string name="sos_kept_body">Zgjodhe pauzën në vend të reagimit. Kjo kërkon forcë — dhe ka vlerë, sot dhe nesër.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">nxitje e përmbajtur këtë javë</item>
+        <item quantity="other">nxitje të përmbajtura këtë javë</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">ditë pa kontakt</item>
+        <item quantity="other">ditë pa kontakt</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Ruajtur te letrat e tua të padërguara (%1$d) ›</string>
+    <string name="sos_kept_done">Mjafton për sot</string>
+    <string name="sos_kept_write_another">Shkruaj një tjetër</string>
+    <string name="sos_kept_write_instead">Më mirë shkruaje</string>
+    <string name="sos_letters_title">Letra të padërguara</string>
+    <string name="sos_letters_h1">Të mbajtura, të padërguara.</string>
+    <string name="sos_letters_lede">Vetëm ti mund t\'i lexosh. Prek Redakto për të fshirë cilëndo.</string>
+    <string name="sos_letters_empty">Ende asgjë e mbajtur.</string>
+    <string name="sos_sim_title">Si do të përfundonte</string>
+    <string name="sos_sim_lede">Një mënyrë se si mund të shkonte kjo mbrëmje.</string>
+    <string name="sos_sim_frame_label">Simulim · nuk dërgohet asgjë</string>
+    <string name="sos_sim_frame_a11y">Bisedë e simuluar, nuk dërgohet asgjë</string>
+    <string name="sos_sim_q_title">Ende do ta dërgosh?</string>
+    <string name="sos_sim_q_body">E di tashmë si përfundon. Nuk ke pse ta kalosh sërish këtë mbrëmje.</string>
+    <string name="sos_sim_keep_unsent">Jo — le të mbetet e padërguar</string>
+    <string name="sos_sim_talk">Më duhet të flas me dikë</string>
+    <string name="sos_reasons_title">Pse mbaroi</string>
+    <string name="sos_reasons_empty_h1">Shkruaje, sa është e qartë.</string>
+    <string name="sos_reasons_empty_lede">Në mbrëmjet më të rënda do t\'i gjesh këtu arsyet e tua.</string>
+    <string name="sos_reasons_h1">Këtë e shkrove në një ditë më të qartë.</string>
+    <string name="sos_reasons_lede">Jo për të hapur plagë — që të kujtosh se kishe arsye.</string>
+    <string name="sos_reasons_written">Shkruar më %1$s</string>
+    <string name="sos_reasons_add_more">+ Shto edhe një për herën tjetër</string>
+    <string name="sos_reasons_add_first">Shto arsyen tënde të parë</string>
+    <string name="sos_reasons_leave">E mbaj mend. Do ta lë kështu.</string>
+    <string name="sos_reasons_add_title">Shto një arsye</string>
+    <string name="sos_reasons_add_hint">Shkruaje, sa është e qartë. Do ta gjesh këtu në mbrëmjet më të rënda.</string>
+    <string name="sos_reasons_add_label">Arsyeja pse mbaroi</string>
+    <string name="sos_reasons_add_placeholder">Ajo që nuk dua të harroj është…</string>
+    <string name="common_see_more">Shih më shumë ›</string>
+    <string name="common_see_all">Shih të gjitha ›</string>
+    <string name="common_change">ndrysho</string>
+    <string name="stub_line">Ky ekran do të bëhet më vonë.</string>
+    <string name="goal_distance">distancë</string>
+    <string name="goal_clarity">qartësi</string>
+    <string name="goal_unsure">ende nuk e di</string>
+    <string name="goal_distance_title">Dua distancë prej tij</string>
+    <string name="goal_clarity_title">Dua qartësi nëse duhet të kthehem</string>
+    <string name="goal_unsure_title">Sinqerisht, ende nuk e di</string>
+    <string name="goal_distance_detail">Mbështetje, pa kontakt, detyra për këtë mbrëmje</string>
+    <string name="goal_clarity_detail">Plan katërmbëdhjetëditor qartësie, së pari një kontroll sigurie</string>
+    <string name="goal_unsure_detail">Fillojmë me ta kaluar këtë mbrëmje</string>
+    <string name="nocontact_title">Pa kontakt</string>
+    <string name="breathe_title">Merr frymë</string>
+    <string name="roadmap_title">Rruga</string>
+    <string name="milestones_title">Etapa</string>
+    <string name="programs_title">Programe</string>
+    <string name="course_title">Kurs</string>
+    <string name="journal_title">Ditari i mendimeve</string>
+    <string name="patterns_title">Modele</string>
+    <string name="notifications_title">Njoftime</string>
+    <string name="mydata_title">Të dhënat e mia</string>
+    <string name="clarity_title">Plani i qartësisë</string>
+    <string name="later_portrait">Portreti i dashurisë sate të ardhshme</string>
+    <string name="later_findwords">Gjej fjalët</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Mirëmbrëma, %1$s</string>
+    <string name="home_sub">Sot mjafton thjesht ta kalosh.</string>
+    <string name="home_stage">Faza: %1$s</string>
+    <string name="home_programs_active">Programe aktive: %1$d</string>
+    <string name="home_roadmap_link">Rruga ›</string>
+    <string name="home_mood_question">Si është zemra jote sot?</string>
+    <string name="home_mood_today">Zemra jote sot</string>
+    <string name="home_mood_change">ndrysho</string>
+    <string name="mood_hopeful">Shpresë</string>
+    <string name="mood_calm">Qetë</string>
+    <string name="mood_uncertain">Pasiguri</string>
+    <string name="mood_tired">Lodhje</string>
+    <string name="mood_sad">Trishtim</string>
+    <string name="home_tonight">Sonte</string>
+    <string name="home_all_programs">Të gjitha programet</string>
+    <string name="home_space_for_you">Pak hapësirë për ty</string>
+    <string name="home_here_when">Jemi këtu kur të na duhesh</string>
+    <string name="explore_optional">EKSPLORO · OPSIONALE</string>
+    <string name="home_tail">Ti je e mjaftueshme.</string>
+    <string name="tool_text_your_ex">Shkruaji ish-it</string>
+    <string name="tool_text_your_ex_sub">Ndalo dhe gjej fjalët e duhura</string>
+    <string name="tool_no_contact">Pa kontakt</string>
+    <string name="tool_no_contact_sub">Merr hapësirë, me mbështetje</string>
+    <string name="tool_journal">Ditari i mendimeve</string>
+    <string name="tool_journal_sub">Jepu hapësirë mendimeve · TKS</string>
+    <string name="tool_breathe">Merr frymë</string>
+    <string name="tool_breathe_sub">60 sekonda, një buton</string>
+    <string name="tool_roadmap">Rruga</string>
+    <string name="tool_roadmap_sub">Faza: Të ndiesh · çfarë ndihmon tani</string>
+    <string name="tool_portrait">Portreti i dashurisë sate të ardhshme</string>
+    <string name="tool_portrait_sub">Pak hapësirë për ëndrra</string>
+    <string name="tool_portrait_sub_plus">Pak hapësirë për ëndrra · rezultati është pjesë e Plus</string>
+    <string name="tool_findwords">Gjej fjalët</string>
+    <string name="tool_findwords_sub">Kur nuk di çfarë të përgjigjesh</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Pasqyrim, jo parashikim</string>
+    <string name="explore_sub">Gjithçka këtu, me ritmin tënd.</string>
+    <string name="explore_goal_prefix">Renditur sipas qëllimit tënd:</string>
+    <string name="explore_your_programs">Programet e tua</string>
+    <string name="explore_tools">Mjete</string>
+    <string name="explore_mind_mood">Mendja dhe humori</string>
+    <string name="explore_clarity_hidden">Plani i qartësisë është i fshehur me qëllimin tënd. Ndrysho qëllimin te Ti për ta parë.</string>
+    <string name="explore_tail">Asgjë këtu nuk është detyrë shtëpie.</string>
+    <string name="program_active">Aktiv</string>
+    <string name="program_done_today">Bërë sot</string>
+    <string name="program_tonight">Sonte</string>
+    <string name="profile_title">Ti</string>
+    <string name="profile_since">%1$s · me ne që prej %2$s</string>
+    <string name="profile_stage_line">Tani udhëheqin ndjenjat. Kjo është pjesa më e vështirë dhe do të kalojë.</string>
+    <string name="profile_goal">Qëllimi: %1$s</string>
+    <string name="profile_change_goal">ndrysho qëllimin</string>
+    <string name="profile_patterns">Modelet e tua</string>
+    <string name="profile_full_report">Raporti i plotë ›</string>
+    <string name="profile_days_of_30">Ditë pa kontakt nga 30 të fundit: %1$d</string>
+    <string name="profile_to_next">Deri te tjetra: %1$d</string>
+    <string name="profile_courses">Kurse</string>
+    <string name="profile_courses_taken">Kurse të kryera</string>
+    <string name="profile_saved">Ruajtur për më vonë</string>
+    <string name="profile_account">Llogaria</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktive · menaxho në Google Play</string>
+    <string name="profile_plus_inactive">Joaktive · shih paketat</string>
+    <string name="profile_notifications_sub">Orët e qeta 22:00–08:00 · një në ditë</string>
+    <string name="profile_mydata_sub">Eksport, fshirje dhe sa gjatë e mban gjërat secili mjet</string>
+    <string name="profile_safety">Burime ndihme</string>
+    <string name="profile_safety_sub">Fol me një njeri · linja vendore</string>
+    <string name="profile_support">Mbështetje</string>
+    <string name="profile_tail">Vetëndihmë, jo terapi.</string>
+    <string name="common_continue">Vazhdo</string>
+    <string name="common_n_of_m">%1$d nga %2$d</string>
+    <string name="nocontact_h1">Po e mbron qetësinë tënde.</string>
+    <string name="nocontact_lede">Ditët numërohen në mënyrë kumulative. Një çast nuk e fshin përparimin tënd.</string>
+    <string name="nocontact_of_last_30">nga 30 ditët e fundit</string>
+    <string name="nocontact_counter_sub">pa kontakt · vargu më i gjatë %1$d ditë · që prej %2$s</string>
+    <string name="nocontact_legend_free">pa kontakt</string>
+    <string name="nocontact_legend_urge">nxitje, e përmbajtur</string>
+    <string name="nocontact_legend_contact">kontakt</string>
+    <string name="nocontact_next">Tjetra: %1$d ditë</string>
+    <string name="nocontact_to_go">edhe %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — numërohet nga totali, jo nga vargu.</string>
+    <string name="nocontact_something_happened">Ndodhi diçka?</string>
+    <string name="nocontact_had_urge">Pata një nxitje</string>
+    <string name="nocontact_had_contact">Pata kontakt</string>
+    <string name="nocontact_log_note">Sido që të jetë, është në rregull. Shënimi hap mjetet SOS, nëse i do. Nxitjet e përmbajtura numërohen në favorin tënd, kurrë kundër teje.</string>
+    <string name="nocontact_what_counts">Çfarë quhet kontakt</string>
+    <string name="nocontact_rule_profile">Shikimi i profilit të tij</string>
+    <string name="nocontact_rule_note">Shikimi i profilit të tij shënohet si nxitje, jo si kontakt — kështu zgjodhe ditën e parë.</string>
+    <string name="ncs_when_h1">Kur filloi distanca jote?</string>
+    <string name="ncs_when_lede">Hera e fundit që patët kontakt. Afërsisht mjafton — numërimi është kumulativ, jo kronometër.</string>
+    <string name="ncs_prev_month">Muaji i mëparshëm</string>
+    <string name="ncs_next_month">Muaji tjetër</string>
+    <string name="ncs_today">Sot</string>
+    <string name="ncs_yesterday">Dje</string>
+    <string name="ncs_week_ago">Një javë më parë</string>
+    <string name="ncs_month_ago">Rreth një muaj</string>
+    <string name="ncs_dont_remember">Nuk e mbaj mend</string>
+    <string name="ncs_rule_h1">Çfarë quhet kontakt për ty?</string>
+    <string name="ncs_rule_lede">Rregulli yt. Gjithçka e pashënuar regjistrohet si nxitje — në favorin tënd, kurrë kundër.</string>
+    <string name="rule_messages">Mesazhe</string>
+    <string name="rule_calls">Telefonata</string>
+    <string name="rule_meeting">Takim</string>
+    <string name="rule_reacting">Reagim ndaj postimeve të tij</string>
+    <string name="rule_profile">Shikimi i profilit të tij</string>
+    <string name="rule_profile_hint">Shumica e lënë si nxitje</string>
+    <string name="ncs_rule_note">Marrë nga pyetjet hyrëse. Mund ta ndryshosh në çdo kohë te ekrani Pa kontakt.</string>
+    <string name="ncs_start_counting">Fillo numërimin</string>
+    <string name="breathe_h1">Gjashtëdhjetë sekonda. Një buton.</string>
+    <string name="breathe_ready">Gati</string>
+    <string name="breathe_well_done">Shumë mirë.</string>
+    <string name="breathe_how_now">Si është tani?</string>
+    <string name="breathe_left">mbeten %1$d s</string>
+    <string name="breathe_start">Fillo</string>
+    <string name="breathe_again">Sërish</string>
+    <string name="breathe_skip">Kalo</string>
+    <string name="breathe_static_version">Versioni statik</string>
+    <string name="breathe_animated_version">Versioni i animuar</string>
+    <string name="roadmap_retake">Bëje sërish</string>
+    <string name="roadmap_h1">Ku je, me folje.</string>
+    <string name="roadmap_lede">Pesë gjendje, jo garë. Një hap prapa për një ditë është krejt i zakonshëm.</string>
+    <string name="roadmap_here_since">këtu që prej %1$s</string>
+    <string name="roadmap_feel_body">Tani udhëheqin ndjenjat. Njoftimet, kujtimet dhe heshtja tingëllojnë më fort se ç\'janë në të vërtetë. Asgjë nuk ka ti — kjo është pjesa më e vështirë dhe do të kalojë.</string>
+    <string name="roadmap_what_helps">Çfarë ndihmon tani</string>
+    <string name="roadmap_tonight_task">Detyra e sonte · plani 30-ditor ›</string>
+    <string name="roadmap_the_path">Rruga</string>
+    <string name="roadmap_now">Tani</string>
+    <string name="roadmap_next">Tjetra</string>
+    <string name="stage_feel">Të ndiesh</string>
+    <string name="stage_feel_sub">Ta kalosh nxitjen. Njësia e kohës është kjo mbrëmje.</string>
+    <string name="stage_understand">Të kuptosh</string>
+    <string name="stage_understand_sub">Ta shohësh modelin: kur godet dhe çfarë i thua vetes.</string>
+    <string name="stage_rebuild">Të rindërtosh</string>
+    <string name="stage_rebuild_sub">Mbrëmjet e tua, vendet e tua, njerëzit e tu — një nga një prapa.</string>
+    <string name="stage_grow">Të rritesh</string>
+    <string name="stage_grow_sub">Të dish çfarë do herën tjetër dhe çfarë nuk pranon më.</string>
+    <string name="stage_open">Të hapesh</string>
+    <string name="stage_open_sub">Hapësirë për dikë të ri — me kushtet e tua.</string>
+    <string name="stage_feel_line">Tani udhëheqin ndjenjat. Kjo është pjesa më e vështirë dhe do të kalojë.</string>
+    <string name="stage_understand_line">Po fillon ta shohësh modelin — kur godet dhe çfarë i thua vetes.</string>
+    <string name="stage_rebuild_line">Mbrëmjet e tua, vendet e tua dhe njerëzit e tu po kthehen një nga një.</string>
+    <string name="stage_grow_line">Di më shumë për atë që do herën tjetër — dhe çfarë nuk do ta pranosh.</string>
+    <string name="stage_open_line">Ka hapësirë për dikë të ri, me kushtet e tua dhe me ritmin tënd.</string>
+    <string name="roadmap_attachment">Një vështrim përmes lidhjes emocionale</string>
+    <string name="roadmap_hypothesis">Hipotezë</string>
+    <string name="roadmap_attachment_body">Përgjigjet e tua anojnë nga ankthi: kur bie heshtja, kërkon siguri. Kjo është një stil, jo një gabim — dhe përcakton se cilat detyra propozojmë të parat.</string>
+    <string name="roadmap_how_we_read">Si e lexojmë këtë ›</string>
+    <string name="roadmap_talk_human">Fol me një njeri ›</string>
+    <string name="milestones_h1">Numërohet nga totali.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d ditë pa kontakt deri tani. Një rrëshqitje e ndalon numërimin për një ditë — nuk të kthen kurrë në zero.</item>
+        <item quantity="other">%1$d ditë pa kontakt deri tani. Një rrëshqitje e ndalon numërimin për një ditë — nuk të kthen kurrë në zero.</item>
+    </plurals>
+    <string name="milestones_next">Tjetra: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d nga %2$d · rreth %3$d ditë me ritmin tënd</item>
+        <item quantity="other">%1$d nga %2$d · rreth %3$d ditë me ritmin tënd</item>
+    </plurals>
+    <string name="milestones_tail">Asnjë etapë nuk hiqet kurrë.</string>
+    <string-array name="milestone_copy">
+        <item>Çdo rrugë nis me një zgjedhje të vetme.</item>
+        <item>Një javë e plotë duke zgjedhur veten.</item>
+        <item>Po i provon vetes se ia del.</item>
+        <item>Një muaj i tërë i kushtuar shërimit tënd.</item>
+        <item>Po mëson të përgjigjesh me qartësi, jo me impuls.</item>
+        <item>Shërimi po bëhet pjesë e përditshmërisë tënde.</item>
+        <item>Ke ndërtuar një bazë më të fortë për të ardhmen.</item>
+        <item>Qëndrueshmëria jote është kthyer në forcë që zgjat.</item>
+        <item>Një vit duke zgjedhur veten. Shiko sa larg ke ardhur.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d ditë</item>
+        <item quantity="other">%1$d ditë</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Numërohet nga totali, pra kjo është e jotja përgjithmonë.</string>
+    <string name="milestone_since_day1">Që nga dita e parë</string>
+    <string name="milestone_next_line">Tjetra: %1$s · %2$d ditë me ritmin tënd.</string>
+    <string name="milestone_keep_going">Vazhdo</string>
+    <string name="milestone_share">Shpërndaj (pa numra për të)</string>
+    <string name="programs_h1">Një detyrë e vogël në ditë.</string>
+    <string name="programs_lede">Çdo program i jep Kryefaqes një detyrë. Nisja e një detyre ndodh këtu, brenda programit.</string>
+    <string name="programs_active">Aktiv</string>
+    <string name="programs_slots">%1$d nga %2$d vende</string>
+    <string name="programs_tonight_prefix">Sonte:</string>
+    <string name="programs_paused">Në pauzë</string>
+    <string name="programs_resume">Vazhdo</string>
+    <string name="programs_start">Nis një program</string>
+    <string name="programs_tail">Më së shumti tre njëherësh. Më pak është krejt në rregull.</string>
+    <string name="pd_why">Pse ndihmon kjo</string>
+    <string name="pd_how">Si</string>
+    <string name="pd_start">Fillo · %1$d min</string>
+    <string name="pd_not_tonight">Jo sonte</string>
+    <string name="course_about">Rreth kursit</string>
+    <string name="course_steps">Hapat</string>
+    <string name="course_continue_step">Vazhdo · hapi %1$d</string>
+    <string name="lesson_done_next">U krye · hapi tjetër</string>
+    <string name="ntf_h1">Një në ditë, kurrë natën.</string>
+    <string name="ntf_lede">Kjo është parazgjedhja. Mund të kesh më pak. Nuk dërgojmë kurrë „do ta humbasësh vargun“ — nuk ka varg për të humbur.</string>
+    <string name="ntf_quiet_hours">Orët e qeta</string>
+    <string name="ntf_quiet_sub">Në këtë interval nuk vjen asgjë — përfshirë detyrën e ditës</string>
+    <string name="ntf_from">Nga</string>
+    <string name="ntf_until">Deri</string>
+    <string name="ntf_quiet_note">Ora jote më e vështirë është 22:00–23:59 — intervali e mbulon. Kulmi nga raporti yt i modeleve.</string>
+    <string name="ntf_what_you_get">Çfarë merr</string>
+    <string name="ntf_task">Detyra e sonte</string>
+    <string name="ntf_task_sub">Një rresht në 21:30 · nga programet e tua aktive</string>
+    <string name="ntf_checkin">Kujtesë për t\'u shënuar</string>
+    <string name="ntf_checkin_sub">Vetëm nëse nuk e ke hapur aplikacionin deri në 20:00</string>
+    <string name="ntf_milestones">Etapa</string>
+    <string name="ntf_milestones_sub">Kur arrihet një etapë kumulative</string>
+    <string name="ntf_coach">Reflektime nga trajneri</string>
+    <string name="ntf_coach_sub">Një shënim javor për modelet, të dielën në mëngjes</string>
+    <string name="ntf_offers">Oferta</string>
+    <string name="ntf_offers_sub">Zbritje për Plus. E çaktivizuar si parazgjedhje.</string>
+    <string name="ntf_cap_note">Kufiri: një njoftim në ditë, cilido që vjen i pari. Etapat nuk llogariten në kufi.</string>
+    <string name="ntf_tail">Mund t\'i fikësh të gjitha dhe Lovence do të vazhdojë të punojë.</string>
+    <string name="md_h1">Çfarë ruajmë dhe për sa kohë.</string>
+    <string name="md_lede">Gjithçka më poshtë është e jotja. Eksportoje, shkurtoje ose fshije — sipas mjetit ose të gjitha njëherësh.</string>
+    <string name="md_per_tool">Sipas mjetit</string>
+    <string name="md_tool_note">Prek një mjet për të shkurtuar sa gjatë i mban gjërat, ose për ta zbrazur.</string>
+    <string name="md_tool_journal">Ditari i mendimeve</string>
+    <string name="md_tool_journal_sub">%1$d shënime · ruhen derisa t\'i fshish</string>
+    <string name="md_tool_letters">Letra të padërguara (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d letra · nuk i dërgohen askujt</string>
+    <string name="md_tool_letters_sub_draft">%1$d letra, 1 skicë · nuk i dërgohen askujt</string>
+    <string name="md_tool_reasons">Arsyet (Pse mbaroi)</string>
+    <string name="md_tool_reasons_sub">%1$d arsye · shfaqen netët më të vështira</string>
+    <string name="md_tool_screenshots">Pamje bisedash (Gjej fjalët)</string>
+    <string name="md_tool_screenshots_sub">Përpunohen, pastaj fshihen</string>
+    <string name="md_tool_palm">Foto të pëllëmbës</string>
+    <string name="md_tool_palm_sub">Fshihen pas leximit; mbetet vetëm teksti</string>
+    <string name="md_tool_mood">Humori dhe shënimet</string>
+    <string name="md_tool_mood_sub">Ushqen raportin tënd të modeleve</string>
+    <string name="md_tool_nocontact">Regjistri Pa kontakt</string>
+    <string name="md_tool_nocontact_sub">Ditë, nxitje, kontakte — vetëm numra</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d ditë, %2$d nxitje, %3$d kontakte — vetëm numra</string>
+    <string name="md_kept_forever">Përgjithmonë</string>
+    <string name="md_kept_not">Nuk ruhet</string>
+    <string name="md_kept_text_only">Vetëm teksti</string>
+    <string name="md_kept_12_months">12 muaj</string>
+    <string name="md_export_subject">Eksport nga Lovence</string>
+    <string name="cd_d1_title">Pse nxitja për t\'i shkruar ndihet kaq e fortë.</string>
+    <string name="cd_d1_sub">Pauzë për të kuptuar · 2 min</string>
+    <string name="cd_d1_p1">Pas një ndarjeje — ose pas fundit të një lidhjeje pa emër — truri yt vazhdon të presë vëmendjen, mesazhet dhe shpërblimet e vogla me të cilat ishte mësuar. Kur ato zhduken, ndryshimi ndihet si rënie.</string>
+    <string name="cd_d1_p2">Kjo është një nga arsyet pse hapja e profilit të tij ose dëshira për t\'i shkruar ndihet pothuajse automatike.</string>
+    <string name="cd_d1_p3">Nuk ke pse të veprosh sipas ndjenjës që ajo të kalojë.</string>
+    <string-array name="cd_d1_tags">
+        <item>Të di nëse i marr malli</item>
+        <item>Të ndalem së kontrolluari</item>
+        <item>Të ndihem mirë</item>
+    </string-array>
+    <string name="cd_d2_title">Rendit kujtimet.</string>
+    <string name="cd_d2_sub">Provë realiteti · një kujtim në çdo hap</string>
+    <string name="cd_d2_lede">Mendja jote riprodhon pjesët e bukura dhe i heq ato që dhembën. Vendose çdo kujtim aty ku i takon vërtet.</string>
+    <string-array name="cd_memories">
+        <item>Mëngjeset e të dielës</item>
+        <item>Si qeshte me shakatë e mia</item>
+        <item>Të isha njeriu i dikujt</item>
+        <item>Të prisja me orë një përgjigje</item>
+        <item>Të më thuhej se isha „shumë“</item>
+    </string-array>
+    <string name="cd_d3_title">Shkruaj gjithçka që do të doje të thoshe.</string>
+    <string name="cd_d3_sub">Mesazh shkarkimi · nuk do të dërgohet. I jep ndjenjës një vend të sigurt ku të rrijë.</string>
+    <string name="cd_d4_title">Një çast që do të doje ta bëje ndryshe.</string>
+    <string name="cd_d4_sub">Jo për të fajësuar veten. Për të parë çfarë do të bëje ndryshe.</string>
+    <string name="cd_d4_ph1">Natën kur dërgova gjashtë mesazhe me radhë…</string>
+    <string name="cd_d4_ph2">Të kërkoja përgjigje para mesnate</string>
+    <string name="cd_d4_ph3">Ta them një herë që më dhemb — dhe ta lë telefonin</string>
+    <string name="cd_d14_title">Një letër vetes tënde të Ditës 1.</string>
+    <string name="cd_d14_sub">Çfarë do të doje të dinte ti i Ditës 1?</string>
+    <string name="cd_d14_example">Të di nëse ende mendon për mua</string>
+    <string name="common_tonight">Sonte</string>
+    <string name="common_today">Sot</string>
+    <string name="cr_line_respond">Si përgjigjet tani</string>
+    <string name="cr_line_accept_no">Nëse thotë jo</string>
+    <string name="cr_line_reason">Arsyeja kryesore</string>
+    <string name="cr_note_respect">Ta respektosh këtë është pjesë e shkëputjes.</string>
+    <string name="cr_note_reaching_out">Kontaktin po e kërkon ti.</string>
+    <string name="cr_note_loop">Pikërisht nga ky cikël duhet të dalësh i pari.</string>
+    <string name="cr_note_four_days">Katër ditë të planit i kushtohen pikërisht kësaj.</string>
+    <string name="cq_q1">Sa kohë ka që u ndatë?</string>
+    <string-array name="cq_q1_options">
+        <item>Më pak se një javë</item>
+        <item>1–4 javë më parë</item>
+        <item>1–3 muaj më parë</item>
+        <item>Më shumë se 3 muaj</item>
+    </string-array>
+    <string name="cq_q2">Kush e mbylli?</string>
+    <string-array name="cq_q2_options">
+        <item>Ai ose ajo</item>
+        <item>Unë</item>
+        <item>Vendosëm bashkë</item>
+        <item>Është e ndërlikuar</item>
+    </string-array>
+    <string name="cq_q3">Cila ishte arsyeja kryesore?</string>
+    <string name="cq_q3_sub">Ajo që të vjen e para në mendje.</string>
+    <string-array name="cq_q3_options">
+        <item>Na mbytën problemet</item>
+        <item>Njëri nga ne nuk u ndie më afër</item>
+        <item>U thye besimi</item>
+        <item>Donim gjëra të ndryshme</item>
+        <item>Mbaroi në të nxehtë e sipër</item>
+        <item>Nuk jam më i sigurt</item>
+        <item>Diçka tjetër</item>
+    </string-array>
+    <string name="cq_q4">Çfarë ka ndryshuar për ty që atëherë?</string>
+    <string name="cq_q4_sub">Zgjidh gjithçka që vlen.</string>
+    <string-array name="cq_q4_options">
+        <item>E kuptova se ende e dua lidhjen</item>
+        <item>Më merr malli, por nuk jam i sigurt për t\'u kthyer</item>
+        <item>Tani i shoh ndryshe problemet tona</item>
+        <item>Ndihem fajtor</item>
+        <item>Më shumë ndihem vetëm</item>
+        <item>Pyes veten nëse ishte zgjedhja e duhur</item>
+    </string-array>
+    <string name="cq_q5">Çfarë ka ndodhur që nga ndarja?</string>
+    <string-array name="cq_q5_options">
+        <item>I kam shkruar ose telefonuar vazhdimisht</item>
+        <item>Kërkova një shans tjetër</item>
+        <item>U bashkuam dhe u ndamë sërish</item>
+        <item>U takuam ose fjetëm bashkë</item>
+        <item>Më kërkoi i pari</item>
+        <item>Kemi pasur biseda të qeta</item>
+        <item>Të dy kemi mbajtur pak distancë</item>
+        <item>Asgjë — nuk kemi pasur kontakt</item>
+    </string-array>
+    <string name="cq_q6">Si të përgjigjet tani?</string>
+    <string-array name="cq_q6_options">
+        <item>Ngrohtë dhe me interes të vërtetë</item>
+        <item>Normalisht — ndonjëherë nis vetë</item>
+        <item>Përgjigjet, por kontaktin e kërkoj unë</item>
+        <item>Ftohtë ose me distancë</item>
+        <item>Më injoron</item>
+        <item>Më ka kërkuar ta lë të qetë</item>
+        <item>Ka pushuar së përgjigjuri</item>
+        <item>Unë kam zgjedhur të mos kem kontakt</item>
+    </string-array>
+    <string name="cq_q7">Çfarë shpreson tani?</string>
+    <string-array name="cq_q7_options">
+        <item>Ta kthej lidhjen</item>
+        <item>Një bisedë të qetë</item>
+        <item>Të kërkoj falje</item>
+        <item>Të di nëse ka ende shans</item>
+        <item>Një mbyllje</item>
+        <item>Të mos mendoj më për të</item>
+    </string-array>
+    <string name="cq_q8">Nëse thotë se nuk do të ktheheni bashkë — a do ta pranoje?</string>
+    <string name="cq_q8_sub">Përgjigju sinqerisht. Ndryshon atë që të sugjerojmë.</string>
+    <string-array name="cq_q8_options">
+        <item>Po, edhe pse do të dhembte</item>
+        <item>Mendoj se po, por do të ishte e vështirë</item>
+        <item>Nuk jam i sigurt</item>
+        <item>Jo, do të vazhdoja të provoja</item>
+    </string-array>
+    <string name="cq_q9">Çfarë do të duhej të ndryshonte që kjo të ishte e shëndetshme?</string>
+    <string name="cq_q9_sub">Me fjalët e tua.</string>
+    <string name="cdf_day_eyebrow">Dita %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Kur %1$s, unë do të %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Ditët 1–4 · Thyej ciklin.</item>
+        <item>Ditët 5–9 · Shihe qartë.</item>
+        <item>Ditët 10–14 · Zgjidh.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Pa kontakt ndërsa shikon. Përballu me ndarjen e vërtetë, prano pjesën tënde.</item>
+        <item>Prova realiteti, reciprocitet, qëllimet e tua.</item>
+        <item>Kaloje heshtjen, një mesazh nëse ende e do, mos e ndiq përgjigjen.</item>
+    </string-array>
+    <string name="cl_phase_break">Thyej ciklin.</string>
+    <string name="cl_phase_see">Shihe qartë.</string>
+    <string name="cl_phase_choose">Zgjidh.</string>
+    <string-array name="cl_yes_no">
+        <item>Po</item>
+        <item>Jo</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Po</item>
+        <item>Nuk jam i sigurt</item>
+        <item>Jo</item>
+    </string-array>
+    <string name="cl_d1_title">Thyej ciklin e kontaktit</string>
+    <string name="cl_d1_sub">Pse nxitja për t\'i shkruar ndihet kaq e fortë</string>
+    <string name="cl_d2_title">Përballu me ndarjen e vërtetë</string>
+    <string name="cl_d3_title">Dashuri apo frikë?</string>
+    <string name="cl_d4_title">Prano pjesën tënde</string>
+    <string name="cl_d5_title">Respekto kufirin</string>
+    <string name="cl_d5_q1">A të ka kërkuar ish-i yt t\'i lësh hapësirë ose të mos e kontaktosh më?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Po</item>
+        <item>Jo</item>
+        <item>Nuk jam i sigurt</item>
+    </string-array>
+    <string name="cl_d5_q2">A je i bllokuar tani?</string>
+    <string name="cl_d5_q3">A të ka thënë qartë se lidhja ka mbaruar?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Po</item>
+        <item>Jo</item>
+        <item>Nuk ishte e qartë</item>
+    </string-array>
+    <string name="cl_d5_insight">Ankthi kërkon siguri.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Refuzimi dhe pasiguria mund të ndezin ndjeshmërinë ndaj refuzimit, duke e bërë një përgjigje të duket urgjente.</item>
+        <item>Truri mund të të thotë: „Sikur të shpjegoja edhe një gjë…“</item>
+        <item>Por një mesazh tjetër nuk krijon interes të ndërsjellë. Një kufi nuk është problem që duhet zgjidhur.</item>
+    </string-array>
+    <string name="cl_d5_done">Dita 5 u krye</string>
+    <string name="cl_d5_done_body">Të dish ku qëndron kufiri është hapi i parë drejt respektimit të tij.</string>
+    <string name="cl_d6_title">Bëje ndryshimin të vërtetë</string>
+    <string name="cl_d6_insight">„Do të ndryshoj“ nuk është plan.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Ndryshimi i vërtetë është konkret.</item>
+        <item>Në vend që të premtosh se do të bëhesh krejt tjetër njeri, vendos çfarë do të bësh realisht kur të përsëriten të njëjtat situata.</item>
+    </string-array>
+    <string name="cl_d6_done">Dita 6 u krye</string>
+    <string name="cl_d6_done_body">E ktheve „do të ndryshoj“ në diçka që mund ta bësh vërtet ndryshe.</string>
+    <string name="cl_d7_title">Prova jote e parë e realitetit</string>
+    <string name="cl_d7_q1">A e do ende pikërisht këtë lidhje?</string>
+    <string name="cl_d7_q2">A do ta pranoje një „jo“ pa u përpjekur t\'i ndryshosh mendjen?</string>
+    <string name="cl_d7_insight">Distanca nuk është truk për t\'i shkaktuar dikujt mall.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Pa kontakt, sistemi yt emocional ka kohë të qetësohet, që ta shohësh lidhjen më qartë.</item>
+        <item>Qëllimi nuk është: „Si ta bëj të kthehet?“</item>
+        <item>Por: „A mund ta marr vendimin tjetër pa panik?“</item>
+    </string-array>
+    <string name="cl_d7_done">Dita 7 u krye</string>
+    <string name="cl_d7_done_body">Një javë brenda — po sheh çfarë ka ndryshuar vërtet, jo vetëm atë që shpreson.</string>
+    <string name="cl_d8_title">Kërko reciprocitet</string>
+    <string name="cl_d8_q1">Që nga ndarja, a ka…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Më ka kontaktuar i pari</item>
+        <item>Më ka pyetur për jetën time</item>
+        <item>E ka mbajtur bisedën gjallë</item>
+        <item>Ka propozuar të takohemi</item>
+        <item>Është përgjigjur ngrohtë</item>
+        <item>Është përgjigjur shkurt</item>
+        <item>Më ka injoruar</item>
+        <item>Më ka kërkuar të mos e kontaktoj</item>
+    </string-array>
+    <string name="cl_d8_insight">Shpresa është ndjenjë. Reciprociteti është sjellje.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Kjo ka rëndësi sidomos pas një lidhjeje pa emër, ku vetë pasiguria e bën lidhjen të duket pazakonisht e fortë.</item>
+        <item>Në vend që të pyesësh: „A më do ende fshehurazi?“\nshiko: Kush e nis? Kush bën pyetje? Kush bën plane? Kush e mban gjallë lidhjen?</item>
+        <item>Interesi i ndërsjellë herët a vonë duket në sjellje.</item>
+    </string-array>
+    <string name="cl_d8_done">Dita 8 u krye</string>
+    <string name="cl_d8_done_body">Po mëson të lexosh sjelljen, në vend që të shpresosh për një përgjigje.</string>
+    <string name="cl_d9_title">Kontrollo qëllimet e tua</string>
+    <string name="cl_d9_q1">Pse do ta kontaktosh?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Dua të rilidhemi</item>
+        <item>Dua të kërkoj falje</item>
+        <item>Më duhet një mbyllje</item>
+        <item>Dua të di nëse i marr malli</item>
+        <item>Dua një shans tjetër</item>
+        <item>Më kontaktoi i pari</item>
+    </string-array>
+    <string name="cl_d9_q2">Si do të doje të ndihej pasi ta lexojë mesazhin tënd?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>I sigurt për t\'u përgjigjur</item>
+        <item>Kureshtar</item>
+        <item>I dashur</item>
+        <item>Fajtor</item>
+        <item>I frikësuar se më humbet</item>
+        <item>I kuptuar</item>
+    </string-array>
+    <string name="cl_d9_q3">A do të ishe mirë nëse e lexon dhe nuk përgjigjet kurrë?</string>
+    <string name="cl_d9_insight">Një mesazh mund të duket i qetë dhe prapë të bartë presion.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Presioni shfaqet përmes fajit, pazareve emocionale ose duke e bërë tjetrin përgjegjës për atë që ndien ti.</item>
+        <item>Një përpjekje e sigurt për rilidhje lë vend për një mundësi: ai mund të zgjedhë të mos rilidhet.</item>
+    </string-array>
+    <string name="cl_d9_done">Dita 9 u krye</string>
+    <string name="cl_d9_done_body">Të kontrollosh qëllimet tani do të thotë më pak pendim për atë që dërgon më vonë.</string>
+    <string name="cl_d10_title">Kaloje heshtjen</string>
+    <string name="cl_d10_timer">Mos bëj asgjë për 90 sekonda.</string>
+    <string name="cl_d10_timer_sub">Lëre shqetësimin të jetë aty, pa u përpjekur ta rregullosh.</string>
+    <string name="cl_d10_q1">Ku e ndien më shumë shqetësimin?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Në gjoks</item>
+        <item>Në stomak</item>
+        <item>Në fyt</item>
+        <item>Kudo</item>
+        <item>Nuk jam i sigurt</item>
+    </string-array>
+    <string name="cl_d10_q2">Çfarë mund të të ndihmojë ta kalosh nxitjen pa e kontaktuar?</string>
+    <string name="cl_d10_q2_sub">Zgjidh atë që do ta bëje vërtet.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Ta lë telefonin mënjanë</item>
+        <item>Të dal për shëtitje</item>
+        <item>Të dëgjoj muzikë</item>
+        <item>T\'i shkruaj një shoqeje</item>
+        <item>Të shkruaj te Mesazhe të padërguara</item>
+        <item>Të përdor SOS</item>
+        <item>Të bëj një dush</item>
+        <item>Të fle pa kontrolluar sërish</item>
+    </string-array>
+    <string name="cl_d10_insight">Heshtja krijon një zbrazëti informacioni. Dhe truri yt i urren zbrazëtitë e informacionit.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Kur dikush i rëndësishëm emocionalisht nuk përgjigjet, pasiguria mund të nisë ripërtypjen — kontrolle të njëpasnjëshme, analiza dhe shpjegime të imagjinuara.</item>
+        <item>Përpjekja për të marrë edhe një përgjigje mund ta qetësojë ankthin përkohësisht.</item>
+        <item>Të mësosh ta durosh mosditjen ta kthen kontrollin.</item>
+    </string-array>
+    <string name="cl_d10_done">Dita 10 u krye</string>
+    <string name="cl_d10_done_body">E kalove heshtjen pa pasur nevojë për një përgjigje tjetër që të ndiheshe mirë.</string>
+    <string name="cl_d11_title">A je gati?</string>
+    <string name="cl_d11_q1">A të ka kërkuar të mos e kontaktosh?</string>
+    <string name="cl_d11_q2">A je i bllokuar?</string>
+    <string name="cl_d11_q3">A do ta pranoje mospërgjigjen?</string>
+    <string name="cl_d11_q4">A do ta pranoje një „jo“ të drejtpërdrejtë?</string>
+    <string name="cl_d11_q5">A do të mund të ndaloje pas një mesazhi të vetëm?</string>
+    <string name="cl_d11_q6">Po e kontakton për t\'u lidhur — apo për të ndalur ankthin tënd?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Për t\'u lidhur</item>
+        <item>Më shumë për t\'u ndier më mirë</item>
+        <item>Nuk jam i sigurt</item>
+    </string-array>
+    <string name="cl_d11_insight">Të jesh gati për kontakt nuk do të thotë të jesh pa frikë.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Do të thotë që mund ta bësh kontaktin pa pasur nevojë për një përgjigje të caktuar që të ndihesh mirë.</item>
+        <item>Rilidhja kërkon dy njerëz që të dy janë të lirë ta zgjedhin.</item>
+    </string-array>
+    <string name="cl_d11_done">Dita 11 u krye</string>
+    <string name="cl_d11_done_body">Tani e di, sinqerisht, nëse je gati ta kontaktosh.</string>
+    <string name="cl_d12_title">Një mesazh. Kaq.</string>
+    <string name="cl_d12_sub">Vetëm nëse ditët 1–11 thonë ende po</string>
+    <string name="cl_d12_done">Dita 12 u krye</string>
+    <string name="cl_d12_done_body">Sido që shkoi kjo ditë, pjesa jote në të ka përfunduar.</string>
+    <string name="cl_d13_title">Mos e ndiq përgjigjen</string>
+    <string name="cl_d13_q1">Çfarë ndodhi?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>U përgjigj ngrohtë</item>
+        <item>U përgjigj në mënyrë neutrale</item>
+        <item>U përgjigj ftohtë</item>
+        <item>Tha se nuk do kontakt</item>
+        <item>Nuk është përgjigjur</item>
+    </string-array>
+    <string name="cl_d13_insight">Truri yt do të dojë t\'i kthejë shenjat në përgjigje.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Pas një ndarjeje — sidomos pas një lidhjeje pa emër e të pasigurt — sinjalet e vogla mund të duken shumë më të mëdha nga ç\'janë.</item>
+        <item>Pse u vonua kaq? Pse përdori atë emoji? Pse nuk më pyeti asgjë?</item>
+        <item>Ky është truri yt duke u përpjekur të zgjidhë pasigurinë. Kërko modele, jo shenja.</item>
+    </string-array>
+    <string name="cl_d13_done">Dita 13 u krye</string>
+    <string name="cl_d13_done_body">E lexove situatën, në vend që të ndiqje një përgjigje më të qartë.</string>
+    <string name="cl_d14_title">Zgjidh çfarë ndodh më pas</string>
+    <string name="clr_d3_fear_title">Frika e humbjes</string>
+    <string name="clr_d3_fear_p1">Ajo që të tërheq mbrapa duket më pak si dashuri për atë që është dhe më shumë si frikë nga ajo që do të thoshte lëshimi — të mbetesh vetëm, të nisësh nga e para ose të humbasësh të ardhmen që kishe imagjinuar.</string>
+    <string name="clr_d3_love_title">Lidhje emocionale</string>
+    <string name="clr_d3_love_p1">Në arsyen pse e do këtë kthim ka dashuri dhe afërsi të vërtetë — por lidhja forcohet më shumë pikërisht kur rrezikohet, prandaj ia vlen të shohësh nëse funksiononte vetë marrëdhënia, jo thjesht lidhja mes jush.</string>
+    <string name="clr_d3_mixed_title">Dashuria dhe frika janë të përziera</string>
+    <string name="clr_d3_mixed_p1">Tani të dyja të tërheqin pothuajse njësoj — dashuria e vërtetë për të dhe frika nga humbja e tij. Ditët e ardhshme shërbejnë pikërisht për t\'i ndarë njërën nga tjetra.</string>
+    <string name="clr_d5_clear_title">Kufiri i tij është i qartë.</string>
+    <string name="clr_d5_clear_p1">Një kontakt i ri nuk do të krijonte rilidhje. Tani hapi i respektueshëm është t\'i lësh hapësirë.</string>
+    <string name="clr_d5_open_title">Nuk ka një kufi të shprehur qartë për mungesë kontakti.</string>
+    <string name="clr_d5_open_p1">Kjo nuk do të thotë se duhet ta kontaktosh tani. Ke ende kohë të vendosësh nëse kontakti do të ishte i shëndetshëm për të dy.</string>
+    <string name="clr_d8_strong_title">Shenja të forta reciprociteti</string>
+    <string name="clr_d8_strong_p1">Po shfaqet me sjellje, jo vetëm me fjalë — nis bisedën, pyet, përfshihet.</string>
+    <string name="clr_d8_low_title">Pak reciprocitet për momentin</string>
+    <string name="clr_d8_low_p1">Ajo që po sheh tani nuk duket si interes i ndërsjellë — ky është informacion, jo një gjykim për ty.</string>
+    <string name="clr_d8_mixed_title">Sinjale të përziera</string>
+    <string name="clr_d8_mixed_p1">Ka njëfarë përfshirjeje, por ende jo aq e qëndrueshme sa të lexohet si reciprocitet i qartë.</string>
+    <string name="clr_d9_pressure_title">Ndoshta shpreson që mesazhi t\'i ndryshojë vendimin.</string>
+    <string name="clr_d9_pressure_p1">Ia vlen ta vësh re para se të shkruash — një mesazh që synon t\'i ndryshojë mendjen dikujt rrallë ndihet i sigurt për të.</string>
+    <string name="clr_d9_connection_title">Po kërkon lidhje.</string>
+    <string name="clr_d9_connection_p1">Kjo është një pikënisje më e shëndetshme se shumica.</string>
+    <string name="clr_d9_reassurance_title">Ndoshta ende po kërkon qetësim.</string>
+    <string name="clr_d9_reassurance_p1">Kjo është normale pas një ndarjeje — vetëm ji i sinqertë me veten për atë që të duhet vërtet tani.</string>
+    <string name="clr_d11_ready_title">Ndoshta je gati për një përpjekje të vetme, me respekt.</string>
+    <string name="clr_d11_ready_p1">Të jesh gati nuk do të thotë të jesh pa frikë — do të thotë që mund ta kontaktosh pa pasur nevojë për një përgjigje të caktuar që të ndihesh mirë.</string>
+    <string name="clr_d11_notready_title">Ende nuk je gati për kontakt.</string>
+    <string name="clr_d11_notready_boundary">Të ka kërkuar hapësirë, ose je i bllokuar — ky është një sinjal i qartë, jo diçka që anashkalohet.</string>
+    <string name="clr_d11_notready_silence">Heshtja ende të duket si diçka që duhet ta rregullosh ti.</string>
+    <string name="clr_d12_hold_title">Edhe mosdërgimi është zgjedhje</string>
+    <string name="clr_d12_hold_boundary">Tani ka një sinjal të qartë se kontakti nuk është i mirëpritur. Një mesazh nuk do të ishte rilidhje — do të shkelte një kufi që ai e ka vendosur tashmë.</string>
+    <string name="clr_d12_hold_notready">Nuk je plotësisht gati për çfarëdo përgjigjeje që mund të vijë. Një mesazh i dërguar para kësaj gatishmërie zakonisht sjell më shumë ankth, jo më shumë qartësi.</string>
+    <string name="clr_d12_hold_p2">Të presësh çastin e duhur nuk është shmangie. Një mesazh i dërguar për të lehtësuar ankthin tënd rrallë ndihet i qetë nga tjetri.</string>
+    <string name="clr_d12_send_title">Një mesazh. Kaq.</string>
+    <string name="clr_d12_send_p1">Dërgo një mesazh. Mos telefono menjëherë pas tij. Mos dërgo një shpjegim tjetër. Mos pyet pse nuk është përgjigjur. Lëri hapësirë të vendosë.</string>
+    <string name="clr_d12_msg_apology">Përshëndetje, [Emri]. Kam menduar për atë që ndodhi dhe e kuptoj se të lëndova. Nuk pres përgjigje dhe nuk dua të të vë në presion. Thjesht doja të të kërkoja falje sinqerisht dhe të marr përgjegjësinë për pjesën time.</string>
+    <string name="clr_d12_msg_they_first">Përshëndetje. Faleminderit që më shkrove. Më vjen mirë që dëgjoj nga ti. Edhe unë kam pasur kohë të mendoj dhe do të isha i hapur të flasim me qetësi, pa presion dhe pa nxituar asgjë.</string>
+    <string name="clr_d12_msg_default">Përshëndetje, [Emri]. Mora pak kohë të mendoj për atë që ndodhi dhe për pjesën time në të. Nuk dua të të vë në presion dhe as të të ndryshoj mendjen. Nëse ndonjëherë do të ishe i hapur të flasim, edhe unë do të isha. Nëse jo, e kuptoj dhe do ta respektoj.</string>
+    <string name="clr_d12_send_p3">Të dërgosh mesazhin do të thotë të heqësh dorë nga kontrolli mbi atë që vjen më pas. Pjesa jote mbaron kur mesazhi niset.</string>
+    <string name="clr_d13_warm_title">Po përfshihet në lidhje.</string>
+    <string name="clr_d13_warm_p1">Mos nxito të flasësh menjëherë për marrëdhënien.</string>
+    <string name="clr_d13_neutral_title">U përgjigj, por qëllimet e tij ende nuk janë të qarta.</string>
+    <string name="clr_d13_neutral_p1">Ndiq ritmin e tij, në vend që të kërkosh më shumë afërsi.</string>
+    <string name="clr_d13_cold_title">Përgjigjja e tij tregon se i duhet më shumë distancë.</string>
+    <string name="clr_d13_cold_p1">Mos u përpiq ta kthesh një përgjigje të ftohtë në të ngrohtë.</string>
+    <string name="clr_d13_no_title">Të ka dhënë një përgjigje të qartë.</string>
+    <string name="clr_d13_no_p1">Hapi tjetër është ta respektosh.</string>
+    <string name="clr_d13_silence_title">Edhe heshtja është informacion.</string>
+    <string name="clr_d13_silence_p1">Mos dërgo një mesazh tjetër për të detyruar qartësi.</string>
+    <string name="clr_d14_warm_title">Me ngadalë</string>
+    <string name="clr_d14_warm_p1">Ka shenja interesi të ndërsjellë. Mos u kthe me vrap te lidhja e vjetër. Lini që të dy ta tregoni me vepra nëse mund të rritet diçka më e shëndetshme.</string>
+    <string name="clr_d14_warm_cta">Vazhdo me kujdes</string>
+    <string name="clr_d14_neutral_title">Lëri veprat e tij të sjellin qartësi</string>
+    <string name="clr_d14_neutral_p1">Lidhja është ende e pasigurt. Ndiq ritmin e tij dhe mos e shty menjëherë bisedën për marrëdhënien.</string>
+    <string name="clr_d14_neutral_cta">Jepi kohë</string>
+    <string name="clr_d14_cold_title">Krijo hapësirë</string>
+    <string name="clr_d14_cold_p1">Përgjigjja e tij të thotë se tani nuk po shkon drejt rilidhjes. Nuk ke pse ta bindësh.</string>
+    <string name="clr_d14_cold_cta">Tërhiqu</string>
+    <string name="clr_d14_no_title">Respekto përgjigjen</string>
+    <string name="clr_d14_no_p1">More qartësi, edhe pse nuk ishte përgjigjja që shpresoje. Mos e nis sërish kontaktin.</string>
+    <string name="clr_d14_no_cta">Ec përpara</string>
+    <string name="clr_d14_silence_title">Mos dërgo mesazhin e dytë</string>
+    <string name="clr_d14_silence_p1">Edhe mospërgjigjja është informacion. Kthehu te plani që krijove Ditën 10, në vend që të kërkosh një përgjigje tjetër.</string>
+    <string name="clr_d14_silence_cta">Përdor planin tim</string>
+    <string-array name="je_triggers">
+        <item>E pashë</item>
+        <item>Më shkroi</item>
+        <item>U ndieva vetëm</item>
+        <item>I hapa profilin</item>
+        <item>Diçka tjetër</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Vetmi</item>
+        <item>Ankth</item>
+        <item>Trishtim</item>
+        <item>Zemërim</item>
+        <item>Shpresë</item>
+        <item>Zemërthyer</item>
+    </string-array>
+    <string name="je_situation_placeholder">E pashë online në mesnatë…</string>
+    <string name="je_thought_placeholder">Po flet me dikë të ri.</string>
+    <string name="safety_detail_us_988">Telefono ose shkruaj te 988 · 24/7 · anglisht dhe spanjisht</string>
+    <string name="safety_detail_us_ctl">Shkruaj HOME te 741741 · përgjigjet një këshillues i trajnuar</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · shkruaj START te 88788 · nëse nuk ndihesh i sigurt pranë tij</string>
+    <string name="safety_detail_ca_988">Telefono ose shkruaj te 988 · 24/7 · anglisht dhe frëngjisht</string>
+    <string name="safety_detail_gb_samaritans">Telefono 116 123 · falas, 24/7</string>
+    <string name="safety_detail_gb_shout">Shkruaj SHOUT te 85258 · falas, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · falas, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Telefono 116 123 · falas, 24/7</string>
+    <string name="safety_detail_ie_text">Shkruaj HELLO te 50808 · falas, 24/7</string>
+    <string name="safety_detail_au_lifeline">Telefono 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · dhunë në çift, në familje dhe dhunë seksuale</string>
+    <string name="safety_detail_nz_1737">Telefono ose shkruaj te 1737 · falas, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · falas, 24/7</string>
+    <string name="md_coach">Trajneri</string>
+    <string name="md_coach_body">Kujtesa e trajnerit vjen vetëm nga ajo që është renditur më sipër. Asgjë nuk shitet. Përgjigjet i shkruajnë ofruesit tanë të IA-së, të cilët nuk i përdorin fjalët e tua për të trajnuar modelet e tyre.</string>
+    <string name="md_how_ai_works">Si funksionon IA ›</string>
+    <string name="md_actions">Veprime</string>
+    <string name="md_export">Eksporto gjithçka</string>
+    <string name="md_export_sub">Një skedar i lexueshëm, në email-in tënd brenda pak minutash</string>
+    <string name="md_delete_all">Fshi të gjitha të dhënat e mia</string>
+    <string name="md_delete_all_sub">Edhe llogarinë. Pyet dy herë. Nuk kthehet mbrapsht.</string>
+    <string name="md_privacy">Politika e privatësisë · përditësuar më %1$s</string>
+    <string name="md_read">Lexo ›</string>
+    <string name="safety_quick_exit">Dalje e shpejtë</string>
+    <string name="safety_h1">Nuk ke pse ta mbash vetëm këtë sonte.</string>
+    <string name="safety_lede">Lovence është vetëndihmë, jo terapi. Këta njerëz janë të vërtetë, falas dhe zgjuar.</string>
+    <string name="safety_right_now">Tani menjëherë · %1$s</string>
+    <string name="safety_text">Shkruaj</string>
+    <string name="safety_call">Telefono</string>
+    <string name="safety_danger">Nëse je në rrezik të menjëhershëm, telefono %1$s.</string>
+    <string name="safety_danger_local">Nëse je në rrezik të menjëhershëm, telefono numrin vendor të urgjencës.</string>
+    <string name="safety_right_now_anywhere">Tani menjëherë</string>
+    <string name="safety_directory">Gjej një linjë ndihme</string>
+    <string name="safety_directory_sub">Një direktori botërore linjash falas e konfidenciale · findahelpline.com</string>
+    <string name="safety_open">Hap</string>
+    <string name="safety_choose_country">Zgjidh një shtet</string>
+    <string name="safety_other_country">Diku tjetër</string>
+    <string name="safety_friend_draft">Hej — kjo mbrëmje ka qenë e vështirë. A mund të më marrësh në telefon ose të më shkruash kur të mundesh?</string>
+    <string name="safety_change_country">Nuk je këtu? Ndrysho shtetin ›</string>
+    <string name="safety_someone">Dikush që të njeh</string>
+    <string name="safety_text_friend">Shkruaji një shoqeje</string>
+    <string name="safety_text_friend_sub">Do të hartojmë një rresht të sinqertë — ti e dërgon, ose jo</string>
+    <string name="safety_therapist">Gjej një terapist</string>
+    <string name="safety_therapist_sub">Direktori, opsione me çmim të përshtatur</string>
+    <string name="safety_breathe">Merr frymë me mua një minutë</string>
+    <string name="journal_h1">Krijo hapësirë për mendimet e tua.</string>
+    <string name="journal_lede">Situatë → mendim → ndjenjë → riformulim. Rreth tre minuta, dhe e mban mend.</string>
+    <string name="journal_lede_empty">Situatë → mendim → ndjenjë → riformulim. Rreth tre minuta.</string>
+    <string name="journal_whats_on_mind">Çfarë ke në mendje tani?</string>
+    <string name="journal_new_entry">Shënim i ri</string>
+    <string name="journal_coach_note">Trajneri do ta lidhë me atë që ke shkruar më parë — asgjë nuk del nga llogaria jote.</string>
+    <string name="journal_this_week">Këtë javë</string>
+    <string name="journal_n_entries">Shënime: %1$d</string>
+    <string name="journal_entries">Shënime</string>
+    <string name="journal_all_n">Të gjitha %1$d ›</string>
+    <string name="journal_thought_label">Mendim:</string>
+    <string name="journal_reframe_label">Riformulim:</string>
+    <string name="journal_empty_h">Ende s\'ka asgjë këtu — pikërisht ky është qëllimi.</string>
+    <string name="journal_empty_sub">Shënimi i parë zakonisht është mendimi më i zhurmshëm i mbrëmjes. Modelet shfaqen pas tre a katër shënimesh.</string>
+    <string name="journal_private_lead">Private si parazgjedhje.</string>
+    <string name="journal_private_body">Shënimet mbeten në llogarinë tënde; trajneri i lexon vetëm për t\'i pasqyruar. Fshij çfarëdo, në çdo kohë, te Të dhënat e mia.</string>
+    <string name="journal_write_first">Shkruaj të parin</string>
+    <string name="journal_not_now_breathe">Jo tani — thjesht merr frymë</string>
+    <string name="je_step1">1 · Situata</string>
+    <string name="je_step2">2 · Mendimi</string>
+    <string name="je_step3">3 · Ndjenja</string>
+    <string name="je_step4">4 · Riformulimi</string>
+    <string name="je_step5">5 · Reflektimi</string>
+    <string name="je_saved">U ruajt</string>
+    <string name="je_t1">Çfarë ndodhi?</string>
+    <string name="je_t2">Çfarë të shkoi nëpër mend?</string>
+    <string name="je_t3">Si u ndie?</string>
+    <string name="je_t4">Le ta shohim sërish atë mendim.</string>
+    <string name="je_t5">Diçka që mund të mos e kesh vënë re.</string>
+    <string name="je_t6">U mbajt.</string>
+    <string name="je_s1">Një rresht mjafton.</string>
+    <string name="je_s2">Mendimi i parë, pa redaktim. Nuk ka pse të jetë i drejtë.</string>
+    <string name="je_s3">Zgjidh çfarë përshtatet. Forcën rregullojeni me rrëshqitës.</string>
+    <string name="je_s4">Trajneri e emërton modelin. Ti shkruan versionin më të vërtetë.</string>
+    <string name="je_s6">Shënimi 24. Mund ta gjesh te Shënimet në çdo kohë.</string>
+    <string name="je_or_your_words">Ose me fjalët e tua</string>
+    <string name="je_consent_lead">Mbetet në llogarinë tënde.</string>
+    <string name="je_consent_body">Trajneri e lexon për ta pasqyruar — asgjë nuk ndahet me askënd dhe çdo shënim mund ta fshish te Të dhënat e mia.</string>
+    <string name="je_raw_hint">Versioni i papërpunuar ndihmon më shumë se ai i sjellshmi.</string>
+    <string name="je_how_strong">Sa fort, tani menjëherë</string>
+    <string name="je_barely">mezi</string>
+    <string name="je_n_of_10">%1$d nga 10</string>
+    <string name="je_all_of_me">e gjithë unë</string>
+    <string name="je_truer_version">Një version më i vërtetë dhe më i butë</string>
+    <string name="je_starter_hint">Një fillim nga riformulimi yt i datës %1$s. Redakto lirisht.</string>
+    <string name="je_feeling_now">Ndjenja tani: %1$s · %2$d nga 10 (ishte %3$d)</string>
+    <string name="je_scope">Vetëndihmë, jo terapi. Nëse kjo mbrëmje është më e rëndë se kaq — fol me një njeri.</string>
+    <string name="je_breathe_minute">Merr frymë një minutë</string>
+    <string name="je_breathe_minute_sub">Para se ta lësh telefonin</string>
+    <string name="je_log_urge">Shënoje si një nxitje të përmbajtur</string>
+    <string name="je_log_urge_sub">Numërohet në favorin tënd, kurrë kundër teje</string>
+    <string name="je_save_reframe">Ruaj riformulimin</string>
+    <string name="je_keep_entry">Mbaje këtë shënim</string>
+    <string name="je_back_to_journal">Kthehu te ditari</string>
+    <string name="je_skip_step">Kalo këtë hap</string>
+    <string name="pt_seg_week">Këtë javë</string>
+    <string name="pt_seg_month">Muaji</string>
+    <string name="pt_seg_since">Që prej %1$s</string>
+    <string name="pt_h1">%1$s, me fjalë të thjeshta.</string>
+    <string name="pt_lede">Ndërtuar në këtë pajisje nga shënimet e tua, ditari, SOS dhe regjistri Pa kontakt. Asgjë këtu nuk është notë.</string>
+    <string name="pt_lead_up">Një periudhë më e qetë nga sa dukej.</string>
+    <string name="pt_lead_down">Një periudhë më e rëndë — dhe ti vazhdove të shfaqeshe.</string>
+    <string name="pt_lead_even">Po mbahesh mjaft qëndrueshëm.</string>
+    <string name="pt_lead_unknown">Një vështrim i parë mbi modelet e tua.</string>
+    <string name="pt_lead_empty">Ende s\'ka shumë për të lexuar.</string>
+    <string name="pt_story_sos_one">Një çast SOS, dhe ti e mbajte.</string>
+    <string name="pt_story_sos">Çaste SOS: %1$d, secilin e mbajte.</string>
+    <string name="pt_story_sos_late">Çaste SOS: %1$d, shumica pas orës 22 — dhe secilin e mbajte.</string>
+    <string name="pt_story_letter_one">Një letër e shkruar dhe e mbajtur, e padërguar.</string>
+    <string name="pt_story_letters">Letra të shkruara dhe të mbajtura, të padërguara: %1$d.</string>
+    <string name="pt_story_mood_up">Humori u ngrit drejt fundit.</string>
+    <string name="pt_story_mood_down">Humori ra drejt fundit.</string>
+    <string name="pt_story_mood_even">Humori u mbajt mjaft i njëtrajtshëm.</string>
+    <string name="pt_story_thought">%1$s u kthye %2$d herë.</string>
+    <string name="pt_story_eased">Çdo herë lehtësohej pas riformulimit.</string>
+    <string name="pt_story_empty">Shënohu te Kryefaqja ose shkruaj një shënim në ditar, dhe kjo mbushet me fjalët dhe numrat e tu.</string>
+    <string name="pt_when_it_hits">Kur godet</string>
+    <string name="pt_sos_journal_by_hour">SOS + ditar, sipas orëve</string>
+    <string name="pt_quiet_legend">Orët e qeta %1$s–%2$s</string>
+    <string name="pt_peak">Shumica e çasteve bien mes %1$s.</string>
+    <string name="pt_when_few">Deri tani vetëm pak çaste — forma qartësohet me më shumë.</string>
+    <string name="pt_how_heart_felt">Si u ndie zemra jote</string>
+    <string name="pt_checkins">%1$d nga %2$d ditë</string>
+    <string name="pt_mood_empty">Ende asnjë shënim në këtë periudhë.</string>
+    <string name="pt_thoughts_back">Mendime që u kthyen</string>
+    <string name="pt_journal_link">Ditari ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">lehtësohej çdo herë</string>
+    <string name="pt_space_kept">Hapësira e mbajtur</string>
+    <string name="pt_nocontact_link">Pa kontakt ›</string>
+    <string name="pt_contact_free">pa kontakt</string>
+    <string name="pt_urges_held">nxitje të përmbajtura</string>
+    <string name="pt_letters_kept">letra të mbajtura, të padërguara</string>
+    <string name="pt_one_thing">Një gjë për të provuar më pas</string>
+    <string name="pt_try_breathe">Shumica e çasteve vijnë rreth %1$s. Provo një minutë frymëmarrje në %2$s — para kulmit, jo gjatë tij.</string>
+    <string name="pt_try_journal">Herën tjetër që shfaqet %1$s, shkruaje para se t\'i përgjigjesh.</string>
+    <string name="pt_try_checkin">Shënohu te Kryefaqja një herë në ditë. Raporti bëhet më i saktë me çdo ditë të shënuar.</string>
+    <string name="pt_breathe_now">Merr frymë tani</string>
+    <string name="pt_new_entry">Shënim i ri</string>
+    <string name="pt_check_in">Shënohu</string>
+    <string name="pt_not_now">Jo tani</string>
+    <string name="pt_keep_week">Në rregull, do të presë për një herë tjetër.</string>
+    <string name="pt_undo">Zhbëj</string>
+    <string name="pt_closing">U shënove %1$d nga %2$d ditë. Kjo vlen më shumë se çdo numër këtu.</string>
+    <string name="pt_closing_hard">U shënove %1$d nga %2$d ditë, përfshirë ato të vështirat. Kjo vlen më shumë se çdo numër këtu.</string>
+    <string name="pt_closing_none">Edhe fakti që u ktheve ta shohësh ka vlerë.</string>
+    <string name="pt_signature">— trajneri yt</string>
+    <string name="pt_scope">Pjesë e Plus · vetëndihmë, jo terapi.</string>
+    <string name="cs_title">Para se të fillojmë</string>
+    <string name="cs_eyebrow">Plani i qartësisë · 14 ditë</string>
+    <string name="cs_h1">Së pari, një minutë e sinqertë.</string>
+    <string name="cs_lede">Të mendosh për rilidhjen lejohet. Por disa marrëdhënie nuk duhen rishqyrtuar, dhe preferojmë të pyesim tani sesa të ndërtojmë një plan rreth njërës prej tyre.</string>
+    <string name="cs_question">Në atë marrëdhënie, ndodhi ndonjëra prej këtyre — qoftë edhe një herë?</string>
+    <string name="cs_i1">Më rrahu, më goditi me shkelm, më shtyu ose më lëndoi fizikisht</string>
+    <string name="cs_i2">Më presionoi ose më detyroi për seks</string>
+    <string name="cs_i3">Më fyente, më poshtëronte ose më ulte shpesh</string>
+    <string name="cs_i4">Kisha frikë prej tij, ose nga ajo që mund të bënte</string>
+    <string name="cs_i5">Më kontrollonte paratë, telefonin ose me kë shihesha</string>
+    <string name="cs_i6">Kërcënoi se do të lëndonte mua, veten ose dikë që e dua</string>
+    <string name="cs_unsure">Nuk jam e sigurt</string>
+    <string name="cs_none">Asnjë prej tyre</string>
+    <string name="cs_warn_h">Atëherë ky plan nuk është mjeti i duhur.</string>
+    <string name="cs_warn_unsure">Nëse nuk je e sigurt, fol së pari për këtë.</string>
+    <string name="cs_warn_body">Ajo që përshkruan është dhunë, dhe me qartësinë për t\'u kthyer një aplikacion nuk duhet të ndihmojë. Njerëz që e njohin mirë këtë munden — falas, sonte, dhe pa të gjykuar.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Je në rrezik tani? Telefono %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Gjej një linjë falas e konfidenciale pranë teje në findahelpline.com. Je në rrezik tani? Telefono numrin vendor të urgjencës.</string>
+    <string name="cs_scope">Ky hap nuk mund të kapërcehet dhe e bëjmë këtë pyetje çdo herë që nis plani. Përgjigjja jote nuk ruhet.</string>
+    <string name="cs_continue">Vazhdo te pyetjet</string>
+    <string name="cs_answer_to_continue">Përgjigju më sipër për të vazhduar</string>
+    <string name="cq_eyebrow">Qartësi · para planit</string>
+    <string name="cq_free_placeholder">Për shembull: të flasim pa u grindur, të rindërtojmë besimin, të respektojmë kufijtë…</string>
+    <string name="cq_free_hint">Mendo për atë që do të duhej të ishte ndryshe — jo për atë që dëshiron të ndodhë.</string>
+    <string name="cq_see_result">Shih çfarë thotë kjo</string>
+    <string name="cr_what_you_told">Çfarë na tregove</string>
+    <string name="cr_your_focus">Fokusi yt</string>
+    <string name="cr_possible_h">Ia vlen të shqyrtohet — ngadalë.</string>
+    <string name="cr_possible_lede">Një arsye për të parë, jo një arsye për të nxituar.</string>
+    <string name="cr_possible_focus">Nëse të dy jeni të gatshëm të merreni me atë që e shkaktoi — jo nëse ende i mungoni njëri-tjetrit.</string>
+    <string name="cr_notyet_h">Ende jo. Së pari distanca.</string>
+    <string name="cr_notyet_lede">Rilidhja nga këtu zakonisht do të thotë më shumë dhimbje, jo më shumë qartësi.</string>
+    <string name="cr_notyet_focus">30 ditë hapësirë, një detyrë e vogël çdo natë. Pastaj vendos me kokë më të kthjellët.</string>
+    <string name="cr_notyet_comfort">Mund ta rifillosh pas 30 ditësh. Përgjigjet mund të duken ndryshe.</string>
+    <string name="cr_boundary_h">Ai kërkoi hapësirë. Kjo është një përgjigje.</string>
+    <string name="cr_boundary_lede">T\'i besosh është hapi më i mirë — për të dhe për ty. Ky plan nuk mund të të ndihmojë t\'ia ndryshosh mendjen, dhe as nuk duhet ta provojë.</string>
+    <string name="cr_boundary_focus">Hapësirë për ty, jo strategji për të. Një detyrë e vogël çdo natë.</string>
+    <string name="cr_boundary_comfort">Fakti që të mungon është i vërtetë. Me atë pjesë mund të ndihmojmë, një natë pas tjetrës.</string>
+    <string name="cr_scope_possible">Nuk është parashikim i asaj që do të bëjë ai. Vetëndihmë, jo terapi.</string>
+    <string name="cr_scope_other">Nuk ke pse vendos tani. Vetëndihmë, jo terapi.</string>
+    <string name="cr_build_plan">Ndërto planin tim 14-ditor të qartësisë</string>
+    <string name="cr_sit_with_this">Së pari lëre këtë të ulet</string>
+    <string name="cr_start_nocontact">Fillo me Pa kontakt</string>
+    <string name="cr_text_anyway">Dua t\'i shkruaj gjithsesi → SOS</string>
+    <string name="cp_h1">Zbulo çfarë dëshiron vërtet — para se t\'i shkruash.</string>
+    <string name="cp_lede">14 ditë, një detyrë në ditë. Jo një plan për ta kthyer. Një plan për të vendosur me kokë të kthjellët. Të dyja përgjigjet janë të mira.</string>
+    <string name="cp_how_it_works">Si funksionon</string>
+    <string name="cp_day12_rule">Dita 12 = një mesazh, maksimumi</string>
+    <string name="cp_the_14_days">Këto 14 ditë</string>
+    <string name="cp_scope">Çdo ditë shkon bashkë me numëruesin Pa kontakt. Shfaqet sepse qëllimi yt është „qartësi“; mjetet e distancës mbeten një prekje larg te SOS. Vetëndihmë, jo terapi.</string>
+    <string name="cp_start_day1">Fillo ditën 1</string>
+    <string name="cd_keep_for_day14">Ruaje për ditën 14</string>
+    <string name="cd_tonight_want">Sonte, çfarë dëshiron më shumë?</string>
+    <string name="cd_one_line">Me një rresht. Do ta lexosh sërish ditën 14.</string>
+    <string name="cd_done_tonight">U krye për sonte</string>
+    <string name="cd_sort_n">Rendit kujtimet (%1$d)</string>
+    <string name="cd_n_left">mbeten %1$d</string>
+    <string name="cd_i_miss_this">Kjo më mungon</string>
+    <string name="cd_this_hurt">Kjo lëndoi</string>
+    <string name="cd_what_you_sorted">Çfarë renditë</string>
+    <string name="cd_sorted_note">Fakti që dikush të mungon nuk do të thotë automatikisht se funksiononte.</string>
+    <string name="cd_what_i_miss">Çfarë më mungon</string>
+    <string name="cd_what_hurt">Çfarë lëndoi</string>
+    <string name="cd_sort_hint">Të zakonshmet për të filluar. Prek një të renditur për ta kthyer prapa.</string>
+    <string name="cd_keep_unsent">Lëre të padërguar</string>
+    <string name="cd_release_hint">Ruajtur me letrat e tua të padërguara nga SOS. Vetëm ti mund ta lexosh.</string>
+    <string name="cd_never_sent_lead">Kurrë e dërguar, kurrë e ndarë.</string>
+    <string name="cd_never_sent_body">Fshije në çdo kohë te Të dhënat e mia.</string>
+    <string name="cd_what_happened">Çfarë ndodhi</string>
+    <string name="cd_instead_of">Në vend të</string>
+    <string name="cd_next_time">Herën tjetër do të</string>
+    <string name="cd_keep_see_choices">Mbaje · shih zgjedhjet e mia</string>
+    <string name="cd_on_day1_you_wrote">Ditën 1 ti shkrove</string>
+    <string name="cd_example_note">Shembull — në një ditë 14 të vërtetë këtu është rreshti yt.</string>
+    <string name="cd_dear_day1">E dashur unë e ditës 1,</string>
+    <string name="cd_start_anywhere">Fillo nga kudo.</string>
+    <string name="cd_next_choose">Më pas do të zgjedhësh: një mesazh të qetë, më shumë hapësirë, ose mbyllje — me shënimet e planit pranë teje.</string>
+    <string name="explore_open_clarity">Hap planin e qartësisë (prototip) ›</string>
+    <string name="nocontact_start_h1">Merr hapësirë, me mbështetje.</string>
+    <string name="nocontact_start_lede">Numërojmë ditët kur e mbajte hapësirën tënde — në mënyrë kumulative. Një rrëshqitje shënohet, nuk ndëshkohet.</string>
+    <string name="nocontact_start_counter_sub">Dita jote e parë pa kontakt fillon sonte.</string>
+    <string name="nocontact_from_onboarding">nga pyetjet hyrëse</string>
+    <string name="nocontact_profile_hint">Shënuar si nxitje</string>
+    <string name="nocontact_start_tonight">Fillo numërimin sonte</string>
+    <string-array name="contact_rule_names">
+        <item>Mesazhe</item>
+        <item>Telefonata</item>
+        <item>Takime</item>
+        <item>Reagimi ndaj postimeve të tij</item>
+        <item>Shikimi i profilit të tij</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Hapi i parë</item>
+        <item>Një javë e fortë</item>
+        <item>Marr vrull</item>
+        <item>Momenti i një muaji</item>
+        <item>Ekuilibër emocional</item>
+        <item>Rritje e brendshme</item>
+        <item>Kapitull i ri</item>
+        <item>Më e fortë se më parë</item>
+        <item>Plotësisht e rimarrë</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d nga 30 ditët e fundit · merr hapësirë, me mbështetje</string>
+    <string name="milestone_recap_counts">Nxitje të përmbajtura: %1$d, rrëshqitje: %2$d — dhe ti vazhdove të ktheheshe. Kjo është pjesa që ka vlerë.</string>
+    <string name="journal_week_quiet">Një javë e qetë deri tani. Shënimi i parë zakonisht është mendimi më i zhurmshëm i mbrëmjes.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Këtë javë modeli u shfaq një herë — %2$s — dhe shkrove një version më të vërtetë. Kështu nis.</item>
+        <item quantity="other">Këtë javë i njëjti model u shfaq %1$d herë — %2$s. Çdo herë shkrove një version më të vërtetë. Po bëhet i yti.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× këtë javë</string>
+    <string name="je_distortion_explainer">„%1$s“ është një hamendje për atë që po ndodh nga ana e tij. Ajo që di vërtet është më pak — pjesën tjetër e plotësove ti.</string>
+    <string name="je_reflection_with_past">%2$s është shfaqur %1$d herë këtë javë — dhe çdo herë e hoqe vetë nga mendja brenda pak rreshtash. Herën e fundit shkrove:</string>
+    <string name="je_reflection_close">Kjo nuk është rastësi. Kjo është një aftësi që po formohet.</string>
+    <string name="je_reflection_first">Hera e parë që emërtove %1$s këtu. Ta emërtosh është pjesa më e madhe e punës; herën tjetër riformulimi do të vijë më shpejt.</string>
+    <string name="je_waiting_situation">Zgjidh ose shkruaj çfarë ndodhi</string>
+    <string name="je_waiting_thought">Shkruaj mendimin për të vazhduar</string>
+    <string name="md_export_sub_local">Një tekst i lexueshëm që mund ta ruash ose ta dërgosh kudo</string>
+    <string name="md_confirm1_title">Të fshihet gjithçka?</string>
+    <string name="md_confirm1_body">Shënime ditari: %1$d, letra të padërguara: %2$d, arsye: %3$d, numëruesi yt Pa kontakt dhe cilësimet e tua. Kjo nuk kthehet mbrapsht.</string>
+    <string name="md_confirm1_cta">Po, fshij gjithçka</string>
+    <string name="md_confirm2_title">Kontrolli i fundit.</string>
+    <string name="md_confirm2_body">Shkon gjithçka, përfshirë %2$d letra që vetëm ti mund t\'i lexoje. Nëse do, mund të fillosh sërish sonte.</string>
+    <string name="md_confirm2_cta">Fshij, jam e sigurt</string>
+    <string name="md_keep_my_data">Mbaj të dhënat e mia</string>
+    <string name="profile_patterns_none">Ende asnjë shënim këtë javë. I pari është te Kryefaqja — një prekje.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Një shënim këtë javë. Modelet trajneri i lexon vetëm pas tre a katër.</item>
+        <item quantity="other">%1$d shënime këtë javë. Ajo që trajneri lexon në to vjen me përmbledhjen javore.</item>
+    </plurals>
+    <string name="programs_lede_empty">Zgjidh një program. Kryefaqja do të tregojë detyrën e tij për sonte; nisja ndodh këtu.</string>
+    <string name="programs_empty_sub">Asnjë program nuk po ecën. Një mjafton plotësisht për të filluar.</string>
+    <string name="programs_for_stage">Për fazën %1$s</string>
+    <string name="programs_recommended">Rekomanduar</string>
+    <string name="programs_day1_tonight">Dita 1 sonte.</string>
+    <string name="programs_start_30">Nis planin 30-ditor</string>
+    <string name="programs_next_step">Hapi tjetër</string>
+    <string name="programs_next_prefix">Tjetra:</string>
+    <string name="programs_steps_done">%1$d nga %2$d hapa</string>
+    <string name="programs_day_of">Dita %1$d nga %2$d</string>
+    <string name="programs_ends">Përfundon më %1$s</string>
+    <string name="programs_no_rush">Në pauzë · pa nxitim</string>
+    <string name="programs_pause">Ndal programin</string>
+    <string name="programs_done_skipped">%1$d të kryera · %2$d të kapërcyera</string>
+    <string name="pd_start_plain">Fillo</string>
+    <string name="pd_done_tonight">U krye për sonte</string>
+    <string name="pd_do_it_anyway">Bëje gjithsesi</string>
+    <string name="course_n_done">%1$d nga %2$d të kryera</string>
+    <string name="course_finished">Përfunduar · kthehu te programet</string>
+    <string name="cl_taken_line">Çdo kurs ku ke hapur të paktën një hap. Vazhdo aty ku e le.</string>
+    <string name="cl_saved_line">Ruajtur për një mbrëmje më të qetë. Asgjë nuk skadon.</string>
+    <string name="cl_taken_empty_h">Ende asnjë kurs i nisur.</string>
+    <string name="cl_taken_empty_line">Secili është disa hapa të shkurtër nga dy minuta. Për fillim mjafton një.</string>
+    <string name="cl_saved_empty_h">Ende asgjë e ruajtur.</string>
+    <string name="cl_saved_empty_line">Prek faqeshënuesin te një kurs që të mbetet këtu për më vonë.</string>
+    <string name="cl_browse">Shiko kurset</string>
+    <string name="cl_finished">Përfunduar</string>
+    <string name="cl_save">Ruaje për më vonë</string>
+    <string name="cl_unsave">Hiqe nga të ruajturat</string>
+    <string name="si_nav">Hyrje</string>
+    <string name="si_title">E bleve Lovence në internet?</string>
+    <string name="si_note">Dërgojmë një kod me gjashtë shifra në këtë adresë. Përdoret vetëm për të gjetur planin tënd.</string>
+    <string name="si_email_hint">Email</string>
+    <string name="si_code_title">Kontrollo emailin.</string>
+    <string name="si_code_sub">Dërguam një kod me gjashtë shifra te %1$s</string>
+    <string name="si_code_hint">Nuk erdhi? Mund të zgjasë një minutë — shiko edhe te spami.</string>
+    <string name="si_verify">Verifiko</string>
+    <string name="si_resend">Dërgo kodin sërish</string>
+    <string name="si_resend_in">Kod i ri pas %1$d s</string>
+    <string name="si_err_code">Kodi nuk përputhet. Provo sërish.</string>
+    <string name="si_err_attempts">Shumë përpjekje. Kërko një kod të ri.</string>
+    <string name="si_err_network">Lidhja u ndërpre. Kontrollo dhe provo sërish.</string>
+    <string name="si_found">Plani yt u kthye.</string>
+    <string name="si_found_line">Emaili është i lidhur në këtë pajisje.</string>
+    <string name="si_no_plan_h">Hyre.</string>
+    <string name="si_no_plan_line">Me këtë email nuk ka plan. Te Lovence gjithçka është falas gjithsesi.</string>
+    <string name="home_no_programs">Asnjë program nuk po ecën. Zgjidh një te Të gjitha programet — një mjafton.</string>
+    <string name="home_paused_task">Në pauzë — vazhdo kur të duash.</string>
+    <string name="home_done_today">Bërë sot</string>
+    <string name="explore_no_programs">Ende asgjë nuk po ecën. Zgjidh një te Të gjitha programet.</string>
+    <string name="ntf_channel_name">Kujtesë ditore</string>
+    <string name="ntf_channel_desc">Më së shumti një në ditë, kurrë në orët e qeta.</string>
+    <string name="ntf_push_checkin_title">Si është zemra jote sot?</string>
+    <string name="ntf_push_checkin_body">Një prekje. Nuk ka varg për të humbur.</string>
+    <string name="ntf_push_task_title">Sonte · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d ditë pa kontakt</item>
+        <item quantity="other">%1$d ditë pa kontakt</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulative. Asgjë nuk u rivendos.</string>
+    <string name="ntf_push_coach_title">Java jote në modele</string>
+    <string name="ntf_push_coach_body">Tre shënime ose më shumë — trajneri ka një shënim të shkurtër për ty.</string>
+    <string name="legal_privacy">Privatësia</string>
+    <string name="legal_terms">Kushtet</string>
+    <string name="legal_refund">Rimbursime</string>
+    <string name="md_privacy_short">Politika e privatësisë</string>
+    <string name="support_mail_subject">Lovence Android · mbështetje</string>
+    <string name="je_coach_reading">Po lexoj mendimin tënd…</string>
+    <string name="je_starter_coach">Një fillim nga trajneri. Redakto lirisht — fjalët e tua kanë përparësi.</string>
+    <string name="pd_takeaways">Çfarë të mbash me vete</string>
+    <string name="pd_mission">Misioni i sonte</string>
+    <string name="cdf_continue">Vazhdo</string>
+    <string name="cdf_done_tonight">U krye për sonte</string>
+    <string name="cdf_insight">Pauzë për të kuptuar</string>
+    <string name="cdf_pick_up_to">Zgjidh deri në %1$d.</string>
+    <string name="cdf_mood_title">Si ndihesh sot për ndarjen?</string>
+    <string name="cdf_mood_line">Një prekje. I bashkohet shënimeve të tua.</string>
+    <string name="cdf_compare_title">Krahaso veten.</string>
+    <string name="cdf_compare_day1">Ditën 1 ndihesha</string>
+    <string name="cdf_compare_today">Ditën %1$d ndihem</string>
+    <string name="cdf_no_mood_yet">Ende asnjë shënim i regjistruar.</string>
+    <string name="cdf_seconds_left">%1$d s · qëndro me të</string>
+    <string name="cdf_timer_done">Qëndrove me të.</string>
+    <string name="cdf_changes_title">Çfarë do të bëje ndryshe?</string>
+    <string name="cdf_changes_line">Plotëso fjalitë me veprime që varen nga ti. Një mjafton.</string>
+    <string name="cdf_when">Kur…</string>
+    <string name="cdf_when_placeholder">nuk përgjigjet për një ditë</string>
+    <string name="cdf_will">do të…</string>
+    <string name="cdf_will_placeholder">pres dhe nuk dërgoj një mesazh të dytë</string>
+    <string name="cdf_save_changes">Ruaj ndryshimet e mia</string>
+    <string name="cdf_my_changes">Ndryshimet e mia</string>
+    <string name="cp_finished">Kthehu te plani</string>
+    <string name="cp_continue_day">Vazhdo · dita %1$d</string>
+    <string name="ob_continue">Vazhdo</string>
+    <string name="ob_see_result">Shih ku jam</string>
+    <string name="ob_your_goal">Qëllimi yt</string>
+    <string name="ob_eyebrow_feeling">Tani menjëherë</string>
+    <string name="ob_eyebrow_loop">Rrethi</string>
+    <string name="ob_eyebrow_goal">Qëllimi yt</string>
+    <string name="ob_eyebrow_time">Koha</string>
+    <string name="ob_eyebrow_nocontact">Pa kontakt</string>
+    <string name="ob_eyebrow_quiet">Orët e qeta</string>
+    <string name="ob_feeling_title">Si ndihesh tani?</string>
+    <string name="ob_feeling_line">Nuk ka përgjigje të gabuara. Kjo vetëm përcakton se nga ku fillojmë.</string>
+    <string name="ob_feeling_cant_accept">Ende nuk pranoj dot se mbaroi</string>
+    <string name="ob_feeling_miss_them">Më mungon çdo ditë</string>
+    <string name="ob_feeling_moving_on">Po përpiqem të ec përpara</string>
+    <string name="ob_feeling_better">Ndihem pak më mirë</string>
+    <string name="ob_feeling_new_chapter">Jam gati për një kapitull të ri</string>
+    <string name="ob_loop_title">Çfarë ndodh më shpesh në një mbrëmje të vështirë?</string>
+    <string name="ob_loop_line">Zgjidh gjithçka që të duket e njohur.</string>
+    <string name="ob_loop_text">Dua t\'i shkruaj</string>
+    <string name="ob_loop_profile">Shoh profilin e tij</string>
+    <string name="ob_loop_replay">Ripërsërit në mendje çfarë shkoi keq</string>
+    <string name="ob_loop_blame">Fajësoj veten</string>
+    <string name="ob_loop_hurts">Thjesht gjithçka dhemb</string>
+    <string name="ob_goal_title">Çfarë dëshiron nga javët e ardhshme?</string>
+    <string name="ob_goal_line">Mund ta ndryshosh në çdo kohë te Ti. Kjo përcakton çfarë të shfaqim — dhe çfarë jo.</string>
+    <string name="ob_goal_edit_line">Kjo përcakton çfarë të shfaqim — dhe çfarë jo.</string>
+    <string name="ob_time_title">Sa kohë ka kaluar nga ndarja?</string>
+    <string name="ob_time_line">Afërsisht mjafton.</string>
+    <string name="ob_time_days">Ditë</string>
+    <string name="ob_time_weeks">Disa javë</string>
+    <string name="ob_time_months">Një deri në tre muaj</string>
+    <string name="ob_time_longer">Më gjatë</string>
+    <string name="ob_rule_title">Çfarë quhet kontakt për ty?</string>
+    <string name="ob_rule_line">Ky është rregulli yt. Mund ta redaktosh më vonë.</string>
+    <string name="ob_hardest_title">Kur është më e vështirë?</string>
+    <string name="ob_hardest_line">Atëherë do të jemi më të butë — dhe nuk dërgojmë kurrë asgjë natën.</string>
+    <string name="ob_hardest_night">Vonë natën</string>
+    <string name="ob_hardest_mornings">Në mëngjes</string>
+    <string name="ob_hardest_weekends">Në fundjavë</string>
+    <string name="ob_hardest_post">Kur ai poston diçka</string>
+    <string name="ob_result_from_answers">Nga përgjigjet e tua</string>
+    <string name="ob_result_title">Je në fazën %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, faza %2$d nga %3$d</string>
+    <string name="ob_result_looks_like">Si duket</string>
+    <string name="ob_obs_night">The se mbrëmjet e vona janë ora më e vështirë.</string>
+    <string name="ob_obs_mornings">The se mëngjeset janë më të vështira — minutat e para pas zgjimit.</string>
+    <string name="ob_obs_weekends">The se fundjavat janë më të vështira, kur ditët kanë më pak formë.</string>
+    <string name="ob_obs_post">The se është më e vështirë kur ai poston diçka. Kjo është një shkas, jo një shenjë.</string>
+    <string name="ob_obs_text">Dëshira për t\'i shkruar është tërheqja më e fortë. Të duash nuk është e njëjta gjë me të bërë.</string>
+    <string name="ob_obs_profile">Shikimi i profilit të tij duket automatik. Është rrethi i shpërblimit, jo dobësi.</string>
+    <string name="ob_obs_replay">Ripërsëritja e asaj që shkoi keq është mendja jote që kërkon një përgjigje — jo provë se dështove.</string>
+    <string name="ob_obs_blame">Tani po e fajëson shumë veten. Kjo pjesë meriton një zë më të butë.</string>
+    <string name="ob_obs_hurts">Kur dhemb gjithçka njëherësh, kështu ndihet kjo periudhë. Nuk mbetet kaq e fortë.</string>
+    <string name="ob_obs_stage_feel">Qëllimi tani është i vogël: ta kalosh këtë mbrëmje. Kuptimi vjen më pas.</string>
+    <string name="ob_obs_stage_understand">Po fillon ta shohësh modelin. Tjetra është ta vëresh kur shfaqet.</string>
+    <string name="ob_obs_stage_rebuild">Tani ka hapësirë t\'i rindërtosh mbrëmjet e tua — një nga një.</string>
+    <string name="ob_obs_stage_grow">Je gati të mendosh për atë që do më pas — me kushtet e tua.</string>
+    <string name="ob_result_tonight">Një gjë për sonte</string>
+    <string name="ob_result_tonight_line">Gjithçka tjetër mund të presë.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Lëre telefonin në një dhomë tjetër për 30 minuta.</string>
+    <string name="ob_task_write">Shkruaje një herë mendimin më të zhurmshëm, te Ditari i mendimeve.</string>
+    <string name="ob_task_breathe">Merr frymë një minutë para gjumit.</string>
+    <string name="ob_result_not_therapy">Vetëndihmë, jo terapi.</string>
+    <string name="ob_result_start">Fillo me sonte</string>
+    <string name="ob_result_skip">Kaloje tani për tani</string>
+    <string name="portrait_nav">Dashuria e ardhshme</string>
+    <string name="portrait_lead">Një portret i dashurisë që të përshtatet.</string>
+    <string name="portrait_body">Shtatë pyetje për mënyrën si dëshiron të trajtohesh — jo për të.</string>
+    <string name="portrait_duration">Rreth 3 minuta.</string>
+    <string name="portrait_what_you_get">Një portret i shkruar i njërës nga katër mënyrat e të dashuruarit, dhe çfarë duhet kërkuar. Pa fytyra, pa supozime gjinie.</string>
+    <string name="portrait_plus_note_b">Falas: titulli dhe paragrafi i parë.</string>
+    <string name="portrait_plus_note">Portreti i plotë është pjesë e Plus.</string>
+    <string name="portrait_scope">Një ushtrim reflektimi, jo parashikim. Vetëndihmë, jo terapi.</string>
+    <string name="portrait_start">Fillo pyetjet</string>
+    <string name="portrait_step_of">%1$d nga %2$d</string>
+    <string name="portrait_pick_closest">Zgjidh më të afërtën.</string>
+    <string name="portrait_waiting">Zgjidh një për të vazhduar</string>
+    <string name="portrait_write">Shkruaj portretin tim</string>
+    <string name="portrait_loading_title">Po shkruaj portretin tënd</string>
+    <string name="portrait_loading_sub">Po i kthej shtatë përgjigje në një mënyrë të dashuruari…</string>
+    <string name="portrait_stage1">Po kuptoj çfarë të duhet</string>
+    <string name="portrait_stage2">Po formoj profilin tënd të marrëdhënieve</string>
+    <string name="portrait_stage3">Po gjej fjalët</string>
+    <string name="portrait_match_type">NJËRA NGA KATËR MËNYRAT E TË DASHURUARIT</string>
+    <string name="portrait_sec_qualities">Çfarë duhet kërkuar</string>
+    <string name="portrait_sec_healthy">Si do të ndihet një dashuri e shëndetshme</string>
+    <string name="portrait_sec_red_flags">Çfarë nuk do kurrë më</string>
+    <string name="portrait_unlock_cap">E thamë këtë para kuizit. Portreti më sipër mbetet yti sidoqoftë.</string>
+    <string name="portrait_result_footer">Një ushtrim reflektimi i ndërtuar nga përgjigjet e tua — jo test, jo parashikim. Rifille në çdo kohë.</string>
+    <string name="portrait_finish">Përfundo</string>
+    <string name="portrait_share">Shpërndaj portretin</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Pasqyrim, jo parashikim.</string>
+    <string name="palm_body">Leximi i pëllëmbës është një histori e vjetër, jo parashikim. Ne e përdorim si pasqyrë: vijat janë nxitje mendimi për mënyrën si lidhesh dhe si beson.</string>
+    <string name="palm_lines_caption">1 · Vija e zemrës — si dashuron.\n2 · Vija e kokës — si vendos.\n3 · Vija e jetës — çfarë të qetëson.\nPas leximit prek cilëndo vijë.</string>
+    <string name="palm_consent_b">Para se të ngarkosh foton:</string>
+    <string name="palm_consent">ajo përdoret një herë për të gjetur vijat dhe fshihet menjëherë pas. Ruhet vetëm reflektimi i shkruar. Asnjë palë e tretë nuk e ruan.</string>
+    <string name="palm_plus_note_b">Falas: çfarë pasqyron secila nga tri vijat.</string>
+    <string name="palm_plus_note">Si lexohen së bashku është pjesë e Plus.</string>
+    <string name="palm_start">E kuptoj — bëj foton</string>
+    <string name="palm_maybe_later">Ndoshta më vonë</string>
+    <string name="palm_capture_lead">Vendos njërën pëllëmbë brenda kornizës.</string>
+    <string name="palm_capture_body">Dritë e butë dhe e njëtrajtshme. Pa hije mbi vijat.</string>
+    <string name="palm_capture_hint">Gishtat të relaksuar, pëllëmba e sheshtë</string>
+    <string name="palm_left">Pëllëmba e majtë</string>
+    <string name="palm_right">Pëllëmba e djathtë</string>
+    <string name="palm_either">Cilado</string>
+    <string name="palm_take_photo">Bëj foton</string>
+    <string name="palm_choose_photo">Zgjidh nga galeria</string>
+    <string name="palm_used_once">Përdoret një herë për të gjurmuar vijat, pastaj fshihet. Ruhet vetëm reflektimi i shkruar.</string>
+    <string name="palm_review_title">Kontrollo foton</string>
+    <string name="palm_review_sub">Sigurohu që duket e gjithë pëllëmba.</string>
+    <string name="palm_use_photo">Përdor këtë foto</string>
+    <string name="palm_retake">Bëje sërish</string>
+    <string name="palm_loading_title">Po lexoj vijat e tua…</string>
+    <string name="palm_loading_sub">Kjo zgjat disa çaste. Është një pasqyrim, jo parashikim.</string>
+    <string name="palm_cancel_delete">Anulo — fshij foton</string>
+    <string name="palm_stage_heart">Vija e zemrës</string>
+    <string name="palm_stage_heart_done">Vija e zemrës u gjet</string>
+    <string name="palm_stage_head">Vija e kokës</string>
+    <string name="palm_stage_head_sub">Po hartoj si vendos</string>
+    <string name="palm_stage_life">Vija e jetës</string>
+    <string name="palm_stage_deleted">Fotoja u fshi</string>
+    <string name="palm_stage_deleted_sub">Ndodh para se të hapet leximi</string>
+    <string name="palm_result_lead">Tri vija, tri pyetje për mënyrën si dashuron.</string>
+    <string name="palm_result_sub">Fotoja u fshi. Prek një vijë për të lexuar çfarë pasqyron.</string>
+    <string name="palm_line_heart">Vija e zemrës — si dashuron</string>
+    <string name="palm_line_head">Vija e kokës — si vendos</string>
+    <string name="palm_line_life">Vija e jetës — çfarë të qetëson</string>
+    <string name="palm_part_of_plus">Pjesë e Plus</string>
+    <string name="palm_plus_together">Si flasin mes tyre këto tri vija</string>
+    <string name="palm_plus_question">Një pyetje për këtë javë</string>
+    <string name="palm_unlock">Zhblloko me 3 ditë falas</string>
+    <string name="palm_unlock_cap">E thamë këtë para fotos. Leximet e vijave më sipër mbeten tuajat sidoqoftë.</string>
+    <string name="palm_scope">Kiromancia është histori, jo shkencë. Ne e përdorim si një sërë nxitjesh mendimi. Vetëndihmë, jo terapi.</string>
+    <string name="palm_error_refused">Nuk arritëm ta lexojmë këtë foto.</string>
+    <string name="palm_error_refused_body">Provo një foto më të qartë të një pëllëmbe të hapur. Asgjë nuk u ruajt.</string>
+    <string name="palm_error_network">Lidhja u ndërpre.</string>
+    <string name="palm_error_network_body">Asgjë nuk u ruajt. Kontrollo lidhjen dhe provo sërish.</string>
+    <string name="common_try_again">Provo sërish</string>
+    <string name="fw_title">Gjej fjalët</string>
+    <string name="fw_history">Historiku</string>
+    <string name="fw_start_h1">Për çfarë të duhen fjalët?</string>
+    <string name="fw_start_lede">Një përgjigje dhe opsionet pas saj. E përshtatur me qëllimin tënd — tani %1$s.</string>
+    <string name="fw_mode_reply">Më ndihmo të përgjigjem</string>
+    <string name="fw_mode_reply_sub">Ai shkroi. Mos e nis sërish rrethin.</string>
+    <string name="fw_mode_sayno">Thuaj jo, me mirësi</string>
+    <string name="fw_mode_sayno_sub">Një ftesë ose një „a mund të flasim“.</string>
+    <string name="fw_mode_close">Mbyll një bisedë</string>
+    <string name="fw_mode_close_sub">Përfundoje, pa grindje, pa derë të hapur.</string>
+    <string name="fw_mode_start">Nis një bisedë</string>
+    <string name="fw_mode_start_sub">Hapi i parë është yti. Një mesazh, pa presion.</string>
+    <string name="fw_tone_title">Si dëshiron të tingëllosh</string>
+    <string name="fw_tone_warm">Ngrohtë</string>
+    <string name="fw_tone_plain">Thjesht</string>
+    <string name="fw_tone_firm">Vendosmërisht</string>
+    <string name="fw_tone_note">Asgjë „flirtuese“ sa qëllimi yt është distanca — trajneri nuk do të shkruajë karrem.</string>
+    <string name="fw_add_message">Shto mesazhin</string>
+    <string name="fw_input_h1">Çfarë tha ai?</string>
+    <string name="fw_input_lede">Një pamje ekrani e bisedës. Shto çfarëdo që ndihmon përgjigjen të bjerë në vend.</string>
+    <string name="fw_add_screenshot">Shto një pamje ekrani</string>
+    <string name="fw_screenshot_note">Lexohet një herë, pastaj fshihet</string>
+    <string name="fw_screenshots_added">Pamje ekrani të shtuara: %1$d · lexohen një herë, pastaj fshihen</string>
+    <string name="fw_add_another">Shto një tjetër</string>
+    <string name="fw_their_message">Mesazhi i tij i fundit, në tekst (opsionale)</string>
+    <string name="fw_their_placeholder">ndonjëherë më mungon kjo</string>
+    <string name="fw_context">Konteksti (opsionale)</string>
+    <string name="fw_context_placeholder">Kush është ai, çfarë po ndodh, çfarë dëshiron të arrish.</string>
+    <string name="fw_kept_note">Ruhen vetëm kërkesa jote dhe përgjigjja, te Historiku.</string>
+    <string name="fw_cta_waiting">Shto mesazhin e tij</string>
+    <string name="fw_cta">Gjej fjalët</string>
+    <string name="fw_loading_title">Po lexoj mesazhin…</string>
+    <string name="fw_loading_sub">Zakonisht disa sekonda. Po shkruaj përgjigje që tingëllojnë si ti.</string>
+    <string name="fw_error_unreadable">Nuk arritëm ta lexojmë këtë pamje ekrani.</string>
+    <string name="fw_error_unreadable_body">Provo një imazh më të qartë, ose përshkruaje mesazhin me tekst. Asgjë nuk u ruajt.</string>
+    <string name="fw_error_network">Lidhja u ndërpre.</string>
+    <string name="fw_error_network_body">Mesazhi dhe konteksti yt janë të sigurt në këtë telefon. Kontrollo lidhjen dhe provo sërish.</string>
+    <string name="fw_result_h1">Një mënyrë për t\'u përgjigjur · e padërguar</string>
+    <string name="fw_result_sub">Nga këtu nuk dërgohet asgjë. Zgjidh atë që të duket si ti.</string>
+    <string name="fw_see_more">Shih %1$d të tjera</string>
+    <string name="fw_copy">Kopjo përgjigjen</string>
+    <string name="fw_copied">U kopjua. Ngjite në bisedën tënde.</string>
+    <string name="fw_dont_reply">Mos u përgjigj · shënoje si nxitje të përmbajtur</string>
+    <string name="fw_history_lede">Çfarë kërkove, çfarë dërgove.</string>
+    <string name="fw_history_sub">Vetëm kërkesa dhe përgjigje. Pamjet e ekranit nuk janë ruajtur kurrë.</string>
+    <string name="fw_history_empty">Ende asnjë kërkesë.</string>
+    <string name="fw_history_empty_body">Përgjigjja shfaqet këtu pas kërkesës sate të parë. Pamjet e ekranit kurrë.</string>
+    <string name="fw_history_clear">Pastro…</string>
+    <string name="fw_history_clear_title">Të pastrohet historiku?</string>
+    <string name="fw_history_clear_body">Kjo fshin çdo kërkesë dhe përgjigje nga ky telefon.</string>
+    <string name="fw_history_clear_confirm">Pastro historikun</string>
+    <string name="fw_history_keep">Mbaje</string>
+    <string name="fw_outcome_copied">U kopjua</string>
+    <string name="fw_outcome_not_copied">Nuk u kopjua</string>
+    <string name="fw_outcome_no_reply">Nuk u përgjigj · shënuar si nxitje e përmbajtur</string>
+    <string name="fw_find_something">Gjej fjalët për diçka</string>
+    <string name="pt_share_line">Një javë modelesh, e ruajtur. Lovence — vetëndihmë pas një ndarjeje.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d ditë pa kontakt, të numëruara në total. Lovence.</item>
+        <item quantity="other">%1$d ditë pa kontakt, të numëruara në total. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Si funksionon trajneri</string>
+    <string name="md_how_ai_body">Kur përfundon një shënim ditari, modelit që emërton modelin e mendimit i dërgohen vetëm situata, mendimi dhe ndjenjat. Asgjë tjetër nuk del nga telefoni, dhe asnjë pamje ekrani apo foto nuk ruhet kurrë. Gjej fjalët dhe Love Palm e dërgojnë imazhin një herë dhe mbajnë vetëm tekstin që kthehet. Trajneri nuk ruan asnjë kujtesë për ty në server.</string>
+    <string name="roadmap_lens_sheet_body">Kjo vjen vetëm nga ajo që zgjodhe te „Çfarë ndodh më shpesh në një mbrëmje të vështirë?“ — dëshira për t\'i shkruar, ose shikimi i profilit të tij. Të dyja tregojnë drejt kërkimit të kontaktit kur bie heshtja.</string>
+    <string name="roadmap_lens_sheet_note">Stilet e lidhjes emocionale janë një mënyrë për të parë modelet e afërsisë, jo një etiketë. Një terapist mund ta eksplorojë këtë me ty si duhet.</string>
+    <string name="cat_recovery_name">Plan veprimi 30-ditor</string>
+    <string name="cat_recovery_caption">30 ditë · një detyrë çdo natë</string>
+    <string name="cat_recovery_about">Tridhjetë mësime të shkurtra për atë nga çfarë përbëhet tërheqja drejt ish-it, secili me një mision të vogël për mbrëmjen.</string>
+    <string name="cat_recovery_tagline">Çdo mbrëmje një detyrë 3–10 minutëshe: telefoni larg, një gjë e mirë, një kontroll realiteti.</string>
+    <string name="cat_ready_name">Kur të jesh gati</string>
+    <string name="cat_ready_caption">30 ditë · një mision i shkurtër në ditë</string>
+    <string name="cat_ready_about">Për kohën kur takimet janë sërish në tryezë: tridhjetë misione të vogla për të ditur çfarë dëshiron dhe për ta thënë.</string>
+    <string name="cat_quest">Sfidë</string>
+    <string name="cat_day_n">Dita %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d hapa · %2$d min</string>
+    <string name="cat_level_stabilise">Stabilizohu</string>
+    <string name="cat_level_understand">Kupto veten</string>
+    <string name="cat_level_rebuild">Rindërto veten</string>
+    <string name="cat_level_forward">Ec përpara</string>
+</resources>

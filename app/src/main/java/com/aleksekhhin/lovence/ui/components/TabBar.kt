@@ -19,7 +19,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -61,7 +60,11 @@ fun TabBar(selected: Tab?, onSelect: (Tab) -> Unit, modifier: Modifier = Modifie
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center,
                 ) {
-                    Image(painterResource(if (on) tab.onRes else tab.offRes), null, Modifier.size(22.dp), colorFilter = ColorFilter.tint(tint))
+                    // No tint: the drawings are two-tone (sage fill over a darker outline when off, tan over
+                    // brown when on) and a tint flattened them to one colour. iOS ships the same SVGs with
+                    // `template-rendering-intent: original` and no dark variant, so they stay as drawn in both
+                    // themes. The label and the underline below still follow the theme.
+                    Image(painterResource(if (on) tab.onRes else tab.offRes), null, Modifier.size(22.dp))
                     Text(label, style = LovenceTheme.type.caption.copy(fontWeight = FontWeight.SemiBold), color = tint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
                     Box(Modifier.padding(top = 2.dp).size(28.dp, 2.dp).background(if (on) tint else Color.Transparent, AppShapes.pill))
                 }

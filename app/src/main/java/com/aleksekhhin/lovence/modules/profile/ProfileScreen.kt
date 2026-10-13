@@ -66,6 +66,7 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
     val sub by subscription.state.collectAsStateWithLifecycle()
     val ctx = androidx.compose.ui.platform.LocalContext.current
     val coursesTaken = programs?.count { it.program.kind == com.aleksekhhin.lovence.domain.programs.ProgramKind.Course && it.doneCount > 0 } ?: 0
+    val savedCourses = org.koin.compose.koinInject<com.aleksekhhin.lovence.data.PreferencesRepository>().savedCourses().size
     val anyNudge = listOf("task", "checkin", "milestones", "coach").any { prefs.notificationFlag(it, true) }
     Column(Modifier.fillMaxSize().background(c.bg).statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = AppSpacing.md), verticalArrangement = Arrangement.spacedBy(AppSpacing.section)) {
         Spacer(Modifier.height(0.dp))
@@ -101,7 +102,7 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
                     }
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                         val today = java.time.LocalDate.now()
-                        (6 downTo 0).forEach { d -> Text(today.minusDays(d.toLong()).dayOfWeek.getDisplayName(java.time.format.TextStyle.SHORT, java.util.Locale.ENGLISH), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted) }
+                        (6 downTo 0).forEach { d -> Text(today.minusDays(d.toLong()).dayOfWeek.getDisplayName(java.time.format.TextStyle.SHORT, java.util.Locale.getDefault()), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted) }
                     }
                     Text(if (checked == 0) stringResource(R.string.profile_patterns_none) else androidx.compose.ui.res.pluralStringResource(R.plurals.profile_patterns_checked, checked, checked), style = t.yourWords, color = c.text)
                 }
@@ -130,8 +131,8 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
         Column {
             SectionHeader(stringResource(R.string.profile_courses))
             SurfaceCard(padding = false) {
-                SettingsRow(stringResource(R.string.profile_courses_taken), Icons.Default.CheckCircleOutline, { nav.navigate(Route.Programs) }, value = coursesTaken.toString(), first = true)
-                SettingsRow(stringResource(R.string.profile_saved), Icons.Default.BookmarkBorder, { nav.navigate(Route.Programs) }, value = "2")
+                SettingsRow(stringResource(R.string.profile_courses_taken), Icons.Default.CheckCircleOutline, { nav.navigate(Route.CoursesList(com.aleksekhhin.lovence.modules.courses.CoursesKind.Taken.name)) }, value = coursesTaken.toString(), first = true)
+                SettingsRow(stringResource(R.string.profile_saved), Icons.Default.BookmarkBorder, { nav.navigate(Route.CoursesList(com.aleksekhhin.lovence.modules.courses.CoursesKind.Saved.name)) }, value = savedCourses.toString())
             }
         }
         Column {
@@ -145,7 +146,12 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
             }
         }
         Tail(stringResource(R.string.profile_tail)) {
-            androidx.compose.foundation.layout.Row(horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(14.dp)) {
+            // FlowRow so a long label (de "Rückerstattungen") moves to the next line whole
+            // instead of breaking mid-word.
+            androidx.compose.foundation.layout.FlowRow(
+                horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(14.dp),
+                verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(4.dp),
+            ) {
                 TextLink(stringResource(R.string.legal_privacy), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.PRIVACY) }, small = true)
                 TextLink(stringResource(R.string.legal_terms), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.TERMS) }, small = true)
                 TextLink(stringResource(R.string.legal_refund), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.REFUND) }, small = true)

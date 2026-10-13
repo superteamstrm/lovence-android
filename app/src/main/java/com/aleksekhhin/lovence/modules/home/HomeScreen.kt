@@ -102,8 +102,9 @@ fun HomeScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.love
             }
         }
         Column {
-            SectionHeader(stringResource(R.string.home_space_for_you), stringResource(R.string.common_see_more), { nav.navigate(Route.Programs) })
-            CourseCard("Thriving on Your Own", "5 gentle steps · 12 min", R.drawable.cover_thriving, { nav.navigate(Route.Course("thriving")) })
+            SectionHeader(stringResource(R.string.home_space_for_you), stringResource(R.string.common_see_more), { nav.navigate(Route.CoursesList(com.aleksekhhin.lovence.modules.courses.CoursesKind.All.name)) })
+            // The first recommended course from the catalog (iOS: Easing Stress & Anxiety leads the recommended list).
+            com.aleksekhhin.lovence.domain.programs.ProgramCatalog.courses.firstOrNull()?.let { course -> CourseCard(course.name, course.caption, course.cover ?: R.drawable.cover_rebuilding, { nav.navigate(Route.Course(course.id)) }) }
         }
         Column {
             SectionHeader(stringResource(R.string.home_here_when))
@@ -116,8 +117,8 @@ fun HomeScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.love
             Box(Modifier.fillMaxWidth().padding(top = 16.dp).height(AppSpacing.hairline).background(c.divider))
             Text(stringResource(R.string.explore_optional), style = t.footnote.copy(fontWeight = FontWeight.SemiBold, letterSpacing = androidx.compose.ui.unit.TextUnit(0.3f, androidx.compose.ui.unit.TextUnitType.Sp)), color = c.accentText, modifier = Modifier.padding(top = 16.dp, bottom = 8.dp))
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                SupportRow(stringResource(R.string.tool_portrait), stringResource(R.string.tool_portrait_sub), R.drawable.fig_portrait, { nav.navigate(Route.ComingLater("portrait")) })
-                SupportRow(stringResource(R.string.tool_findwords), stringResource(R.string.tool_findwords_sub), R.drawable.fig_find_the_words, { nav.navigate(Route.ComingLater("findwords")) })
+                SupportRow(stringResource(R.string.tool_portrait), stringResource(R.string.tool_portrait_sub), R.drawable.fig_portrait, { nav.navigate(Route.Portrait) })
+                SupportRow(stringResource(R.string.tool_findwords), stringResource(R.string.tool_findwords_sub), R.drawable.fig_find_the_words, { nav.navigate(Route.FindWords) })
             }
         }
         Tail(stringResource(R.string.home_tail)) { Image(painterResource(R.drawable.sprig_olive_small), null, Modifier.size(40.dp, 31.dp).alpha(0.9f)) }

@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Буцах</string>
+    <string name="common_clear">Цэвэрлэх</string>
+    <string name="common_close">Хаах</string>
+    <string name="common_edit">Засах</string>
+    <string name="common_done">Болсон</string>
+    <string name="common_delete">Устгах</string>
+    <string name="common_cancel">Цуцлах</string>
+    <string name="common_save">Хадгалах</string>
+    <string name="common_leave_quietly">Чимээгүй гарах</string>
+    <string name="tab_home">Нүүр</string>
+    <string name="tab_explore">Нээн илрүүлэх</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — би түүнд бичихийг хүсэж байна</string>
+    <string name="tab_profile">Профайл</string>
+    <string name="welcome_title">Lovence-д тавтай морил.</string>
+    <string name="welcome_lede">Салсны дараах долоо хоногуудад зориулсан тайван орон зай: өнөө орой даван гарах, хэв шинжийг ойлгох, дахин өөрөө болох.</string>
+    <string name="welcome_scope">Өөртөө туслах арга, эмчилгээ биш. Өгөгдмөл байдлаар хувийн. SOS болон хүний тусламж үргэлж үнэгүй.</string>
+    <string name="welcome_start">Эхлэх</string>
+    <string name="welcome_have_account">Надад аль хэдийн бүртгэл бий</string>
+    <string name="safety_title">Хүнтэй ярь</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Завсарлага</string>
+    <string name="sos_pause_h1">Эхлээд зүгээр л амьсгалъя.</string>
+    <string name="sos_pause_lede">Яг одоо чи юу ч шийдэх шаардлагагүй.</string>
+    <string name="breath_in">Амьсгаа ав</string>
+    <string name="breath_hold">Барь</string>
+    <string name="breath_out">Гаргах</string>
+    <string name="sos_pause_round_note">Энэ нэг эргэлт байлаа. Одоо юу ч мэдэрч байсан зүгээр.</string>
+    <string name="sos_pause_pause">Завсарлага</string>
+    <string name="sos_pause_resume">Үргэлжлүүлэх</string>
+    <string name="sos_pause_pause_a11y">Амьсгалахаа зогсоох</string>
+    <string name="sos_pause_resume_a11y">Амьсгалахаа үргэлжлүүлэх</string>
+    <string name="sos_pause_skip">Амьсгалахыг алгасах</string>
+    <string name="sos_pause_calmer">Би жаахан тайвшрав</string>
+    <string name="sos_talk_human_instead">Хүнтэй ярьсан нь дээр</string>
+    <string name="human_title">Хүнтэй ярь</string>
+    <string name="human_lede">Хэрэв өнөө орой салсанаас ч хүнд байвал хэн нэгэнтэй холбогдоорой. Үнэгүй бөгөөд нууц.</string>
+    <string name="human_988">988 рүү залга эсвэл бичих</string>
+    <string name="human_988_sub">Хямралын шугам · АНУ, 24 цаг</string>
+    <string name="human_text">741741 рүү HOME гэж илгээ</string>
+    <string name="human_text_sub">Crisis Text Line · АНУ</string>
+    <string name="human_local">Амьдарч буй газраасаа тусламж ол</string>
+    <string name="human_local_sub">Чиний улсын орон нутгийн шугамууд</string>
+    <string name="human_friend">Итгэдэг хүндээ бичээрэй</string>
+    <string name="human_friend_sub">Найз охин, ах эгч дүүдээ, хажууд нь аюулгүй санагддаг хэн нэгэнд</string>
+    <string name="human_footnote">Lovence бол өөртөө туслах арга, эмчилгээ эсвэл яаралтай тусламж биш. Харуулсан эх сурвалжууд чиний дэлгүүрийн улсаас хамаарах бөгөөд өөрчлөгдөж болно.</string>
+    <string name="leave_title">Чиний захидал аюулгүй</string>
+    <string name="leave_body">Энэ нь ноорог байдлаар хадгалагдсан бөгөөд Илгээгээгүй хэсэгт чамайг хүлээж байна.</string>
+    <string name="leave_leave">Гарах</string>
+    <string name="leave_keep_writing">Бичсээр байх</string>
+    <string name="sos_options_h1">Чи одоо ч түүнд бичихийг хүсэж байна уу?</string>
+    <string name="sos_options_lede">Өнөөдөр юу тусалж болохыг сонго. Эндээс юу ч илгээгдэхгүй.</string>
+    <string name="sos_opt_write">Эндээ бичсэн нь дээр</string>
+    <string name="sos_opt_write_sub">Чиний дэргэд үлдэнэ. Хэзээ ч илгээгдэхгүй.</string>
+    <string name="sos_opt_sim">Яаж дуусахыг хар</string>
+    <string name="sos_opt_sim_sub">Тэр ярианы хамгийн магадлалтай хувилбар.</string>
+    <string name="sos_opt_reasons">Яагаад дууссаныг сануул</string>
+    <string name="sos_opt_reasons_sub">Чиний өөрийн үгс, илүү тодорхой өдрөөс.</string>
+    <string name="sos_opt_breathe">Дахин амьсгал</string>
+    <string name="sos_opt_breathe_sub">Дахиад нэг минут, яарахгүйгээр.</string>
+    <string name="sos_opt_human">Хүнтэй ярь</string>
+    <string name="sos_opt_human_sub">Үнэгүй, нууц, яг одоо.</string>
+    <string name="sos_options_footnote">Өөртөө туслах арга, эмчилгээ биш. Энд бичсэн юу ч илгээгдэхгүй.</string>
+    <string name="sos_vault_title">Илгээгээгүй</string>
+    <string name="sos_vault_h1">Бүгдийг хэл. Энд.</string>
+    <string name="sos_vault_lede">Чиний мессеж илгээгдэхгүй. Зүгээр л оршин байх аюулгүй орон зай авна.</string>
+    <string name="sos_vault_restored">%1$s-ны захидал чинь одоо ч энд байна.</string>
+    <string name="sos_vault_start_fresh">Шинээр эхлэх</string>
+    <string name="sos_vault_field_label">Түүнд — хэзээ ч илгээгдэхгүй</string>
+    <string name="sos_vault_placeholder">Байнга эхлээд устгаад байдаг…</string>
+    <string name="sos_vault_private">Зөвхөн чи унших боломжтой · Илгээгээгүй захидлуудаас устга</string>
+    <string name="sos_vault_cta_waiting">Хадгалагдахын тулд нэг мөр бич</string>
+    <string name="sos_vault_cta">Энд үлдээ</string>
+    <string-array name="sos_vault_starters">
+        <item>Би чамд хэзээ ч хэлээгүй</item>
+        <item>Би санаж байна</item>
+        <item>Одоо ч өвдөж байна, учир нь</item>
+        <item>Чамайг мэдээсэй гэж хүсдэг</item>
+    </string-array>
+    <string name="sos_kept_h1">Сайн. Одоо үүнийг бүү илгээ.</string>
+    <string name="sos_kept_body">Чи хариу үйлдлийн оронд завсарлагыг сонгосон. Үүнд хүч хэрэгтэй — энэ нь чухал, өнөөдөр ч, маргааш ч.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">энэ долоо хоногт барьсан хүсэл</item>
+        <item quantity="other">энэ долоо хоногт барьсан хүсэл</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">харилцаагүй өдөр</item>
+        <item quantity="other">харилцаагүй өдөр</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Илгээгээгүй захидлуудад чинь хадгалагдлаа (%1$d) ›</string>
+    <string name="sos_kept_done">Өнөөдрийн хувьд хангалттай</string>
+    <string name="sos_kept_write_another">Дахиад нэгийг бич</string>
+    <string name="sos_kept_write_instead">Бичиж тавьсан нь дээр</string>
+    <string name="sos_letters_title">Илгээгээгүй захидлууд</string>
+    <string name="sos_letters_h1">Үлдээсэн, илгээгээгүй.</string>
+    <string name="sos_letters_lede">Зөвхөн чи уншиж чадна. Аль нэгийг нь устгахын тулд Засах дээр дар.</string>
+    <string name="sos_letters_empty">Одоохондоо юу ч үлдээгээгүй.</string>
+    <string name="sos_sim_title">Яаж дуусах байсан бэ</string>
+    <string name="sos_sim_lede">Өнөө орой яаж өнгөрч болох нэг хувилбар.</string>
+    <string name="sos_sim_frame_label">Загварчлал · юу ч илгээгдэхгүй</string>
+    <string name="sos_sim_frame_a11y">Загварчилсан яриа, юу ч илгээгдэхгүй</string>
+    <string name="sos_sim_q_title">Одоо ч илгээхийг хүсэж байна уу?</string>
+    <string name="sos_sim_q_body">Чи яаж дуусахыг аль хэдийн мэднэ. Өнөө орой үүнийг дахин амсах шаардлагагүй.</string>
+    <string name="sos_sim_keep_unsent">Үгүй — илгээгээгүй үлдээе</string>
+    <string name="sos_sim_talk">Надад хэн нэгэнтэй ярих хэрэгтэй</string>
+    <string name="sos_reasons_title">Яагаад дууссан бэ</string>
+    <string name="sos_reasons_empty_h1">Тодорхой байхад нь бичиж ав.</string>
+    <string name="sos_reasons_empty_lede">Илүү хүнд оройнуудад чи өөрийн шалтгаануудыг эндээс олно.</string>
+    <string name="sos_reasons_h1">Үүнийг чи илүү тодорхой өдөр бичсэн.</string>
+    <string name="sos_reasons_lede">Шархыг нээхийн тулд биш — чамд шалтгаан байсныг санахын тулд.</string>
+    <string name="sos_reasons_written">%1$s-нд бичсэн</string>
+    <string name="sos_reasons_add_more">+ Дараагийн удаад зориулж дахиад нэгийг нэм</string>
+    <string name="sos_reasons_add_first">Эхний шалтгаанаа нэм</string>
+    <string name="sos_reasons_leave">Санаж байна. Ингээд орхиё.</string>
+    <string name="sos_reasons_add_title">Шалтгаан нэмэх</string>
+    <string name="sos_reasons_add_hint">Тодорхой байхад нь бичиж ав. Илүү хүнд оройнуудад эндээс олно.</string>
+    <string name="sos_reasons_add_label">Яагаад дууссаны шалтгаан</string>
+    <string name="sos_reasons_add_placeholder">Мартмааргүй байгаа зүйл бол…</string>
+    <string name="common_see_more">Дэлгэрэнгүй ›</string>
+    <string name="common_see_all">Бүгдийг харах ›</string>
+    <string name="common_change">өөрчлөх</string>
+    <string name="stub_line">Энэ дэлгэцийг дараа нь хийнэ.</string>
+    <string name="goal_distance">зай</string>
+    <string name="goal_clarity">тодорхой байдал</string>
+    <string name="goal_unsure">хараахан мэдэхгүй</string>
+    <string name="goal_distance_title">Би түүнээс зай авахыг хүсэж байна</string>
+    <string name="goal_clarity_title">Буцах эсэх талаар тодорхой байдал хүсэж байна</string>
+    <string name="goal_unsure_title">Үнэнийг хэлэхэд, хараахан мэдэхгүй</string>
+    <string name="goal_distance_detail">Дэмжлэг, харилцаагүй, өнөө оройн даалгаврууд</string>
+    <string name="goal_clarity_detail">Арван дөрвөн өдрийн тодруулах төлөвлөгөө, эхлээд аюулгүй байдлын шалгалт</string>
+    <string name="goal_unsure_detail">Бид өнөө оройг даван гарахаас эхэлнэ</string>
+    <string name="nocontact_title">Харилцаагүй</string>
+    <string name="breathe_title">Амьсгал</string>
+    <string name="roadmap_title">Зам</string>
+    <string name="milestones_title">Чухал үе шатууд</string>
+    <string name="programs_title">Хөтөлбөрүүд</string>
+    <string name="course_title">Сургалт</string>
+    <string name="journal_title">Бодлын тэмдэглэл</string>
+    <string name="patterns_title">Хэв шинж</string>
+    <string name="notifications_title">Мэдэгдэл</string>
+    <string name="mydata_title">Миний өгөгдөл</string>
+    <string name="clarity_title">Тодруулах төлөвлөгөө</string>
+    <string name="later_portrait">Ирээдүйн хайрын чинь хөрөг</string>
+    <string name="later_findwords">Үгсийг ол</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Оройн мэнд, %1$s</string>
+    <string name="home_sub">Өнөөдөр зүгээр л даван гарах нь хангалттай.</string>
+    <string name="home_stage">Үе шат: %1$s</string>
+    <string name="home_programs_active">Идэвхтэй хөтөлбөр: %1$d</string>
+    <string name="home_roadmap_link">Зам ›</string>
+    <string name="home_mood_question">Өнөөдөр зүрх чинь ямар байна?</string>
+    <string name="home_mood_today">Өнөөдөр чиний зүрх</string>
+    <string name="home_mood_change">өөрчлөх</string>
+    <string name="mood_hopeful">Найдвар</string>
+    <string name="mood_calm">Тайван</string>
+    <string name="mood_uncertain">Эргэлзээ</string>
+    <string name="mood_tired">Ядарсан</string>
+    <string name="mood_sad">Гуниг</string>
+    <string name="home_tonight">Өнөө орой</string>
+    <string name="home_all_programs">Бүх хөтөлбөр</string>
+    <string name="home_space_for_you">Чамд зориулсан бага зэрэг орон зай</string>
+    <string name="home_here_when">Бид хэрэгтэй үед чинь энд байна</string>
+    <string name="explore_optional">НЭЭН ИЛРҮҮЛЭХ · СОНГОЛТООР</string>
+    <string name="home_tail">Чи хангалттай.</string>
+    <string name="tool_text_your_ex">Хуучин хосдоо бич</string>
+    <string name="tool_text_your_ex_sub">Зогсоод зөв үгсийг ол</string>
+    <string name="tool_no_contact">Харилцаагүй</string>
+    <string name="tool_no_contact_sub">Дэмжлэгтэйгээр орон зай ав</string>
+    <string name="tool_journal">Бодлын тэмдэглэл</string>
+    <string name="tool_journal_sub">Бодолдоо орон зай өг · CBT</string>
+    <string name="tool_breathe">Амьсгал</string>
+    <string name="tool_breathe_sub">60 секунд, нэг товч</string>
+    <string name="tool_roadmap">Зам</string>
+    <string name="tool_roadmap_sub">Үе шат: Мэдрэх · одоо юу тусалдаг вэ</string>
+    <string name="tool_portrait">Ирээдүйн хайрын чинь хөрөг</string>
+    <string name="tool_portrait_sub">Мөрөөдөхөд зориулсан бага зэрэг орон зай</string>
+    <string name="tool_portrait_sub_plus">Мөрөөдөхөд зориулсан бага зэрэг орон зай · үр дүн нь Plus-ын хэсэг</string>
+    <string name="tool_findwords">Үгсийг ол</string>
+    <string name="tool_findwords_sub">Юу хариулахаа мэдэхгүй байхад</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Тусгал, таамаглал биш</string>
+    <string name="explore_sub">Бүгд энд, чиний хурдаар.</string>
+    <string name="explore_goal_prefix">Зорилгын чинь дагуу эрэмбэлсэн:</string>
+    <string name="explore_your_programs">Чиний хөтөлбөрүүд</string>
+    <string name="explore_tools">Хэрэгслүүд</string>
+    <string name="explore_mind_mood">Оюун ухаан ба сэтгэл санаа</string>
+    <string name="explore_clarity_hidden">Тодруулах төлөвлөгөө чиний зорилготой нуугдсан байна. Үүнийг харахын тулд Чи хэсэгт зорилгоо өөрчил.</string>
+    <string name="explore_tail">Энд юу ч гэрийн даалгавар биш.</string>
+    <string name="program_active">Идэвхтэй</string>
+    <string name="program_done_today">Өнөөдөр хийсэн</string>
+    <string name="program_tonight">Өнөө орой</string>
+    <string name="profile_title">Чи</string>
+    <string name="profile_since">%1$s · %2$s-наас бидэнтэй</string>
+    <string name="profile_stage_line">Одоо мэдрэмж тэргүүлж байна. Энэ бол хамгийн хүнд хэсэг бөгөөд энэ нь өнгөрнө.</string>
+    <string name="profile_goal">Зорилго: %1$s</string>
+    <string name="profile_change_goal">зорилго өөрчлөх</string>
+    <string name="profile_patterns">Чиний хэв шинж</string>
+    <string name="profile_full_report">Бүрэн тайлан ›</string>
+    <string name="profile_days_of_30">Сүүлийн 30-аас харилцаагүй өдөр: %1$d</string>
+    <string name="profile_to_next">Дараагийнх хүртэл: %1$d</string>
+    <string name="profile_courses">Сургалтууд</string>
+    <string name="profile_courses_taken">Үзсэн сургалтууд</string>
+    <string name="profile_saved">Дараа үзэхээр хадгалсан</string>
+    <string name="profile_account">Бүртгэл</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Идэвхтэй · Google Play дээр удирд</string>
+    <string name="profile_plus_inactive">Идэвхгүй · багцуудыг үз</string>
+    <string name="profile_notifications_sub">Чимээгүй цаг 22:00–08:00 · өдөрт нэг</string>
+    <string name="profile_mydata_sub">Экспорт, устгалт, хэрэгсэл бүр юуг хэр удаан хадгалдаг</string>
+    <string name="profile_safety">Тусламжийн эх сурвалж</string>
+    <string name="profile_safety_sub">Хүнтэй ярь · орон нутгийн шугамууд</string>
+    <string name="profile_support">Дэмжлэг</string>
+    <string name="profile_tail">Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="common_continue">Үргэлжлүүлэх</string>
+    <string name="common_n_of_m">%2$d-аас %1$d</string>
+    <string name="nocontact_h1">Чи өөрийн амар амгаланг хамгаалж байна.</string>
+    <string name="nocontact_lede">Өдрүүд хуримтлагдан тоологдоно. Нэг мөч чиний ахицыг арилгахгүй.</string>
+    <string name="nocontact_of_last_30">сүүлийн 30 өдрөөс</string>
+    <string name="nocontact_counter_sub">харилцаагүй · хамгийн урт үргэлжлэл %1$d өдөр · %2$s-наас</string>
+    <string name="nocontact_legend_free">харилцаагүй</string>
+    <string name="nocontact_legend_urge">хүсэл, барьсан</string>
+    <string name="nocontact_legend_contact">харилцаа</string>
+    <string name="nocontact_next">Дараагийнх: %1$d өдөр</string>
+    <string name="nocontact_to_go">дахиад %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — нийт дүнгээс тоологдоно, тасралтгүй цувралаас биш.</string>
+    <string name="nocontact_something_happened">Ямар нэг зүйл болсон уу?</string>
+    <string name="nocontact_had_urge">Надад хүсэл төрсөн</string>
+    <string name="nocontact_had_contact">Би харилцаа үүсгэсэн</string>
+    <string name="nocontact_log_note">Аль нь ч бай зүгээр. Тэмдэглэх нь хүсвэл SOS хэрэгслүүдийг нээнэ. Барьсан хүслүүд чиний талд тоологдоно, хэзээ ч эсрэг биш.</string>
+    <string name="nocontact_what_counts">Юу харилцаанд тооцогдох вэ</string>
+    <string name="nocontact_rule_profile">Түүний профайлыг үзэх</string>
+    <string name="nocontact_rule_note">Түүний профайлыг үзэхийг харилцаа биш, хүсэл гэж тэмдэглэнэ — эхний өдөр чи ингэж сонгосон.</string>
+    <string name="ncs_when_h1">Чиний зай хэзээ эхэлсэн бэ?</string>
+    <string name="ncs_when_lede">Хамгийн сүүлд холбогдсон үе. Ойролцоо байхад болно — тооцоо хуримтлагддаг, секунд хэмжигч биш.</string>
+    <string name="ncs_prev_month">Өмнөх сар</string>
+    <string name="ncs_next_month">Дараагийн сар</string>
+    <string name="ncs_today">Өнөөдөр</string>
+    <string name="ncs_yesterday">Өчигдөр</string>
+    <string name="ncs_week_ago">Долоо хоногийн өмнө</string>
+    <string name="ncs_month_ago">Ойролцоогоор нэг сар</string>
+    <string name="ncs_dont_remember">Санахгүй байна</string>
+    <string name="ncs_rule_h1">Чиний хувьд юу харилцаанд тооцогдох вэ?</string>
+    <string name="ncs_rule_lede">Энэ бол чиний дүрэм. Тэмдэглээгүй бүх зүйл хүсэл гэж бичигдэнэ — чиний талд, хэзээ ч эсрэг биш.</string>
+    <string name="rule_messages">Мессеж</string>
+    <string name="rule_calls">Дуудлага</string>
+    <string name="rule_meeting">Уулзалт</string>
+    <string name="rule_reacting">Түүний нийтлэлд хариу үзүүлэх</string>
+    <string name="rule_profile">Түүний профайлыг үзэх</string>
+    <string name="rule_profile_hint">Ихэнх нь үүнийг хүсэл хэвээр үлдээдэг</string>
+    <string name="ncs_rule_note">Эхний асуултуудаас авсан. Харилцаагүй дэлгэц дээр хүссэн үедээ өөрчилж болно.</string>
+    <string name="ncs_start_counting">Тоолж эхлэх</string>
+    <string name="breathe_h1">Жаран секунд. Нэг товч.</string>
+    <string name="breathe_ready">Бэлэн</string>
+    <string name="breathe_well_done">Сайн байна.</string>
+    <string name="breathe_how_now">Одоо ямар байна?</string>
+    <string name="breathe_left">%1$d с үлдлээ</string>
+    <string name="breathe_start">Эхлэх</string>
+    <string name="breathe_again">Дахин</string>
+    <string name="breathe_skip">Алгасах</string>
+    <string name="breathe_static_version">Хөдөлгөөнгүй хувилбар</string>
+    <string name="breathe_animated_version">Хөдөлгөөнт хувилбар</string>
+    <string name="roadmap_retake">Дахин бөглөх</string>
+    <string name="roadmap_h1">Чи хаана байна, үйл үгээр.</string>
+    <string name="roadmap_lede">Таван төлөв, уралдаан биш. Нэг өдрийн алхам ухрах нь бүрэн хэвийн.</string>
+    <string name="roadmap_here_since">%1$s-наас энд</string>
+    <string name="roadmap_feel_body">Одоо мэдрэмж тэргүүлж байна. Мэдэгдэл, дурсамж, чимээгүй байдал бодит байдлаасаа чанга сонсогддог. Чамд ямар ч буруу зүйл байхгүй — энэ бол хамгийн хүнд хэсэг бөгөөд энэ нь өнгөрнө.</string>
+    <string name="roadmap_what_helps">Одоо юу тусалдаг вэ</string>
+    <string name="roadmap_tonight_task">Өнөө оройн даалгавар · 30 хоногийн төлөвлөгөө ›</string>
+    <string name="roadmap_the_path">Зам</string>
+    <string name="roadmap_now">Одоо</string>
+    <string name="roadmap_next">Дараагийнх</string>
+    <string name="stage_feel">Мэдрэх</string>
+    <string name="stage_feel_sub">Хүслийг даван гарах. Цагийн нэгж нь өнөө орой.</string>
+    <string name="stage_understand">Ойлгох</string>
+    <string name="stage_understand_sub">Хэв шинжийг харах: хэзээ цохидог, өөртөө юу хэлдэг.</string>
+    <string name="stage_rebuild">Дахин босгох</string>
+    <string name="stage_rebuild_sub">Чиний оройнууд, чиний газрууд, чиний хүмүүс — нэг нэгээрээ буцаж ирнэ.</string>
+    <string name="stage_grow">Өсөх</string>
+    <string name="stage_grow_sub">Дараагийн удаад юу хүсэхээ, юуг цаашид хүлээж авахгүйгээ мэдэх.</string>
+    <string name="stage_open">Нээгдэх</string>
+    <string name="stage_open_sub">Шинэ хэн нэгэнд зориулсан орон зай — чиний нөхцлөөр.</string>
+    <string name="stage_feel_line">Одоо мэдрэмж тэргүүлж байна. Энэ бол хамгийн хүнд хэсэг бөгөөд энэ нь өнгөрнө.</string>
+    <string name="stage_understand_line">Чи хэв шинжийг харж эхэлж байна — хэзээ цохидог, өөртөө юу хэлдэг.</string>
+    <string name="stage_rebuild_line">Чиний оройнууд, газрууд, хүмүүс нэг нэгээрээ буцаж ирж байна.</string>
+    <string name="stage_grow_line">Чи дараагийн удаад юу хүсэхээ илүү мэднэ — юуг хүлээж авахгүйгээ ч.</string>
+    <string name="stage_open_line">Шинэ хэн нэгэнд зориулсан орон зай бий, чиний нөхцлөөр, чиний хурдаар.</string>
+    <string name="roadmap_attachment">Хавсралтын өнцгөөс харах нь</string>
+    <string name="roadmap_hypothesis">Таамаглал</string>
+    <string name="roadmap_attachment_body">Чиний хариултууд түгшүүртэй төрөл рүү хандаж байна: чимээгүй болоход чи баталгаа хайдаг. Энэ бол хэв маяг, алдаа биш — мөн аль даалгаврыг эхэлж санал болгохыг тодорхойлдог.</string>
+    <string name="roadmap_how_we_read">Үүнийг бид яаж уншдаг вэ ›</string>
+    <string name="roadmap_talk_human">Хүнтэй ярь ›</string>
+    <string name="milestones_h1">Нийт дүнгээс тоологдоно.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Одоогоор холбоогүй %1$d өдөр. Нэг удаа тэвчихгүй бол тоолол нэг өдөр зогсох ба тэг рүү хэзээ ч буцаахгүй.</item>
+        <item quantity="other">Одоогоор холбоогүй %1$d өдөр. Нэг удаа тэвчихгүй бол тоолол нэг өдөр зогсох ба тэг рүү хэзээ ч буцаахгүй.</item>
+    </plurals>
+    <string name="milestones_next">Дараагийнх: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%2$d-аас %1$d · чиний хэмнэлээр ойролцоогоор %3$d өдөр</item>
+        <item quantity="other">%2$d-аас %1$d · чиний хэмнэлээр ойролцоогоор %3$d өдөр</item>
+    </plurals>
+    <string name="milestones_tail">Ямар ч үе шат хэзээ ч эргүүлж авахгүй.</string>
+    <string-array name="milestone_copy">
+        <item>Аливаа аян ганц сонголтоор эхэлдэг.</item>
+        <item>Өөрийгөө сонгосон бүтэн долоо хоног.</item>
+        <item>Чи үүнийг чадна гэдгээ өөртөө баталж байна.</item>
+        <item>Эдгэрэлдээ зориулсан бүтэн сар.</item>
+        <item>Хариу үйлдлээр биш, тодорхой ухаанаар хариулж сурч байна.</item>
+        <item>Эдгэрэл өдөр тутмын хэсэг болж байна.</item>
+        <item>Цаашдаа илүү бат бөх суурь тавилаа.</item>
+        <item>Тогтвортой байдал чинь үлдэх хүч болон хувирлаа.</item>
+        <item>Өөрийгөө сонгосон нэг жил. Хэр хол явсанаа хар даа.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d өдөр</item>
+        <item quantity="other">%1$d өдөр</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Нийт дүнгээс тоологддог тул энэ үүрд чинийх.</string>
+    <string name="milestone_since_day1">Эхний өдрөөс</string>
+    <string name="milestone_next_line">Дараагийнх: %1$s · чиний хурдаар %2$d өдөр.</string>
+    <string name="milestone_keep_going">Үргэлжлүүл</string>
+    <string name="milestone_share">Хуваалцах (түүний тухай тоогүйгээр)</string>
+    <string name="programs_h1">Өдөрт нэг жижиг даалгавар.</string>
+    <string name="programs_lede">Хөтөлбөр бүр Нүүр хуудсанд нэг даалгавар өгдөг. Даалгавар энд, хөтөлбөрийн дотор эхэлдэг.</string>
+    <string name="programs_active">Идэвхтэй</string>
+    <string name="programs_slots">%2$d-аас %1$d байр</string>
+    <string name="programs_tonight_prefix">Өнөө орой:</string>
+    <string name="programs_paused">Түр зогсоосон</string>
+    <string name="programs_resume">Үргэлжлүүлэх</string>
+    <string name="programs_start">Хөтөлбөр эхлүүлэх</string>
+    <string name="programs_tail">Хамгийн ихдээ гурав. Цөөн байх нь ч бүрэн зүгээр.</string>
+    <string name="pd_why">Яагаад энэ тусалдаг вэ</string>
+    <string name="pd_how">Яаж</string>
+    <string name="pd_start">Эхлэх · %1$d мин</string>
+    <string name="pd_not_tonight">Өнөө орой биш</string>
+    <string name="course_about">Сургалтын тухай</string>
+    <string name="course_steps">Алхмууд</string>
+    <string name="course_continue_step">Үргэлжлүүлэх · алхам %1$d</string>
+    <string name="lesson_done_next">Болсон · дараагийн алхам</string>
+    <string name="ntf_h1">Өдөрт нэг, шөнө хэзээ ч үгүй.</string>
+    <string name="ntf_lede">Энэ бол өгөгдмөл. Цөөн ч байж болно. Бид хэзээ ч „цувралаа алдах гэж байна“ гэж илгээдэггүй — алдах цуврал гэж байхгүй.</string>
+    <string name="ntf_quiet_hours">Чимээгүй цаг</string>
+    <string name="ntf_quiet_sub">Энэ хугацаанд юу ч ирэхгүй — өдрийн даалгавар ч гэсэн</string>
+    <string name="ntf_from">Эхлэх</string>
+    <string name="ntf_until">Дуусах</string>
+    <string name="ntf_quiet_note">Чиний хамгийн хүнд цаг бол 22:00–23:59 — энэ хугацаа үүнийг хамарна. Оргил нь чиний хэв шинжийн тайлангаас.</string>
+    <string name="ntf_what_you_get">Чи юу авах вэ</string>
+    <string name="ntf_task">Өнөө оройн даалгавар</string>
+    <string name="ntf_task_sub">21:30-д нэг мөр · идэвхтэй хөтөлбөрүүдээс чинь</string>
+    <string name="ntf_checkin">Тэмдэглэх сануулга</string>
+    <string name="ntf_checkin_sub">Зөвхөн 20:00 хүртэл аппыг нээгээгүй бол</string>
+    <string name="ntf_milestones">Чухал үе шатууд</string>
+    <string name="ntf_milestones_sub">Хуримтлагдсан үе шатад хүрэхэд</string>
+    <string name="ntf_coach">Дасгалжуулагчийн бодол</string>
+    <string name="ntf_coach_sub">Хэв шинжийн тухай долоо хоног тутмын тэмдэглэл, ням гарагийн өглөө</string>
+    <string name="ntf_offers">Санал</string>
+    <string name="ntf_offers_sub">Plus хөнгөлөлт. Өгөгдмөлөөр унтраалттай.</string>
+    <string name="ntf_cap_note">Хязгаар: өдөрт нэг мэдэгдэл, аль нь эхэлж ирнэ. Чухал үе шатууд хязгаарт тооцогдохгүй.</string>
+    <string name="ntf_tail">Чи бүгдийг унтраасан ч Lovence ажилласаар байна.</string>
+    <string name="md_h1">Бид юуг, хэр удаан хадгалдаг вэ.</string>
+    <string name="md_lede">Доорх бүх зүйл чинийх. Экспортлох, богиносгох эсвэл устгах — хэрэгсэл тус бүрээр эсвэл бүгдийг нэг дор.</string>
+    <string name="md_per_tool">Хэрэгсэл тус бүрээр</string>
+    <string name="md_tool_note">Хэрэгсэл дээр дарж хадгалах хугацааг богиносгох эсвэл цэвэрлэ.</string>
+    <string name="md_tool_journal">Бодлын тэмдэглэл</string>
+    <string name="md_tool_journal_sub">%1$d бичлэг · устгатал чинь хадгалагдана</string>
+    <string name="md_tool_letters">Илгээгээгүй захидлууд (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d захидал · хэнд ч илгээгдээгүй</string>
+    <string name="md_tool_letters_sub_draft">%1$d захидал, 1 ноорог · хэнд ч илгээгдээгүй</string>
+    <string name="md_tool_reasons">Шалтгаанууд (яагаад дууссан)</string>
+    <string name="md_tool_reasons_sub">%1$d шалтгаан · хүнд оройнуудад харагдана</string>
+    <string name="md_tool_screenshots">Ярианы дэлгэцийн зураг (Үгээ олох)</string>
+    <string name="md_tool_screenshots_sub">Боловсруулсны дараа устгагдана</string>
+    <string name="md_tool_palm">Алганы зураг</string>
+    <string name="md_tool_palm_sub">Шинжилсний дараа устгагдана; зөвхөн текст үлдэнэ</string>
+    <string name="md_tool_mood">Сэтгэл санаа ба бүртгэл</string>
+    <string name="md_tool_mood_sub">Эндээс чиний хэв маягийн тайлан гардаг</string>
+    <string name="md_tool_nocontact">Холбоогүй өдрүүдийн бүртгэл</string>
+    <string name="md_tool_nocontact_sub">Өдөр, түлхэц, холбоо — зөвхөн тоо</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d өдөр, %2$d түлхэц, %3$d холбоо — зөвхөн тоо</string>
+    <string name="md_kept_forever">Үүрд</string>
+    <string name="md_kept_not">Хадгалагдахгүй</string>
+    <string name="md_kept_text_only">Зөвхөн текст</string>
+    <string name="md_kept_12_months">12 сар</string>
+    <string name="md_export_subject">Lovence экспорт</string>
+    <string name="cd_d1_title">Бичих түлхэц яагаад ийм хүчтэй байдаг вэ.</string>
+    <string name="cd_d1_sub">Ойлгоход нэг минут · 2 мин</string>
+    <string name="cd_d1_p1">Салсны дараа — эсвэл тодорхойгүй харилцаа дууссаны дараа — тархи чинь дассан анхаарал, мессеж, бяцхан шагналуудаа хүлээсээр байдаг. Тэдгээр нь алга болоход зөрүү нь унасан мэт мэдрэгддэг.</string>
+    <string name="cd_d1_p2">Яг тийм учраас түүний хуудсыг харах, бичихийг хүсэх нь бараг өөрөө өөрийн эрхгүй санагддаг.</string>
+    <string name="cd_d1_p3">Энэ мэдрэмж өнгөрөхийн тулд чи түүний дагуу үйлдэх шаардлагагүй.</string>
+    <string-array name="cd_d1_tags">
+        <item>Намайг санаж байгаа эсэхийг мэдэх</item>
+        <item>Харахаа болих</item>
+        <item>Хэвийн байх</item>
+    </string-array>
+    <string name="cd_d2_title">Дурсамжуудаа байранд нь тавь.</string>
+    <string name="cd_d2_sub">Бодит байдлын шалгалт · нэг нэгээр нь</string>
+    <string name="cd_d2_lede">Тархи чинь сайхан хэсгийг нь дахин тоглуулж, өвдсөнийг нь таслан хаядаг. Дурсамж бүрийг үнэхээр хамаарах газарт нь тавь.</string>
+    <string-array name="cd_memories">
+        <item>Ням гарагийн өглөөнүүд</item>
+        <item>Миний хошигнолд инээдэг байсан нь</item>
+        <item>Хэн нэгний хүн байх</item>
+        <item>Хариу хүлээж өнгөрүүлсэн цагууд</item>
+        <item>\"Чи хэтэрхий их юм\" гэж сонсох</item>
+    </string-array>
+    <string name="cd_d3_title">Хэлмээр байгаа бүхнээ бич.</string>
+    <string name="cd_d3_sub">Тавьж өгөх захидал · илгээгдэхгүй. Мэдрэмжид аюулгүй орон зай өгнө.</string>
+    <string name="cd_d4_title">Дахин хийх байсан нэг мөч.</string>
+    <string name="cd_d4_sub">Өөрийгөө буруутгахын тулд биш. Юуг өөрөөр хийхээ харахын тулд.</string>
+    <string name="cd_d4_ph1">Зургаан мессежийг дараалуулан илгээсэн тэр шөнө…</string>
+    <string name="cd_d4_ph2">Шөнө дунд болохоос өмнө хариу шаардсан нь</string>
+    <string name="cd_d4_ph3">Өвдсөн гэдгээ нэг удаа хэлээд — утсаа тавих</string>
+    <string name="cd_d14_title">1 дэх өдрийн өөртөө бичсэн захидал.</string>
+    <string name="cd_d14_sub">1 дэх өдрийн өөрийгөө юу мэдээсэй гэж хүсэх вэ?</string>
+    <string name="cd_d14_example">Тэр намайг бодсоор байгаа эсэхийг мэдэх</string>
+    <string name="common_tonight">Өнөө орой</string>
+    <string name="common_today">Өнөөдөр</string>
+    <string name="cr_line_respond">Тэр одоо хэрхэн хариулдаг</string>
+    <string name="cr_line_accept_no">Хэрэв үгүй гэвэл</string>
+    <string name="cr_line_reason">Гол шалтгаан</string>
+    <string name="cr_note_respect">Үүнийг хүндэтгэх нь тавьж өгөхийн нэг хэсэг.</string>
+    <string name="cr_note_reaching_out">Холбоо барьж байгаа нь чи.</string>
+    <string name="cr_note_loop">Эхлээд эндээс гарах нь.</string>
+    <string name="cr_note_four_days">Төлөвлөгөөний эхний дөрвөн өдөр яг үүн дээр зарцуулагдана.</string>
+    <string name="cq_q1">Салаад хэр удаж байна вэ?</string>
+    <string-array name="cq_q1_options">
+        <item>Долоо хоног хүрэхгүй</item>
+        <item>1–4 долоо хоног</item>
+        <item>1–3 сар</item>
+        <item>3 сараас дээш</item>
+    </string-array>
+    <string name="cq_q2">Хэн нь дуусгасан бэ?</string>
+    <string-array name="cq_q2_options">
+        <item>Тэр</item>
+        <item>Би</item>
+        <item>Хамтдаа шийдсэн</item>
+        <item>Төвөгтэй</item>
+    </string-array>
+    <string name="cq_q3">Гол шалтгаан нь юу байсан бэ?</string>
+    <string name="cq_q3_sub">Хамгийн түрүүнд санаанд орсон нь.</string>
+    <string-array name="cq_q3_options">
+        <item>Асуудлууд дийлдэхгүй болсон</item>
+        <item>Бидний нэг нь ойр байхаа больсон</item>
+        <item>Итгэлцэл эвдэрсэн</item>
+        <item>Өөр өөр зүйл хүсч байсан</item>
+        <item>Уурандаа дуусгасан</item>
+        <item>Одоо итгэлгүй байна</item>
+        <item>Өөр зүйл</item>
+    </string-array>
+    <string name="cq_q4">Тэр цагаас хойш чиний дотор юу өөрчлөгдсөн бэ?</string>
+    <string name="cq_q4_sub">Тохирох бүхнийг сонго.</string>
+    <string-array name="cq_q4_options">
+        <item>Энэ харилцааг хүссэн хэвээр гэдгээ ойлгосон</item>
+        <item>Санаж байна, гэхдээ буцах эсэхдээ эргэлзэж байна</item>
+        <item>Асуудлуудаа одоо өөрөөр харж байна</item>
+        <item>Өөрийгөө буруутай мэдэрч байна</item>
+        <item>Ихэвчлэн ганцаардаж байна</item>
+        <item>Зөв шийдвэр байсан болов уу гэж бодож байна</item>
+    </string-array>
+    <string name="cq_q5">Салснаас хойш юу болсон бэ?</string>
+    <string-array name="cq_q5_options">
+        <item>Хэд хэдэн удаа бичсэн эсвэл залгасан</item>
+        <item>Дахин нэг боломж гуйсан</item>
+        <item>Эвлэрээд дахин салсан</item>
+        <item>Уулзсан эсвэл хамт байсан</item>
+        <item>Тэр эхэлж холбоо барьсан</item>
+        <item>Тайван яриа өрнүүлсэн</item>
+        <item>Хоёулаа зай барьсан</item>
+        <item>Юу ч болоогүй — холбоо аваагүй</item>
+    </string-array>
+    <string name="cq_q6">Тэр одоо чамд хэрхэн хандаж байна вэ?</string>
+    <string-array name="cq_q6_options">
+        <item>Дулаан, жинхэнэ сонирхолтой</item>
+        <item>Хэвийн — заримдаа тэр эхэлж бичдэг</item>
+        <item>Хариулдаг, гэхдээ би эхэлдэг</item>
+        <item>Хүйтэн эсвэл холуур</item>
+        <item>Намайг үл тоодог</item>
+        <item>Бүү сана гэж хэлсэн</item>
+        <item>Хариулахаа больсон</item>
+        <item>Би өөрөө холбоо барихгүй байхаар шийдсэн</item>
+    </string-array>
+    <string name="cq_q7">Чи одоо юунд найдаж байна вэ?</string>
+    <string-array name="cq_q7_options">
+        <item>Харилцаагаа эргүүлж авах</item>
+        <item>Тайван яриа</item>
+        <item>Уучлал гуйх</item>
+        <item>Боломж байгаа эсэхийг мэдэх</item>
+        <item>Дуусгавар болгох</item>
+        <item>Энэ тухай бодохоо болих</item>
+    </string-array>
+    <string name="cq_q8">Хэрэв тэр буцахыг хүсэхгүй гэвэл — чи хүлээж авч чадах уу?</string>
+    <string name="cq_q8_sub">Үнэнээр хариул. Энэ нь бидний зөвлөхийг өөрчилнө.</string>
+    <string-array name="cq_q8_options">
+        <item>Тийм, өвдсөн ч гэсэн</item>
+        <item>Чадна гэж бодож байна, гэхдээ хэцүү</item>
+        <item>Итгэлгүй байна</item>
+        <item>Үгүй, би оролдсоор байх болно</item>
+    </string-array>
+    <string name="cq_q9">Энэ эрүүл байхын тулд юу өөрчлөгдөх ёстой вэ?</string>
+    <string name="cq_q9_sub">Өөрийнхөө үгээр.</string>
+    <string name="cdf_day_eyebrow">%1$d дэх өдөр · %2$s</string>
+    <string name="cdf_commitment_line">%1$s үед би %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1–4 дэх өдөр · Давталтыг таслах.</item>
+        <item>5–9 дэх өдөр · Тодорхой харах.</item>
+        <item>10–14 дэх өдөр · Сонгох.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Харж байх хугацаанд холбоо барихгүй. Жинхэнэ салалтыг нүүр тулан харж, өөрийн хувийг хүлээн зөвшөөрөх.</item>
+        <item>Бодит байдлын шалгалт, харилцан байдал, чиний зорилго.</item>
+        <item>Чимээгүй байдлыг тэвчих, хүссэн хэвээр бол нэг мессеж, хариуны араас хөөхгүй байх.</item>
+    </string-array>
+    <string name="cl_phase_break">Давталтыг таслах.</string>
+    <string name="cl_phase_see">Тодорхой харах.</string>
+    <string name="cl_phase_choose">Сонгох.</string>
+    <string-array name="cl_yes_no">
+        <item>Тийм</item>
+        <item>Үгүй</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Тийм</item>
+        <item>Итгэлгүй байна</item>
+        <item>Үгүй</item>
+    </string-array>
+    <string name="cl_d1_title">Холбоо барих давталтыг тасал</string>
+    <string name="cl_d1_sub">Бичих түлхэц яагаад ийм хүчтэй байдаг вэ</string>
+    <string name="cl_d2_title">Жинхэнэ салалтыг нүүр тулан хар</string>
+    <string name="cl_d3_title">Хайр уу, айдас уу?</string>
+    <string name="cl_d4_title">Өөрийн хувийг хүлээн зөвшөөр</string>
+    <string name="cl_d5_title">Хил хязгаарыг хүндэтгэ</string>
+    <string name="cl_d5_q1">Тэр зай гуйсан уу, эсвэл бүү бич гэсэн үү?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Тийм</item>
+        <item>Үгүй</item>
+        <item>Итгэлгүй байна</item>
+    </string-array>
+    <string name="cl_d5_q2">Чамайг одоо хориглосон уу?</string>
+    <string name="cl_d5_q3">Тэр харилцаа дууссан гэж тодорхой хэлсэн үү?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Тийм</item>
+        <item>Үгүй</item>
+        <item>Тодорхойгүй байсан</item>
+    </string-array>
+    <string name="cl_d5_insight">Түгшүүр баталгаа хүсдэг.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Татгалзал ба тодорхойгүй байдал нь татгалзалд мэдрэмтгий болгож, хариу нь яаралтай хэрэгтэй мэт санагдуулдаг.</item>
+        <item>Тархи чинь \"Би бас нэг зүйлийг тайлбарлаж чадвал…\" гэж хэлж магадгүй.</item>
+        <item>Гэвч дахиад нэг мессеж харилцан сонирхлыг бий болгохгүй. Хил хязгаар бол шийдэх ёстой асуудал биш.</item>
+    </string-array>
+    <string name="cl_d5_done">5 дэх өдөр дууслаа</string>
+    <string name="cl_d5_done_body">Хил хаана байгааг мэдэх нь түүнийг хүндэтгэх эхний алхам.</string>
+    <string name="cl_d6_title">Өөрчлөлтийг бодитой болго</string>
+    <string name="cl_d6_insight">\"Би өөрчлөгдөнө\" гэдэг нь төлөвлөгөө биш.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Жинхэнэ өөрчлөлт тодорхой байдаг.</item>
+        <item>Огт өөр хүн болно гэж амлахын оронд, ижил нөхцөл дахин үүсэхэд яг юу хийхээ шийд.</item>
+    </string-array>
+    <string name="cl_d6_done">6 дахь өдөр дууслаа</string>
+    <string name="cl_d6_done_body">\"Би өөрчлөгдөнө\"-г үнэхээр өөрөөр хийж болох зүйл болголоо.</string>
+    <string name="cl_d7_title">Чиний анхны бодит байдлын шалгалт</string>
+    <string name="cl_d7_q1">Чи үнэхээр яг энэ харилцааг эргүүлж авахыг хүсч байна уу?</string>
+    <string name="cl_d7_q2">Ятгахыг оролдолгүйгээр \"үгүй\"-г хүлээж авч чадах уу?</string>
+    <string name="cl_d7_insight">Зай бол санагдуулах арга заль биш.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Холбоогоо түр зогсоох нь мэдрэмжүүдэд тогтох цаг өгч, харилцааг илүү тодорхой харах боломж олгодог.</item>
+        <item>Зорилго нь \"Би түүнийг яаж буцааж авах вэ?\" биш.</item>
+        <item>Харин \"Би дараагийн шийдвэрээ сандралгүйгээр гаргаж чадах уу?\"</item>
+    </string-array>
+    <string name="cl_d7_done">7 дахь өдөр дууслаа</string>
+    <string name="cl_d7_done_body">Долоо хоног өнгөрлөө — найдаж байгаагаа биш, үнэхээр юу өөрчлөгдсөнийг харж байна.</string>
+    <string name="cl_d8_title">Харилцан байдлыг хай</string>
+    <string name="cl_d8_q1">Салснаас хойш тэр…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Эхэлж холбоо барьсан</item>
+        <item>Миний амьдралын талаар асуусан</item>
+        <item>Яриаг үргэлжлүүлсэн</item>
+        <item>Уулзахыг санал болгосон</item>
+        <item>Дулаан хариулсан</item>
+        <item>Товч хариулсан</item>
+        <item>Намайг үл тоосон</item>
+        <item>Бүү холбоо бари гэсэн</item>
+    </string-array>
+    <string name="cl_d8_insight">Найдвар бол мэдрэмж. Харилцан байдал бол зан үйл.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Энэ нь тодорхойгүй харилцааны дараа ялангуяа үнэн — яг тодорхойгүй байдал нь холбоог ер бусын хүчтэй болгодог.</item>
+        <item>\"Тэр нууцаар намайг хайрласан хэвээр юү?\" гэж асуухын оронд\nхар: хэн нь эхэлдэг вэ? Хэн нь асуудаг вэ? Хэн нь санал болгодог вэ? Хэн нь холбоог амьд байлгадаг вэ?</item>
+        <item>Харилцан сонирхол эрт орой хэзээ нэгэн цагт зан үйлээр илэрдэг.</item>
+    </string-array>
+    <string name="cl_d8_done">8 дахь өдөр дууслаа</string>
+    <string name="cl_d8_done_body">Найдвараас хариу зохиохын оронд зан үйлийг уншиж сурч байна.</string>
+    <string name="cl_d9_title">Зорилгоо шалга</string>
+    <string name="cl_d9_q1">Чи яагаад бичихийг хүсэж байна вэ?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Дахин холбогдохыг хүсэж байна</item>
+        <item>Уучлал гуймаар байна</item>
+        <item>Дуусгавар хэрэгтэй байна</item>
+        <item>Намайг санаж байгаа эсэхийг мэдмээр байна</item>
+        <item>Дахин нэг боломж хүсэж байна</item>
+        <item>Тэр эхэлж холбоо барьсан</item>
+    </string-array>
+    <string name="cl_d9_q2">Уншсаны дараа тэр юу мэдрээсэй гэж хүсэж байна вэ?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Хариулахад аюулгүй</item>
+        <item>Сонирхож байгаа</item>
+        <item>Хайрлагдсан</item>
+        <item>Буруутай</item>
+        <item>Намайг алдахаас айсан</item>
+        <item>Ойлгогдсон</item>
+    </string-array>
+    <string name="cl_d9_q3">Тэр уншчихаад хэзээ ч хариулахгүй бол чи хэвийн байх уу?</string>
+    <string name="cl_d9_insight">Мессеж тайван санагдаж байсан ч дарамт учруулж болно.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Дарамт нь гэм буруу, сэтгэл хөдлөлийн наймаа, эсвэл өөрийн мэдрэмжийн төлөө бусдыг хариуцлагатай болгохоор дамжин ирж болно.</item>
+        <item>Аюулгүй хандалт нэг л боломжид орон зай үлдээдэг: тэр буцахгүй байхыг сонгож болно.</item>
+    </string-array>
+    <string name="cl_d9_done">9 дэх өдөр дууслаа</string>
+    <string name="cl_d9_done_body">Одоо зорилгоо шалгах нь илгээсэн зүйлдээ бага харамсана гэсэн үг.</string>
+    <string name="cl_d10_title">Чимээгүй байдлыг тэвч</string>
+    <string name="cl_d10_timer">90 секундын турш юу ч бүү хий.</string>
+    <string name="cl_d10_timer_sub">Таагүй мэдрэмжийг засахгүйгээр байлга.</string>
+    <string name="cl_d10_q1">Таагүй мэдрэмжийг хаана хамгийн хүчтэй мэдэрч байна вэ?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Цээж</item>
+        <item>Гэдэс</item>
+        <item>Хоолой</item>
+        <item>Хаа сайгүй</item>
+        <item>Итгэлгүй байна</item>
+    </string-array>
+    <string name="cl_d10_q2">Бичихгүйгээр түлхэцийг давахад юу тусалдаг вэ?</string>
+    <string name="cl_d10_q2_sub">Үнэхээр хийх зүйлээ сонго.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Утсаа хойш тавих</item>
+        <item>Алхаж гарах</item>
+        <item>Хөгжим тавих</item>
+        <item>Оронд нь найздаа бичих</item>
+        <item>\"Илгээгээгүй\" рүү бичих</item>
+        <item>SOS нээх</item>
+        <item>Шүршүүрт орох</item>
+        <item>Дахин шалгалгүй унтах</item>
+    </string-array>
+    <string name="cl_d10_insight">Чимээгүй байдал мэдээллийн хоосон зай үлдээдэг. Тархи хоосон зайг үзэн яддаг.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Сэтгэл хөдлөлийн хувьд чухал хүн хариулахгүй байхад тодорхойгүй байдал нь ширтэх бодлыг өдөөдөг — дахин дахин шалгах, задлан шинжлэх, тайлбар зохиох.</item>
+        <item>Дахиад нэг хариу түгшүүрийг зөвхөн богино хугацаанд намдаадаг.</item>
+        <item>Мэдэхгүй байхыг тэвчиж сурах нь хяналтыг чамд буцааж өгдөг.</item>
+    </string-array>
+    <string name="cl_d10_done">10 дахь өдөр дууслаа</string>
+    <string name="cl_d10_done_body">Дахиад нэг хариу шаардалгүйгээр чимээгүй байдлыг даван туулсан.</string>
+    <string name="cl_d11_title">Чи бэлэн үү?</string>
+    <string name="cl_d11_q1">Тэр бүү холбоо бари гэж хэлсэн үү?</string>
+    <string name="cl_d11_q2">Чамайг хориглосон уу?</string>
+    <string name="cl_d11_q3">Ямар ч хариу ирэхгүй байхыг хүлээж авч чадах уу?</string>
+    <string name="cl_d11_q4">Шууд \"үгүй\"-г хүлээж авч чадах уу?</string>
+    <string name="cl_d11_q5">Нэг мессежийн дараа зогсож чадах уу?</string>
+    <string name="cl_d11_q6">Чи холбогдохын тулд бичиж байна уу — эсвэл түгшүүрээ намдаахын тулд уу?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Холбогдохын тулд</item>
+        <item>Голдуу өөртөө дээрдэхийн тулд</item>
+        <item>Итгэлгүй байна</item>
+    </string-array>
+    <string name="cl_d11_insight">Бэлэн байна гэдэг нь айхгүй байна гэсэн үг биш.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Энэ нь тодорхой нэг хариу шаардалгүйгээр бичиж чадна гэсэн үг.</item>
+        <item>Дахин холбогдоход хоёр хүн хэрэгтэй бөгөөд хоёулаа чөлөөтэй сонгох чадвартай байх ёстой.</item>
+    </string-array>
+    <string name="cl_d11_done">11 дэх өдөр дууслаа</string>
+    <string name="cl_d11_done_body">Одоо чи бичихэд бэлэн эсэхээ үнэнээр мэдэж байна.</string>
+    <string name="cl_d12_title">Нэг мессеж. Тэгээд болоо.</string>
+    <string name="cl_d12_sub">Зөвхөн 1–11 дэх өдөр тийм гэсээр байвал</string>
+    <string name="cl_d12_done">12 дахь өдөр дууслаа</string>
+    <string name="cl_d12_done_body">Энэ өдөр хэрхэн өнгөрсөн ч чиний хувь дууслаа.</string>
+    <string name="cl_d13_title">Хариуны араас бүү хөө</string>
+    <string name="cl_d13_q1">Юу болсон бэ?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Дулаан хариулсан</item>
+        <item>Саармаг хариулсан</item>
+        <item>Хүйтэн хариулсан</item>
+        <item>Холбоо барихыг хүсэхгүй гэсэн</item>
+        <item>Хариулаагүй</item>
+    </string-array>
+    <string name="cl_d13_insight">Тархи чинь дохиог хариу болгохыг хүсдэг.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Салсны дараа — ялангуяа тодорхойгүй харилцааны дараа — бяцхан дохио байгаагаасаа хамаагүй том санагддаг.</item>
+        <item>Яагаад ийм удсан бэ? Яагаад тэр эможи вэ? Яагаад миний тухай юу ч асуугаагүй вэ?</item>
+        <item>Энэ бол тодорхойгүй байдлыг арилгахыг хүссэн тархи. Дохио биш, хэв маягийг хай.</item>
+    </string-array>
+    <string name="cl_d13_done">13 дахь өдөр дууслаа</string>
+    <string name="cl_d13_done_body">Илүү тодорхой хариуны араас хөөхийн оронд нөхцөл байдлыг уншсан.</string>
+    <string name="cl_d14_title">Дараа нь юу болохыг сонго</string>
+    <string name="clr_d3_fear_title">Алдахаас айх айдас</string>
+    <string name="clr_d3_fear_p1">Чамайг татаж байгаа зүйл түүнд хандсан хайраас илүүтэй, тавьж өгөх нь юу гэсэн үг болох айдас шиг байна — ганцаараа үлдэх, дахин эхлэх, эсвэл төсөөлж байсан ирээдүйгээ алдах.</string>
+    <string name="clr_d3_love_title">Сэтгэл хөдлөлийн холбоо</string>
+    <string name="clr_d3_love_p1">Үүнийг эргүүлж авахыг хүсэх шалтгаанд жинхэнэ хайр, холбоо байна — гэхдээ холбоо нь аюул заналд өртөх үедээ ихэвчлэн хүчирхэгждэг тул зөвхөн холбоо биш, харилцаа өөрөө ажиллаж байсан эсэхийг харах нь зүйтэй.</string>
+    <string name="clr_d3_mixed_title">Хайр ба айдас холилдсон</string>
+    <string name="clr_d3_mixed_p1">Одоо хоёулаа ойролцоогоор ижил хүчтэй татаж байна — жинхэнэ хайр ба алдах нь юу гэсэн үг болох айдас. Дараагийн өдрүүд үүнийг салгахад зориулагдана.</string>
+    <string name="clr_d5_clear_title">Түүний хил хязгаар тодорхой.</string>
+    <string name="clr_d5_clear_p1">Дахин бичих нь ойртолт авчрахгүй. Одоогийн хүндэтгэлтэй алхам бол түүнд зай өгөх.</string>
+    <string name="clr_d5_open_title">Холбоо барихыг шууд хориглоогүй.</string>
+    <string name="clr_d5_open_p1">Энэ нь одоо бичих ёстой гэсэн үг биш. Энэ нь хоёуланд чинь эрүүл эсэхийг шийдэх цаг чамд бий.</string>
+    <string name="clr_d8_strong_title">Харилцан байдлын тодорхой шинж</string>
+    <string name="clr_d8_strong_p1">Энэ нь зөвхөн үгэнд биш, зан үйлд харагдана — тэр эхэлдэг, асуудаг, оролцдог.</string>
+    <string name="clr_d8_low_title">Одоогоор харилцан байдал бага</string>
+    <string name="clr_d8_low_p1">Одоо харж байгаа зүйл чинь харилцан сонирхол мэт харагдахгүй байна — энэ бол мэдээлэл, чиний тухай дүгнэлт биш.</string>
+    <string name="clr_d8_mixed_title">Холимог дохио</string>
+    <string name="clr_d8_mixed_p1">Бага зэрэг оролцоо бий, гэхдээ тодорхой харилцан байдал гэж унших хангалттай тогтвортой биш.</string>
+    <string name="clr_d9_pressure_title">Мессеж түүний шийдвэрийг өөрчилнө гэж найдаж байж магадгүй.</string>
+    <string name="clr_d9_pressure_p1">Юу ч бичихээсээ өмнө үүнийг анзаарах нь зүйтэй — ятгах ёстой мессеж ховорхон аюулгүй мэдрэгддэг.</string>
+    <string name="clr_d9_connection_title">Чи холбоо хайж байна.</string>
+    <string name="clr_d9_connection_p1">Энэ бол ихэнхээс илүү эрүүл эхлэл.</string>
+    <string name="clr_d9_reassurance_title">Магадгүй чи тайтгарал хайсаар байна.</string>
+    <string name="clr_d9_reassurance_p1">Салсны дараа энэ хэвийн — зүгээр л одоо чамд үнэхээр юу хэрэгтэй байгаа талаар өөртөө үнэнч бай.</string>
+    <string name="clr_d11_ready_title">Чи хүндэтгэлтэй хандалтад бэлэн байж магадгүй.</string>
+    <string name="clr_d11_ready_p1">Бэлэн байна гэдэг нь айхгүй байна гэсэн үг биш — тодорхой хариу шаардалгүйгээр бичиж чадна гэсэн үг.</string>
+    <string name="clr_d11_notready_title">Чи бичихэд хараахан бэлэн биш.</string>
+    <string name="clr_d11_notready_boundary">Тэр зай гуйсан эсвэл чамайг хориглосон — энэ бол тодорхой дохио, тойрч гарах саад биш.</string>
+    <string name="clr_d11_notready_silence">Чимээгүй байдал чамд засах ёстой зүйл мэт санагдсаар байна.</string>
+    <string name="clr_d12_hold_title">Илгээхгүй байх нь бас сонголт</string>
+    <string name="clr_d12_hold_boundary">Одоо холбоо барихыг хүсээгүй тодорхой шинж байна. Мессеж нь ойртолт биш — аль хэдийн тавигдсан хилийг давах болно.</string>
+    <string name="clr_d12_hold_notready">Чи ямар ч хариуд бүрэн бэлэн биш. Үүнээс өмнө илгээх нь ихэвчлэн тодорхой байдал биш, илүү их түгшүүр авчирдаг.</string>
+    <string name="clr_d12_hold_p2">Зөв мөчийг хүлээх нь зайлсхийх биш. Өөрийн түгшүүрээ намдаахын тулд илгээсэн мессеж нөгөө талдаа ховорхон тайван мэдрэгддэг.</string>
+    <string name="clr_d12_send_title">Нэг мессеж. Тэгээд болоо.</string>
+    <string name="clr_d12_send_p1">Нэг мессеж илгээ. Дараа нь шууд бүү залга. Өөр тайлбар бүү илгээ. Яагаад хариулаагүйг бүү асуу. Сонгоход орон зай үлдээ.</string>
+    <string name="clr_d12_msg_apology">Сайн уу, [Нэр]. Болсон явдлын талаар бодсон, чамайг гомдоосныг ойлгож байна. Би хариу хүлээхгүй, дарамт үзүүлэхийг ч хүсэхгүй. Зүгээр л үнэнээсээ уучлал гуйж, өөрийн хувийг хүлээн зөвшөөрөхийг хүссэн юм.</string>
+    <string name="clr_d12_msg_they_first">Сайн уу. Бичсэнд баярлалаа. Чамаас сонсоход таатай байна. Би ч бас бодох цагтай болсон, тайван ярилцахад нээлттэй байна — дарамтгүй, яаралгүй.</string>
+    <string name="clr_d12_msg_default">Сайн уу, [Нэр]. Болсон явдлын талаар, тэр дотор миний хувь юу байсан талаар бодох цаг гаргасан. Би дарамт үзүүлэхийг хүсэхгүй, шийдвэрийг чинь өөрчлөхийг ч хүсэхгүй. Хэзээ нэгэн цагт ярилцахыг хүсвэл би нээлттэй. Үгүй бол ойлгож, хүндэтгэнэ.</string>
+    <string name="clr_d12_send_p3">Мессеж илгээнэ гэдэг нь дараа юу болохыг хянах эрхээ тавьж өгнө гэсэн үг. Илгээмэгц чиний хувь дуусна.</string>
+    <string name="clr_d13_warm_title">Тэр холбоонд хариулж байна.</string>
+    <string name="clr_d13_warm_p1">Харилцааны тухай ярианд шууд бүү үсрээрэй.</string>
+    <string name="clr_d13_neutral_title">Тэр хариулсан ч санаа нь тодорхойгүй хэвээр.</string>
+    <string name="clr_d13_neutral_p1">Илүү ойртохыг оролдохын оронд түүний хэмнэлийг дага.</string>
+    <string name="clr_d13_cold_title">Хариу нь түүнд илүү их зай хэрэгтэйг хэлж байна.</string>
+    <string name="clr_d13_cold_p1">Хүйтэн хариуг дулаан болгохыг бүү оролд.</string>
+    <string name="clr_d13_no_title">Тэр тодорхой хариу өгсөн.</string>
+    <string name="clr_d13_no_p1">Түүнийг хүндэтгэх нь дараагийн алхам.</string>
+    <string name="clr_d13_silence_title">Чимээгүй байдал бас мэдээлэл.</string>
+    <string name="clr_d13_silence_p1">Тодорхой байдлыг шахахын тулд дахиад мессеж бүү илгээ.</string>
+    <string name="clr_d14_warm_title">Удаан яв</string>
+    <string name="clr_d14_warm_p1">Харилцан сонирхлын шинж байна. Хуучин харилцаандаа бүү яараарай. Илүү эрүүл зүйл ургаж чадах эсэхийг үйлдэл харуулаг.</string>
+    <string name="clr_d14_warm_cta">Болгоомжтой үргэлжлүүл</string>
+    <string name="clr_d14_neutral_title">Үйлдэл тодорхой байдлыг авчраг</string>
+    <string name="clr_d14_neutral_p1">Холбоо нь тодорхойгүй хэвээр. Түүний хэмнэлийг дага, харилцааны тухай яриаг бүү яараарай.</string>
+    <string name="clr_d14_neutral_cta">Цаг өг</string>
+    <string name="clr_d14_cold_title">Зай гарга</string>
+    <string name="clr_d14_cold_p1">Хариу нь одоо ойртолт байхгүйг хэлж байна. Чи хэнийг ч ятгах шаардлагагүй.</string>
+    <string name="clr_d14_cold_cta">Хойш суу</string>
+    <string name="clr_d14_no_title">Хариуг хүндэтгэ</string>
+    <string name="clr_d14_no_p1">Найдаж байсан хариу биш ч тодорхой байдал олдлоо. Дахин холбоо бүү бари.</string>
+    <string name="clr_d14_no_cta">Цааш яв</string>
+    <string name="clr_d14_silence_title">2 дахь мессежийг бүү илгээ</string>
+    <string name="clr_d14_silence_p1">Хариу байхгүй нь бас мэдээлэл. Өөр хариу хайхын оронд 10 дахь өдөр бичсэн төлөвлөгөөндөө буц.</string>
+    <string name="clr_d14_silence_cta">Төлөвлөгөөгөө нээх</string>
+    <string-array name="je_triggers">
+        <item>Түүнийг харсан</item>
+        <item>Тэр бичсэн</item>
+        <item>Ганцаардсан</item>
+        <item>Хуудсыг нь шалгасан</item>
+        <item>Өөр зүйл</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Ганцаардсан</item>
+        <item>Түгшсэн</item>
+        <item>Гунигтай</item>
+        <item>Уурласан</item>
+        <item>Найдвартай</item>
+        <item>Эмтэрсэн</item>
+    </string-array>
+    <string name="je_situation_placeholder">Шөнө дунд түүнийг онлайн байхыг харсан…</string>
+    <string name="je_thought_placeholder">Тэр өөр хүнтэй ярьж байна.</string>
+    <string name="safety_detail_us_988">988 руу залга эсвэл бич · 24/7 · англи, испани</string>
+    <string name="safety_detail_us_ctl">741741 руу HOME гэж бич · сургагдсан зөвлөх хариулна</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 88788 руу START гэж бич · хэрэв түүнтэй аюулгүй биш бол</string>
+    <string name="safety_detail_ca_988">988 руу залга эсвэл бич · 24/7 · англи, франц</string>
+    <string name="safety_detail_gb_samaritans">116 123 руу залга · үнэгүй, 24/7</string>
+    <string name="safety_detail_gb_shout">85258 руу SHOUT гэж бич · үнэгүй, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · үнэгүй, 24/7</string>
+    <string name="safety_detail_ie_samaritans">116 123 руу залга · үнэгүй, 24/7</string>
+    <string name="safety_detail_ie_text">50808 руу HELLO гэж бич · үнэгүй, 24/7</string>
+    <string name="safety_detail_au_lifeline">13 11 14 руу залга · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · гэр бүлийн болон бэлгийн хүчирхийлэл</string>
+    <string name="safety_detail_nz_1737">1737 руу залга эсвэл бич · үнэгүй, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · үнэгүй, 24/7</string>
+    <string name="md_coach">Дасгалжуулагч</string>
+    <string name="md_coach_body">Дасгалжуулагчийн санах ой зөвхөн дээр жагсаасан зүйлсээс бүрддэг. Юу ч зарагддаггүй. Хариултуудыг бидний AI нийлүүлэгчид бичдэг бөгөөд тэд чиний үгсийг загвараа сургахад ашигладаггүй.</string>
+    <string name="md_how_ai_works">AI яаж ажилладаг вэ ›</string>
+    <string name="md_actions">Үйлдлүүд</string>
+    <string name="md_export">Бүгдийг экспортлох</string>
+    <string name="md_export_sub">Уншигдах файл, хэдэн минутын дараа и-мэйл рүү чинь</string>
+    <string name="md_delete_all">Миний бүх өгөгдлийг устгах</string>
+    <string name="md_delete_all_sub">Бүртгэлийг ч бас. Хоёр удаа асууна. Буцаах боломжгүй.</string>
+    <string name="md_privacy">Нууцлалын бодлого · %1$s-нд шинэчилсэн</string>
+    <string name="md_read">Унших ›</string>
+    <string name="safety_quick_exit">Хурдан гарах</string>
+    <string name="safety_h1">Өнөө орой үүнийг ганцаараа үүрэх шаардлагагүй.</string>
+    <string name="safety_lede">Lovence бол өөртөө туслах арга, эмчилгээ биш. Эдгээр хүмүүс бодитой, үнэгүй, сэрүүн байна.</string>
+    <string name="safety_right_now">Яг одоо · %1$s</string>
+    <string name="safety_text">Бичих</string>
+    <string name="safety_call">Залгах</string>
+    <string name="safety_danger">Хэрэв шууд аюулд байгаа бол %1$s руу залга.</string>
+    <string name="safety_danger_local">Хэрэв шууд аюулд байгаа бол орон нутгийн яаралтай дугаар руу залга.</string>
+    <string name="safety_right_now_anywhere">Яг одоо</string>
+    <string name="safety_directory">Тусламжийн шугам ол</string>
+    <string name="safety_directory_sub">Үнэгүй, нууц шугамуудын дэлхийн лавлах · findahelpline.com</string>
+    <string name="safety_open">Нээх</string>
+    <string name="safety_choose_country">Улс сонго</string>
+    <string name="safety_other_country">Өөр газар</string>
+    <string name="safety_friend_draft">Сайн уу — өнөө орой хүнд байна. Боломжтой үедээ залгаж эсвэл бичиж чадах уу?</string>
+    <string name="safety_change_country">Энд биш үү? Улсаа солих ›</string>
+    <string name="safety_someone">Чамайг мэддэг хэн нэгэн</string>
+    <string name="safety_text_friend">Найздаа бич</string>
+    <string name="safety_text_friend_sub">Бид нэг чин сэтгэлийн мөр бэлдэнэ — чи илгээнэ, эсвэл үгүй</string>
+    <string name="safety_therapist">Сэтгэл засалч ол</string>
+    <string name="safety_therapist_sub">Лавлахууд, уян хатан төлбөртэй сонголтууд</string>
+    <string name="safety_breathe">Надтай хамт нэг минут амьсгал</string>
+    <string name="journal_h1">Бодолдоо орон зай гарга.</string>
+    <string name="journal_lede">Нөхцөл байдал → бодол → мэдрэмж → дахин томьёолол. Ойролцоогоор гурван минут, бас санадаг.</string>
+    <string name="journal_lede_empty">Нөхцөл байдал → бодол → мэдрэмж → дахин томьёолол. Ойролцоогоор гурван минут.</string>
+    <string name="journal_whats_on_mind">Яг одоо юу бодож байна?</string>
+    <string name="journal_new_entry">Шинэ бичлэг</string>
+    <string name="journal_coach_note">Дасгалжуулагч үүнийг өмнө бичсэн зүйлтэй чинь холбоно — юу ч бүртгэлээс чинь гарахгүй.</string>
+    <string name="journal_this_week">Энэ долоо хоногт</string>
+    <string name="journal_n_entries">Бичлэг: %1$d</string>
+    <string name="journal_entries">Бичлэгүүд</string>
+    <string name="journal_all_n">Бүгд %1$d ›</string>
+    <string name="journal_thought_label">Бодол:</string>
+    <string name="journal_reframe_label">Дахин томьёолол:</string>
+    <string name="journal_empty_h">Энд одоохондоо юу ч байхгүй — яг л тэр нь гол санаа.</string>
+    <string name="journal_empty_sub">Эхний бичлэг ихэвчлэн оройн хамгийн чанга бодол байдаг. Хэв шинж гурав дөрвөн бичлэгийн дараа харагддаг.</string>
+    <string name="journal_private_lead">Өгөгдмөл байдлаар хувийн.</string>
+    <string name="journal_private_body">Бичлэгүүд чиний бүртгэлд үлддэг; дасгалжуулагч зөвхөн тусгахын тулд уншдаг. Юуг ч, хэзээ ч Миний өгөгдөл хэсэгт устга.</string>
+    <string name="journal_write_first">Эхнийхээ бич</string>
+    <string name="journal_not_now_breathe">Одоо биш — зүгээр л амьсгал</string>
+    <string name="je_step1">1 · Нөхцөл байдал</string>
+    <string name="je_step2">2 · Бодол</string>
+    <string name="je_step3">3 · Мэдрэмж</string>
+    <string name="je_step4">4 · Дахин томьёолол</string>
+    <string name="je_step5">5 · Эргэцүүлэл</string>
+    <string name="je_saved">Хадгалагдсан</string>
+    <string name="je_t1">Юу болсон бэ?</string>
+    <string name="je_t2">Толгойд чинь юу орж ирсэн бэ?</string>
+    <string name="je_t3">Ямар мэдрэмж байсан бэ?</string>
+    <string name="je_t4">Тэр бодлыг дахин харцгаая.</string>
+    <string name="je_t5">Чиний анзаараагүй байж магадгүй зүйл.</string>
+    <string name="je_t6">Үлдээсэн.</string>
+    <string name="je_s1">Нэг мөр хангалттай.</string>
+    <string name="je_s2">Эхний бодол, засваргүй. Шударга байх шаардлагагүй.</string>
+    <string name="je_s3">Тохирохыг нь сонго. Хүчийг гулсуураар тохируул.</string>
+    <string name="je_s4">Дасгалжуулагч хэв шинжийг нэрлэнэ. Чи илүү үнэн хувилбарыг бичнэ.</string>
+    <string name="je_s6">Бичлэг 24. Бичлэгүүд хэсгээс хэзээ ч олж болно.</string>
+    <string name="je_or_your_words">Эсвэл өөрийн үгээр</string>
+    <string name="je_consent_lead">Чиний бүртгэлд үлдэнэ.</string>
+    <string name="je_consent_body">Дасгалжуулагч үүнийг тусгахын тулд уншдаг — хэнтэй ч хуваалцахгүй, бичлэг бүрийг Миний өгөгдөл хэсэгт устгаж болно.</string>
+    <string name="je_raw_hint">Түүхий хувилбар эелдэгээс илүү тусалдаг.</string>
+    <string name="je_how_strong">Хэр хүчтэй, яг одоо</string>
+    <string name="je_barely">арай ядан</string>
+    <string name="je_n_of_10">10-аас %1$d</string>
+    <string name="je_all_of_me">бүх биеэрээ</string>
+    <string name="je_truer_version">Илүү үнэн, илүү энэрэнгүй хувилбар</string>
+    <string name="je_starter_hint">%1$s-ны өөрийн дахин томьёоллоос эхлэл. Чөлөөтэй засаарай.</string>
+    <string name="je_feeling_now">Одоогийн мэдрэмж: %1$s · 10-аас %2$d (өмнө нь %3$d)</string>
+    <string name="je_scope">Өөртөө туслах арга, эмчилгээ биш. Хэрэв өнөө орой үүнээс хүнд бол — хүнтэй ярь.</string>
+    <string name="je_breathe_minute">Нэг минут амьсгал</string>
+    <string name="je_breathe_minute_sub">Утсаа тавихаасаа өмнө</string>
+    <string name="je_log_urge">Үүнийг барьсан хүсэл гэж тэмдэглэ</string>
+    <string name="je_log_urge_sub">Чиний талд тоологдоно, хэзээ ч эсрэг биш</string>
+    <string name="je_save_reframe">Дахин томьёоллыг хадгалах</string>
+    <string name="je_keep_entry">Энэ бичлэгийг үлдээх</string>
+    <string name="je_back_to_journal">Тэмдэглэл рүү буцах</string>
+    <string name="je_skip_step">Энэ алхмыг алгасах</string>
+    <string name="pt_seg_week">Энэ долоо хоногт</string>
+    <string name="pt_seg_month">Сар</string>
+    <string name="pt_seg_since">%1$s-наас</string>
+    <string name="pt_h1">%1$s, энгийн үгээр.</string>
+    <string name="pt_lede">Энэ төхөөрөмж дээр чиний тэмдэглэл, өдрийн тэмдэглэл, SOS, Харилцаагүй бүртгэлээс эмхэтгэсэн. Энд юу ч үнэлгээ биш.</string>
+    <string name="pt_lead_up">Санагдсанаас илүү тайван үе.</string>
+    <string name="pt_lead_down">Илүү хүнд үе — гэсэн ч чи ирсээр байсан.</string>
+    <string name="pt_lead_even">Чи нэлээд тогтвортой байна.</string>
+    <string name="pt_lead_unknown">Чиний хэв шинжид эхний харц.</string>
+    <string name="pt_lead_empty">Одоохондоо унших зүйл тийм ч их алга.</string>
+    <string name="pt_story_sos_one">Нэг SOS мөч, чи үүнийг тэссэн.</string>
+    <string name="pt_story_sos">SOS мөчүүд: %1$d, тус бүрийг нь тэссэн.</string>
+    <string name="pt_story_sos_late">SOS мөчүүд: %1$d, ихэнх нь 22 цагаас хойш — тус бүрийг нь тэссэн.</string>
+    <string name="pt_story_letter_one">Нэг захидал бичиж үлдээсэн, илгээгээгүй.</string>
+    <string name="pt_story_letters">Бичиж үлдээсэн, илгээгээгүй захидал: %1$d.</string>
+    <string name="pt_story_mood_up">Сэтгэл санаа төгсгөл рүү дээшилсэн.</string>
+    <string name="pt_story_mood_down">Сэтгэл санаа төгсгөл рүү буурсан.</string>
+    <string name="pt_story_mood_even">Сэтгэл санаа нэлээд тэгш хэвээр байсан.</string>
+    <string name="pt_story_thought">%1$s %2$d удаа эргэж ирсэн.</string>
+    <string name="pt_story_eased">Удаа бүр дахин томьёоллын дараа хөнгөрсөн.</string>
+    <string name="pt_story_empty">Нүүр хуудсанд тэмдэглэл хий эсвэл өдрийн тэмдэглэл бич, энэ нь чиний үг, тоогоор дүүрнэ.</string>
+    <string name="pt_when_it_hits">Хэзээ цохидог вэ</string>
+    <string name="pt_sos_journal_by_hour">SOS + тэмдэглэл, цагаар</string>
+    <string name="pt_quiet_legend">Чимээгүй цаг %1$s–%2$s</string>
+    <string name="pt_peak">Ихэнх мөчүүд %1$s хооронд тохиолддог.</string>
+    <string name="pt_when_few">Одоогоор хэдхэн мөч — олон болохын хэрээр дүр зураг тодорно.</string>
+    <string name="pt_how_heart_felt">Зүрх чинь ямар байсан бэ</string>
+    <string name="pt_checkins">%2$d өдрөөс %1$d</string>
+    <string name="pt_mood_empty">Энэ үед одоохондоо тэмдэглэл алга.</string>
+    <string name="pt_thoughts_back">Эргэж ирсэн бодлууд</string>
+    <string name="pt_journal_link">Тэмдэглэл ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">удаа бүр хөнгөрсөн</string>
+    <string name="pt_space_kept">Хадгалсан орон зай</string>
+    <string name="pt_nocontact_link">Харилцаагүй ›</string>
+    <string name="pt_contact_free">харилцаагүй</string>
+    <string name="pt_urges_held">барьсан хүсэл</string>
+    <string name="pt_letters_kept">захидал үлдээсэн, илгээгээгүй</string>
+    <string name="pt_one_thing">Дараа нь туршиж үзэх нэг зүйл</string>
+    <string name="pt_try_breathe">Ихэнх мөчүүд ойролцоогоор %1$s үед ирдэг. %2$s-д нэг минут амьсгалж үзээрэй — оргилоос өмнө, түүний үед биш.</string>
+    <string name="pt_try_journal">Дараагийн удаа %1$s гарч ирэхэд хариулахаасаа өмнө бичиж ав.</string>
+    <string name="pt_try_checkin">Нүүр хуудсанд өдөрт нэг удаа тэмдэглэл хий. Тэмдэглэсэн өдөр бүрээр тайлан илүү тодорхой болно.</string>
+    <string name="pt_breathe_now">Одоо амьсгал</string>
+    <string name="pt_new_entry">Шинэ бичлэг</string>
+    <string name="pt_check_in">Тэмдэглэх</string>
+    <string name="pt_not_now">Одоо биш</string>
+    <string name="pt_keep_week">За, өөр үед хүлээе.</string>
+    <string name="pt_undo">Буцаах</string>
+    <string name="pt_closing">Чи %2$d өдрөөс %1$d өдөр тэмдэглэсэн. Энэ нь эндэх ямар ч тооноос илүү чухал.</string>
+    <string name="pt_closing_hard">Чи %2$d өдрөөс %1$d өдөр, хүнд өдрүүд ч оролцуулан тэмдэглэсэн. Энэ нь эндэх ямар ч тооноос илүү чухал.</string>
+    <string name="pt_closing_none">Үүнийг харахаар буцаж ирсэн нь ч чухал.</string>
+    <string name="pt_signature">— чиний дасгалжуулагч</string>
+    <string name="pt_scope">Plus-ын хэсэг · өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="cs_title">Эхлэхээс өмнө</string>
+    <string name="cs_eyebrow">Тодруулах төлөвлөгөө · 14 өдөр</string>
+    <string name="cs_h1">Эхлээд нэг чин сэтгэлийн минут.</string>
+    <string name="cs_lede">Эргэж нийлэх талаар бодох нь зүгээр. Гэхдээ зарим харилцааг дахин эргэцүүлэх ёсгүй, бид тийм харилцааны эргэн тойронд төлөвлөгөө барихын оронд одоо асуусан нь дээр гэж үздэг.</string>
+    <string name="cs_question">Тэр харилцаанд эдгээрийн аль нэг нь тохиолдож байсан уу — ганц удаа ч гэсэн?</string>
+    <string name="cs_i1">Тэр намайг цохисон, өшиглөсөн, түлхсэн эсвэл бие махбодийн гэмтэл учруулсан</string>
+    <string name="cs_i2">Тэр намайг бэлгийн харьцаанд шахсан эсвэл албадсан</string>
+    <string name="cs_i3">Тэр намайг байнга доромжилж, гутааж, дорд үздэг байсан</string>
+    <string name="cs_i4">Би түүнээс эсвэл түүний хийж болох зүйлээс айдаг байсан</string>
+    <string name="cs_i5">Тэр миний мөнгө, утас, хэнтэй уулзахыг хянадаг байсан</string>
+    <string name="cs_i6">Тэр надад, өөртөө эсвэл надад хайртай хүнд хор хөнөөл учруулна гэж заналхийлсэн</string>
+    <string name="cs_unsure">Би итгэлгүй байна</string>
+    <string name="cs_none">Эдгээрийн аль нь ч үгүй</string>
+    <string name="cs_warn_h">Тэгвэл энэ төлөвлөгөө зөв хэрэгсэл биш.</string>
+    <string name="cs_warn_unsure">Хэрэв итгэлгүй байвал эхлээд энэ талаар ярь.</string>
+    <string name="cs_warn_body">Чиний дүрсэлж буй зүйл бол хүчирхийлэл бөгөөд буцах эсэх тодорхой байдалд апп туслах ёсгүй. Үүнийг сайн мэддэг хүмүүс чадна — үнэгүй, өнөө орой, чамайг шүүхгүйгээр.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Яг одоо аюулд байна уу? %3$s руу залга.</string>
+    <string name="cs_warn_lines_anywhere">findahelpline.com дээрээс ойролцоох үнэгүй, нууц шугамыг ол. Яг одоо аюулд байна уу? Орон нутгийн яаралтай дугаар руу залга.</string>
+    <string name="cs_scope">Энэ алхмыг алгасах боломжгүй бөгөөд төлөвлөгөө эхлэх бүрд бид үүнийг асуудаг. Чиний хариулт хадгалагдахгүй.</string>
+    <string name="cs_continue">Асуултууд руу үргэлжлүүлэх</string>
+    <string name="cs_answer_to_continue">Үргэлжлүүлэхийн тулд дээр хариул</string>
+    <string name="cq_eyebrow">Тодорхой байдал · төлөвлөгөөний өмнө</string>
+    <string name="cq_free_placeholder">Жишээ нь: хэрэлдэхгүйгээр ярих, итгэлийг сэргээх, хил хязгаарыг хүндэтгэх…</string>
+    <string name="cq_free_hint">Юу өөр байх ёстой байсныг бод — юу болоосой гэж хүсэж байгаагаа биш.</string>
+    <string name="cq_see_result">Энэ юу хэлж байгааг хар</string>
+    <string name="cr_what_you_told">Чи бидэнд юу хэлсэн бэ</string>
+    <string name="cr_your_focus">Чиний анхаарал</string>
+    <string name="cr_possible_h">Судлах нь зүйтэй — удаанаар.</string>
+    <string name="cr_possible_lede">Харах шалтгаан, яарах шалтгаан биш.</string>
+    <string name="cr_possible_focus">Хоёулаа шалтгааныг нь шийдэхэд бэлэн эсэх — бие биенээ санасаар байгаа эсэх биш.</string>
+    <string name="cr_notyet_h">Хараахан үгүй. Эхлээд зай.</string>
+    <string name="cr_notyet_lede">Эндээс эргэж нийлэх нь ихэвчлэн илүү их өвдөлт гэсэн үг, илүү тодорхой байдал биш.</string>
+    <string name="cr_notyet_focus">30 өдрийн орон зай, орой бүр нэг жижиг даалгавар. Дараа нь илүү тунгалаг толгойгоор шийд.</string>
+    <string name="cr_notyet_comfort">30 өдрийн дараа үүнийг дахин хийж болно. Хариултууд өөр харагдаж болзошгүй.</string>
+    <string name="cr_boundary_h">Тэр орон зай гуйсан. Энэ бол хариулт.</string>
+    <string name="cr_boundary_lede">Түүнд итгэх нь хамгийн энэрэнгүй алхам — түүний болон чиний хувьд. Энэ төлөвлөгөө түүний бодлыг өөрчлөхөд туслахгүй, оролдох ч ёсгүй.</string>
+    <string name="cr_boundary_focus">Чамд зориулсан орон зай, түүнд зориулсан стратеги биш. Орой бүр нэг жижиг даалгавар.</string>
+    <string name="cr_boundary_comfort">Түүнийг санаж байгаа нь бодитой. Тэр хэсэгт бид тусалж чадна, орой оройгоор.</string>
+    <string name="cr_scope_possible">Энэ бол түүний юу хийхийг таамаглаж байгаа хэрэг биш. Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="cr_scope_other">Чи яг одоо шийдэх шаардлагагүй. Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="cr_build_plan">Миний 14 хоногийн тодруулах төлөвлөгөөг бүтээ</string>
+    <string name="cr_sit_with_this">Эхлээд үүнийг тунгаа</string>
+    <string name="cr_start_nocontact">Харилцаагүйгээс эхэл</string>
+    <string name="cr_text_anyway">Тэгсэн ч би түүнд бичихийг хүсэж байна → SOS</string>
+    <string name="cp_h1">Юу үнэхээр хүсэж байгаагаа ол — бичихээсээ өмнө.</string>
+    <string name="cp_lede">14 өдөр, өдөрт нэг даалгавар. Түүнийг буцааж авах төлөвлөгөө биш. Тунгалаг толгойгоор шийдэх төлөвлөгөө. Аль ч хариулт сайн.</string>
+    <string name="cp_how_it_works">Яаж ажилладаг вэ</string>
+    <string name="cp_day12_rule">12 дахь өдөр = хамгийн ихдээ нэг мессеж</string>
+    <string name="cp_the_14_days">Тэр 14 өдөр</string>
+    <string name="cp_scope">Өдөр бүр Харилцаагүй тоолуурын хамт явна. Зорилго чинь „тодорхой байдал“ учраас харуулж байна; зайн хэрэгслүүд SOS дотор нэг товшилтын зайд байна. Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="cp_start_day1">1-р өдрийг эхлүүлэх</string>
+    <string name="cd_keep_for_day14">Үүнийг 14 дэх өдөрт үлдээ</string>
+    <string name="cd_tonight_want">Өнөө орой чи юуг хамгийн их хүсэж байна?</string>
+    <string name="cd_one_line">Нэг мөрөөр. 14 дэх өдөр дахин уншина.</string>
+    <string name="cd_done_tonight">Өнөө оройд болсон</string>
+    <string name="cd_sort_n">Дурсамжуудыг эрэмбэл (%1$d)</string>
+    <string name="cd_n_left">%1$d үлдлээ</string>
+    <string name="cd_i_miss_this">Үүнийг санаж байна</string>
+    <string name="cd_this_hurt">Энэ өвтгөсөн</string>
+    <string name="cd_what_you_sorted">Чи юуг эрэмбэлсэн бэ</string>
+    <string name="cd_sorted_note">Хэн нэгнийг санах нь харилцаа сайн байсан гэсэн үг автоматаар биш.</string>
+    <string name="cd_what_i_miss">Би юуг санаж байна</string>
+    <string name="cd_what_hurt">Юу өвтгөсөн бэ</string>
+    <string name="cd_sort_hint">Эхлэхэд тохиромжтой нийтлэг зүйлс. Эрэмбэлсэн зүйл дээр дарж буцааж тавь.</string>
+    <string name="cd_keep_unsent">Илгээгээгүй үлдээ</string>
+    <string name="cd_release_hint">SOS-ын илгээгээгүй захидлуудтай чинь хамт хадгалагдсан. Зөвхөн чи уншиж чадна.</string>
+    <string name="cd_never_sent_lead">Хэзээ ч илгээгээгүй, хэзээ ч хуваалцаагүй.</string>
+    <string name="cd_never_sent_body">Хэзээ ч Миний өгөгдөл хэсэгт устга.</string>
+    <string name="cd_what_happened">Юу болсон бэ</string>
+    <string name="cd_instead_of">Оронд нь</string>
+    <string name="cd_next_time">Дараагийн удаа би</string>
+    <string name="cd_keep_see_choices">Үлдээх · сонголтуудаа харах</string>
+    <string name="cd_on_day1_you_wrote">1 дэх өдөр чи бичсэн</string>
+    <string name="cd_example_note">Жишээ — жинхэнэ 14 дэх өдөр энд чиний өөрийн мөр байна.</string>
+    <string name="cd_dear_day1">Эрхэм 1 дэх өдрийн минийхөө,</string>
+    <string name="cd_start_anywhere">Хаанаас ч эхэл.</string>
+    <string name="cd_next_choose">Дараа нь чи сонгоно: нэг тайван мессеж, илүү их орон зай эсвэл төгсгөл — төлөвлөгөөний тэмдэглэлүүдтэй хамт.</string>
+    <string name="explore_open_clarity">Тодруулах төлөвлөгөөг нээх (загвар) ›</string>
+    <string name="nocontact_start_h1">Дэмжлэгтэйгээр орон зай ав.</string>
+    <string name="nocontact_start_lede">Бид чиний орон зайгаа хадгалсан өдрүүдийг тоолно — хуримтлуулан. Бүдрэлт тэмдэглэгдэнэ, шийтгэгдэхгүй.</string>
+    <string name="nocontact_start_counter_sub">Чиний эхний харилцаагүй өдөр өнөө орой эхэлнэ.</string>
+    <string name="nocontact_from_onboarding">эхний асуултуудаас</string>
+    <string name="nocontact_profile_hint">Оронд нь хүсэл гэж тэмдэглэв</string>
+    <string name="nocontact_start_tonight">Өнөө орой тоолж эхлэх</string>
+    <string-array name="contact_rule_names">
+        <item>Мессеж</item>
+        <item>Дуудлага</item>
+        <item>Уулзалт</item>
+        <item>Түүний нийтлэлд хариу үзүүлэх</item>
+        <item>Түүний профайлыг харах</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Эхний алхам</item>
+        <item>Долоо хоног тэвчсэн</item>
+        <item>Хурдаа авч байна</item>
+        <item>Нэг сарын босго</item>
+        <item>Сэтгэл хөдлөлийн тэнцвэр</item>
+        <item>Дотоод өсөлт</item>
+        <item>Шинэ бүлэг</item>
+        <item>Урьдынхаас хүчтэй</item>
+        <item>Бүрэн өөртөө эргэж ирсэн</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">Сүүлийн 30 өдрөөс %1$d · дэмжлэгтэйгээр орон зай ав</string>
+    <string name="milestone_recap_counts">Барьсан хүсэл: %1$d, бүдрэлт: %2$d — гэсэн ч чи эргэж ирсээр байсан. Яг тэр нь чухал.</string>
+    <string name="journal_week_quiet">Одоогоор чимээгүй долоо хоног. Эхний бичлэг ихэвчлэн оройн хамгийн чанга бодол байдаг.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Энэ долоо хоногт тэр бодол нэг удаа ирсэн — %2$s — та үнэнд ойр хувилбарыг бичсэн. Эхлэл ийм байдаг.</item>
+        <item quantity="other">Энэ долоо хоногт ижил бодол %1$d удаа ирсэн — %2$s. Тэр болгонд та үнэнд ойр хувилбарыг бичсэн. Энэ таных болж байна.</item>
+    </plurals>
+    <string name="je_nth_time">Энэ долоо хоногт %1$d×</string>
+    <string name="je_distortion_explainer">„%1$s“ бол түүний талд юу болж байгаа тухай таамаг. Чиний үнэхээр мэддэг зүйл үүнээс бага — үлдсэнийг нь чи нөхсөн.</string>
+    <string name="je_reflection_with_past">%2$s энэ долоо хоногт %1$d удаа гарч ирсэн — удаа бүр чи хэдхэн мөрөнд өөрийгөө үүнээс татсан. Сүүлд чи бичсэн:</string>
+    <string name="je_reflection_close">Энэ санамсаргүй биш. Энэ бол бүрэлдэж буй чадвар.</string>
+    <string name="je_reflection_first">Чи энд %1$s-г анх удаа нэрлэв. Нэрлэх нь ажлын ихэнх хэсэг; дараагийн удаа дахин томьёолол илүү хурдан ирнэ.</string>
+    <string name="je_waiting_situation">Юу болсныг сонго эсвэл бич</string>
+    <string name="je_waiting_thought">Үргэлжлүүлэхийн тулд бодлоо бич</string>
+    <string name="md_export_sub_local">Хадгалж эсвэл хаа ч илгээж болох уншигдах текст</string>
+    <string name="md_confirm1_title">Бүгдийг устгах уу?</string>
+    <string name="md_confirm1_body">Тэмдэглэлийн бичлэг: %1$d, илгээгээгүй захидал: %2$d, шалтгаан: %3$d, Харилцаагүй тооцоо болон тохиргоо. Үүнийг буцаах боломжгүй.</string>
+    <string name="md_confirm1_cta">Тийм, бүгдийг устга</string>
+    <string name="md_confirm2_title">Сүүлийн шалгалт.</string>
+    <string name="md_confirm2_body">Бүх зүйл алга болно, зөвхөн чиний уншиж чадах %2$d захидал ч бас. Хүсвэл өнөө орой дахин эхэлж болно.</string>
+    <string name="md_confirm2_cta">Устга, би итгэлтэй байна</string>
+    <string name="md_keep_my_data">Миний өгөгдлийг үлдээ</string>
+    <string name="profile_patterns_none">Энэ долоо хоногт одоохондоо тэмдэглэл алга. Эхнийх нь Нүүр хуудсанд — нэг товшилт.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Энэ долоо хоногт нэг тэмдэглэл. Хэв маягийг дасгалжуулагч гурав, дөрвөөс хойш уншина.</item>
+        <item quantity="other">Энэ долоо хоногт %1$d тэмдэглэл. Дасгалжуулагчийн тэндээс уншсан зүйл долоо хоногийн тайлантай хамт ирнэ.</item>
+    </plurals>
+    <string name="programs_lede_empty">Нэг хөтөлбөр сонго. Нүүр хуудас түүний өнөө оройн даалгаврыг харуулна; эхлэл энд болно.</string>
+    <string name="programs_empty_sub">Ямар ч хөтөлбөр ажиллахгүй байна. Эхлэхэд нэг нь бүрэн хангалттай.</string>
+    <string name="programs_for_stage">%1$s үе шатанд зориулав</string>
+    <string name="programs_recommended">Санал болгосон</string>
+    <string name="programs_day1_tonight">Өнөө орой 1 дэх өдөр.</string>
+    <string name="programs_start_30">30 хоногийн төлөвлөгөөг эхлүүлэх</string>
+    <string name="programs_next_step">Дараагийн алхам</string>
+    <string name="programs_next_prefix">Дараагийнх:</string>
+    <string name="programs_steps_done">%2$d алхмаас %1$d</string>
+    <string name="programs_day_of">%2$d-аас %1$d дэх өдөр</string>
+    <string name="programs_ends">%1$s-нд дуусна</string>
+    <string name="programs_no_rush">Түр зогсоосон · яарах хэрэггүй</string>
+    <string name="programs_pause">Хөтөлбөрийг түр зогсоох</string>
+    <string name="programs_done_skipped">%1$d хийсэн · %2$d алгассан</string>
+    <string name="pd_start_plain">Эхлэх</string>
+    <string name="pd_done_tonight">Өнөө оройд болсон</string>
+    <string name="pd_do_it_anyway">Яах ч гэсэн хий</string>
+    <string name="course_n_done">%2$d-аас %1$d хийсэн</string>
+    <string name="course_finished">Дууссан · хөтөлбөрүүд рүү буцах</string>
+    <string name="cl_taken_line">Ядаж нэг алхмыг нь нээсэн бүх сургалт. Зогссон газраасаа үргэлжлүүл.</string>
+    <string name="cl_saved_line">Илүү тайван оройд зориулж хадгаллаа. Юу ч хугацаа дуусдаггүй.</string>
+    <string name="cl_taken_empty_h">Одоогоор ямар ч сургалт эхлээгүй.</string>
+    <string name="cl_taken_empty_line">Нэг бүр нь хэдэн минутын богино алхмуудаас бүрдэнэ. Эхлэхэд нэг нь хангалттай.</string>
+    <string name="cl_saved_empty_h">Одоогоор юу ч хадгалаагүй.</string>
+    <string name="cl_saved_empty_line">Сургалт дээрх хавчуургыг дар, тэгвэл энд дараа үлдэнэ.</string>
+    <string name="cl_browse">Сургалтуудыг үзэх</string>
+    <string name="cl_finished">Дууссан</string>
+    <string name="cl_save">Дараа үзэхээр хадгалах</string>
+    <string name="cl_unsave">Хадгалсанаас хасах</string>
+    <string name="si_nav">Нэвтрэх</string>
+    <string name="si_title">Lovence-ийг вэбээс худалдаж авсан уу?</string>
+    <string name="si_note">Энэ хаяг руу зургаан оронтой код илгээнэ. Зөвхөн таны багцыг олоход хэрэглэнэ.</string>
+    <string name="si_email_hint">И-мэйл</string>
+    <string name="si_code_title">И-мэйлээ шалга.</string>
+    <string name="si_code_sub">%1$s хаяг руу зургаан оронтой код илгээлээ</string>
+    <string name="si_code_hint">Захидал ирээгүй юу? Нэг минут болж магадгүй — спамаа ч бас хар.</string>
+    <string name="si_verify">Баталгаажуулах</string>
+    <string name="si_resend">Кодыг дахин илгээх</string>
+    <string name="si_resend_in">Шинэ код %1$d с дараа</string>
+    <string name="si_err_code">Код таарахгүй байна. Дахин оролд.</string>
+    <string name="si_err_attempts">Хэт олон оролдлого. Шинэ код хүс.</string>
+    <string name="si_err_network">Холболт тасарлаа. Шалгаад дахин оролд.</string>
+    <string name="si_found">Багц чинь буцаж ирлээ.</string>
+    <string name="si_found_line">И-мэйл энэ төхөөрөмж дээр холбогдлоо.</string>
+    <string name="si_no_plan_h">Нэвтэрлээ.</string>
+    <string name="si_no_plan_line">Энэ и-мэйлд холбогдсон багц алга. Lovence-д ямар ч байсан бүх зүйл үнэгүй.</string>
+    <string name="home_no_programs">Ямар ч хөтөлбөр ажиллахгүй байна. Бүх хөтөлбөр хэсгээс нэгийг сонго — нэг нь хангалттай.</string>
+    <string name="home_paused_task">Түр зогсоосон — хүссэн үедээ үргэлжлүүл.</string>
+    <string name="home_done_today">Өнөөдөр хийсэн</string>
+    <string name="explore_no_programs">Одоохондоо юу ч ажиллахгүй байна. Бүх хөтөлбөр хэсгээс нэгийг сонго.</string>
+    <string name="ntf_channel_name">Өдөр тутмын сануулга</string>
+    <string name="ntf_channel_desc">Хамгийн ихдээ өдөрт нэг, чимээгүй цагт хэзээ ч үгүй.</string>
+    <string name="ntf_push_checkin_title">Өнөөдөр зүрх чинь ямар байна?</string>
+    <string name="ntf_push_checkin_body">Нэг товшилт. Алдах цуврал гэж байхгүй.</string>
+    <string name="ntf_push_task_title">Өнөө орой · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d өдөр харилцаагүй</item>
+        <item quantity="other">%1$d өдөр харилцаагүй</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Хуримтлагдсан. Юу ч тэглэгдээгүй.</string>
+    <string name="ntf_push_coach_title">Чиний долоо хоног хэв шинжээр</string>
+    <string name="ntf_push_coach_body">Гурав ба түүнээс дээш тэмдэглэл — дасгалжуулагчид чамд зориулсан богино тэмдэглэл бий.</string>
+    <string name="legal_privacy">Нууцлал</string>
+    <string name="legal_terms">Нөхцөл</string>
+    <string name="legal_refund">Буцаалт</string>
+    <string name="md_privacy_short">Нууцлалын бодлого</string>
+    <string name="support_mail_subject">Lovence Android · дэмжлэг</string>
+    <string name="je_coach_reading">Чиний бодлыг уншиж байна…</string>
+    <string name="je_starter_coach">Дасгалжуулагчаас эхлэл. Чөлөөтэй засаарай — чиний үгс давуу.</string>
+    <string name="pd_takeaways">Юу авч үлдэх вэ</string>
+    <string name="pd_mission">Өнөө оройн эрхэм зорилго</string>
+    <string name="cdf_continue">Үргэлжлүүлэх</string>
+    <string name="cdf_done_tonight">Өнөө оройд болсон</string>
+    <string name="cdf_insight">Ойлгох завсарлага</string>
+    <string name="cdf_pick_up_to">Хамгийн ихдээ %1$d сонго.</string>
+    <string name="cdf_mood_title">Өнөөдөр салсан тухай юу мэдэрч байна?</string>
+    <string name="cdf_mood_line">Нэг товшилт. Энэ нь чиний тэмдэглэлүүдэд нэмэгдэнэ.</string>
+    <string name="cdf_compare_title">Өөрийгөө харьцуул.</string>
+    <string name="cdf_compare_day1">1 дэх өдөр би ийм байсан</string>
+    <string name="cdf_compare_today">%1$d дэх өдөр би ийм байна</string>
+    <string name="cdf_no_mood_yet">Одоохондоо бүртгэсэн тэмдэглэл алга.</string>
+    <string name="cdf_seconds_left">%1$d с · үүнтэй үлд</string>
+    <string name="cdf_timer_done">Чи үүнтэй үлдсэн.</string>
+    <string name="cdf_changes_title">Чи юуг өөрөөр хийх байсан бэ?</string>
+    <string name="cdf_changes_line">Өгүүлбэрүүдийг өөрөөс чинь хамаарах үйлдлээр гүйцээ. Нэг нь хангалттай.</string>
+    <string name="cdf_when">Хэзээ…</string>
+    <string name="cdf_when_placeholder">тэр өдөржин хариу өгөхгүй бол</string>
+    <string name="cdf_will">би…</string>
+    <string name="cdf_will_placeholder">хүлээнэ, хоёр дахь мессежийг илгээхгүй</string>
+    <string name="cdf_save_changes">Миний өөрчлөлтүүдийг хадгалах</string>
+    <string name="cdf_my_changes">Миний өөрчлөлтүүд</string>
+    <string name="cp_finished">Төлөвлөгөө рүү буцах</string>
+    <string name="cp_continue_day">Үргэлжлүүлэх · %1$d дэх өдөр</string>
+    <string name="ob_continue">Үргэлжлүүлэх</string>
+    <string name="ob_see_result">Би хаана байгааг харах</string>
+    <string name="ob_your_goal">Чиний зорилго</string>
+    <string name="ob_eyebrow_feeling">Яг одоо</string>
+    <string name="ob_eyebrow_loop">Давталт</string>
+    <string name="ob_eyebrow_goal">Чиний зорилго</string>
+    <string name="ob_eyebrow_time">Цаг</string>
+    <string name="ob_eyebrow_nocontact">Харилцаагүй</string>
+    <string name="ob_eyebrow_quiet">Чимээгүй цаг</string>
+    <string name="ob_feeling_title">Яг одоо чи юу мэдэрч байна?</string>
+    <string name="ob_feeling_line">Буруу хариулт гэж байхгүй. Энэ нь зөвхөн хаанаас эхлэхийг тодорхойлно.</string>
+    <string name="ob_feeling_cant_accept">Дууссан гэдгийг одоо ч хүлээж авч чадахгүй байна</string>
+    <string name="ob_feeling_miss_them">Би түүнийг өдөр бүр санадаг</string>
+    <string name="ob_feeling_moving_on">Би цааш явахыг хичээж байна</string>
+    <string name="ob_feeling_better">Би жаахан дээрдсэн</string>
+    <string name="ob_feeling_new_chapter">Би шинэ бүлэгт бэлэн байна</string>
+    <string name="ob_loop_title">Хүнд орой юу хамгийн их тохиолддог вэ?</string>
+    <string name="ob_loop_line">Танил санагдах бүхнийг сонго.</string>
+    <string name="ob_loop_text">Би түүнд бичихийг хүсдэг</string>
+    <string name="ob_loop_profile">Би түүний профайлыг хардаг</string>
+    <string name="ob_loop_replay">Юу буруу болсныг дахин дахин эргэцүүлдэг</string>
+    <string name="ob_loop_blame">Би өөрийгөө буруутгадаг</string>
+    <string name="ob_loop_hurts">Зүгээр л бүх зүйл өвддөг</string>
+    <string name="ob_goal_title">Ойрын хэдэн долоо хоногоос юу хүсэж байна?</string>
+    <string name="ob_goal_line">Чи Чи хэсэгт хэзээ ч өөрчилж болно. Энэ нь бид юу харуулах, юуг харуулахгүйг тодорхойлно.</string>
+    <string name="ob_goal_edit_line">Энэ нь бид юу харуулах, юуг харуулахгүйг тодорхойлно.</string>
+    <string name="ob_time_title">Салснаас хойш хэр удсан бэ?</string>
+    <string name="ob_time_line">Ойролцоо байхад болно.</string>
+    <string name="ob_time_days">Хэдэн өдөр</string>
+    <string name="ob_time_weeks">Хэдэн долоо хоног</string>
+    <string name="ob_time_months">Нэгээс гурван сар</string>
+    <string name="ob_time_longer">Илүү удаан</string>
+    <string name="ob_rule_title">Чиний хувьд юу харилцаанд тооцогдох вэ?</string>
+    <string name="ob_rule_line">Энэ бол чиний дүрэм. Дараа нь засаж болно.</string>
+    <string name="ob_hardest_title">Хэзээ хамгийн хүнд байдаг вэ?</string>
+    <string name="ob_hardest_line">Тэр үед бид илүү зөөлөн байна — шөнө бид хэзээ ч юу ч илгээдэггүй.</string>
+    <string name="ob_hardest_night">Орой оройтож</string>
+    <string name="ob_hardest_mornings">Өглөө</string>
+    <string name="ob_hardest_weekends">Амралтын өдрүүдэд</string>
+    <string name="ob_hardest_post">Түүнийг ямар нэг зүйл нийтлэхэд</string>
+    <string name="ob_result_from_answers">Чиний хариултуудаас</string>
+    <string name="ob_result_title">Чи %1$s үе шатанд байна.</string>
+    <string name="ob_result_stage_of">%1$s, %3$d-аас %2$d дэх үе шат</string>
+    <string name="ob_result_looks_like">Энэ ямар харагддаг вэ</string>
+    <string name="ob_obs_night">Чи орой оройтож хамгийн хүнд гэж хэлсэн.</string>
+    <string name="ob_obs_mornings">Чи өглөө хамгийн хүнд гэж хэлсэн — сэрсний дараах эхний минутууд.</string>
+    <string name="ob_obs_weekends">Чи амралтын өдрүүд хамгийн хүнд гэж хэлсэн, өдрүүд хэлбэр дүрсгүй болохоор.</string>
+    <string name="ob_obs_post">Чи түүнийг ямар нэг зүйл нийтлэхэд хамгийн хүнд гэж хэлсэн. Энэ бол өдөөгч, шинж тэмдэг биш.</string>
+    <string name="ob_obs_text">Түүнд бичих хүсэл бол хамгийн чанга татах хүч. Хүсэх нь хийхтэй адилгүй.</string>
+    <string name="ob_obs_profile">Түүний профайлыг харах нь автомат мэт санагддаг. Энэ бол шагналын давталт, сул дорой байдал биш.</string>
+    <string name="ob_obs_replay">Юу буруу болсныг дахин эргэцүүлэх нь чиний оюун ухаан хариулт хайж байгаа хэрэг — чи бүтэлгүйтсэний нотолгоо биш.</string>
+    <string name="ob_obs_blame">Чи одоо өөрийгөө их буруутгаж байна. Тэр хэсэгт илүү зөөлөн дуу хоолой хэрэгтэй.</string>
+    <string name="ob_obs_hurts">Бүх зүйл нэгэн зэрэг өвдөх нь энэ үеийн мэдрэмж яг тийм. Энэ нь ингэж чанга үлдэхгүй.</string>
+    <string name="ob_obs_stage_feel">Зорилго одоохондоо жижиг: өнөө оройг даван гарах. Ойлголт дараа нь ирнэ.</string>
+    <string name="ob_obs_stage_understand">Чи хэв шинжийг харж эхэлж байна. Дараа нь — гарч ирэхэд нь анзаарах.</string>
+    <string name="ob_obs_stage_rebuild">Одоо оройнуудаа дахин босгох орон зай бий — нэг нэгээр.</string>
+    <string name="ob_obs_stage_grow">Чи дараа нь юу хүсэхээ бодоход бэлэн байна — өөрийн нөхцлөөр.</string>
+    <string name="ob_result_tonight">Өнөө оройд зориулсан нэг зүйл</string>
+    <string name="ob_result_tonight_line">Бусад бүхэн хүлээж чадна.</string>
+    <string name="ob_result_minutes">%1$d мин</string>
+    <string name="ob_task_phone">Утсаа 30 минутын турш өөр өрөөнд тавь.</string>
+    <string name="ob_task_write">Хамгийн чанга бодлоо нэг удаа Бодлын тэмдэглэлд бич.</string>
+    <string name="ob_task_breathe">Унтахаасаа өмнө нэг минут амьсгал.</string>
+    <string name="ob_result_not_therapy">Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="ob_result_start">Өнөө оройгоос эхэл</string>
+    <string name="ob_result_skip">Одоохондоо алгасах</string>
+    <string name="portrait_nav">Ирээдүйн хайр</string>
+    <string name="portrait_lead">Чамд таарах хайрын хөрөг.</string>
+    <string name="portrait_body">Чамтай хэрхэн харьцахыг хүсэж байгаа тухай долоон асуулт — түүний тухай биш.</string>
+    <string name="portrait_duration">Ойролцоогоор 3 минут.</string>
+    <string name="portrait_what_you_get">Хайрлах дөрвөн арга замын нэгний бичмэл хөрөг, юуг анхаарах тухай. Нүүр царайгүй, хүйсийн таамаглалгүй.</string>
+    <string name="portrait_plus_note_b">Үнэгүй: гарчиг ба эхний догол мөр.</string>
+    <string name="portrait_plus_note">Бүрэн хөрөг нь Plus-ын хэсэг.</string>
+    <string name="portrait_scope">Эргэцүүлэх дасгал, таамаглал биш. Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="portrait_start">Асуултуудыг эхлүүлэх</string>
+    <string name="portrait_step_of">%2$d-аас %1$d</string>
+    <string name="portrait_pick_closest">Хамгийн ойрыг сонго.</string>
+    <string name="portrait_waiting">Үргэлжлүүлэхийн тулд нэгийг сонго</string>
+    <string name="portrait_write">Миний хөргийг бич</string>
+    <string name="portrait_loading_title">Чиний хөргийг бичиж байна</string>
+    <string name="portrait_loading_sub">Долоон хариултыг хайрлах нэг арга болгож байна…</string>
+    <string name="portrait_stage1">Чамд юу хэрэгтэйг ойлгож байна</string>
+    <string name="portrait_stage2">Чиний харилцааны профайлыг бүрдүүлж байна</string>
+    <string name="portrait_stage3">Үгсийг олж байна</string>
+    <string name="portrait_match_type">ХАЙРЛАХ ДӨРВӨН АРГА ЗАМЫН НЭГ</string>
+    <string name="portrait_sec_qualities">Юуг анхаарах вэ</string>
+    <string name="portrait_sec_healthy">Эрүүл хайр ямар мэдрэмжтэй байх вэ</string>
+    <string name="portrait_sec_red_flags">Юуг дахин хэзээ ч хүсэхгүй вэ</string>
+    <string name="portrait_unlock_cap">Үүнийг бид асуулгын өмнө хэлсэн. Дээрх хөрөг ямар ч тохиолдолд чинийх.</string>
+    <string name="portrait_result_footer">Чиний хариултуудаас бүтээсэн эргэцүүлэх дасгал — шалгалт биш, таамаглал биш. Хэзээ ч дахин хий.</string>
+    <string name="portrait_finish">Дуусгах</string>
+    <string name="portrait_share">Хөргийг хуваалцах</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Тусгал, таамаглал биш.</string>
+    <string name="palm_body">Алган дээрээс унших нь эртний түүх, таамаглал биш. Бид үүнийг толь мэт ашигладаг: шугамууд нь чи хэрхэн холбогдож, итгэдэг тухай сэдэл юм.</string>
+    <string name="palm_lines_caption">1 · Зүрхний шугам — чи яаж хайрладаг.\n2 · Толгойн шугам — чи яаж шийддэг.\n3 · Амьдралын шугам — юу чамайг тогтворжуулдаг.\nУншсаны дараа дурын шугам дээр дар.</string>
+    <string name="palm_consent_b">Зургаа байршуулахаасаа өмнө:</string>
+    <string name="palm_consent">энэ нь шугамуудыг олоход нэг удаа ашиглагдаж, тэр дор нь устгагдана. Зөвхөн бичмэл эргэцүүлэл хадгалагдана. Гуравдагч тал үүнийг хадгалахгүй.</string>
+    <string name="palm_plus_note_b">Үнэгүй: гурван шугам тус бүр юуг тусгадаг вэ.</string>
+    <string name="palm_plus_note">Тэдгээрийг хамтад нь хэрхэн унших нь Plus-ын хэсэг.</string>
+    <string name="palm_start">Ойлголоо — зураг ав</string>
+    <string name="palm_maybe_later">Магадгүй дараа</string>
+    <string name="palm_capture_lead">Нэг алгаа хүрээн дотор байрлуул.</string>
+    <string name="palm_capture_body">Зөөлөн, жигд гэрэл. Шугамууд дээр сүүдэргүй.</string>
+    <string name="palm_capture_hint">Хуруунууд сул, алга тэгш</string>
+    <string name="palm_left">Зүүн алга</string>
+    <string name="palm_right">Баруун алга</string>
+    <string name="palm_either">Аль нь ч</string>
+    <string name="palm_take_photo">Зураг авах</string>
+    <string name="palm_choose_photo">Цомгоос сонгох</string>
+    <string name="palm_used_once">Шугамуудыг мөрдөхөд нэг удаа ашиглагдаж, дараа нь устгагдана. Зөвхөн бичмэл эргэцүүлэл хадгалагдана.</string>
+    <string name="palm_review_title">Зургаа шалга</string>
+    <string name="palm_review_sub">Бүтэн алга харагдаж байгаа эсэхийг шалга.</string>
+    <string name="palm_use_photo">Энэ зургийг ашиглах</string>
+    <string name="palm_retake">Дахин авах</string>
+    <string name="palm_loading_title">Чиний шугамуудыг уншиж байна…</string>
+    <string name="palm_loading_sub">Энэ хэдхэн хором болно. Энэ бол тусгал, таамаглал биш.</string>
+    <string name="palm_cancel_delete">Цуцлах — зургийг устгах</string>
+    <string name="palm_stage_heart">Зүрхний шугам</string>
+    <string name="palm_stage_heart_done">Зүрхний шугам олдлоо</string>
+    <string name="palm_stage_head">Толгойн шугам</string>
+    <string name="palm_stage_head_sub">Чи яаж шийддэгийг зураглаж байна</string>
+    <string name="palm_stage_life">Амьдралын шугам</string>
+    <string name="palm_stage_deleted">Зураг устгагдлаа</string>
+    <string name="palm_stage_deleted_sub">Уншлага нээгдэхээс өмнө болдог</string>
+    <string name="palm_result_lead">Гурван шугам, чи яаж хайрладаг тухай гурван асуулт.</string>
+    <string name="palm_result_sub">Зураг устгагдлаа. Юуг тусгаж байгааг унших бол шугам дээр дар.</string>
+    <string name="palm_line_heart">Зүрхний шугам — чи яаж хайрладаг</string>
+    <string name="palm_line_head">Толгойн шугам — чи яаж шийддэг</string>
+    <string name="palm_line_life">Амьдралын шугам — юу чамайг тогтворжуулдаг</string>
+    <string name="palm_part_of_plus">Plus-ын хэсэг</string>
+    <string name="palm_plus_together">Эдгээр гурван шугам хоорондоо яаж ярилцдаг вэ</string>
+    <string name="palm_plus_question">Энэ долоо хоногт тунгаах нэг асуулт</string>
+    <string name="palm_unlock">3 өдрийн үнэгүйгээр нээх</string>
+    <string name="palm_unlock_cap">Үүнийг бид зургийн өмнө хэлсэн. Дээрх шугамын уншлагууд ямар ч тохиолдолд чинийх.</string>
+    <string name="palm_scope">Алга таних нь түүх, шинжлэх ухаан биш. Бид үүнийг сэдлийн багц болгон ашигладаг. Өөртөө туслах арга, эмчилгээ биш.</string>
+    <string name="palm_error_refused">Бид энэ зургийг уншиж чадсангүй.</string>
+    <string name="palm_error_refused_body">Нээлттэй алганы илүү тод зургийг оролдож үз. Юу ч хадгалагдаагүй.</string>
+    <string name="palm_error_network">Холболт тасарлаа.</string>
+    <string name="palm_error_network_body">Юу ч хадгалагдаагүй. Холболтоо шалгаад дахин оролд.</string>
+    <string name="common_try_again">Дахин оролдох</string>
+    <string name="fw_title">Үгсийг ол</string>
+    <string name="fw_history">Түүх</string>
+    <string name="fw_start_h1">Чамд юунд үг хэрэгтэй вэ?</string>
+    <string name="fw_start_lede">Нэг хариулт, түүний цаад сонголтууд. Чиний зорилгод тааруулсан — яг одоо %1$s.</string>
+    <string name="fw_mode_reply">Хариулахад минь тусал</string>
+    <string name="fw_mode_reply_sub">Тэр бичсэн. Давталтыг дахин бүү эхлүүл.</string>
+    <string name="fw_mode_sayno">Эелдэгээр үгүй гэж хэл</string>
+    <string name="fw_mode_sayno_sub">Урилга эсвэл „бид ярилцаж болох уу“.</string>
+    <string name="fw_mode_close">Яриаг өндөрлө</string>
+    <string name="fw_mode_close_sub">Үүнийг дуусга, хэрүүлгүй, нээлттэй хаалгагүй.</string>
+    <string name="fw_mode_start">Яриа эхлүүлэх</string>
+    <string name="fw_mode_start_sub">Чи эхэлж бичнэ. Нэг мессеж, шахалтгүй.</string>
+    <string name="fw_tone_title">Чи яаж сонсогдохыг хүсэж байна</string>
+    <string name="fw_tone_warm">Дулаахан</string>
+    <string name="fw_tone_plain">Энгийн</string>
+    <string name="fw_tone_firm">Шийдэмгий</string>
+    <string name="fw_tone_note">Зорилго чинь зай байгаа цагт „сээтэгнэх“ гэж байхгүй — дасгалжуулагч өгөөш бичихгүй.</string>
+    <string name="fw_add_message">Мессежийг нэм</string>
+    <string name="fw_input_h1">Тэр юу гэсэн бэ?</string>
+    <string name="fw_input_lede">Ярианы дэлгэцийн зураг. Хариулт зөв оноход туслах бүхнийг нэм.</string>
+    <string name="fw_add_screenshot">Дэлгэцийн зураг нэмэх</string>
+    <string name="fw_screenshot_note">Нэг удаа уншиж, дараа нь устгана</string>
+    <string name="fw_screenshots_added">Нэмсэн зургууд: %1$d · нэг удаа уншиж, дараа нь устгана</string>
+    <string name="fw_add_another">Дахиад нэгийг нэмэх</string>
+    <string name="fw_their_message">Түүний сүүлчийн мессеж, текстээр (заавал биш)</string>
+    <string name="fw_their_placeholder">заримдаа үүнийг санадаг</string>
+    <string name="fw_context">Нөхцөл байдал (заавал биш)</string>
+    <string name="fw_context_placeholder">Тэр хэн бэ, юу болж байна, чи юунд хүрэхийг хүсэж байна.</string>
+    <string name="fw_kept_note">Зөвхөн чиний хүсэлт, хариулт хадгалагдана, Түүх хэсэгт.</string>
+    <string name="fw_cta_waiting">Түүний мессежийг нэм</string>
+    <string name="fw_cta">Үгсийг ол</string>
+    <string name="fw_loading_title">Мессежийг уншиж байна…</string>
+    <string name="fw_loading_sub">Ихэвчлэн хэдхэн секунд. Чам шиг сонсогдох хариултуудыг бичиж байна.</string>
+    <string name="fw_error_unreadable">Бид энэ дэлгэцийн зургийг уншиж чадсангүй.</string>
+    <string name="fw_error_unreadable_body">Илүү тод зураг оролдох эсвэл мессежийг текстээр тайлбарла. Юу ч хадгалагдаагүй.</string>
+    <string name="fw_error_network">Холболт тасарлаа.</string>
+    <string name="fw_error_network_body">Чиний мессеж, нөхцөл байдал энэ утсан дээр аюулгүй. Холболтоо шалгаад дахин оролд.</string>
+    <string name="fw_result_h1">Хариулах нэг арга · илгээгээгүй</string>
+    <string name="fw_result_sub">Эндээс юу ч илгээгдэхгүй. Чам шиг сонсогдохыг сонго.</string>
+    <string name="fw_see_more">Дахиад %1$d харах</string>
+    <string name="fw_copy">Хариултыг хуулах</string>
+    <string name="fw_copied">Хуулагдлаа. Чатдаа буулга.</string>
+    <string name="fw_dont_reply">Бүү хариул · барьсан хүсэл гэж тэмдэглэ</string>
+    <string name="fw_history_lede">Чи юу хүссэн, юу илгээсэн бэ.</string>
+    <string name="fw_history_sub">Зөвхөн хүсэлт, хариултууд. Дэлгэцийн зургууд хэзээ ч хадгалагдаагүй.</string>
+    <string name="fw_history_empty">Одоохондоо хүсэлт алга.</string>
+    <string name="fw_history_empty_body">Хариулт эхний хүсэлтийн дараа энд гарч ирнэ. Дэлгэцийн зургууд хэзээ ч үгүй.</string>
+    <string name="fw_history_clear">Цэвэрлэх…</string>
+    <string name="fw_history_clear_title">Түүхийг цэвэрлэх үү?</string>
+    <string name="fw_history_clear_body">Энэ нь энэ утаснаас хүсэлт, хариулт бүрийг устгана.</string>
+    <string name="fw_history_clear_confirm">Түүхийг цэвэрлэх</string>
+    <string name="fw_history_keep">Үлдээх</string>
+    <string name="fw_outcome_copied">Хуулагдсан</string>
+    <string name="fw_outcome_not_copied">Хуулаагүй</string>
+    <string name="fw_outcome_no_reply">Хариулаагүй · барьсан хүсэл гэж тэмдэглэв</string>
+    <string name="fw_find_something">Ямар нэг зүйлд үг ол</string>
+    <string name="pt_share_line">Долоо хоногийн хэв шинж, хадгалагдсан. Lovence — салсны дараах өөртөө туслах арга.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">Холбоогүй %1$d өдөр, бүгд чухал. Lovence.</item>
+        <item quantity="other">Холбоогүй %1$d өдөр, бүгд чухал. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Дасгалжуулагч яаж ажилладаг вэ</string>
+    <string name="md_how_ai_body">Чи тэмдэглэлээ дуусгахад хэв шинжийг нэрлэдэг загварт зөвхөн нөхцөл байдал, бодол, мэдрэмж илгээгдэнэ. Өөр юу ч утаснаас гардаггүй, ямар ч дэлгэцийн зураг, гэрэл зураг хэзээ ч хадгалагддаггүй. Үгсийг ол болон Love Palm зургийг нэг удаа илгээж, зөвхөн буцаж ирсэн текстийг хадгалдаг. Дасгалжуулагч сервер дээр чиний тухай ямар ч санах ой хадгалдаггүй.</string>
+    <string name="roadmap_lens_sheet_body">Энэ нь зөвхөн „Хүнд орой юу хамгийн их тохиолддог вэ?“ гэсэнд сонгосон зүйлээс гардаг — түүнд бичих хүсэл эсвэл түүний профайлыг харах. Аль аль нь чимээгүй болоход харилцаа хайхыг заадаг.</string>
+    <string name="roadmap_lens_sheet_note">Хавсралтын хэв маяг бол ойр дотны хэв шинжийг харах арга, шошго биш. Сэтгэл засалч үүнийг чамтай хамт зохих ёсоор судалж чадна.</string>
+    <string name="cat_recovery_name">30 хоногийн үйл ажиллагааны төлөвлөгөө</string>
+    <string name="cat_recovery_caption">30 өдөр · орой бүр нэг даалгавар</string>
+    <string name="cat_recovery_about">Хуучин хосруугаа татагдах нь юунаас бүрддэг тухай гучин богино хичээл, тус бүр орой нэг жижиг эрхэм зорилготой.</string>
+    <string name="cat_recovery_tagline">Орой бүр 3–10 минутын нэг даалгавар: утсаа холдуул, нэг сайхан зүйл, нэг бодит байдлын шалгалт.</string>
+    <string name="cat_ready_name">Чи бэлэн болоход</string>
+    <string name="cat_ready_caption">30 өдөр · өдөрт нэг богино эрхэм зорилго</string>
+    <string name="cat_ready_about">Болзоо дахин боломжтой болох үед зориулав: юу хүсэж байгаагаа мэдэж, түүнийгээ хэлэх тухай гучин жижиг эрхэм зорилго.</string>
+    <string name="cat_quest">Сорилт</string>
+    <string name="cat_day_n">%1$d дэх өдөр</string>
+    <string name="cat_minutes">%1$d мин</string>
+    <string name="cat_steps_minutes">%1$d алхам · %2$d мин</string>
+    <string name="cat_level_stabilise">Тогтворж</string>
+    <string name="cat_level_understand">Өөрийгөө ойлго</string>
+    <string name="cat_level_rebuild">Өөрийгөө дахин босго</string>
+    <string name="cat_level_forward">Урагшил</string>
+</resources>

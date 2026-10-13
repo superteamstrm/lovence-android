@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Înapoi</string>
+    <string name="common_clear">Șterge</string>
+    <string name="common_close">Închide</string>
+    <string name="common_edit">Editează</string>
+    <string name="common_done">Gata</string>
+    <string name="common_delete">Șterge</string>
+    <string name="common_cancel">Anulează</string>
+    <string name="common_save">Salvează</string>
+    <string name="common_leave_quietly">Ieși discret</string>
+    <string name="tab_home">Acasă</string>
+    <string name="tab_explore">Explorează</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — vreau să-i scriu</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Bine ai venit în Lovence.</string>
+    <string name="welcome_lede">Un loc liniștit pentru săptămânile de după o despărțire: treci de seara asta, înțelege tiparul, redevino tu.</string>
+    <string name="welcome_scope">Autoajutor, nu terapie. Privat în mod implicit. SOS și ajutorul uman sunt mereu gratuite.</string>
+    <string name="welcome_start">Începe</string>
+    <string name="welcome_have_account">Am deja un cont</string>
+    <string name="safety_title">Vorbește cu un om</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pauză</string>
+    <string name="sos_pause_h1">Hai mai întâi doar să respirăm.</string>
+    <string name="sos_pause_lede">Nu trebuie să decizi nimic chiar acum.</string>
+    <string name="breath_in">Inspiră</string>
+    <string name="breath_hold">Ține</string>
+    <string name="breath_out">Expiră</string>
+    <string name="sos_pause_round_note">Asta a fost o rundă. Orice simți acum e în regulă.</string>
+    <string name="sos_pause_pause">Pauză</string>
+    <string name="sos_pause_resume">Continuă</string>
+    <string name="sos_pause_pause_a11y">Pune respirația pe pauză</string>
+    <string name="sos_pause_resume_a11y">Reia respirația</string>
+    <string name="sos_pause_skip">Sari peste respirație</string>
+    <string name="sos_pause_calmer">Mă simt puțin mai calm(ă)</string>
+    <string name="sos_talk_human_instead">Vorbește mai bine cu un om</string>
+    <string name="human_title">Vorbește cu un om</string>
+    <string name="human_lede">Dacă seara asta pare mai grea decât o despărțire, te rugăm să ceri ajutor. Aceste servicii sunt gratuite și confidențiale.</string>
+    <string name="human_988">Sună sau trimite SMS la 988</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · SUA, 24/7</string>
+    <string name="human_text">Trimite HOME la 741741</string>
+    <string name="human_text_sub">Crisis Text Line · SUA</string>
+    <string name="human_local">Găsește ajutor acolo unde locuiești</string>
+    <string name="human_local_sub">Linii locale pentru țara ta</string>
+    <string name="human_friend">Scrie-i cuiva în care ai încredere</string>
+    <string name="human_friend_sub">Un prieten, un frate sau o soră, oricine e de încredere</string>
+    <string name="human_footnote">Lovence este auto-ajutor, nu terapie și nici îngrijire de urgență. Resursele afișate depind de magazinul tău și se pot schimba.</string>
+    <string name="leave_title">Scrisoarea ta e în siguranță</string>
+    <string name="leave_body">E salvată ca ciornă. O vei găsi aici data viitoare când deschizi Netrimise.</string>
+    <string name="leave_leave">Ieși</string>
+    <string name="leave_keep_writing">Continuă să scrii</string>
+    <string name="sos_options_h1">Tot vrei să-i scrii?</string>
+    <string name="sos_options_lede">Alege ce te ajută în seara asta. Nimic de aici nu se trimite.</string>
+    <string name="sos_opt_write">Scrie aici în schimb</string>
+    <string name="sos_opt_write_sub">Rămâne la tine. Nu se trimite niciodată.</string>
+    <string name="sos_opt_sim">Vezi cum ar decurge</string>
+    <string name="sos_opt_sim_sub">Cea mai probabilă versiune a acelei conversații.</string>
+    <string name="sos_opt_reasons">Amintește-mi de ce s-a terminat</string>
+    <string name="sos_opt_reasons_sub">Propriile tale cuvinte, dintr-o zi mai limpede.</string>
+    <string name="sos_opt_breathe">Respiră din nou</string>
+    <string name="sos_opt_breathe_sub">Încă un minut, fără grabă.</string>
+    <string name="sos_opt_human">Vorbește cu un om</string>
+    <string name="sos_opt_human_sub">Gratuit, confidențial, chiar acum.</string>
+    <string name="sos_options_footnote">Auto-ajutor, nu terapie. Nimic din ce scrii aici nu se trimite.</string>
+    <string name="sos_vault_title">Netrimise</string>
+    <string name="sos_vault_h1">Spune tot. Aici.</string>
+    <string name="sos_vault_lede">Mesajul tău nu va fi trimis. Primește doar un loc sigur în care să existe.</string>
+    <string name="sos_vault_restored">Scrisoarea ta din %1$s e încă aici.</string>
+    <string name="sos_vault_start_fresh">Ia-o de la capăt</string>
+    <string name="sos_vault_field_label">Către el/ea — nu se trimite niciodată</string>
+    <string name="sos_vault_placeholder">Tot încep asta și o șterg…</string>
+    <string name="sos_vault_private">Doar tu o poți citi · o poți șterge din Scrisori netrimise</string>
+    <string name="sos_vault_cta_waiting">Scrie un rând ca s-o păstrezi</string>
+    <string name="sos_vault_cta">Păstreaz-o aici</string>
+    <string-array name="sos_vault_starters">
+        <item>Nu ți-am spus niciodată</item>
+        <item>Îmi lipsește</item>
+        <item>Încă mă doare că</item>
+        <item>Aș vrea să știi</item>
+    </string-array>
+    <string name="sos_kept_h1">Bine. Acum n-o trimite.</string>
+    <string name="sos_kept_body">Ai ales să faci o pauză în loc să reacționezi. Asta cere putere — și contează, în seara asta și mâine.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">impuls stăpânit săptămâna asta</item>
+        <item quantity="few">impulsuri stăpânite săptămâna asta</item>
+        <item quantity="other">de impulsuri stăpânite săptămâna asta</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">zi fără contact</item>
+        <item quantity="few">zile fără contact</item>
+        <item quantity="other">de zile fără contact</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Salvată în scrisorile tale netrimise (%1$d) ›</string>
+    <string name="sos_kept_done">Deocamdată am terminat</string>
+    <string name="sos_kept_write_another">Scrie alta</string>
+    <string name="sos_kept_write_instead">Mai bine scrie-o</string>
+    <string name="sos_letters_title">Scrisori netrimise</string>
+    <string name="sos_letters_h1">Păstrate, nu trimise.</string>
+    <string name="sos_letters_lede">Doar tu le poți citi. Atinge Editează ca să ștergi oricare dintre ele.</string>
+    <string name="sos_letters_empty">Încă nu ai păstrat nimic.</string>
+    <string name="sos_sim_title">Cum ar decurge</string>
+    <string name="sos_sim_lede">Un mod în care ar putea decurge seara asta.</string>
+    <string name="sos_sim_frame_label">Simulare · nu se trimite nimic</string>
+    <string name="sos_sim_frame_a11y">Conversație simulată, nu se trimite nimic</string>
+    <string name="sos_sim_q_title">Tot vrei s-o trimiți?</string>
+    <string name="sos_sim_q_body">Știi deja cum se termină. Nu trebuie s-o retrăiești în seara asta.</string>
+    <string name="sos_sim_keep_unsent">Nu — o păstrez netrimisă</string>
+    <string name="sos_sim_talk">Am nevoie să vorbesc cu cineva</string>
+    <string name="sos_reasons_title">De ce s-a terminat</string>
+    <string name="sos_reasons_empty_h1">Scrie-o cât încă e limpede.</string>
+    <string name="sos_reasons_empty_lede">În serile mai grele, aici îți vei găsi propriile motive.</string>
+    <string name="sos_reasons_h1">Le-ai scris într-o zi mai limpede.</string>
+    <string name="sos_reasons_lede">Nu ca să redeschizi răni — ci ca să-ți amintești că ai avut motive.</string>
+    <string name="sos_reasons_written">Scris %1$s</string>
+    <string name="sos_reasons_add_more">+ Adaugă unul pentru data viitoare</string>
+    <string name="sos_reasons_add_first">Adaugă primul tău motiv</string>
+    <string name="sos_reasons_leave">Îmi amintesc. Las-o așa.</string>
+    <string name="sos_reasons_add_title">Adaugă un motiv</string>
+    <string name="sos_reasons_add_hint">Scrie-l cât încă e limpede. Îl vei găsi aici în serile mai grele.</string>
+    <string name="sos_reasons_add_label">Un motiv pentru care s-a terminat</string>
+    <string name="sos_reasons_add_placeholder">Ce nu vreau să uit e că…</string>
+    <string name="common_see_more">Vezi mai mult ›</string>
+    <string name="common_see_all">Vezi tot ›</string>
+    <string name="common_change">schimbă</string>
+    <string name="stub_line">Ecranul acesta va fi construit mai târziu.</string>
+    <string name="goal_distance">distanță</string>
+    <string name="goal_clarity">claritate</string>
+    <string name="goal_unsure">încă nu știu</string>
+    <string name="goal_distance_title">Vreau să mă distanțez</string>
+    <string name="goal_clarity_title">Vreau claritate despre o împăcare</string>
+    <string name="goal_unsure_title">Sincer, încă nu știu</string>
+    <string name="goal_distance_detail">Sprijin, fără contact, sarcini pentru seara asta</string>
+    <string name="goal_clarity_detail">Un plan de claritate de 14 zile, cu o verificare de siguranță la început</string>
+    <string name="goal_unsure_detail">Începem prin a trece de seara asta</string>
+    <string name="nocontact_title">Fără contact</string>
+    <string name="breathe_title">Respiră</string>
+    <string name="roadmap_title">Traseu</string>
+    <string name="milestones_title">Etape importante</string>
+    <string name="programs_title">Programe</string>
+    <string name="course_title">Curs</string>
+    <string name="journal_title">Jurnal de gânduri</string>
+    <string name="patterns_title">Tipare</string>
+    <string name="notifications_title">Notificări</string>
+    <string name="mydata_title">Datele mele</string>
+    <string name="clarity_title">Planul Claritate</string>
+    <string name="later_portrait">Portretul viitoarei tale iubiri</string>
+    <string name="later_findwords">Găsește cuvintele</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Bună seara, %1$s</string>
+    <string name="home_sub">În seara asta, doar treci prin ea.</string>
+    <string name="home_stage">Etapa: %1$s</string>
+    <string name="home_programs_active">%1$d programe active</string>
+    <string name="home_roadmap_link">Traseu ›</string>
+    <string name="home_mood_question">Cum se simte inima ta azi?</string>
+    <string name="home_mood_today">Inima ta azi</string>
+    <string name="home_mood_change">schimbă</string>
+    <string name="mood_hopeful">Speranță</string>
+    <string name="mood_calm">Calm</string>
+    <string name="mood_uncertain">Nesigur</string>
+    <string name="mood_tired">Obosit</string>
+    <string name="mood_sad">Tristețe</string>
+    <string name="home_tonight">În seara asta</string>
+    <string name="home_all_programs">Toate programele</string>
+    <string name="home_space_for_you">Un mic spațiu pentru tine</string>
+    <string name="home_here_when">Aici când ai nevoie de noi</string>
+    <string name="explore_optional">Explorează · opțional</string>
+    <string name="home_tail">Ești de ajuns.</string>
+    <string name="tool_text_your_ex">Scrie-i fostului</string>
+    <string name="tool_text_your_ex_sub">Oprește-te și găsește cuvintele potrivite</string>
+    <string name="tool_no_contact">Fără contact</string>
+    <string name="tool_no_contact_sub">Ia-ți spațiu, cu sprijin</string>
+    <string name="tool_journal">Jurnal de gânduri</string>
+    <string name="tool_journal_sub">Fă loc gândurilor tale · CBT</string>
+    <string name="tool_breathe">Respiră</string>
+    <string name="tool_breathe_sub">60 de secunde, un singur buton</string>
+    <string name="tool_roadmap">Traseu</string>
+    <string name="tool_roadmap_sub">Etapa: A simți · ce ajută acum</string>
+    <string name="tool_portrait">Portretul viitoarei tale iubiri</string>
+    <string name="tool_portrait_sub">Un mic spațiu pentru visat</string>
+    <string name="tool_portrait_sub_plus">Puțin loc de visat · rezultatul face parte din Plus</string>
+    <string name="tool_findwords">Găsește cuvintele</string>
+    <string name="tool_findwords_sub">Când nu știi ce să răspunzi</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">O reflecție, nu o predicție</string>
+    <string name="explore_sub">Totul e aici, în ritmul tău.</string>
+    <string name="explore_goal_prefix">Aranjat după obiectivul tău:</string>
+    <string name="explore_your_programs">Programele tale</string>
+    <string name="explore_tools">Instrumente</string>
+    <string name="explore_mind_mood">Minte și dispoziție</string>
+    <string name="explore_clarity_hidden">Planul Claritate este ascuns pentru obiectivul tău. Schimbă-l în «Tu» ca să îl vezi.</string>
+    <string name="explore_tail">Nimic de aici nu e temă.</string>
+    <string name="program_active">Activ</string>
+    <string name="program_done_today">Făcut azi</string>
+    <string name="program_tonight">În seara asta</string>
+    <string name="profile_title">Tu</string>
+    <string name="profile_since">%1$s · cu noi din %2$s</string>
+    <string name="profile_stage_line">Acum emoțiile conduc. E perioada cea mai grea și trece.</string>
+    <string name="profile_goal">Obiectiv: %1$s</string>
+    <string name="profile_change_goal">schimbă obiectivul</string>
+    <string name="profile_patterns">Tiparele tale</string>
+    <string name="profile_full_report">Raportul complet ›</string>
+    <string name="profile_days_of_30">%1$d zile fără contact din ultimele 30</string>
+    <string name="profile_to_next">%1$d până la următoarea</string>
+    <string name="profile_courses">Cursuri</string>
+    <string name="profile_courses_taken">Cursuri urmate</string>
+    <string name="profile_saved">Salvat pentru mai târziu</string>
+    <string name="profile_account">Cont</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Activ · gestionează în Google Play</string>
+    <string name="profile_plus_inactive">Inactiv · vezi planurile</string>
+    <string name="profile_notifications_sub">Ore de liniște 22:00–08:00 · una pe zi</string>
+    <string name="profile_mydata_sub">Export, ștergere, cât timp păstrează lucrurile fiecare instrument</string>
+    <string name="profile_safety">Resurse de siguranță</string>
+    <string name="profile_safety_sub">Vorbește cu un om · linii locale</string>
+    <string name="profile_support">Asistență</string>
+    <string name="profile_tail">Autoajutor, nu terapie.</string>
+    <string name="common_continue">Continuă</string>
+    <string name="common_n_of_m">%1$d din %2$d</string>
+    <string name="nocontact_h1">Îți protejezi liniștea.</string>
+    <string name="nocontact_lede">Zilele se adună cumulat. Un moment nu-ți șterge progresul.</string>
+    <string name="nocontact_of_last_30">din ultimele 30 de zile</string>
+    <string name="nocontact_counter_sub">fără contact · cea mai lungă serie %1$d zile · din %2$s</string>
+    <string name="nocontact_legend_free">fără contact</string>
+    <string name="nocontact_legend_urge">impuls, stăpânit</string>
+    <string name="nocontact_legend_contact">contact</string>
+    <string name="nocontact_next">Următoarea: %1$d zile</string>
+    <string name="nocontact_to_go">încă %1$d</string>
+    <string name="nocontact_next_body">„%1$s” — se numără din total, nu dintr-o serie.</string>
+    <string name="nocontact_something_happened">S-a întâmplat ceva?</string>
+    <string name="nocontact_had_urge">Am avut un impuls</string>
+    <string name="nocontact_had_contact">Am avut contact</string>
+    <string name="nocontact_log_note">Oricum ar fi: e în regulă. Când notezi, se deschid instrumentele SOS, dacă vrei. Impulsurile stăpânite se numără în favoarea ta, niciodată împotriva ta.</string>
+    <string name="nocontact_what_counts">Ce înseamnă contact</string>
+    <string name="nocontact_rule_profile">Verificarea profilului lui/ei</string>
+    <string name="nocontact_rule_note">Să te uiți pe profilul lor se notează ca impuls, nu ca un contact — așa ai ales în ziua 1.</string>
+    <string name="ncs_when_h1">Când a început spațiul tău?</string>
+    <string name="ncs_when_lede">Ultima dată când ați fost în legătură. Aproximativ e în regulă — numărătoarea e cumulativă, nu un cronometru.</string>
+    <string name="ncs_prev_month">Luna anterioară</string>
+    <string name="ncs_next_month">Luna următoare</string>
+    <string name="ncs_today">Azi</string>
+    <string name="ncs_yesterday">Ieri</string>
+    <string name="ncs_week_ago">Acum o săptămână</string>
+    <string name="ncs_month_ago">Cam o lună</string>
+    <string name="ncs_dont_remember">Nu-mi amintesc</string>
+    <string name="ncs_rule_h1">Ce înseamnă contact pentru tine?</string>
+    <string name="ncs_rule_lede">Regula ta. Tot ce nu e bifat se notează ca impuls — în favoarea ta, niciodată împotriva ta.</string>
+    <string name="rule_messages">Mesaje</string>
+    <string name="rule_calls">Apeluri</string>
+    <string name="rule_meeting">Întâlniri</string>
+    <string name="rule_reacting">Reacții la postările lui/ei</string>
+    <string name="rule_profile">Verificarea profilului lui/ei</string>
+    <string name="rule_profile_hint">Cei mai mulți îl lasă ca impuls</string>
+    <string name="ncs_rule_note">Preluat de la configurare. Îl poți schimba oricând din ecranul Fără contact.</string>
+    <string name="ncs_start_counting">Începe numărătoarea</string>
+    <string name="breathe_h1">Șaizeci de secunde. Un singur buton.</string>
+    <string name="breathe_ready">Pregătit</string>
+    <string name="breathe_well_done">Bravo.</string>
+    <string name="breathe_how_now">Cum te simți acum?</string>
+    <string name="breathe_left">%1$d s rămase</string>
+    <string name="breathe_start">Începe</string>
+    <string name="breathe_again">Din nou</string>
+    <string name="breathe_skip">Sari peste</string>
+    <string name="breathe_static_version">Versiune statică</string>
+    <string name="breathe_animated_version">Versiune animată</string>
+    <string name="roadmap_retake">Refă</string>
+    <string name="roadmap_h1">Unde ești, în verbe.</string>
+    <string name="roadmap_lede">Cinci stări, nu o cursă. E normal să dai înapoi pentru o zi.</string>
+    <string name="roadmap_here_since">aici din %1$s</string>
+    <string name="roadmap_feel_body">Acum conduc emoțiile. Notificările, amintirile și tăcerea sună mai tare decât sunt. Nu e nimic în neregulă cu tine — asta e bucata cea mai grea și trece.</string>
+    <string name="roadmap_what_helps">Ce te ajută acum</string>
+    <string name="roadmap_tonight_task">Sarcina de diseară · planul de 30 de zile ›</string>
+    <string name="roadmap_the_path">Drumul</string>
+    <string name="roadmap_now">Acum</string>
+    <string name="roadmap_next">Înainte</string>
+    <string name="stage_feel">Simți</string>
+    <string name="stage_feel_sub">Treci peste impuls. Seara asta e unitatea de timp.</string>
+    <string name="stage_understand">Înțelegi</string>
+    <string name="stage_understand_sub">Vezi tiparul: când te lovește și ce îți spui.</string>
+    <string name="stage_rebuild">Reconstruiești</string>
+    <string name="stage_rebuild_sub">Serile, locurile, oamenii tăi — înapoi unul câte unul.</string>
+    <string name="stage_grow">Crești</string>
+    <string name="stage_grow_sub">Știi ce vrei data viitoare și ce nu vei accepta.</string>
+    <string name="stage_open">Te deschizi</string>
+    <string name="stage_open_sub">Loc pentru cineva nou — în condițiile tale.</string>
+    <string name="stage_feel_line">Acum emoțiile conduc. E perioada cea mai grea și trece.</string>
+    <string name="stage_understand_line">Începi să vezi tiparul — când te lovește și ce îți spui.</string>
+    <string name="stage_rebuild_line">Serile tale, locurile tale, oamenii tăi revin unul câte unul.</string>
+    <string name="stage_grow_line">Știi mai bine ce vrei data viitoare — și ce nu vei accepta.</string>
+    <string name="stage_open_line">Există loc pentru cineva nou, în condițiile tale și în ritmul tău.</string>
+    <string name="roadmap_attachment">Prin prisma atașamentului</string>
+    <string name="roadmap_hypothesis">Ipoteză</string>
+    <string name="roadmap_attachment_body">Răspunsurile tale înclină spre anxios: cauți liniștire când se face tăcere. E un stil, nu un defect — și el decide ce sarcini îți propunem primele.</string>
+    <string name="roadmap_how_we_read">Cum citim asta ›</string>
+    <string name="roadmap_talk_human">Vorbește cu un om ›</string>
+    <string name="milestones_h1">Se numără din total.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d zi fără contact până acum. O recădere oprește numărătoarea pentru o zi — nu te trimite niciodată înapoi la zero.</item>
+        <item quantity="few">%1$d zile fără contact până acum. O recădere oprește numărătoarea pentru o zi — nu te trimite niciodată înapoi la zero.</item>
+        <item quantity="other">%1$d de zile fără contact până acum. O recădere oprește numărătoarea pentru o zi — nu te trimite niciodată înapoi la zero.</item>
+    </plurals>
+    <string name="milestones_next">Următoarea: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d din %2$d · aproximativ %3$d zi în ritmul tău</item>
+        <item quantity="few">%1$d din %2$d · aproximativ %3$d zile în ritmul tău</item>
+        <item quantity="other">%1$d din %2$d · aproximativ %3$d de zile în ritmul tău</item>
+    </plurals>
+    <string name="milestones_tail">Nicio insignă nu ți se ia vreodată.</string>
+    <string-array name="milestone_copy">
+        <item>Fiecare drum începe cu o singură alegere.</item>
+        <item>O săptămână întreagă în care te-ai ales pe tine.</item>
+        <item>Îți demonstrezi că poți face asta.</item>
+        <item>O lună întreagă dedicată vindecării tale.</item>
+        <item>Înveți să răspunzi cu limpezime, nu din reacție.</item>
+        <item>Vindecarea devine parte din viața de zi cu zi.</item>
+        <item>Ai construit o temelie mai solidă pentru ce urmează.</item>
+        <item>Consecvența ta s-a transformat în putere de durată.</item>
+        <item>Un an în care te-ai ales pe tine. Uite cât de departe ai ajuns.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d de zile</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Se numără din total, așa că aceasta e a ta pentru totdeauna.</string>
+    <string name="milestone_since_day1">Din ziua 1</string>
+    <string name="milestone_next_line">Urmează: %1$s · %2$d zile în ritmul tău.</string>
+    <string name="milestone_keep_going">Mergi mai departe</string>
+    <string name="milestone_share">Distribuie (fără cifre despre el/ea)</string>
+    <string name="programs_h1">O sarcină mică pe zi.</string>
+    <string name="programs_lede">Fiecare program îi dă ecranului Acasă o sarcină. Sarcina o începi aici, în program.</string>
+    <string name="programs_active">Activ</string>
+    <string name="programs_slots">%1$d din %2$d locuri</string>
+    <string name="programs_tonight_prefix">Diseară:</string>
+    <string name="programs_paused">În pauză</string>
+    <string name="programs_resume">Continuă</string>
+    <string name="programs_start">Începe un program</string>
+    <string name="programs_tail">Cel mult trei active. Mai puține e în regulă.</string>
+    <string name="pd_why">De ce ajută</string>
+    <string name="pd_how">Cum</string>
+    <string name="pd_start">Începe · %1$d min</string>
+    <string name="pd_not_tonight">Nu în seara asta</string>
+    <string name="course_about">Despre</string>
+    <string name="course_steps">Pași</string>
+    <string name="course_continue_step">Continuă · Pasul %1$d</string>
+    <string name="lesson_done_next">Gata · pasul următor</string>
+    <string name="ntf_h1">Una pe zi, niciodată noaptea.</string>
+    <string name="ntf_lede">Asta e setarea implicită. Poți primi mai puține. Nu trimitem niciodată „ești pe cale să-ți pierzi seria” — nu există nicio serie de pierdut.</string>
+    <string name="ntf_quiet_hours">Ore de liniște</string>
+    <string name="ntf_quiet_sub">Nimic nu sosește în acest interval — nici măcar sarcina zilnică</string>
+    <string name="ntf_from">De la</string>
+    <string name="ntf_until">Până la</string>
+    <string name="ntf_quiet_note">Cea mai grea oră a ta este 22:00–23:59 — intervalul o acoperă. Vârf din raportul tău de tipare.</string>
+    <string name="ntf_what_you_get">Ce primești</string>
+    <string name="ntf_task">Sarcina din seara asta</string>
+    <string name="ntf_task_sub">Un rând, la 21:30 · din programele tale active</string>
+    <string name="ntf_checkin">Memento pentru check-in</string>
+    <string name="ntf_checkin_sub">Doar dacă nu ai deschis aplicația până la 20:00</string>
+    <string name="ntf_milestones">Etape importante</string>
+    <string name="ntf_milestones_sub">Când atingi o etapă cumulativă</string>
+    <string name="ntf_coach">Notițe de la coach</string>
+    <string name="ntf_coach_sub">O notă săptămânală despre tiparele tale, duminică dimineața</string>
+    <string name="ntf_offers">Oferte</string>
+    <string name="ntf_offers_sub">Reduceri la Plus. Dezactivate implicit.</string>
+    <string name="ntf_cap_note">Limită: o notificare pe zi, oricare vine prima. Etapele importante nu intră în limită.</string>
+    <string name="ntf_tail">Poți dezactiva totul și Lovence funcționează în continuare.</string>
+    <string name="md_h1">Ce păstrăm și pentru cât timp.</string>
+    <string name="md_lede">Tot ce e mai jos îți aparține. Exportă-l, scurtează-l sau șterge-l — pe instrument sau tot odată.</string>
+    <string name="md_per_tool">Pe instrument</string>
+    <string name="md_tool_note">Atinge un instrument ca să scurtezi cât timp păstrează lucrurile sau ca să îl golești.</string>
+    <string name="md_tool_journal">Jurnalul gândurilor</string>
+    <string name="md_tool_journal_sub">%1$d înregistrări · rămân până le ștergi tu</string>
+    <string name="md_tool_letters">Scrisori netrimise (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d scrisori · nu au fost trimise nimănui</string>
+    <string name="md_tool_letters_sub_draft">%1$d scrisori, 1 ciornă · nu au fost trimise nimănui</string>
+    <string name="md_tool_reasons">Motive (de ce s-a terminat)</string>
+    <string name="md_tool_reasons_sub">%1$d motive · apar în serile mai grele</string>
+    <string name="md_tool_screenshots">Capturi de conversație (Găsește cuvintele)</string>
+    <string name="md_tool_screenshots_sub">Șterse după procesare</string>
+    <string name="md_tool_palm">Fotografii cu palma</string>
+    <string name="md_tool_palm_sub">Șterse după analiză; rămâne doar textul</string>
+    <string name="md_tool_mood">Stări și notări zilnice</string>
+    <string name="md_tool_mood_sub">Din ele se naște raportul tău de tipare</string>
+    <string name="md_tool_nocontact">Jurnalul fără contact</string>
+    <string name="md_tool_nocontact_sub">Zile, impulsuri, contact — doar cifre</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d zile, %2$d impulsuri, %3$d contacte — doar cifre</string>
+    <string name="md_kept_forever">Pentru totdeauna</string>
+    <string name="md_kept_not">Nu se păstrează</string>
+    <string name="md_kept_text_only">Doar text</string>
+    <string name="md_kept_12_months">12 luni</string>
+    <string name="md_export_subject">Export Lovence</string>
+    <string name="cd_d1_title">De ce e atât de puternic impulsul de a-i scrie.</string>
+    <string name="cd_d1_sub">Un minut de înțelegere · 2 min</string>
+    <string name="cd_d1_p1">După o despărțire — sau după ce o relație neclară se termină — creierul continuă să aștepte atenția, mesajele și micile recompense cu care s-a obișnuit. Când dispar, diferența se simte ca o prăbușire.</string>
+    <string name="cd_d1_p2">De aceea pare aproape automat să te uiți la profilul lui sau să vrei să-i scrii.</string>
+    <string name="cd_d1_p3">Nu trebuie să acționezi după acest sentiment ca să treacă.</string>
+    <string-array name="cd_d1_tags">
+        <item>Să știu dacă îi lipsesc</item>
+        <item>Să nu mă mai uit</item>
+        <item>Să mă simt bine</item>
+    </string-array>
+    <string name="cd_d2_title">Pune amintirile la locul lor.</string>
+    <string name="cd_d2_sub">Verificarea realității · o amintire pe rând</string>
+    <string name="cd_d2_lede">Mintea ta repune partea frumoasă și taie ce a durut. Pune fiecare amintire acolo unde îi e locul cu adevărat.</string>
+    <string-array name="cd_memories">
+        <item>Dimineți de duminică</item>
+        <item>Cum râdea la glumele mele</item>
+        <item>Să fiu omul cuiva</item>
+        <item>Ore de așteptare pentru un răspuns</item>
+        <item>Să aud că sunt „prea mult”</item>
+    </string-array>
+    <string name="cd_d3_title">Scrie tot ce ai vrea să spui.</string>
+    <string name="cd_d3_sub">Scrisoare de eliberare · nu va fi trimisă. Dă emoției un loc sigur.</string>
+    <string name="cd_d4_title">Un moment pe care l-ai reface.</string>
+    <string name="cd_d4_sub">Nu ca să te învinovățești. Ca să vezi ce ai face altfel.</string>
+    <string name="cd_d4_ph1">Noaptea în care am trimis șase mesaje unul după altul…</string>
+    <string name="cd_d4_ph2">Să cer un răspuns înainte de miezul nopții</string>
+    <string name="cd_d4_ph3">Să spun o dată că m-a durut — și să las telefonul jos</string>
+    <string name="cd_d14_title">O scrisoare către tine din ziua 1.</string>
+    <string name="cd_d14_sub">Ce ai vrea să știe cel care erai în ziua 1?</string>
+    <string name="cd_d14_example">Să știu dacă încă se gândește la mine</string>
+    <string name="common_tonight">Diseară</string>
+    <string name="common_today">Azi</string>
+    <string name="cr_line_respond">Cum răspunde acum</string>
+    <string name="cr_line_accept_no">Dacă ar spune nu</string>
+    <string name="cr_line_reason">Motivul principal</string>
+    <string name="cr_note_respect">A respecta asta face parte din eliberare.</string>
+    <string name="cr_note_reaching_out">Tu ești cel care face pasul.</string>
+    <string name="cr_note_loop">De aici ieșim mai întâi.</string>
+    <string name="cr_note_four_days">Primele patru zile ale planului merg exact spre asta.</string>
+    <string name="cq_q1">De cât timp v-ați despărțit?</string>
+    <string-array name="cq_q1_options">
+        <item>Mai puțin de o săptămână</item>
+        <item>1–4 săptămâni</item>
+        <item>1–3 luni</item>
+        <item>Peste 3 luni</item>
+    </string-array>
+    <string name="cq_q2">Cine a încheiat?</string>
+    <string-array name="cq_q2_options">
+        <item>El/Ea</item>
+        <item>Eu</item>
+        <item>Am decis împreună</item>
+        <item>E complicat</item>
+    </string-array>
+    <string name="cq_q3">Care a fost motivul principal?</string>
+    <string name="cq_q3_sub">Primul care îți vine în minte.</string>
+    <string-array name="cq_q3_options">
+        <item>Problemele ne-au copleșit</item>
+        <item>Unul dintre noi nu mai simțea apropierea</item>
+        <item>Încrederea s-a rupt</item>
+        <item>Voiam lucruri diferite</item>
+        <item>S-a terminat la nervi</item>
+        <item>Nu mai sunt sigur</item>
+        <item>Altceva</item>
+    </string-array>
+    <string name="cq_q4">Ce s-a schimbat în tine de atunci?</string>
+    <string name="cq_q4_sub">Bifează tot ce se potrivește.</string>
+    <string-array name="cq_q4_options">
+        <item>Mi-am dat seama că încă vreau relația asta</item>
+        <item>Îmi lipsește, dar nu sunt sigur că vreau înapoi</item>
+        <item>Văd altfel problemele noastre acum</item>
+        <item>Mă simt vinovat</item>
+        <item>Mai ales mă simt singur</item>
+        <item>Mă întreb dacă a fost decizia bună</item>
+    </string-array>
+    <string name="cq_q5">Ce s-a întâmplat de la despărțire?</string>
+    <string-array name="cq_q5_options">
+        <item>Am scris sau am sunat de mai multe ori</item>
+        <item>Am cerut încă o șansă</item>
+        <item>Ne-am împăcat și apoi iar ne-am despărțit</item>
+        <item>Ne-am văzut sau am fost împreună</item>
+        <item>El/Ea m-a contactat primul</item>
+        <item>Am avut discuții calme</item>
+        <item>Amândoi am ținut distanța</item>
+        <item>Nimic — nu am avut contact</item>
+    </string-array>
+    <string name="cq_q6">Cum reacționează acum față de tine?</string>
+    <string-array name="cq_q6_options">
+        <item>Cald, cu interes real</item>
+        <item>Normal — uneori scrie primul</item>
+        <item>Răspunde, dar eu încep</item>
+        <item>Rece sau distant</item>
+        <item>Mă ignoră</item>
+        <item>Mi-a cerut să-l las în pace</item>
+        <item>Nu mai răspunde</item>
+        <item>Eu am ales să nu păstrez legătura</item>
+    </string-array>
+    <string name="cq_q7">Ce speri acum?</string>
+    <string-array name="cq_q7_options">
+        <item>Să recuperez relația</item>
+        <item>O discuție calmă</item>
+        <item>Să îmi cer scuze</item>
+        <item>Să aflu dacă mai există o șansă</item>
+        <item>Închidere</item>
+        <item>Să nu mă mai gândesc la asta</item>
+    </string-array>
+    <string name="cq_q8">Dacă ți-ar spune că nu vrea să se întoarcă — ai putea accepta?</string>
+    <string name="cq_q8_sub">Răspunde sincer. Schimbă ce îți recomandăm.</string>
+    <string-array name="cq_q8_options">
+        <item>Da, chiar dacă ar durea</item>
+        <item>Cred că da, dar ar fi greu</item>
+        <item>Nu sunt sigur</item>
+        <item>Nu, aș continua să încerc</item>
+    </string-array>
+    <string name="cq_q9">Ce ar trebui să se schimbe ca asta să fie sănătos?</string>
+    <string name="cq_q9_sub">Cu cuvintele tale.</string>
+    <string name="cdf_day_eyebrow">Ziua %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Când %1$s, atunci %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Zilele 1–4 · Rupe bucla.</item>
+        <item>Zilele 5–9 · Vezi limpede.</item>
+        <item>Zilele 10–14 · Alege.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Fără contact cât timp privești. Să înfrunți despărțirea reală, să îți recunoști partea ta.</item>
+        <item>Verificări ale realității, reciprocitate, intențiile tale.</item>
+        <item>Să suporți tăcerea, un mesaj dacă încă îl vrei, și să nu alergi după răspuns.</item>
+    </string-array>
+    <string name="cl_phase_break">Rupe bucla.</string>
+    <string name="cl_phase_see">Vezi limpede.</string>
+    <string name="cl_phase_choose">Alege.</string>
+    <string-array name="cl_yes_no">
+        <item>Da</item>
+        <item>Nu</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Da</item>
+        <item>Nu sunt sigur</item>
+        <item>Nu</item>
+    </string-array>
+    <string name="cl_d1_title">Rupe bucla contactului</string>
+    <string name="cl_d1_sub">De ce e atât de puternic impulsul de a-i scrie</string>
+    <string name="cl_d2_title">Înfruntă despărțirea reală</string>
+    <string name="cl_d3_title">Iubire sau frică?</string>
+    <string name="cl_d4_title">Recunoaște-ți partea ta</string>
+    <string name="cl_d5_title">Respectă limita</string>
+    <string name="cl_d5_q1">Ți-a cerut spațiu sau să nu-i mai scrii?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Da</item>
+        <item>Nu</item>
+        <item>Nu sunt sigur</item>
+    </string-array>
+    <string name="cl_d5_q2">Ești blocat acum?</string>
+    <string name="cl_d5_q3">A spus limpede că relația s-a terminat?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Da</item>
+        <item>Nu</item>
+        <item>Nu a fost clar</item>
+    </string-array>
+    <string name="cl_d5_insight">Anxietatea vrea certitudine.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Respingerea și incertitudinea pot amplifica sensibilitatea la respingere, iar un răspuns pare brusc o nevoie urgentă.</item>
+        <item>Mintea ta poate spune: „Dacă aș mai putea explica un singur lucru…”</item>
+        <item>Dar încă un mesaj nu creează interes reciproc. O limită nu e o problemă de rezolvat.</item>
+    </string-array>
+    <string name="cl_d5_done">Ziua 5 încheiată</string>
+    <string name="cl_d5_done_body">Să știi unde e limita e primul pas spre a o respecta.</string>
+    <string name="cl_d6_title">Fă schimbarea reală</string>
+    <string name="cl_d6_insight">„O să mă schimb” nu e un plan.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Schimbarea reală e concretă.</item>
+        <item>În loc să promiți că devii cu totul alt om, decide ce vei face de fapt când aceleași situații revin.</item>
+    </string-array>
+    <string name="cl_d6_done">Ziua 6 încheiată</string>
+    <string name="cl_d6_done_body">Ai transformat „o să mă schimb” în ceva ce chiar poți face altfel.</string>
+    <string name="cl_d7_title">Prima ta verificare a realității</string>
+    <string name="cl_d7_q1">Chiar mai vrei aceeași relație înapoi?</string>
+    <string name="cl_d7_q2">Ai putea accepta un „nu” fără să încerci să convingi?</string>
+    <string name="cl_d7_insight">Distanța nu e un truc ca să-i fii dor.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>O pauză de la contact dă emoțiilor timp să se așeze, ca să vezi relația mai limpede.</item>
+        <item>Scopul nu e: „Cum îl aduc înapoi?”</item>
+        <item>Ci: „Pot lua următoarea decizie fără panică?”</item>
+    </string-array>
+    <string name="cl_d7_done">Ziua 7 încheiată</string>
+    <string name="cl_d7_done_body">A trecut o săptămână — vezi ce s-a schimbat cu adevărat, nu doar ce speri.</string>
+    <string name="cl_d8_title">Caută reciprocitatea</string>
+    <string name="cl_d8_q1">De la despărțire, el/ea…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>M-a contactat primul</item>
+        <item>A întrebat de viața mea</item>
+        <item>A ținut conversațiile vii</item>
+        <item>A propus să ne vedem</item>
+        <item>A răspuns cald</item>
+        <item>A răspuns scurt</item>
+        <item>M-a ignorat</item>
+        <item>Mi-a cerut să nu-i mai scriu</item>
+    </string-array>
+    <string name="cl_d8_insight">Speranța e un sentiment. Reciprocitatea e un comportament.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>E cu atât mai adevărat după o relație neclară, unde tocmai incertitudinea face legătura neobișnuit de puternică.</item>
+        <item>În loc să întrebi: „Oare mă mai iubește pe ascuns?”\nuită-te: cine începe? Cine întreabă? Cine propune planuri? Cine ține legătura vie?</item>
+        <item>Interesul reciproc apare în comportament, mai devreme sau mai târziu.</item>
+    </string-array>
+    <string name="cl_d8_done">Ziua 8 încheiată</string>
+    <string name="cl_d8_done_body">Înveți să citești comportamentul în loc să construiești un răspuns din speranță.</string>
+    <string name="cl_d9_title">Verifică-ți intențiile</string>
+    <string name="cl_d9_q1">De ce vrei să scrii?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Vreau să ne reconectăm</item>
+        <item>Vreau să-mi cer scuze</item>
+        <item>Am nevoie de închidere</item>
+        <item>Vreau să știu dacă îi lipsesc</item>
+        <item>Vreau încă o șansă</item>
+        <item>El/Ea m-a contactat primul</item>
+    </string-array>
+    <string name="cl_d9_q2">Cum vrei să se simtă după ce citește?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>În siguranță să răspundă</item>
+        <item>Curios</item>
+        <item>Iubit</item>
+        <item>Vinovat</item>
+        <item>Speriat că mă pierde</item>
+        <item>Înțeles</item>
+    </string-array>
+    <string name="cl_d9_q3">Ai fi în regulă dacă ar citi și nu ar răspunde niciodată?</string>
+    <string name="cl_d9_insight">Un mesaj poate părea calm și totuși să pună presiune.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Presiunea poate veni prin vinovăție, prin negociere emoțională sau prin a face pe cineva responsabil de emoțiile tale.</item>
+        <item>O încercare sigură lasă loc pentru o singură posibilitate: poate alege să nu se întoarcă.</item>
+    </string-array>
+    <string name="cl_d9_done">Ziua 9 încheiată</string>
+    <string name="cl_d9_done_body">Să-ți verifici intențiile acum înseamnă mai puține regrete pentru ce trimiți.</string>
+    <string name="cl_d10_title">Suportă tăcerea</string>
+    <string name="cl_d10_timer">Nu face nimic timp de 90 de secunde.</string>
+    <string name="cl_d10_timer_sub">Lasă disconfortul să fie acolo fără să-l repari.</string>
+    <string name="cl_d10_q1">Unde simți disconfortul cel mai puternic?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Piept</item>
+        <item>Stomac</item>
+        <item>Gât</item>
+        <item>Peste tot</item>
+        <item>Nu sunt sigur</item>
+    </string-array>
+    <string name="cl_d10_q2">Ce te ajută să treci peste impuls fără să scrii?</string>
+    <string name="cl_d10_q2_sub">Alege ce ai face cu adevărat.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Să las telefonul</item>
+        <item>Să ies la plimbare</item>
+        <item>Să pun muzică</item>
+        <item>Să scriu unui prieten în schimb</item>
+        <item>Să scriu în „Netrimise”</item>
+        <item>Să deschid SOS</item>
+        <item>Să fac un duș</item>
+        <item>Să mă culc fără să mai verific</item>
+    </string-array>
+    <string name="cl_d10_insight">Tăcerea lasă un gol de informație. Iar creierul urăște golurile.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Când o persoană importantă emoțional nu răspunde, incertitudinea poate declanșa ruminația — verificări repetate, analize, explicații inventate.</item>
+        <item>Încă un răspuns calmează anxietatea doar pentru scurt timp.</item>
+        <item>Să înveți să suporți că nu știi îți redă controlul.</item>
+    </string-array>
+    <string name="cl_d10_done">Ziua 10 încheiată</string>
+    <string name="cl_d10_done_body">Ai trecut prin tăcere fără să ai nevoie de încă un răspuns.</string>
+    <string name="cl_d11_title">Ești pregătit?</string>
+    <string name="cl_d11_q1">Ți-a cerut să nu-i mai scrii?</string>
+    <string name="cl_d11_q2">Ești blocat?</string>
+    <string name="cl_d11_q3">Ai putea accepta să nu primești niciun răspuns?</string>
+    <string name="cl_d11_q4">Ai putea accepta un „nu” direct?</string>
+    <string name="cl_d11_q5">Te-ai putea opri după un singur mesaj?</string>
+    <string name="cl_d11_q6">Scrii ca să te conectezi — sau ca să îți liniștești anxietatea?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Ca să mă conectez</item>
+        <item>Mai ales ca să mă simt mai bine</item>
+        <item>Nu sunt sigur</item>
+    </string-array>
+    <string name="cl_d11_insight">Să fii pregătit nu înseamnă să nu îți fie frică.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Înseamnă că poți scrie fără să ai nevoie de un anumit răspuns ca să fii bine.</item>
+        <item>Reconectarea cere doi oameni, iar amândoi trebuie să poată alege liber.</item>
+    </string-array>
+    <string name="cl_d11_done">Ziua 11 încheiată</string>
+    <string name="cl_d11_done_body">Acum știi sincer dacă ești pregătit să scrii.</string>
+    <string name="cl_d12_title">Un mesaj. Atât.</string>
+    <string name="cl_d12_sub">Doar dacă zilele 1–11 încă spun da</string>
+    <string name="cl_d12_done">Ziua 12 încheiată</string>
+    <string name="cl_d12_done_body">Oricum ar fi mers ziua asta, partea ta e terminată.</string>
+    <string name="cl_d13_title">Nu alerga după răspuns</string>
+    <string name="cl_d13_q1">Ce s-a întâmplat?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>A răspuns cald</item>
+        <item>A răspuns neutru</item>
+        <item>A răspuns rece</item>
+        <item>A spus că nu vrea contact</item>
+        <item>Nu a răspuns</item>
+    </string-array>
+    <string name="cl_d13_insight">Mintea ta vrea să transforme semnalele în răspunsuri.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>După o despărțire — mai ales după o relație neclară — semnele mici par mult mai mari decât sunt.</item>
+        <item>De ce a durat atât? De ce emoji-ul ăla? De ce nu a întrebat nimic despre mine?</item>
+        <item>Ăsta e creierul care vrea să scape de incertitudine. Caută tipare, nu semne.</item>
+    </string-array>
+    <string name="cl_d13_done">Ziua 13 încheiată</string>
+    <string name="cl_d13_done_body">Ai citit situația în loc să alergi după un răspuns mai limpede.</string>
+    <string name="cl_d14_title">Alege ce urmează</string>
+    <string name="clr_d3_fear_title">Frica de pierdere</string>
+    <string name="clr_d3_fear_p1">Ce te trage înapoi seamănă mai puțin cu iubirea pentru el/ea și mai mult cu frica de ce ar însemna să-i dai drumul — să fii singur, să o iei de la capăt sau să pierzi viitorul pe care ți l-ai imaginat.</string>
+    <string name="clr_d3_love_title">Atașament emoțional</string>
+    <string name="clr_d3_love_p1">Există iubire reală și conexiune în motivul pentru care vrei asta înapoi — dar atașamentul se întărește adesea tocmai când e amenințat, deci merită să vezi dacă relația în sine funcționa, nu doar legătura.</string>
+    <string name="clr_d3_mixed_title">Iubire și frică amestecate</string>
+    <string name="clr_d3_mixed_p1">Acum te trag amândouă cam la fel de tare — iubire reală și frica de ce ar însemna să pierzi. Zilele următoare sunt pentru a le descâlci.</string>
+    <string name="clr_d5_clear_title">Limita lui/ei e clară.</string>
+    <string name="clr_d5_clear_p1">Să scrii din nou nu ar aduce apropiere. Pasul respectuos acum e să îi dai spațiu.</string>
+    <string name="clr_d5_open_title">Nu există o interdicție explicită de contact.</string>
+    <string name="clr_d5_open_p1">Asta nu înseamnă că ar trebui să scrii acum. Mai ai timp să decizi dacă legătura ar fi sănătoasă pentru amândoi.</string>
+    <string name="clr_d8_strong_title">Semne clare de reciprocitate</string>
+    <string name="clr_d8_strong_p1">Se vede în comportament, nu doar în cuvinte — inițiază, întreabă, participă.</string>
+    <string name="clr_d8_low_title">Reciprocitate scăzută acum</string>
+    <string name="clr_d8_low_p1">Ce vezi acum nu pare interes reciproc — asta e informație, nu o judecată despre tine.</string>
+    <string name="clr_d8_mixed_title">Semnale amestecate</string>
+    <string name="clr_d8_mixed_p1">Există ceva implicare, dar încă nu destul de constantă ca să o citești drept reciprocitate clară.</string>
+    <string name="clr_d9_pressure_title">Poate speri că mesajul îi va schimba decizia.</string>
+    <string name="clr_d9_pressure_p1">Merită observat înainte să scrii ceva — un mesaj care trebuie să convingă rar se simte sigur.</string>
+    <string name="clr_d9_connection_title">Cauți conexiune.</string>
+    <string name="clr_d9_connection_p1">E un punct de plecare mai sănătos decât la cei mai mulți.</string>
+    <string name="clr_d9_reassurance_title">Poate încă mai cauți liniștire.</string>
+    <string name="clr_d9_reassurance_p1">E normal după o despărțire — fii doar sincer cu tine despre ce ai nevoie cu adevărat acum.</string>
+    <string name="clr_d11_ready_title">Poate ești pregătit pentru o încercare respectuoasă.</string>
+    <string name="clr_d11_ready_p1">Să fii pregătit nu înseamnă să nu îți fie frică — ci să poți scrie fără să ai nevoie de un anumit răspuns.</string>
+    <string name="clr_d11_notready_title">Nu ești încă pregătit să scrii.</string>
+    <string name="clr_d11_notready_boundary">Ți-a cerut spațiu sau ești blocat — e un semn clar, nu un obstacol de ocolit.</string>
+    <string name="clr_d11_notready_silence">Tăcerea încă se simte ca și cum ar trebui să o repari tu.</string>
+    <string name="clr_d12_hold_title">Să nu trimiți e tot o alegere</string>
+    <string name="clr_d12_hold_boundary">Există un semn clar că nu e dorit contactul acum. Un mesaj nu ar fi apropiere — ar trece peste o limită deja trasată.</string>
+    <string name="clr_d12_hold_notready">Nu ești pe deplin pregătit pentru orice răspuns. A trimite înainte de asta aduce de obicei mai multă anxietate, nu mai multă limpezime.</string>
+    <string name="clr_d12_hold_p2">A aștepta momentul potrivit nu e evitare. Un mesaj trimis ca să-ți calmezi propria anxietate rar se simte calm de cealaltă parte.</string>
+    <string name="clr_d12_send_title">Un mesaj. Atât.</string>
+    <string name="clr_d12_send_p1">Trimite un mesaj. Nu suna imediat după. Nu trimite altă explicație. Nu întreba de ce nu a răspuns. Lasă loc pentru alegere.</string>
+    <string name="clr_d12_msg_apology">Bună, [Nume]. M-am gândit la ce s-a întâmplat și înțeleg că te-am rănit. Nu aștept un răspuns și nu vreau să pun presiune. Am vrut doar să-mi cer scuze sincer și să-mi asum partea mea.</string>
+    <string name="clr_d12_msg_they_first">Bună. Mulțumesc că mi-ai scris. Mă bucur să aud de tine. Și eu am avut timp să mă gândesc și sunt deschis la o discuție calmă, fără presiune și fără grabă.</string>
+    <string name="clr_d12_msg_default">Bună, [Nume]. Mi-am luat timp să mă gândesc la ce s-a întâmplat și care a fost partea mea în asta. Nu vreau să pun presiune și nu vreau să îți schimb decizia. Dacă vreodată vrei să vorbim, eu sunt deschis. Dacă nu, înțeleg și respect asta.</string>
+    <string name="clr_d12_send_p3">A trimite mesajul înseamnă a renunța la controlul asupra a ce urmează. Partea ta se termină când a plecat.</string>
+    <string name="clr_d13_warm_title">Răspunde la conexiune.</string>
+    <string name="clr_d13_warm_p1">Nu sări direct la o discuție despre relație.</string>
+    <string name="clr_d13_neutral_title">A răspuns, dar intenția rămâne neclară.</string>
+    <string name="clr_d13_neutral_p1">Ține ritmul lui/ei în loc să încerci să creezi mai multă apropiere.</string>
+    <string name="clr_d13_cold_title">Răspunsul sugerează că are nevoie de mai multă distanță.</string>
+    <string name="clr_d13_cold_p1">Nu încerca să transformi un răspuns rece într-unul cald.</string>
+    <string name="clr_d13_no_title">A dat un răspuns clar.</string>
+    <string name="clr_d13_no_p1">A-l respecta e pasul următor.</string>
+    <string name="clr_d13_silence_title">Tăcerea e și ea informație.</string>
+    <string name="clr_d13_silence_p1">Nu trimite încă un mesaj ca să forțezi limpezimea.</string>
+    <string name="clr_d14_warm_title">Mergi încet</string>
+    <string name="clr_d14_warm_p1">Există semne de interes reciproc. Nu te grăbi înapoi în vechea relație. Lasă faptele să arate dacă poate crește ceva mai sănătos.</string>
+    <string name="clr_d14_warm_cta">Continuă cu grijă</string>
+    <string name="clr_d14_neutral_title">Lasă faptele să aducă limpezimea</string>
+    <string name="clr_d14_neutral_p1">Conexiunea e încă incertă. Ține ritmul lui/ei și nu grăbi o discuție despre relație.</string>
+    <string name="clr_d14_neutral_cta">Dă-i timp</string>
+    <string name="clr_d14_cold_title">Creează spațiu</string>
+    <string name="clr_d14_cold_p1">Răspunsul spune că nu e apropiere acum. Nu ai pe nimeni de convins.</string>
+    <string name="clr_d14_cold_cta">Fă un pas înapoi</string>
+    <string name="clr_d14_no_title">Respectă răspunsul</string>
+    <string name="clr_d14_no_p1">Ai limpezime, chiar dacă nu e răspunsul pe care îl sperai. Nu lua din nou legătura.</string>
+    <string name="clr_d14_no_cta">Mergi mai departe</string>
+    <string name="clr_d14_silence_title">Nu trimite mesajul 2</string>
+    <string name="clr_d14_silence_p1">Lipsa unui răspuns e tot informație. Întoarce-te la planul scris în ziua 10 în loc să cauți alt răspuns.</string>
+    <string name="clr_d14_silence_cta">Deschide planul meu</string>
+    <string-array name="je_triggers">
+        <item>L-am văzut</item>
+        <item>Mi-a scris</item>
+        <item>M-am simțit singur</item>
+        <item>I-am verificat profilul</item>
+        <item>Altceva</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Singur</item>
+        <item>Anxios</item>
+        <item>Trist</item>
+        <item>Furios</item>
+        <item>Plin de speranță</item>
+        <item>Zdrobit</item>
+    </string-array>
+    <string name="je_situation_placeholder">Am văzut la miezul nopții că era online…</string>
+    <string name="je_thought_placeholder">Vorbește cu altcineva.</string>
+    <string name="safety_detail_us_988">Sună sau scrie la 988 · non-stop · engleză și spaniolă</string>
+    <string name="safety_detail_us_ctl">Trimite HOME la 741741 · răspunde un consilier instruit</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · trimite START la 88788 · dacă nu te simți în siguranță cu el/ea</string>
+    <string name="safety_detail_ca_988">Sună sau scrie la 988 · non-stop · engleză și franceză</string>
+    <string name="safety_detail_gb_samaritans">Sună la 116 123 · gratuit, non-stop</string>
+    <string name="safety_detail_gb_shout">Trimite SHOUT la 85258 · gratuit, non-stop</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · gratuit, non-stop</string>
+    <string name="safety_detail_ie_samaritans">Sună la 116 123 · gratuit, non-stop</string>
+    <string name="safety_detail_ie_text">Trimite HELLO la 50808 · gratuit, non-stop</string>
+    <string name="safety_detail_au_lifeline">Sună la 13 11 14 · non-stop</string>
+    <string name="safety_detail_au_respect">1800 737 732 · violență domestică și sexuală</string>
+    <string name="safety_detail_nz_1737">Sună sau scrie la 1737 · gratuit, non-stop</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratuit, non-stop</string>
+    <string name="md_coach">Coach-ul</string>
+    <string name="md_coach_body">Memoria coach-ului vine doar din ce este listat mai sus. Nimic nu se vinde. Răspunsurile sunt scrise de furnizorii noștri de IA, care nu folosesc cuvintele tale pentru a-și antrena modelele.</string>
+    <string name="md_how_ai_works">Cum funcționează IA ›</string>
+    <string name="md_actions">Acțiuni</string>
+    <string name="md_export">Exportă tot</string>
+    <string name="md_export_sub">Un fișier lizibil, trimis pe e-mailul tău în câteva minute</string>
+    <string name="md_delete_all">Șterge toate datele mele</string>
+    <string name="md_delete_all_sub">Inclusiv contul. Întreabă de două ori. Nu se poate anula.</string>
+    <string name="md_privacy">Politica de confidențialitate · actualizată pe %1$s</string>
+    <string name="md_read">Citește ›</string>
+    <string name="safety_quick_exit">Ieșire rapidă</string>
+    <string name="safety_h1">Nu trebuie să duci asta singur(ă) în seara asta.</string>
+    <string name="safety_lede">Lovence e autoajutor, nu terapie. Acești oameni sunt reali, gratuiți și treji.</string>
+    <string name="safety_right_now">Chiar acum · %1$s</string>
+    <string name="safety_text">SMS</string>
+    <string name="safety_call">Sună</string>
+    <string name="safety_danger">Dacă ești în pericol imediat, sună la %1$s.</string>
+    <string name="safety_danger_local">Dacă ești în pericol imediat, sună la numărul local de urgență.</string>
+    <string name="safety_right_now_anywhere">Chiar acum</string>
+    <string name="safety_directory">Găsește o linie de sprijin</string>
+    <string name="safety_directory_sub">Un catalog mondial de linii gratuite și confidențiale · findahelpline.com</string>
+    <string name="safety_open">Te deschizi</string>
+    <string name="safety_choose_country">Alege o țară</string>
+    <string name="safety_other_country">În altă parte</string>
+    <string name="safety_friend_draft">Hei — seara asta a fost grea. Mă poți suna sau îmi poți scrie când poți?</string>
+    <string name="safety_change_country">Nu aici? Schimbă țara ›</string>
+    <string name="safety_someone">Cineva care te cunoaște</string>
+    <string name="safety_text_friend">Scrie-i unui prieten</string>
+    <string name="safety_text_friend_sub">Scriem un rând sincer — îl trimiți tu, sau nu</string>
+    <string name="safety_therapist">Găsește un terapeut</string>
+    <string name="safety_therapist_sub">Directoare, opțiuni cu tarif adaptat venitului</string>
+    <string name="safety_breathe">Respiră cu mine un minut</string>
+    <string name="journal_h1">Fă loc gândurilor tale.</string>
+    <string name="journal_lede">Situație → gând → emoție → reformulare. Cam trei minute, iar jurnalul își amintește.</string>
+    <string name="journal_lede_empty">Situație → gând → emoție → reformulare. Cam trei minute.</string>
+    <string name="journal_whats_on_mind">Ce ai pe suflet chiar acum?</string>
+    <string name="journal_new_entry">Înregistrare nouă</string>
+    <string name="journal_coach_note">Coach-ul îl va lega de ce ai scris înainte — nimic nu iese din contul tău.</string>
+    <string name="journal_this_week">Săptămâna asta</string>
+    <string name="journal_n_entries">%1$d înregistrări</string>
+    <string name="journal_entries">Înregistrări</string>
+    <string name="journal_all_n">Toate cele %1$d ›</string>
+    <string name="journal_thought_label">Gând:</string>
+    <string name="journal_reframe_label">Reformulare:</string>
+    <string name="journal_empty_h">Încă nimic aici — și asta e ideea.</string>
+    <string name="journal_empty_sub">Prima înregistrare e de obicei cel mai zgomotos gând al serii. Tiparele apar după trei sau patru.</string>
+    <string name="journal_private_lead">Privat în mod implicit.</string>
+    <string name="journal_private_body">Notițele rămân în contul tău; coach-ul le citește doar ca să îți reflecte înapoi. Șterge ce vrei, când vrei, în Datele mele.</string>
+    <string name="journal_write_first">Scrie prima înregistrare</string>
+    <string name="journal_not_now_breathe">Nu acum — doar respiră</string>
+    <string name="je_step1">1 · Situație</string>
+    <string name="je_step2">2 · Gând</string>
+    <string name="je_step3">3 · Emoție</string>
+    <string name="je_step4">4 · Reformulare</string>
+    <string name="je_step5">5 · Reflecție</string>
+    <string name="je_saved">Salvat</string>
+    <string name="je_t1">Ce s-a întâmplat?</string>
+    <string name="je_t2">Ce ți-a trecut prin minte?</string>
+    <string name="je_t3">Cum te-ai simțit?</string>
+    <string name="je_t4">Hai să privim din nou gândul.</string>
+    <string name="je_t5">Ceva ce poate n-ai observat.</string>
+    <string name="je_t6">Păstrat.</string>
+    <string name="je_s1">Un rând e de ajuns.</string>
+    <string name="je_s2">Primul gând, needitat. Nu trebuie să fie corect.</string>
+    <string name="je_s3">Alege ce se potrivește. Intensitatea: glisează.</string>
+    <string name="je_s4">Coachul numește tiparul. Tu scrii versiunea mai adevărată.</string>
+    <string name="je_s6">Notița 24. O găsești la Notițe oricând.</string>
+    <string name="je_or_your_words">Sau în cuvintele tale</string>
+    <string name="je_consent_lead">Rămâne în contul tău.</string>
+    <string name="je_consent_body">Coach-ul o citește ca să îți reflecte înapoi — nu se împarte cu nimeni, iar orice notiță poate fi ștearsă în Datele mele.</string>
+    <string name="je_raw_hint">Varianta brută ajută mai mult decât cea politicoasă.</string>
+    <string name="je_how_strong">Cât de intens, chiar acum</string>
+    <string name="je_barely">abia</string>
+    <string name="je_n_of_10">%1$d din 10</string>
+    <string name="je_all_of_me">cu totul</string>
+    <string name="je_truer_version">O versiune mai adevărată, mai blândă</string>
+    <string name="je_starter_hint">Punct de plecare din propria ta reformulare din %1$s. Editează liber.</string>
+    <string name="je_feeling_now">Emoția acum: %1$s · %2$d din 10 (era %3$d)</string>
+    <string name="je_scope">Auto-ajutor, nu terapie. Dacă seara asta e mai grea decât atât — vorbește cu un om.</string>
+    <string name="je_breathe_minute">Respiră un minut</string>
+    <string name="je_breathe_minute_sub">Înainte să lași telefonul jos</string>
+    <string name="je_log_urge">Notează-l ca impuls stăpânit</string>
+    <string name="je_log_urge_sub">Contează în favoarea ta, niciodată împotriva ta</string>
+    <string name="je_save_reframe">Salvează reformularea</string>
+    <string name="je_keep_entry">Păstrează înregistrarea</string>
+    <string name="je_back_to_journal">Înapoi la jurnal</string>
+    <string name="je_skip_step">Sari peste acest pas</string>
+    <string name="pt_seg_week">Săptămâna asta</string>
+    <string name="pt_seg_month">Luna</string>
+    <string name="pt_seg_since">Din %1$s</string>
+    <string name="pt_h1">%1$s, în cuvinte simple.</string>
+    <string name="pt_lede">Alcătuit pe acest dispozitiv din check-in-urile, jurnalul, SOS și jurnalul Fără contact. Nimic de aici nu e o notă.</string>
+    <string name="pt_lead_up">O perioadă mai stabilă decât ți s-a părut.</string>
+    <string name="pt_lead_down">O perioadă mai grea — și totuși ai continuat să vii.</string>
+    <string name="pt_lead_even">Destul de stabil.</string>
+    <string name="pt_lead_unknown">O primă privire asupra tiparelor tale.</string>
+    <string name="pt_lead_empty">Încă nu e mult de citit.</string>
+    <string name="pt_story_sos_one">Un moment SOS, și l-ai depășit.</string>
+    <string name="pt_story_sos">%1$d momente SOS, fiecare depășit.</string>
+    <string name="pt_story_sos_late">%1$d momente SOS, cele mai multe după ora 22 — fiecare depășit.</string>
+    <string name="pt_story_letter_one">O scrisoare scrisă și păstrată, netrimisă.</string>
+    <string name="pt_story_letters">%1$d scrisori scrise și păstrate, netrimise.</string>
+    <string name="pt_story_mood_up">Dispoziția s-a îmbunătățit spre final.</string>
+    <string name="pt_story_mood_down">Dispoziția a scăzut spre final.</string>
+    <string name="pt_story_mood_even">Dispoziția a rămas destul de constantă.</string>
+    <string name="pt_story_thought">%1$s a revenit de %2$d ori.</string>
+    <string name="pt_story_eased">De fiecare dată s-a domolit după reformulare.</string>
+    <string name="pt_story_empty">Fă check-in pe Acasă sau scrie în jurnal, iar aici vor apărea propriile tale cuvinte și cifre.</string>
+    <string name="pt_when_it_hits">Când te lovește</string>
+    <string name="pt_sos_journal_by_hour">SOS + jurnal, pe ore</string>
+    <string name="pt_quiet_legend">Ore de liniște %1$s–%2$s</string>
+    <string name="pt_peak">Cele mai multe momente apar între %1$s.</string>
+    <string name="pt_when_few">Doar câteva momente până acum — imaginea devine mai clară cu cât sunt mai multe.</string>
+    <string name="pt_how_heart_felt">Cum s-a simțit inima ta</string>
+    <string name="pt_checkins">%1$d din %2$d zile</string>
+    <string name="pt_mood_empty">Încă niciun check-in în această perioadă.</string>
+    <string name="pt_thoughts_back">Gânduri care au revenit</string>
+    <string name="pt_journal_link">Jurnal ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">s-a domolit de fiecare dată</string>
+    <string name="pt_space_kept">Spațiu păstrat</string>
+    <string name="pt_nocontact_link">Fără contact ›</string>
+    <string name="pt_contact_free">fără contact</string>
+    <string name="pt_urges_held">impulsuri stăpânite</string>
+    <string name="pt_letters_kept">scrisori păstrate, netrimise</string>
+    <string name="pt_one_thing">Un lucru de încercat în continuare</string>
+    <string name="pt_try_breathe">Cele mai multe momente apar în jurul orei %1$s. Încearcă un minut de respirație la %2$s — înainte de vârf, nu în timpul lui.</string>
+    <string name="pt_try_journal">Data viitoare când apare %1$s, scrie-l înainte să-i răspunzi.</string>
+    <string name="pt_try_checkin">Fă check-in pe Acasă o dată pe zi. Raportul devine mai clar cu fiecare zi notată.</string>
+    <string name="pt_breathe_now">Respiră acum</string>
+    <string name="pt_new_entry">Înregistrare nouă</string>
+    <string name="pt_check_in">Fă check-in</string>
+    <string name="pt_not_now">Nu acum</string>
+    <string name="pt_keep_week">Bine, rămâne pentru altă dată.</string>
+    <string name="pt_undo">Anulează</string>
+    <string name="pt_closing">Ai făcut check-in în %1$d din %2$d zile. Asta contează mai mult decât orice cifră de aici.</string>
+    <string name="pt_closing_hard">Ai făcut check-in în %1$d din %2$d zile, inclusiv în cele grele. Asta contează mai mult decât orice cifră de aici.</string>
+    <string name="pt_closing_none">Și faptul că revii să te uiți la asta contează.</string>
+    <string name="pt_signature">— coach-ul tău</string>
+    <string name="pt_scope">Parte din Plus · autoajutor, nu terapie.</string>
+    <string name="cs_title">Înainte să începem</string>
+    <string name="cs_eyebrow">Planul Claritate · 14 zile</string>
+    <string name="cs_h1">Mai întâi, un minut de sinceritate.</string>
+    <string name="cs_lede">E în regulă să te gândești la o împăcare. Dar unele relații n-ar trebui reconsiderate și preferăm să întrebăm acum decât să construim un plan în jurul uneia.</string>
+    <string name="cs_question">În relația aceea s-a întâmplat vreunul dintre aceste lucruri — fie și o singură dată?</string>
+    <string name="cs_i1">M-a lovit, m-a împins sau m-a rănit fizic</string>
+    <string name="cs_i2">M-a presat sau m-a forțat să fac sex</string>
+    <string name="cs_i3">M-a insultat, umilit sau desconsiderat des</string>
+    <string name="cs_i4">Mi-a fost frică de el/ea sau de ce ar putea face</string>
+    <string name="cs_i5">Mi-a controlat banii, telefonul sau pe cine vedeam</string>
+    <string name="cs_i6">A amenințat că mă va răni pe mine, pe sine sau pe cineva drag mie</string>
+    <string name="cs_unsure">Nu sunt sigur</string>
+    <string name="cs_none">Niciunul dintre acestea</string>
+    <string name="cs_warn_h">Atunci acest plan nu e instrumentul potrivit.</string>
+    <string name="cs_warn_unsure">Dacă nu ești sigur(ă), vorbește mai întâi cu cineva.</string>
+    <string name="cs_warn_body">Ce descrii este abuz, iar claritatea despre o întoarcere nu e ceva la care ar trebui să ajute o aplicație. Oamenii care cunosc bine aceste situații pot ajuta — gratuit, chiar în seara asta și fără să te judece.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Ești în pericol acum? Sună la %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Găsește o linie gratuită și confidențială în apropiere pe findahelpline.com. Ești în pericol acum? Sună la numărul local de urgență.</string>
+    <string name="cs_scope">Acest pas nu poate fi sărit și îl punem de fiecare dată când începi planul. Răspunsul tău nu se salvează.</string>
+    <string name="cs_continue">Continuă la întrebări</string>
+    <string name="cs_answer_to_continue">Răspunde mai sus ca să continui</string>
+    <string name="cq_eyebrow">Claritate · înainte de plan</string>
+    <string name="cq_free_placeholder">De exemplu: să vorbim fără să ne certăm, să reconstruim încrederea, să respectăm limitele…</string>
+    <string name="cq_free_hint">Gândește-te la ce ar trebui să fie altfel — nu la ce ți-ai dori să se întâmple.</string>
+    <string name="cq_see_result">Vezi ce reiese</string>
+    <string name="cr_what_you_told">Ce ne-ai spus</string>
+    <string name="cr_your_focus">Focusul tău</string>
+    <string name="cr_possible_h">Merită explorat — încet.</string>
+    <string name="cr_possible_lede">Un motiv să privești, nu un motiv să te grăbești.</string>
+    <string name="cr_possible_focus">Dacă amândoi sunteți dispuși să rezolvați ce a dus la despărțire — nu dacă încă vă e dor unul de celălalt.</string>
+    <string name="cr_notyet_h">Nu încă. Mai întâi distanță.</string>
+    <string name="cr_notyet_lede">O împăcare din acest punct înseamnă de obicei mai multă suferință, nu mai multă claritate.</string>
+    <string name="cr_notyet_focus">30 de zile de spațiu, o sarcină mică în fiecare seară. Apoi decizi cu mintea mai limpede.</string>
+    <string name="cr_notyet_comfort">Poți relua asta peste 30 de zile. Răspunsurile pot arăta altfel.</string>
+    <string name="cr_boundary_h">Ți-a cerut spațiu. Acesta e un răspuns.</string>
+    <string name="cr_boundary_lede">Să-l/s-o crezi e gestul cel mai blând — pentru el/ea și pentru tine. Acest plan nu te poate ajuta să-i schimbi părerea și nici n-ar trebui să încerce.</string>
+    <string name="cr_boundary_focus">Spațiu pentru tine, nu o strategie pentru el/ea. O sarcină mică în fiecare seară.</string>
+    <string name="cr_boundary_comfort">Dorul e real. Te putem ajuta cu partea asta, câte o seară pe rând.</string>
+    <string name="cr_scope_possible">Nu e o predicție despre ce va face el/ea. Autoajutor, nu terapie.</string>
+    <string name="cr_scope_other">Nu trebuie să iei o decizie chiar acum. Autoajutor, nu terapie.</string>
+    <string name="cr_build_plan">Creează-mi planul de claritate de 14 zile</string>
+    <string name="cr_sit_with_this">Mai întâi gândește-te la asta</string>
+    <string name="cr_start_nocontact">Începe cu Fără contact</string>
+    <string name="cr_text_anyway">Tot vreau să-i scriu → SOS</string>
+    <string name="cp_h1">Află ce vrei cu adevărat — înainte să-i scrii.</string>
+    <string name="cp_lede">14 zile, o sarcină pe zi. Nu e un plan ca să-l/s-o recâștigi. E un plan ca să decizi cu mintea limpede. Oricare răspuns e unul bun.</string>
+    <string name="cp_how_it_works">Cum funcționează</string>
+    <string name="cp_day12_rule">Ziua 12 = un mesaj, maximum</string>
+    <string name="cp_the_14_days">Cele 14 zile</string>
+    <string name="cp_scope">Fiecare zi se leagă de contorul Fără contact. Apare pentru că obiectivul tău e „claritate”; instrumentele pentru distanță rămân la o atingere în SOS. Auto-ajutor, nu terapie.</string>
+    <string name="cp_start_day1">Începe Ziua 1</string>
+    <string name="cd_keep_for_day14">Păstreaz-o pentru ziua 14</string>
+    <string name="cd_tonight_want">Diseară, ce îți dorești cel mai mult?</string>
+    <string name="cd_one_line">Într-un rând. Îl vei reciti în ziua 14.</string>
+    <string name="cd_done_tonight">Gata pentru seara asta</string>
+    <string name="cd_sort_n">Sortează %1$d amintiri</string>
+    <string name="cd_n_left">%1$d rămase</string>
+    <string name="cd_i_miss_this">Asta îmi lipsește</string>
+    <string name="cd_this_hurt">Asta a durut</string>
+    <string name="cd_what_you_sorted">Ce ai sortat</string>
+    <string name="cd_sorted_note">Faptul că îți lipsește cineva nu înseamnă automat că funcționa.</string>
+    <string name="cd_what_i_miss">Ce îmi lipsește</string>
+    <string name="cd_what_hurt">Ce a durut</string>
+    <string name="cd_sort_hint">Câteva obișnuite, ca început. Atinge una sortată ca să o pui înapoi.</string>
+    <string name="cd_keep_unsent">Păstreaz-o netrimisă</string>
+    <string name="cd_release_hint">Salvată lângă scrisorile tale netrimise din SOS. Doar tu o poți citi.</string>
+    <string name="cd_never_sent_lead">Niciodată trimisă, niciodată împărtășită.</string>
+    <string name="cd_never_sent_body">Șterge-o oricând în Datele mele.</string>
+    <string name="cd_what_happened">Ce s-a întâmplat</string>
+    <string name="cd_instead_of">În loc de</string>
+    <string name="cd_next_time">Data viitoare o să</string>
+    <string name="cd_keep_see_choices">Păstreaz-o · vezi opțiunile mele</string>
+    <string name="cd_on_day1_you_wrote">În ziua 1 ai scris</string>
+    <string name="cd_example_note">Exemplu — într-o zi 14 adevărată, aici va fi rândul tău.</string>
+    <string name="cd_dear_day1">Dragă eu din ziua 1,</string>
+    <string name="cd_start_anywhere">Începe de oriunde.</string>
+    <string name="cd_next_choose">Apoi vei alege: un mesaj calm, mai mult spațiu, sau o încheiere — cu notițele planului alături.</string>
+    <string name="explore_open_clarity">Deschide planul Claritate (prototip) ›</string>
+    <string name="nocontact_start_h1">Ia-ți spațiu, cu sprijin.</string>
+    <string name="nocontact_start_lede">Numărăm zilele în care ți-ai păstrat spațiul — cumulativ. O alunecare se notează, nu se pedepsește.</string>
+    <string name="nocontact_start_counter_sub">Prima ta zi fără contact începe diseară.</string>
+    <string name="nocontact_from_onboarding">de la configurare</string>
+    <string name="nocontact_profile_hint">Se notează ca impuls în schimb</string>
+    <string name="nocontact_start_tonight">Începe să numeri diseară</string>
+    <string-array name="contact_rule_names">
+        <item>Mesaje</item>
+        <item>Apeluri</item>
+        <item>Întâlniri</item>
+        <item>Reacții la postările lui/ei</item>
+        <item>Verificarea profilului lui/ei</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Primul pas</item>
+        <item>O săptămână puternică</item>
+        <item>Prinzi avânt</item>
+        <item>O lună împlinită</item>
+        <item>Echilibru emoțional</item>
+        <item>Creștere interioară</item>
+        <item>Un capitol nou</item>
+        <item>Mai puternic(ă) ca înainte</item>
+        <item>Regăsire completă</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d din ultimele 30 de zile · ia-ți spațiu, cu sprijin</string>
+    <string name="milestone_recap_counts">%1$d impulsuri ținute, %2$d alunecări — și tot te-ai întors. Asta e partea care contează.</string>
+    <string name="journal_week_quiet">O săptămână liniștită până acum. Prima notiță e de obicei cel mai zgomotos gând al serii.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">O dată săptămâna asta a apărut tiparul — %2$s — și ai scris o versiune mai adevărată. Așa începe.</item>
+        <item quantity="few">De %1$d ori săptămâna asta a apărut același tipar — %2$s. De fiecare dată ai scris o versiune mai adevărată. Devine al tău.</item>
+        <item quantity="other">De %1$d de ori săptămâna asta a apărut același tipar — %2$s. De fiecare dată ai scris o versiune mai adevărată. Devine al tău.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× săptămâna asta</string>
+    <string name="je_distortion_explainer">„%1$s” e o presupunere despre ce se întâmplă de partea lor. Ce știi cu adevărat e mai puțin de atât — restul ai completat tu.</string>
+    <string name="je_reflection_with_past">%2$s a revenit de %1$d ori săptămâna asta — și de fiecare dată te-ai desprins de el în câteva rânduri. Ultima dată ai scris:</string>
+    <string name="je_reflection_close">Nu e o coincidență. E o abilitate care se formează.</string>
+    <string name="je_reflection_first">E prima dată când numești %1$s aici. Numirea e cea mai mare parte din muncă; data viitoare varianta nouă va veni mai repede.</string>
+    <string name="je_waiting_situation">Alege sau scrie ce s-a întâmplat</string>
+    <string name="je_waiting_thought">Scrie gândul ca să continui</string>
+    <string name="md_export_sub_local">Un text lizibil pe care îl poți salva sau trimite oriunde</string>
+    <string name="md_confirm1_title">Ștergi tot?</string>
+    <string name="md_confirm1_body">%1$d notițe de jurnal, %2$d scrisori netrimise, %3$d motive, numărătoarea ta Fără contact și setările tale. Asta nu se poate anula.</string>
+    <string name="md_confirm1_cta">Da, șterge tot</string>
+    <string name="md_confirm2_title">Ultima verificare.</string>
+    <string name="md_confirm2_body">Dispare tot, inclusiv %2$d scrisori pe care doar tu le puteai citi. Poți începe din nou diseară, dacă vrei.</string>
+    <string name="md_confirm2_cta">Șterge, sunt sigură</string>
+    <string name="md_keep_my_data">Păstrează datele mele</string>
+    <string name="profile_patterns_none">Încă niciun check-in săptămâna asta. Primul e pe Acasă — o atingere.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Un check-in săptămâna asta. Tiparele le citește coach-ul abia după trei sau patru.</item>
+        <item quantity="few">%1$d check-in-uri săptămâna asta. Ce citește coach-ul în ele vine cu raportul săptămânal.</item>
+        <item quantity="other">%1$d de check-in-uri săptămâna asta. Ce citește coach-ul în ele vine cu raportul săptămânal.</item>
+    </plurals>
+    <string name="programs_lede_empty">Alege un program. Acasă îți va arăta sarcina lui de diseară; pornirea se face aici.</string>
+    <string name="programs_empty_sub">Niciun program în desfășurare. Unul e de ajuns pentru început.</string>
+    <string name="programs_for_stage">Pentru etapa „%1$s”</string>
+    <string name="programs_recommended">Recomandat</string>
+    <string name="programs_day1_tonight">Ziua 1 diseară.</string>
+    <string name="programs_start_30">Începe planul de 30 de zile</string>
+    <string name="programs_next_step">Pasul următor</string>
+    <string name="programs_next_prefix">Urmează:</string>
+    <string name="programs_steps_done">%1$d din %2$d pași</string>
+    <string name="programs_day_of">Ziua %1$d din %2$d</string>
+    <string name="programs_ends">Se încheie pe %1$s</string>
+    <string name="programs_no_rush">În pauză · fără grabă</string>
+    <string name="programs_pause">Pune programul pe pauză</string>
+    <string name="programs_done_skipped">%1$d făcute · %2$d sărite</string>
+    <string name="pd_start_plain">Începe</string>
+    <string name="pd_done_tonight">Gata pentru seara asta</string>
+    <string name="pd_do_it_anyway">Fă-o oricum</string>
+    <string name="course_n_done">%1$d din %2$d gata</string>
+    <string name="course_finished">Terminat · înapoi la programe</string>
+    <string name="cl_taken_line">Fiecare curs în care ai deschis măcar un pas. Continuă de unde ai rămas.</string>
+    <string name="cl_saved_line">Păstrat pentru o seară mai liniștită. Nimic nu expiră.</string>
+    <string name="cl_taken_empty_h">Niciun curs început.</string>
+    <string name="cl_taken_empty_line">Fiecare înseamnă câțiva pași scurți de câteva minute. Unul e de ajuns la început.</string>
+    <string name="cl_saved_empty_h">Nimic salvat încă.</string>
+    <string name="cl_saved_empty_line">Atinge semnul de carte de pe un curs ca să rămână aici pentru mai târziu.</string>
+    <string name="cl_browse">Vezi cursurile</string>
+    <string name="cl_finished">Finalizat</string>
+    <string name="cl_save">Salvează pentru mai târziu</string>
+    <string name="cl_unsave">Scoate din salvate</string>
+    <string name="si_nav">Autentificare</string>
+    <string name="si_title">Ai cumpărat Lovence pe web?</string>
+    <string name="si_note">Trimitem un cod din șase cifre la această adresă. Îl folosim doar ca să-ți găsim abonamentul.</string>
+    <string name="si_email_hint">E-mail</string>
+    <string name="si_code_title">Verifică-ți e-mailul.</string>
+    <string name="si_code_sub">Am trimis un cod din șase cifre la %1$s</string>
+    <string name="si_code_hint">Nu a venit? Poate dura un minut — uită-te și în spam.</string>
+    <string name="si_verify">Confirmă</string>
+    <string name="si_resend">Trimite codul din nou</string>
+    <string name="si_resend_in">Cod nou în %1$d s</string>
+    <string name="si_err_code">Codul nu se potrivește. Mai încearcă.</string>
+    <string name="si_err_attempts">Prea multe încercări. Cere un cod nou.</string>
+    <string name="si_err_network">Conexiunea s-a întrerupt. Verific-o și încearcă din nou.</string>
+    <string name="si_found">Abonamentul tău s-a întors.</string>
+    <string name="si_found_line">E-mailul este legat pe acest dispozitiv.</string>
+    <string name="si_no_plan_h">Te-ai autentificat.</string>
+    <string name="si_no_plan_line">Niciun abonament nu e legat de acest e-mail. În Lovence oricum totul e gratuit.</string>
+    <string name="home_no_programs">Niciun program în desfășurare. Alege unul la Toate programele — unul singur e de ajuns.</string>
+    <string name="home_paused_task">În pauză — reia când vrei.</string>
+    <string name="home_done_today">Făcut azi</string>
+    <string name="explore_no_programs">Încă nimic în desfășurare. Alege unul la Toate programele.</string>
+    <string name="ntf_channel_name">Îndemn zilnic</string>
+    <string name="ntf_channel_desc">Cel mult unul pe zi, niciodată în orele de liniște.</string>
+    <string name="ntf_push_checkin_title">Cum se simte inima ta azi?</string>
+    <string name="ntf_push_checkin_body">O atingere. Nu există nicio serie de pierdut.</string>
+    <string name="ntf_push_task_title">În seara asta · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d zi fără contact</item>
+        <item quantity="few">%1$d zile fără contact</item>
+        <item quantity="other">%1$d de zile fără contact</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Cumulativ. Nimic nu a fost resetat.</string>
+    <string name="ntf_push_coach_title">Săptămâna ta în tipare</string>
+    <string name="ntf_push_coach_body">Trei check-in-uri sau mai multe — coach-ul are o notă scurtă pentru tine.</string>
+    <string name="legal_privacy">Confidențialitate</string>
+    <string name="legal_terms">Termeni</string>
+    <string name="legal_refund">Rambursări</string>
+    <string name="md_privacy_short">Politica de confidențialitate</string>
+    <string name="support_mail_subject">Lovence Android · asistență</string>
+    <string name="je_coach_reading">Îți citesc gândul…</string>
+    <string name="je_starter_coach">Un început de la coach. Modifică liber — cuvintele tale câștigă.</string>
+    <string name="pd_takeaways">De reținut</string>
+    <string name="pd_mission">Misiunea de diseară</string>
+    <string name="cdf_continue">Continuă</string>
+    <string name="cdf_done_tonight">Gata pentru seara asta</string>
+    <string name="cdf_insight">Pauză de reflecție</string>
+    <string name="cdf_pick_up_to">Alege până la %1$d.</string>
+    <string name="cdf_mood_title">Cum te simți azi în legătură cu despărțirea?</string>
+    <string name="cdf_mood_line">O atingere. Se adaugă la check-in-urile tale.</string>
+    <string name="cdf_compare_title">Compară-te.</string>
+    <string name="cdf_compare_day1">În Ziua 1 mă simțeam</string>
+    <string name="cdf_compare_today">În Ziua %1$d mă simt</string>
+    <string name="cdf_no_mood_yet">Încă nu e înregistrat niciun check-in.</string>
+    <string name="cdf_seconds_left">%1$d s · rămâi cu asta</string>
+    <string name="cdf_timer_done">Ai rămas cu ea.</string>
+    <string name="cdf_changes_title">Ce ai face diferit?</string>
+    <string name="cdf_changes_line">Completează propozițiile cu acțiuni care depind de tine. Una e de ajuns.</string>
+    <string name="cdf_when">Când…</string>
+    <string name="cdf_when_placeholder">nu răspund o zi întreagă</string>
+    <string name="cdf_will">Eu o să…</string>
+    <string name="cdf_will_placeholder">aștept și nu trimit un al doilea mesaj</string>
+    <string name="cdf_save_changes">Salvează schimbările mele</string>
+    <string name="cdf_my_changes">Schimbările mele</string>
+    <string name="cp_finished">Înapoi la plan</string>
+    <string name="cp_continue_day">Continuă · Ziua %1$d</string>
+    <string name="ob_continue">Continuă</string>
+    <string name="ob_see_result">Vezi unde sunt</string>
+    <string name="ob_your_goal">Obiectivul tău</string>
+    <string name="ob_eyebrow_feeling">Chiar acum</string>
+    <string name="ob_eyebrow_loop">Cercul</string>
+    <string name="ob_eyebrow_goal">Obiectivul tău</string>
+    <string name="ob_eyebrow_time">Timp</string>
+    <string name="ob_eyebrow_nocontact">Fără contact</string>
+    <string name="ob_eyebrow_quiet">Ore de liniște</string>
+    <string name="ob_feeling_title">Cum te simți chiar acum?</string>
+    <string name="ob_feeling_line">Nu există răspunsuri greșite. Asta stabilește doar de unde începem.</string>
+    <string name="ob_feeling_cant_accept">Încă nu pot accepta că s-a terminat</string>
+    <string name="ob_feeling_miss_them">Îmi lipsește în fiecare zi</string>
+    <string name="ob_feeling_moving_on">Încerc să merg mai departe</string>
+    <string name="ob_feeling_better">Mă simt puțin mai bine</string>
+    <string name="ob_feeling_new_chapter">Sunt pregătit pentru un nou capitol</string>
+    <string name="ob_loop_title">Ce se întâmplă cel mai des într-o seară grea?</string>
+    <string name="ob_loop_line">Alege tot ce îți sună cunoscut.</string>
+    <string name="ob_loop_text">Vreau să-i scriu</string>
+    <string name="ob_loop_profile">Îi verific profilul</string>
+    <string name="ob_loop_replay">Retrăiesc ce a mers prost</string>
+    <string name="ob_loop_blame">Mă învinovățesc</string>
+    <string name="ob_loop_hurts">Pur și simplu doare tot</string>
+    <string name="ob_goal_title">Ce vrei de la următoarele săptămâni?</string>
+    <string name="ob_goal_line">Poți schimba asta oricând în Tu. Asta decide ce îți arătăm — și ce nu.</string>
+    <string name="ob_goal_edit_line">Asta decide ce îți arătăm — și ce nu.</string>
+    <string name="ob_time_title">Cât timp a trecut de la despărțire?</string>
+    <string name="ob_time_line">Aproximativ e în regulă.</string>
+    <string name="ob_time_days">zile</string>
+    <string name="ob_time_weeks">Câteva săptămâni</string>
+    <string name="ob_time_months">Una până la trei luni</string>
+    <string name="ob_time_longer">Mai mult</string>
+    <string name="ob_rule_title">Ce înseamnă contact pentru tine?</string>
+    <string name="ob_rule_line">Aceasta e regula ta. O poți modifica mai târziu.</string>
+    <string name="ob_hardest_title">Când e cel mai greu?</string>
+    <string name="ob_hardest_line">Atunci vom fi mai blânzi — și nu trimitem niciodată nimic noaptea.</string>
+    <string name="ob_hardest_night">Noaptea târziu</string>
+    <string name="ob_hardest_mornings">Diminețile</string>
+    <string name="ob_hardest_weekends">Weekendurile</string>
+    <string name="ob_hardest_post">Când postează ceva</string>
+    <string name="ob_result_from_answers">Din răspunsurile tale</string>
+    <string name="ob_result_title">Ești în etapa „%1$s”.</string>
+    <string name="ob_result_stage_of">%1$s, etapa %2$d din %3$d</string>
+    <string name="ob_result_looks_like">Cum arată</string>
+    <string name="ob_obs_night">Ai spus că serile târzii sunt cele mai grele.</string>
+    <string name="ob_obs_mornings">Ai spus că diminețile sunt cele mai grele — primele minute după trezire.</string>
+    <string name="ob_obs_weekends">Ai spus că weekendurile sunt cele mai grele, când zilele au mai puțină structură.</string>
+    <string name="ob_obs_post">Ai spus că e cel mai greu când postează ceva. E un declanșator, nu un semn.</string>
+    <string name="ob_obs_text">Dorința de a-i scrie e cea mai puternică atracție. A vrea nu e același lucru cu a face.</string>
+    <string name="ob_obs_profile">Verificarea profilului lui/ei pare automată. E cercul recompensei, nu o slăbiciune.</string>
+    <string name="ob_obs_replay">Când retrăiești ce a mers prost, mintea ta caută un răspuns — nu e o dovadă că ai eșuat.</string>
+    <string name="ob_obs_blame">Te învinovățești mult acum. Partea aceea merită o voce mai blândă.</string>
+    <string name="ob_obs_hurts">Când doare totul deodată, așa se simte perioada asta. Nu rămâne la fel de intens.</string>
+    <string name="ob_obs_stage_feel">Obiectivul pentru acum e mic: să treci de seara asta. Înțelegerea vine după.</string>
+    <string name="ob_obs_stage_understand">Începi să vezi tiparul. Urmează să-l observi când apare.</string>
+    <string name="ob_obs_stage_rebuild">Acum e loc să-ți reconstruiești serile — câte una pe rând.</string>
+    <string name="ob_obs_stage_grow">Ești pregătit(ă) să te gândești la ce vrei mai departe — în condițiile tale.</string>
+    <string name="ob_result_tonight">Un lucru pentru seara asta</string>
+    <string name="ob_result_tonight_line">Restul poate aștepta.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Lasă telefonul în altă cameră timp de 30 de minute.</string>
+    <string name="ob_task_write">Scrie o dată cel mai zgomotos gând, în Jurnalul de gânduri.</string>
+    <string name="ob_task_breathe">Respiră un minut înainte de culcare.</string>
+    <string name="ob_result_not_therapy">Autoajutor, nu terapie.</string>
+    <string name="ob_result_start">Începe cu seara asta</string>
+    <string name="ob_result_skip">Sari peste deocamdată</string>
+    <string name="portrait_nav">Iubirea viitoare</string>
+    <string name="portrait_lead">Un portret al iubirii care ți se potrivește.</string>
+    <string name="portrait_body">Șapte întrebări despre cum vrei să fii tratat(ă) — nu despre cealaltă persoană.</string>
+    <string name="portrait_duration">Cam 3 minute.</string>
+    <string name="portrait_what_you_get">Un portret scris al unuia dintre patru feluri de a iubi și la ce să fii atent(ă). Fără chipuri, fără genuri presupuse.</string>
+    <string name="portrait_plus_note_b">Gratuit: titlul și primul paragraf.</string>
+    <string name="portrait_plus_note">Portretul complet face parte din Plus.</string>
+    <string name="portrait_scope">Un exercițiu de reflecție, nu o predicție. Autoajutor, nu terapie.</string>
+    <string name="portrait_start">Începe întrebările</string>
+    <string name="portrait_step_of">%1$d din %2$d</string>
+    <string name="portrait_pick_closest">Alege varianta cea mai apropiată.</string>
+    <string name="portrait_waiting">Alege una ca să continui</string>
+    <string name="portrait_write">Scrie-mi portretul</string>
+    <string name="portrait_loading_title">Îți scriu portretul</string>
+    <string name="portrait_loading_sub">Transform șapte răspunsuri într-un fel de a iubi…</string>
+    <string name="portrait_stage1">Înțelegem de ce ai nevoie</string>
+    <string name="portrait_stage2">Îți conturăm profilul relației</string>
+    <string name="portrait_stage3">Caut cuvintele</string>
+    <string name="portrait_match_type">UNUL DIN PATRU FELURI DE A IUBI</string>
+    <string name="portrait_sec_qualities">La ce să fii atentă</string>
+    <string name="portrait_sec_healthy">Cum se simte iubirea sănătoasă</string>
+    <string name="portrait_sec_red_flags">Ce nu mai vrei niciodată</string>
+    <string name="portrait_unlock_cap">Ți-am spus asta înainte de chestionar. Portretul de mai sus rămâne al tău oricum.</string>
+    <string name="portrait_result_footer">Un exercițiu de reflecție construit din răspunsurile tale — nu un test, nu o predicție. Îl poți reface oricând.</string>
+    <string name="portrait_finish">Finalizează</string>
+    <string name="portrait_share">Distribuie portretul</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">O reflecție, nu o predicție.</string>
+    <string name="palm_body">Chiromanția e o poveste veche, nu o prezicere. O folosim ca oglindă: liniile sunt întrebări despre felul în care te legi și în care ai încredere.</string>
+    <string name="palm_lines_caption">1 · Linia inimii — cum iubești.\n2 · Linia capului — cum decizi.\n3 · Linia vieții — ce te ține pe picioare.\nAtinge orice linie după citire.</string>
+    <string name="palm_consent_b">Înainte să încarci:</string>
+    <string name="palm_consent">fotografia e folosită o singură dată ca să găsim liniile și e ștearsă imediat după. Rămâne doar citirea scrisă. Niciun terț nu o păstrează.</string>
+    <string name="palm_plus_note_b">Gratuit: ce reflectă fiecare dintre cele trei linii.</string>
+    <string name="palm_plus_note">Cum se citesc împreună face parte din Plus.</string>
+    <string name="palm_start">Am înțeles — fac fotografia</string>
+    <string name="palm_maybe_later">Poate mai târziu</string>
+    <string name="palm_capture_lead">Așază o palmă în interiorul cadrului.</string>
+    <string name="palm_capture_body">Lumină blândă, uniformă. Fără umbre peste linii.</string>
+    <string name="palm_capture_hint">Degete relaxate, palma întinsă</string>
+    <string name="palm_left">Palma stângă</string>
+    <string name="palm_right">Palma dreaptă</string>
+    <string name="palm_either">Oricare</string>
+    <string name="palm_take_photo">Fă fotografia</string>
+    <string name="palm_choose_photo">Alege din galerie</string>
+    <string name="palm_used_once">Folosită o dată ca să trasăm liniile, apoi ștearsă. Rămâne doar citirea scrisă.</string>
+    <string name="palm_review_title">Verifică fotografia</string>
+    <string name="palm_review_sub">Asigură-te că se vede toată palma.</string>
+    <string name="palm_use_photo">Folosește această fotografie</string>
+    <string name="palm_retake">Refă</string>
+    <string name="palm_loading_title">Îți citesc liniile…</string>
+    <string name="palm_loading_sub">Durează câteva momente. E o oglindire, nu o prezicere.</string>
+    <string name="palm_cancel_delete">Anulează — șterge fotografia</string>
+    <string name="palm_stage_heart">Linia inimii</string>
+    <string name="palm_stage_heart_done">Linia inimii găsită</string>
+    <string name="palm_stage_head">Linia capului</string>
+    <string name="palm_stage_head_sub">Trasez felul în care decizi</string>
+    <string name="palm_stage_life">Linia vieții</string>
+    <string name="palm_stage_deleted">Fotografie ștearsă</string>
+    <string name="palm_stage_deleted_sub">Se întâmplă înainte să se deschidă citirea</string>
+    <string name="palm_result_lead">Trei linii, trei întrebări despre cum iubești.</string>
+    <string name="palm_result_sub">Fotografie ștearsă. Atinge o linie ca să citești ce reflectă.</string>
+    <string name="palm_line_heart">Linia inimii — cum iubești</string>
+    <string name="palm_line_head">Linia capului — cum decizi</string>
+    <string name="palm_line_life">Linia vieții — ce te ține pe picioare</string>
+    <string name="palm_part_of_plus">Face parte din Plus</string>
+    <string name="palm_plus_together">Cum vorbesc între ele cele trei linii</string>
+    <string name="palm_plus_question">O întrebare pentru săptămâna asta</string>
+    <string name="palm_unlock">Deblochează cu 3 zile gratuite</string>
+    <string name="palm_unlock_cap">Ți-am spus asta înainte de fotografie. Citirile liniilor de mai sus rămân ale tale oricum.</string>
+    <string name="palm_scope">Chiromanția e o poveste, nu o știință. O folosim ca pe un set de întrebări. Auto-ajutor, nu terapie.</string>
+    <string name="palm_error_refused">Nu am putut citi această fotografie.</string>
+    <string name="palm_error_refused_body">Încearcă o fotografie mai clară a palmei deschise. Nu s-a păstrat nimic.</string>
+    <string name="palm_error_network">Conexiune întreruptă.</string>
+    <string name="palm_error_network_body">Nu s-a păstrat nimic. Verifică conexiunea și încearcă din nou.</string>
+    <string name="common_try_again">Încearcă din nou</string>
+    <string name="fw_title">Găsește cuvintele</string>
+    <string name="fw_history">Istoric</string>
+    <string name="fw_start_h1">Pentru ce ai nevoie de cuvinte?</string>
+    <string name="fw_start_lede">Un răspuns și variantele din spatele lui. Potrivit obiectivului tău — acum, %1$s.</string>
+    <string name="fw_mode_reply">Ajută-mă să răspund</string>
+    <string name="fw_mode_reply_sub">Ți-au scris. Nu reporni bucla.</string>
+    <string name="fw_mode_sayno">Să refuzi, cu blândețe</string>
+    <string name="fw_mode_sayno_sub">O invitație sau un „putem vorbi”.</string>
+    <string name="fw_mode_close">Să închei o conversație</string>
+    <string name="fw_mode_close_sub">Să o închei, fără ceartă și fără ușă lăsată deschisă.</string>
+    <string name="fw_mode_start">Să începi o conversație</string>
+    <string name="fw_mode_start_sub">Tu faci primul pas. Un mesaj, fără presiune.</string>
+    <string name="fw_tone_title">Cum vrei să suni</string>
+    <string name="fw_tone_warm">Cald</string>
+    <string name="fw_tone_plain">Simplu</string>
+    <string name="fw_tone_firm">Ferm</string>
+    <string name="fw_tone_note">Fără ton „de flirt” cât timp obiectivul tău e distanța — coach-ul nu scrie momeli.</string>
+    <string name="fw_add_message">Adaugă mesajul</string>
+    <string name="fw_input_h1">Ce au spus?</string>
+    <string name="fw_input_lede">O captură a conversației. Adaugă orice ajută răspunsul să cadă bine.</string>
+    <string name="fw_add_screenshot">Adaugă o captură de ecran</string>
+    <string name="fw_screenshot_note">Citită o dată, apoi ștearsă</string>
+    <string name="fw_screenshots_added">%1$d capturi adăugate · citite o dată, apoi șterse</string>
+    <string name="fw_add_another">Mai adaugă una</string>
+    <string name="fw_their_message">Ultimul lor mesaj, ca text (opțional)</string>
+    <string name="fw_their_placeholder">uneori îmi lipsește asta</string>
+    <string name="fw_context">Context (opțional)</string>
+    <string name="fw_context_placeholder">Cine sunt, ce se întâmplă, ce vrei să obții.</string>
+    <string name="fw_kept_note">Se păstrează doar cererea ta și răspunsul, în Istoric.</string>
+    <string name="fw_cta_waiting">Adaugă mesajul primit</string>
+    <string name="fw_cta">Găsește cuvintele</string>
+    <string name="fw_loading_title">Citesc mesajul…</string>
+    <string name="fw_loading_sub">De obicei câteva secunde. Scriu răspunsuri care sună ca tine.</string>
+    <string name="fw_error_unreadable">Nu am putut citi această captură.</string>
+    <string name="fw_error_unreadable_body">Încearcă o imagine mai clară sau descrie mesajul ca text. Nu s-a păstrat nimic.</string>
+    <string name="fw_error_network">Conexiune întreruptă.</string>
+    <string name="fw_error_network_body">Mesajul și contextul tău sunt în siguranță pe acest telefon. Verifică conexiunea și încearcă din nou.</string>
+    <string name="fw_result_h1">Un fel de a răspunde · netrimis</string>
+    <string name="fw_result_sub">De aici nu se trimite nimic. Alege ce sună a tine.</string>
+    <string name="fw_see_more">Vezi încă %1$d</string>
+    <string name="fw_copy">Copiază răspunsul</string>
+    <string name="fw_copied">Copiat. Lipește-l în conversația ta.</string>
+    <string name="fw_dont_reply">Nu răspunde · notează ca impuls ținut</string>
+    <string name="fw_history_lede">Ce ai întrebat, ce ai trimis.</string>
+    <string name="fw_history_sub">Doar cereri și răspunsuri. Capturile nu au fost păstrate niciodată.</string>
+    <string name="fw_history_empty">Încă nicio cerere.</string>
+    <string name="fw_history_empty_body">Răspunsul apare aici după prima ta cerere. Capturile niciodată.</string>
+    <string name="fw_history_clear">Golește…</string>
+    <string name="fw_history_clear_title">Golești istoricul?</string>
+    <string name="fw_history_clear_body">Asta șterge fiecare cerere și răspuns de pe acest telefon.</string>
+    <string name="fw_history_clear_confirm">Golește istoricul</string>
+    <string name="fw_history_keep">Păstrează-l</string>
+    <string name="fw_outcome_copied">Copiat</string>
+    <string name="fw_outcome_not_copied">Necopiat</string>
+    <string name="fw_outcome_no_reply">Nu ai răspuns · notat ca impuls ținut</string>
+    <string name="fw_find_something">Găsește cuvintele pentru ceva</string>
+    <string name="pt_share_line">O săptămână de tipare, păstrată. Lovence — auto-ajutor după o despărțire.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d zi fără contact, și toate contează. Lovence.</item>
+        <item quantity="few">%1$d zile fără contact, și toate contează. Lovence.</item>
+        <item quantity="other">%1$d de zile fără contact, și toate contează. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Cum lucrează coach-ul</string>
+    <string name="md_how_ai_body">Când termini o notiță de jurnal, doar situația, gândul și emoțiile sunt trimise modelului care numește tiparul. Nimic altceva nu părăsește telefonul, iar nicio captură și nicio fotografie nu sunt păstrate vreodată. Găsește cuvintele și Love Palm trimit imaginea o dată și păstrează doar textul care se întoarce. Coach-ul nu păstrează nicio memorie despre tine pe server.</string>
+    <string name="roadmap_lens_sheet_body">Asta vine doar din ce ai ales la „Ce se întâmplă cel mai des într-o seară grea?” — să vrei să le scrii sau să te uiți pe profilul lor. Amândouă arată spre căutarea contactului când se face liniște.</string>
+    <string name="roadmap_lens_sheet_note">Stilurile de atașament sunt un mod de a privi tiparele din apropiere, nu o etichetă. Un terapeut poate explora asta cu tine în profunzime.</string>
+    <string name="cat_recovery_name">Plan de acțiune de 30 de zile</string>
+    <string name="cat_recovery_caption">30 de zile · o sarcină în fiecare seară</string>
+    <string name="cat_recovery_about">Treizeci de lecții scurte despre din ce e făcută atracția către fostul tău, fiecare cu o mică misiune de seară.</string>
+    <string name="cat_recovery_tagline">În fiecare seară o sarcină de 3–10 minute: telefonul deoparte, un lucru bun, o verificare a realității.</string>
+    <string name="cat_ready_name">Pregătită când vrei tu</string>
+    <string name="cat_ready_caption">30 de zile · o misiune scurtă pe zi</string>
+    <string name="cat_ready_about">Pentru când întâlnirile redevin posibile: treizeci de mici misiuni despre a ști ce vrei și a o spune.</string>
+    <string name="cat_quest">Misiune</string>
+    <string name="cat_day_n">Ziua %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d pași · %2$d min</string>
+    <string name="cat_level_stabilise">Să te stabilizezi</string>
+    <string name="cat_level_understand">Să te înțelegi</string>
+    <string name="cat_level_rebuild">Să te reconstruiești</string>
+    <string name="cat_level_forward">Să mergi mai departe</string>
+</resources>

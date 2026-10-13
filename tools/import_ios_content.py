@@ -20,7 +20,25 @@ def load_strings(path):
         k, v = m.group(1), m.group(2)
         d[k] = v.replace('\\n', '\n').replace('\\"', '"').replace("\\'", "'").replace('\\\\', '\\')
     return d
-S = load_strings(os.path.join(src, 'Resources/Localization/en.lproj/Localizable.strings'))
+# iOS .lproj folder -> the key written into the JSON (the same keys the two 30-day JSONs already use).
+LPROJ = ['en', 'ar', 'cs', 'da', 'de', 'es', 'es-MX', 'fr', 'fr-CA', 'he', 'hi', 'hu', 'id', 'it', 'ja',
+         'ko', 'nl', 'pl', 'pt', 'pt-BR', 'ro', 'sv', 'th', 'tr', 'vi', 'zh-Hans', 'zh-Hant', 'zh-HK', 'zh-Hant-CN']
+ALL = {}
+for code in (LPROJ if langs is None else ['en']):
+    path = os.path.join(src, f'Resources/Localization/{code}.lproj/Localizable.strings')
+    if os.path.exists(path):
+        ALL[code] = load_strings(path)
+S = ALL['en']
+
+
+def loc(key):
+    """Every language that actually has this key, as a {lang: text} map — same shape as the 30-day JSONs."""
+    out = {}
+    for code, table in ALL.items():
+        value = table.get(key)
+        if value:
+            out[code] = value
+    return out
 
 # --- courses: structure from CourseLibrary.swift, copy from strings --------------------------
 lib = open(os.path.join(src, 'Flows/Course/CourseLibrary.swift'), encoding='utf-8').read()
@@ -35,11 +53,11 @@ for cm in re.finditer(r'static var (\w+): Course \{\s*let id = "([^"]+)"(.*?)ret
             kind, uidx, secs = um.group(1), int(um.group(2)), int(um.group(3))
             units.append({
                 'kind': kind, 'seconds': secs,
-                'title': S[f'Course.{key}.Step{sidx}.Unit{uidx}.Title'],
-                'content': S[f'Course.{key}.Step{sidx}.Unit{uidx}.Content'],
+                'title': loc(f'Course.{key}.Step{sidx}.Unit{uidx}.Title'),
+                'content': loc(f'Course.{key}.Step{sidx}.Unit{uidx}.Content'),
             })
-        steps.append({'title': S[f'Course.{key}.Step{sidx}.Title'], 'units': units})
-    courses.append({'id': cid, 'title': S[f'Course.{key}.Title'], 'about': S[f'Course.{key}.About'], 'image': image, 'steps': steps})
+        steps.append({'title': loc(f'Course.{key}.Step{sidx}.Title'), 'units': units})
+    courses.append({'id': cid, 'title': loc(f'Course.{key}.Title'), 'about': loc(f'Course.{key}.About'), 'image': image, 'steps': steps})
 json.dump({'courses': courses}, open(os.path.join(out, 'courses.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # --- the two 30-day programs: copy, keeping only the wanted languages -------------------------

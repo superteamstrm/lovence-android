@@ -44,7 +44,7 @@ class ProxyClientImpl(private val tokens: AuthTokenProvider, private val baseUrl
 
     companion object {
         /** Base domain from the team doc; the per-app domain, if any, replaces this one constant. */
-        const val BASE_URL = "https://api-str.click/v1"
+        const val BASE_URL = "https://ii.aleh-android.click/v1"   // Android proxy domain, live since 2026-10-12; api-str.click still answers the same
         const val TIMEOUT_MS = 60_000
     }
 }

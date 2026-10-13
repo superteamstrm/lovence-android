@@ -86,17 +86,15 @@ fun ExploreScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
         }
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Column {
-                SectionHeader(stringResource(R.string.home_space_for_you), stringResource(R.string.common_see_all), { nav.navigate(Route.Programs) })
+                SectionHeader(stringResource(R.string.home_space_for_you), stringResource(R.string.common_see_all), { nav.navigate(Route.CoursesList(com.aleksekhhin.lovence.modules.courses.CoursesKind.All.name)) })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    CourseTile("Thriving on Your Own", "5 gentle steps · 12 min", R.drawable.cover_thriving, { nav.navigate(Route.Course("thriving")) }, Modifier.weight(1f))
-                    CourseTile("Rebuilding After a Breakup", "9 steps · 40 min", R.drawable.cover_rebuilding, { nav.navigate(Route.Course("rebuilding")) }, Modifier.weight(1f))
+                    com.aleksekhhin.lovence.domain.programs.ProgramCatalog.courses.take(2).forEach { course -> CourseTile(course.name, course.caption, course.cover ?: R.drawable.cover_rebuilding, { nav.navigate(Route.Course(course.id)) }, Modifier.weight(1f)) }
                 }
             }
             Column {
-                SectionHeader(stringResource(R.string.explore_mind_mood), stringResource(R.string.common_see_all), { nav.navigate(Route.Programs) })
+                SectionHeader(stringResource(R.string.explore_mind_mood), stringResource(R.string.common_see_all), { nav.navigate(Route.CoursesList(com.aleksekhhin.lovence.modules.courses.CoursesKind.All.name)) })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    CourseTile("Easing Stress & Anxiety", "5 steps · 18 min", R.drawable.cover_easing_stress, { nav.navigate(Route.Course("stress")) }, Modifier.weight(1f))
-                    CourseTile("Better Sleep Habits", "3 steps · 10 min", R.drawable.cover_better_sleep, { nav.navigate(Route.Course("sleep")) }, Modifier.weight(1f))
+                    com.aleksekhhin.lovence.domain.programs.ProgramCatalog.courses.drop(2).take(2).forEach { course -> CourseTile(course.name, course.caption, course.cover ?: R.drawable.cover_rebuilding, { nav.navigate(Route.Course(course.id)) }, Modifier.weight(1f)) }
                 }
             }
         }
@@ -104,9 +102,9 @@ fun ExploreScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
             Box(Modifier.fillMaxWidth().height(AppSpacing.hairline).background(c.divider))
             Text(stringResource(R.string.explore_optional), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.accentText, modifier = Modifier.padding(top = 16.dp, bottom = 8.dp))
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                SupportRow(stringResource(R.string.tool_portrait), stringResource(R.string.tool_portrait_sub_plus), R.drawable.fig_portrait, { nav.navigate(Route.ComingLater("portrait")) })
-                SupportRow(stringResource(R.string.tool_findwords), stringResource(R.string.tool_findwords_sub), R.drawable.fig_find_the_words, { nav.navigate(Route.ComingLater("findwords")) })
-                SupportRow(stringResource(R.string.tool_palm), stringResource(R.string.tool_palm_sub), R.drawable.fig_love_palm, { nav.navigate(Route.ComingLater("palm")) })
+                SupportRow(stringResource(R.string.tool_portrait), stringResource(R.string.tool_portrait_sub), R.drawable.fig_portrait, { nav.navigate(Route.Portrait) })
+                SupportRow(stringResource(R.string.tool_findwords), stringResource(R.string.tool_findwords_sub), R.drawable.fig_find_the_words, { nav.navigate(Route.FindWords) })
+                SupportRow(stringResource(R.string.tool_palm), stringResource(R.string.tool_palm_sub), R.drawable.fig_love_palm, { nav.navigate(Route.LovePalm) })
             }
             if (showsClarity) TextLink(stringResource(R.string.explore_open_clarity), { nav.navigate(if (clarityState.doneDays.isNotEmpty()) Route.ClarityPlan else Route.ClaritySafety) }, small = true)
             else Text(stringResource(R.string.explore_clarity_hidden), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted, modifier = Modifier.padding(top = 10.dp))

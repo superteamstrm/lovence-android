@@ -12,6 +12,8 @@ interface AdaptyClient {
     suspend fun getFlow(placement: Placement): Result<AdaptyFlow>
     suspend fun getFlowConfiguration(flow: AdaptyFlow): Result<AdaptyUI.FlowConfiguration>
     suspend fun getProfile(): Result<AdaptyProfile>
+    /** Binds the Adapty profile to a real identity (email sign-in); the web plan, if any, follows it. */
+    suspend fun identify(userId: String): Result<Unit>
     fun logShowFlow(flow: AdaptyFlow)
     fun setOnProfileUpdated(callback: (AdaptyProfile) -> Unit)
     fun setAppsFlyerId(id: String)

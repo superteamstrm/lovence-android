@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Späť</string>
+    <string name="common_clear">Vymazať</string>
+    <string name="common_close">Zavrieť</string>
+    <string name="common_edit">Upraviť</string>
+    <string name="common_done">Hotovo</string>
+    <string name="common_delete">Odstrániť</string>
+    <string name="common_cancel">Zrušiť</string>
+    <string name="common_save">Uložiť</string>
+    <string name="common_leave_quietly">Odísť potichu</string>
+    <string name="tab_home">Domov</string>
+    <string name="tab_explore">Objavuj</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — chcem mu napísať</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Vitaj v Lovence.</string>
+    <string name="welcome_lede">Pokojné miesto pre týždne po rozchode: prežiť dnešný večer, pochopiť vzorec, stať sa znova sebou.</string>
+    <string name="welcome_scope">Svojpomoc, nie terapia. Súkromné v predvolenom nastavení. SOS a ľudská pomoc sú vždy zadarmo.</string>
+    <string name="welcome_start">Začať</string>
+    <string name="welcome_have_account">Už mám účet</string>
+    <string name="safety_title">Porozprávaj sa s človekom</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pauza</string>
+    <string name="sos_pause_h1">Najprv sa len nadýchnime.</string>
+    <string name="sos_pause_lede">Práve teraz nemusíš nič rozhodovať.</string>
+    <string name="breath_in">Nádych</string>
+    <string name="breath_hold">Zadrž</string>
+    <string name="breath_out">Výdych</string>
+    <string name="sos_pause_round_note">To bolo jedno kolo. Čokoľvek teraz cítiš, je v poriadku.</string>
+    <string name="sos_pause_pause">Pauza</string>
+    <string name="sos_pause_resume">Pokračovať</string>
+    <string name="sos_pause_pause_a11y">Pozastaviť dýchanie</string>
+    <string name="sos_pause_resume_a11y">Pokračovať v dýchaní</string>
+    <string name="sos_pause_skip">Preskočiť dýchanie</string>
+    <string name="sos_pause_calmer">Cítim sa o niečo pokojnejšie</string>
+    <string name="sos_talk_human_instead">Radšej sa porozprávaj s človekom</string>
+    <string name="human_title">Porozprávaj sa s človekom</string>
+    <string name="human_lede">Ak je dnešný večer ťažší než rozchod, ozvi sa niekomu. Je to zadarmo a dôverné.</string>
+    <string name="human_988">Zavolaj alebo napíš na 988</string>
+    <string name="human_988_sub">Krízová linka · USA, nonstop</string>
+    <string name="human_text">Pošli HOME na 741741</string>
+    <string name="human_text_sub">Crisis Text Line · USA</string>
+    <string name="human_local">Nájdi pomoc tam, kde žiješ</string>
+    <string name="human_local_sub">Miestne linky v tvojej krajine</string>
+    <string name="human_friend">Napíš niekomu, komu dôveruješ</string>
+    <string name="human_friend_sub">Kamarátke, súrodencovi, komukoľvek, pri kom si v bezpečí</string>
+    <string name="human_footnote">Lovence je svojpomoc, nie terapia ani záchranná služba. Zobrazené zdroje závisia od krajiny tvojho obchodu a môžu sa meniť.</string>
+    <string name="leave_title">Tvoj list je v bezpečí</string>
+    <string name="leave_body">Je uložený ako koncept a počká na teba v Neodoslaných.</string>
+    <string name="leave_leave">Odísť</string>
+    <string name="leave_keep_writing">Písať ďalej</string>
+    <string name="sos_options_h1">Stále mu chceš napísať?</string>
+    <string name="sos_options_lede">Vyber si, čo dnes pomôže. Odtiaľto sa nič neodosiela.</string>
+    <string name="sos_opt_write">Radšej to napíš sem</string>
+    <string name="sos_opt_write_sub">Zostane u teba. Nikdy sa neodošle.</string>
+    <string name="sos_opt_sim">Pozri, ako by to dopadlo</string>
+    <string name="sos_opt_sim_sub">Najpravdepodobnejšia verzia toho rozhovoru.</string>
+    <string name="sos_opt_reasons">Pripomeň mi, prečo to skončilo</string>
+    <string name="sos_opt_reasons_sub">Tvoje vlastné slová, z jasnejšieho dňa.</string>
+    <string name="sos_opt_breathe">Dýchaj znova</string>
+    <string name="sos_opt_breathe_sub">Ešte minútu, bez náhlenia.</string>
+    <string name="sos_opt_human">Porozprávaj sa s človekom</string>
+    <string name="sos_opt_human_sub">Zadarmo, dôverne, hneď teraz.</string>
+    <string name="sos_options_footnote">Svojpomoc, nie terapia. Nič, čo sem napíšeš, sa neodosiela.</string>
+    <string name="sos_vault_title">Neodoslané</string>
+    <string name="sos_vault_h1">Povedz to všetko. Tu.</string>
+    <string name="sos_vault_lede">Tvoja správa sa neodošle. Len dostane bezpečné miesto, kde môže existovať.</string>
+    <string name="sos_vault_restored">Tvoj list z %1$s je tu stále.</string>
+    <string name="sos_vault_start_fresh">Začať odznova</string>
+    <string name="sos_vault_field_label">Jemu — nikdy sa neodošle</string>
+    <string name="sos_vault_placeholder">Stále to začínam a mažem…</string>
+    <string name="sos_vault_private">Prečítať to môžeš len ty · zmaž v Neodoslaných listoch</string>
+    <string name="sos_vault_cta_waiting">Napíš riadok, aby sa to uložilo</string>
+    <string name="sos_vault_cta">Nechaj to tu</string>
+    <string-array name="sos_vault_starters">
+        <item>Nikdy som ti nepovedala</item>
+        <item>Chýba mi</item>
+        <item>Stále bolí, že</item>
+        <item>Chcem, aby si vedel</item>
+    </string-array>
+    <string name="sos_kept_h1">Dobre. Teraz to neodosielaj.</string>
+    <string name="sos_kept_body">Vybrala si si pauzu namiesto reakcie. To si vyžaduje silu — a ráta sa to, dnes aj zajtra.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">zadržané nutkanie tento týždeň</item>
+        <item quantity="few">zadržané nutkania tento týždeň</item>
+        <item quantity="many">zadržaného nutkania tento týždeň</item>
+        <item quantity="other">zadržaných nutkaní tento týždeň</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">deň bez kontaktu</item>
+        <item quantity="few">dni bez kontaktu</item>
+        <item quantity="many">dňa bez kontaktu</item>
+        <item quantity="other">dní bez kontaktu</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Uložené do tvojich neodoslaných listov (%1$d) ›</string>
+    <string name="sos_kept_done">Na dnes stačí</string>
+    <string name="sos_kept_write_another">Napíš ďalší</string>
+    <string name="sos_kept_write_instead">Radšej si to zapíš</string>
+    <string name="sos_letters_title">Neodoslané listy</string>
+    <string name="sos_letters_h1">Ponechané, neodoslané.</string>
+    <string name="sos_letters_lede">Prečítať ich môžeš len ty. Ťuknutím na Upraviť ktorýkoľvek zmažeš.</string>
+    <string name="sos_letters_empty">Zatiaľ nič ponechané.</string>
+    <string name="sos_sim_title">Ako by to dopadlo</string>
+    <string name="sos_sim_lede">Jeden spôsob, ako by dnešný večer mohol prebehnúť.</string>
+    <string name="sos_sim_frame_label">Simulácia · nič sa neodosiela</string>
+    <string name="sos_sim_frame_a11y">Simulovaný rozhovor, nič sa neodosiela</string>
+    <string name="sos_sim_q_title">Stále to chceš poslať?</string>
+    <string name="sos_sim_q_body">Už vieš, ako sa to skončí. Nemusíš si to dnes prežívať znova.</string>
+    <string name="sos_sim_keep_unsent">Nie — nech zostane neodoslané</string>
+    <string name="sos_sim_talk">Potrebujem sa s niekým porozprávať</string>
+    <string name="sos_reasons_title">Prečo to skončilo</string>
+    <string name="sos_reasons_empty_h1">Zapíš si to, kým je to jasné.</string>
+    <string name="sos_reasons_empty_lede">V ťažších večeroch tu nájdeš vlastné dôvody.</string>
+    <string name="sos_reasons_h1">Toto si napísala v jasnejší deň.</string>
+    <string name="sos_reasons_lede">Nie aby sme otvárali rany — aby si si pamätala, že si mala dôvody.</string>
+    <string name="sos_reasons_written">Napísané %1$s</string>
+    <string name="sos_reasons_add_more">+ Pridaj ďalší na nabudúce</string>
+    <string name="sos_reasons_add_first">Pridaj svoj prvý dôvod</string>
+    <string name="sos_reasons_leave">Pamätám si. Nechám to tak.</string>
+    <string name="sos_reasons_add_title">Pridať dôvod</string>
+    <string name="sos_reasons_add_hint">Napíš to, kým je to jasné. Nájdeš to tu v ťažších večeroch.</string>
+    <string name="sos_reasons_add_label">Dôvod, prečo to skončilo</string>
+    <string name="sos_reasons_add_placeholder">Čo nechcem zabudnúť, je…</string>
+    <string name="common_see_more">Zobraziť viac ›</string>
+    <string name="common_see_all">Zobraziť všetko ›</string>
+    <string name="common_change">zmeniť</string>
+    <string name="stub_line">Táto obrazovka vznikne neskôr.</string>
+    <string name="goal_distance">odstup</string>
+    <string name="goal_clarity">jasno</string>
+    <string name="goal_unsure">ešte neviem</string>
+    <string name="goal_distance_title">Chcem odstup od neho</string>
+    <string name="goal_clarity_title">Chcem mať jasno v tom, či sa vrátiť</string>
+    <string name="goal_unsure_title">Úprimne, ešte neviem</string>
+    <string name="goal_distance_detail">Podpora, bez kontaktu, úlohy na dnešný večer</string>
+    <string name="goal_clarity_detail">Štrnásťdňový plán jasna, najprv kontrola bezpečia</string>
+    <string name="goal_unsure_detail">Začneme tým, aby si prežila dnešný večer</string>
+    <string name="nocontact_title">Bez kontaktu</string>
+    <string name="breathe_title">Dýchaj</string>
+    <string name="roadmap_title">Cesta</string>
+    <string name="milestones_title">Míľniky</string>
+    <string name="programs_title">Programy</string>
+    <string name="course_title">Kurz</string>
+    <string name="journal_title">Denník myšlienok</string>
+    <string name="patterns_title">Vzorce</string>
+    <string name="notifications_title">Upozornenia</string>
+    <string name="mydata_title">Moje údaje</string>
+    <string name="clarity_title">Plán jasna</string>
+    <string name="later_portrait">Portrét tvojej budúcej lásky</string>
+    <string name="later_findwords">Nájdi slová</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Dobrý večer, %1$s</string>
+    <string name="home_sub">Dnes stačí ho len prežiť.</string>
+    <string name="home_stage">Fáza: %1$s</string>
+    <string name="home_programs_active">Aktívnych programov: %1$d</string>
+    <string name="home_roadmap_link">Cesta ›</string>
+    <string name="home_mood_question">Ako je dnes tvojmu srdcu?</string>
+    <string name="home_mood_today">Tvoje srdce dnes</string>
+    <string name="home_mood_change">zmeniť</string>
+    <string name="mood_hopeful">Nádej</string>
+    <string name="mood_calm">Pokojne</string>
+    <string name="mood_uncertain">Neisto</string>
+    <string name="mood_tired">Unavene</string>
+    <string name="mood_sad">Smutne</string>
+    <string name="home_tonight">Dnes večer</string>
+    <string name="home_all_programs">Všetky programy</string>
+    <string name="home_space_for_you">Trochu priestoru pre teba</string>
+    <string name="home_here_when">Sme tu, keď nás potrebuješ</string>
+    <string name="explore_optional">OBJAVUJ · VOLITEĽNÉ</string>
+    <string name="home_tail">Si dosť.</string>
+    <string name="tool_text_your_ex">Napíš bývalému</string>
+    <string name="tool_text_your_ex_sub">Zastav sa a nájdi tie správne slová</string>
+    <string name="tool_no_contact">Bez kontaktu</string>
+    <string name="tool_no_contact_sub">Vezmi si priestor, s podporou</string>
+    <string name="tool_journal">Denník myšlienok</string>
+    <string name="tool_journal_sub">Daj myšlienkam priestor · KBT</string>
+    <string name="tool_breathe">Dýchaj</string>
+    <string name="tool_breathe_sub">60 sekúnd, jedno tlačidlo</string>
+    <string name="tool_roadmap">Cesta</string>
+    <string name="tool_roadmap_sub">Fáza: Cítiť · čo teraz pomáha</string>
+    <string name="tool_portrait">Portrét tvojej budúcej lásky</string>
+    <string name="tool_portrait_sub">Trochu priestoru na snívanie</string>
+    <string name="tool_portrait_sub_plus">Trochu priestoru na snívanie · výsledok je súčasťou Plus</string>
+    <string name="tool_findwords">Nájdi slová</string>
+    <string name="tool_findwords_sub">Keď nevieš, čo odpovedať</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Odraz, nie veštba</string>
+    <string name="explore_sub">Všetko tu, tvojím tempom.</string>
+    <string name="explore_goal_prefix">Usporiadané podľa tvojho cieľa:</string>
+    <string name="explore_your_programs">Tvoje programy</string>
+    <string name="explore_tools">Nástroje</string>
+    <string name="explore_mind_mood">Myseľ a nálada</string>
+    <string name="explore_clarity_hidden">Plán jasna je pri tvojom cieli skrytý. Zmeň cieľ v časti Ty, aby si ho videla.</string>
+    <string name="explore_tail">Nič tu nie je domáca úloha.</string>
+    <string name="program_active">Aktívne</string>
+    <string name="program_done_today">Dnes hotové</string>
+    <string name="program_tonight">Dnes večer</string>
+    <string name="profile_title">Ty</string>
+    <string name="profile_since">%1$s · s nami od %2$s</string>
+    <string name="profile_stage_line">Teraz vedú pocity. To je najťažší úsek a prejde.</string>
+    <string name="profile_goal">Cieľ: %1$s</string>
+    <string name="profile_change_goal">zmeniť cieľ</string>
+    <string name="profile_patterns">Tvoje vzorce</string>
+    <string name="profile_full_report">Celá správa ›</string>
+    <string name="profile_days_of_30">Dní bez kontaktu z posledných 30: %1$d</string>
+    <string name="profile_to_next">Do ďalšieho: %1$d</string>
+    <string name="profile_courses">Kurzy</string>
+    <string name="profile_courses_taken">Absolvované kurzy</string>
+    <string name="profile_saved">Uložené na neskôr</string>
+    <string name="profile_account">Účet</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktívne · spravuj v Google Play</string>
+    <string name="profile_plus_inactive">Neaktívne · pozri balíky</string>
+    <string name="profile_notifications_sub">Tiché hodiny 22:00–08:00 · jedno denne</string>
+    <string name="profile_mydata_sub">Export, mazanie a ako dlho čo ktorý nástroj uchováva</string>
+    <string name="profile_safety">Zdroje pomoci</string>
+    <string name="profile_safety_sub">Porozprávaj sa s človekom · miestne linky</string>
+    <string name="profile_support">Podpora</string>
+    <string name="profile_tail">Svojpomoc, nie terapia.</string>
+    <string name="common_continue">Pokračovať</string>
+    <string name="common_n_of_m">%1$d z %2$d</string>
+    <string name="nocontact_h1">Chrániš si svoj pokoj.</string>
+    <string name="nocontact_lede">Dni sa počítajú kumulatívne. Jeden okamih nezmaže tvoj pokrok.</string>
+    <string name="nocontact_of_last_30">z posledných 30 dní</string>
+    <string name="nocontact_counter_sub">bez kontaktu · najdlhší úsek %1$d dní · od %2$s</string>
+    <string name="nocontact_legend_free">bez kontaktu</string>
+    <string name="nocontact_legend_urge">nutkanie, zadržané</string>
+    <string name="nocontact_legend_contact">kontakt</string>
+    <string name="nocontact_next">Ďalej: %1$d dní</string>
+    <string name="nocontact_to_go">ešte %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — počíta sa z celkového súčtu, nie zo série.</string>
+    <string name="nocontact_something_happened">Stalo sa niečo?</string>
+    <string name="nocontact_had_urge">Mala som nutkanie</string>
+    <string name="nocontact_had_contact">Mala som kontakt</string>
+    <string name="nocontact_log_note">Tak či onak, je to v poriadku. Zaznačenie otvorí nástroje SOS, ak ich chceš. Nutkania, ktoré si zadržala, sa rátajú v tvoj prospech, nikdy proti tebe.</string>
+    <string name="nocontact_what_counts">Čo sa ráta ako kontakt</string>
+    <string name="nocontact_rule_profile">Pozeranie jeho profilu</string>
+    <string name="nocontact_rule_note">Pozeranie jeho profilu sa zaznačí ako nutkanie, nie ako kontakt — tak si si to zvolila prvý deň.</string>
+    <string name="ncs_when_h1">Kedy sa začal tvoj odstup?</string>
+    <string name="ncs_when_lede">Naposledy, keď ste boli v kontakte. Približne stačí — počítanie je kumulatívne, nie stopky.</string>
+    <string name="ncs_prev_month">Predchádzajúci mesiac</string>
+    <string name="ncs_next_month">Nasledujúci mesiac</string>
+    <string name="ncs_today">Dnes</string>
+    <string name="ncs_yesterday">Včera</string>
+    <string name="ncs_week_ago">Pred týždňom</string>
+    <string name="ncs_month_ago">Asi mesiac</string>
+    <string name="ncs_dont_remember">Nepamätám si</string>
+    <string name="ncs_rule_h1">Čo sa pre teba ráta ako kontakt?</string>
+    <string name="ncs_rule_lede">Tvoje pravidlo. Všetko neoznačené sa zaznačí ako nutkanie — v tvoj prospech, nikdy proti tebe.</string>
+    <string name="rule_messages">Správy</string>
+    <string name="rule_calls">Hovory</string>
+    <string name="rule_meeting">Stretnutie</string>
+    <string name="rule_reacting">Reagovanie na jeho príspevky</string>
+    <string name="rule_profile">Pozeranie jeho profilu</string>
+    <string name="rule_profile_hint">Väčšina to necháva ako nutkanie</string>
+    <string name="ncs_rule_note">Prevzaté z úvodných otázok. Môžeš to kedykoľvek zmeniť na obrazovke Bez kontaktu.</string>
+    <string name="ncs_start_counting">Začať počítať</string>
+    <string name="breathe_h1">Šesťdesiat sekúnd. Jedno tlačidlo.</string>
+    <string name="breathe_ready">Pripravené</string>
+    <string name="breathe_well_done">Výborne.</string>
+    <string name="breathe_how_now">Ako je to teraz?</string>
+    <string name="breathe_left">ostáva %1$d s</string>
+    <string name="breathe_start">Začať</string>
+    <string name="breathe_again">Znova</string>
+    <string name="breathe_skip">Preskočiť</string>
+    <string name="breathe_static_version">Statická verzia</string>
+    <string name="breathe_animated_version">Animovaná verzia</string>
+    <string name="roadmap_retake">Prejsť znova</string>
+    <string name="roadmap_h1">Kde si, v slovesách.</string>
+    <string name="roadmap_lede">Päť stavov, nie preteky. Krok späť na jeden deň je úplne bežný.</string>
+    <string name="roadmap_here_since">tu od %1$s</string>
+    <string name="roadmap_feel_body">Teraz vedú pocity. Upozornenia, spomienky aj ticho znejú hlasnejšie, než v skutočnosti sú. Nič s tebou nie je v neporiadku — toto je najťažší úsek a prejde.</string>
+    <string name="roadmap_what_helps">Čo teraz pomáha</string>
+    <string name="roadmap_tonight_task">Dnešná úloha · 30-dňový plán ›</string>
+    <string name="roadmap_the_path">Cesta</string>
+    <string name="roadmap_now">Teraz</string>
+    <string name="roadmap_next">Ďalej</string>
+    <string name="stage_feel">Cítiť</string>
+    <string name="stage_feel_sub">Prekonať nutkanie. Jednotkou času je dnešný večer.</string>
+    <string name="stage_understand">Rozumieť</string>
+    <string name="stage_understand_sub">Vidieť vzorec: kedy to udrie a čo si hovoríš.</string>
+    <string name="stage_rebuild">Znova stavať</string>
+    <string name="stage_rebuild_sub">Tvoje večery, tvoje miesta, tvoji ľudia — jeden po druhom späť.</string>
+    <string name="stage_grow">Rásť</string>
+    <string name="stage_grow_sub">Vedieť, čo chceš nabudúce a čo už neprijmeš.</string>
+    <string name="stage_open">Otvoriť sa</string>
+    <string name="stage_open_sub">Priestor pre niekoho nového — za tvojich podmienok.</string>
+    <string name="stage_feel_line">Teraz vedú pocity. To je najťažší úsek a prejde.</string>
+    <string name="stage_understand_line">Začínaš vidieť vzorec — kedy to udrie a čo si hovoríš.</string>
+    <string name="stage_rebuild_line">Tvoje večery, tvoje miesta a tvoji ľudia sa vracajú jeden po druhom.</string>
+    <string name="stage_grow_line">Vieš viac o tom, čo chceš nabudúce — a čo neprijmeš.</string>
+    <string name="stage_open_line">Je tu priestor pre niekoho nového, za tvojich podmienok a tvojím tempom.</string>
+    <string name="roadmap_attachment">Pohľad cez vzťahovú väzbu</string>
+    <string name="roadmap_hypothesis">Hypotéza</string>
+    <string name="roadmap_attachment_body">Tvoje odpovede sa prikláňajú k úzkostnému: keď nastane ticho, hľadáš uistenie. To je štýl, nie chyba — a určuje, ktoré úlohy navrhneme ako prvé.</string>
+    <string name="roadmap_how_we_read">Ako to čítame ›</string>
+    <string name="roadmap_talk_human">Porozprávaj sa s človekom ›</string>
+    <string name="milestones_h1">Počíta sa z celkového súčtu.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Zatiaľ %1$d deň bez kontaktu. Potknutie zastaví počítanie na jeden deň — nikdy ťa nevráti na nulu.</item>
+        <item quantity="few">Zatiaľ %1$d dni bez kontaktu. Potknutie zastaví počítanie na jeden deň — nikdy ťa nevráti na nulu.</item>
+        <item quantity="many">Zatiaľ %1$d dňa bez kontaktu. Potknutie zastaví počítanie na jeden deň — nikdy ťa nevráti na nulu.</item>
+        <item quantity="other">Zatiaľ %1$d dní bez kontaktu. Potknutie zastaví počítanie na jeden deň — nikdy ťa nevráti na nulu.</item>
+    </plurals>
+    <string name="milestones_next">Ďalej: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d z %2$d · asi %3$d deň tvojím tempom</item>
+        <item quantity="few">%1$d z %2$d · asi %3$d dni tvojím tempom</item>
+        <item quantity="many">%1$d z %2$d · asi %3$d dňa tvojím tempom</item>
+        <item quantity="other">%1$d z %2$d · asi %3$d dní tvojím tempom</item>
+    </plurals>
+    <string name="milestones_tail">Žiadny míľnik sa nikdy neodoberá.</string>
+    <string-array name="milestone_copy">
+        <item>Každá cesta sa začína jedným rozhodnutím.</item>
+        <item>Celý týždeň, keď si si vyberala seba.</item>
+        <item>Dokazuješ si, že to zvládneš.</item>
+        <item>Celý mesiac venovaný tvojmu uzdravovaniu.</item>
+        <item>Učíš sa odpovedať s jasnou hlavou, nie z impulzu.</item>
+        <item>Uzdravovanie sa stáva súčasťou bežného dňa.</item>
+        <item>Postavila si pevnejší základ pre svoju budúcnosť.</item>
+        <item>Tvoja vytrvalosť sa premenila na trvalú silu.</item>
+        <item>Rok, keď si si vyberala seba. Pozri, ako ďaleko si došla.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d deň</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dňa</item>
+        <item quantity="other">%1$d dní</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Počíta sa z celkového súčtu, takže toto je tvoje navždy.</string>
+    <string name="milestone_since_day1">Od prvého dňa</string>
+    <string name="milestone_next_line">Ďalej: %1$s · %2$d dní tvojím tempom.</string>
+    <string name="milestone_keep_going">Pokračuj</string>
+    <string name="milestone_share">Zdieľať (bez čísel o ňom)</string>
+    <string name="programs_h1">Jedna malá úloha denne.</string>
+    <string name="programs_lede">Každý program dáva Domovu jednu úlohu. Úloha sa spúšťa tu, vnútri programu.</string>
+    <string name="programs_active">Aktívne</string>
+    <string name="programs_slots">%1$d z %2$d miest</string>
+    <string name="programs_tonight_prefix">Dnes večer:</string>
+    <string name="programs_paused">Pozastavené</string>
+    <string name="programs_resume">Pokračovať</string>
+    <string name="programs_start">Spustiť program</string>
+    <string name="programs_tail">Najviac tri naraz. Menej je úplne v poriadku.</string>
+    <string name="pd_why">Prečo to pomáha</string>
+    <string name="pd_how">Ako</string>
+    <string name="pd_start">Začať · %1$d min</string>
+    <string name="pd_not_tonight">Dnes nie</string>
+    <string name="course_about">O kurze</string>
+    <string name="course_steps">Kroky</string>
+    <string name="course_continue_step">Pokračovať · krok %1$d</string>
+    <string name="lesson_done_next">Hotovo · ďalší krok</string>
+    <string name="ntf_h1">Jedno denne, nikdy v noci.</string>
+    <string name="ntf_lede">To je predvolené. Môžeš mať aj menej. Nikdy ti nepošleme „o chvíľu prídeš o sériu“ — žiadna séria tu nie je.</string>
+    <string name="ntf_quiet_hours">Tiché hodiny</string>
+    <string name="ntf_quiet_sub">V tomto okne nepríde nič — ani denná úloha</string>
+    <string name="ntf_from">Od</string>
+    <string name="ntf_until">Do</string>
+    <string name="ntf_quiet_note">Tvoja najťažšia hodina je 22:00–23:59 — okno ju pokrýva. Vrchol z tvojej správy o vzorcoch.</string>
+    <string name="ntf_what_you_get">Čo budeš dostávať</string>
+    <string name="ntf_task">Dnešná úloha</string>
+    <string name="ntf_task_sub">Jeden riadok o 21:30 · z tvojich aktívnych programov</string>
+    <string name="ntf_checkin">Pripomienka na check-in</string>
+    <string name="ntf_checkin_sub">Len ak si appku do 20:00 neotvorila</string>
+    <string name="ntf_milestones">Míľniky</string>
+    <string name="ntf_milestones_sub">Keď dosiahneš kumulatívny míľnik</string>
+    <string name="ntf_coach">Úvahy od kouča</string>
+    <string name="ntf_coach_sub">Týždenná poznámka o vzorcoch, v nedeľu ráno</string>
+    <string name="ntf_offers">Ponuky</string>
+    <string name="ntf_offers_sub">Zľavy na Plus. Predvolene vypnuté.</string>
+    <string name="ntf_cap_note">Limit: jedno upozornenie denne, podľa toho, čo príde prvé. Míľniky sa do limitu nerátajú.</string>
+    <string name="ntf_tail">Môžeš všetko vypnúť a Lovence bude fungovať ďalej.</string>
+    <string name="md_h1">Čo uchovávame a ako dlho.</string>
+    <string name="md_lede">Všetko nižšie je tvoje. Exportuj to, skráť alebo zmaž — po nástrojoch alebo naraz.</string>
+    <string name="md_per_tool">Podľa nástroja</string>
+    <string name="md_tool_note">Ťuknutím na nástroj skrátiš, ako dlho si veci uchováva, alebo ho vyprázdniš.</string>
+    <string name="md_tool_journal">Denník myšlienok</string>
+    <string name="md_tool_journal_sub">%1$d záznamov · zostávajú, kým ich nezmažeš</string>
+    <string name="md_tool_letters">Neodoslané listy (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d listov · nikdy nikomu neodoslané</string>
+    <string name="md_tool_letters_sub_draft">%1$d listov, 1 koncept · nikdy nikomu neodoslané</string>
+    <string name="md_tool_reasons">Dôvody (prečo sa to skončilo)</string>
+    <string name="md_tool_reasons_sub">%1$d dôvodov · zobrazujú sa v ťažších večeroch</string>
+    <string name="md_tool_screenshots">Snímky konverzácie (Nájsť slová)</string>
+    <string name="md_tool_screenshots_sub">Spracujú sa a potom zmažú</string>
+    <string name="md_tool_palm">Fotky dlane</string>
+    <string name="md_tool_palm_sub">Po výklade sa zmažú; zostane len text</string>
+    <string name="md_tool_mood">Nálada a zápisy</string>
+    <string name="md_tool_mood_sub">Napája tvoj prehľad vzorcov</string>
+    <string name="md_tool_nocontact">Denník Bez kontaktu</string>
+    <string name="md_tool_nocontact_sub">Dni, nutkania, kontakt — len čísla</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d dní, %2$d nutkaní, %3$d kontaktov — len čísla</string>
+    <string name="md_kept_forever">Navždy</string>
+    <string name="md_kept_not">Neukladá sa</string>
+    <string name="md_kept_text_only">Len text</string>
+    <string name="md_kept_12_months">12 mesiacov</string>
+    <string name="md_export_subject">Export z Lovence</string>
+    <string name="cd_d1_title">Prečo je nutkanie napísať také silné.</string>
+    <string name="cd_d1_sub">Chvíľa na pochopenie · 2 min</string>
+    <string name="cd_d1_p1">Po rozchode — alebo po konci nejasného vzťahu — mozog ďalej čaká pozornosť, správy a drobné odmeny, na ktoré si zvykol. Keď to zmizne, ten rozdiel pripomína pád.</string>
+    <string name="cd_d1_p2">To je jeden z dôvodov, prečo pozrieť si profil alebo chcieť napísať pôsobí takmer automaticky.</string>
+    <string name="cd_d1_p3">Nemusíš podľa toho pocitu konať, aby prešiel.</string>
+    <string-array name="cd_d1_tags">
+        <item>Vedieť, či mu chýbam</item>
+        <item>Prestať kontrolovať</item>
+        <item>Cítiť sa v pohode</item>
+    </string-array>
+    <string name="cd_d2_title">Usporiadaj spomienky.</string>
+    <string name="cd_d2_sub">Overenie reality · jedna spomienka po druhej</string>
+    <string name="cd_d2_lede">Hlava prehráva pekné časti a odstrihne to, čo bolelo. Polož každú spomienku tam, kam naozaj patrí.</string>
+    <string-array name="cd_memories">
+        <item>Nedeľné rána</item>
+        <item>Ako sa smial na mojich vtipoch</item>
+        <item>Byť pre niekoho ten človek</item>
+        <item>Čakať hodiny na odpoveď</item>
+        <item>Počuť, že som „priveľa“</item>
+    </string-array>
+    <string name="cd_d3_title">Napíš všetko, čo by si chcela povedať.</string>
+    <string name="cd_d3_sub">List na vypustenie · neodíde. Dáva pocitu bezpečné miesto.</string>
+    <string name="cd_d4_title">Okamih, ktorý by si zopakovala inak.</string>
+    <string name="cd_d4_sub">Nie aby si sa obviňovala. Aby si videla, čo by si urobila inak.</string>
+    <string name="cd_d4_ph1">Noc, keď som poslala šesť správ za sebou…</string>
+    <string name="cd_d4_ph2">Žiadať odpoveď pred polnocou</string>
+    <string name="cd_d4_ph3">Povedať raz, že ma to zranilo — a odložiť telefón</string>
+    <string name="cd_d14_title">List sebe z prvého dňa.</string>
+    <string name="cd_d14_sub">Čo chceš, aby ty z prvého dňa vedela?</string>
+    <string name="cd_d14_example">Vedieť, či na mňa ešte myslí</string>
+    <string name="common_tonight">Dnes večer</string>
+    <string name="common_today">Dnes</string>
+    <string name="cr_line_respond">Ako teraz odpovedá</string>
+    <string name="cr_line_accept_no">Keby povedal nie</string>
+    <string name="cr_line_reason">Hlavný dôvod</string>
+    <string name="cr_note_respect">Rešpektovať to je súčasť púšťania.</string>
+    <string name="cr_note_reaching_out">Prvý krok robíš ty.</string>
+    <string name="cr_note_loop">Z tejto slučky sa vystupuje ako z prvej.</string>
+    <string name="cr_note_four_days">Štyri dni plánu idú najprv na toto.</string>
+    <string name="cq_q1">Ako dávno ste sa rozišli?</string>
+    <string-array name="cq_q1_options">
+        <item>Pred menej ako týždňom</item>
+        <item>Pred 1–4 týždňami</item>
+        <item>Pred 1–3 mesiacmi</item>
+        <item>Pred viac ako 3 mesiacmi</item>
+    </string-array>
+    <string name="cq_q2">Kto to ukončil?</string>
+    <string-array name="cq_q2_options">
+        <item>On</item>
+        <item>Ja</item>
+        <item>Rozhodli sme sa spolu</item>
+        <item>Je to zložité</item>
+    </string-array>
+    <string name="cq_q3">Aký bol hlavný dôvod?</string>
+    <string name="cq_q3_sub">Ten, ktorý ti napadne prvý.</string>
+    <string-array name="cq_q3_options">
+        <item>Problémy nás prerástli</item>
+        <item>Jeden z nás prestal cítiť blízkosť</item>
+        <item>Dôvera sa zlomila</item>
+        <item>Chceli sme rôzne veci</item>
+        <item>Skončilo to v afekte</item>
+        <item>Už si nie som istá</item>
+        <item>Niečo iné</item>
+    </string-array>
+    <string name="cq_q4">Čo sa pre teba odvtedy zmenilo?</string>
+    <string name="cq_q4_sub">Vyber všetko, čo platí.</string>
+    <string-array name="cq_q4_options">
+        <item>Došlo mi, že ten vzťah stále chcem</item>
+        <item>Chýba mi, ale nie som si istá návratom</item>
+        <item>Naše problémy teraz vidím inak</item>
+        <item>Cítim vinu</item>
+        <item>Cítim hlavne samotu</item>
+        <item>Pýtam sa, či to bola správna voľba</item>
+    </string-array>
+    <string name="cq_q5">Čo sa od rozchodu stalo?</string>
+    <string-array name="cq_q5_options">
+        <item>Opakovane som písala alebo volala</item>
+        <item>Prosila som o ďalšiu šancu</item>
+        <item>Dali sme sa dokopy a zase rozišli</item>
+        <item>Videli sme sa alebo boli spolu</item>
+        <item>Ozval sa prvý</item>
+        <item>Mali sme pokojné rozhovory</item>
+        <item>Obaja sme držali odstup</item>
+        <item>Nič — neboli sme v kontakte</item>
+    </string-array>
+    <string name="cq_q6">Ako ti teraz odpovedá?</string>
+    <string-array name="cq_q6_options">
+        <item>Vrelo a so skutočným záujmom</item>
+        <item>Normálne — niekedy napíše prvý</item>
+        <item>Odpovedá, ale píšem ja</item>
+        <item>Chladne alebo odťažito</item>
+        <item>Ignoruje ma</item>
+        <item>Požiadal, nech ho nechám</item>
+        <item>Prestal odpovedať</item>
+        <item>Sama som sa rozhodla nebyť v kontakte</item>
+    </string-array>
+    <string name="cq_q7">V čo práve dúfaš?</string>
+    <string-array name="cq_q7_options">
+        <item>Získať vzťah späť</item>
+        <item>Jeden pokojný rozhovor</item>
+        <item>Ospravedlniť sa</item>
+        <item>Vedieť, či ešte existuje šanca</item>
+        <item>Uzavrieť to</item>
+        <item>Prestať naňho myslieť</item>
+    </string-array>
+    <string name="cq_q8">Keby povedal, že sa vracať nechce — dokázala by si to prijať?</string>
+    <string name="cq_q8_sub">Úprimná odpoveď. Mení to, čo ti navrhneme.</string>
+    <string-array name="cq_q8_options">
+        <item>Áno, aj keby to bolelo</item>
+        <item>Myslím, že áno, ale bolo by to ťažké</item>
+        <item>Nie som si istá</item>
+        <item>Nie, skúšala by som ďalej</item>
+    </string-array>
+    <string name="cq_q9">Čo by sa muselo zmeniť, aby to bolo zdravé?</string>
+    <string name="cq_q9_sub">Svojimi slovami.</string>
+    <string name="cdf_day_eyebrow">Deň %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Keď %1$s, %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Dni 1–4 · Prerušiť slučku.</item>
+        <item>Dni 5–9 · Vidieť jasne.</item>
+        <item>Dni 10–14 · Rozhodnúť sa.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Bez kontaktu, kým sa pozeráš. Postaviť sa skutočnému rozchodu a priznať svoj podiel.</item>
+        <item>Overenia reality, vzájomnosť, tvoje zámery.</item>
+        <item>Vydržať ticho, jedna správa, ak stále chceš, a nebehať za odpoveďou.</item>
+    </string-array>
+    <string name="cl_phase_break">Prerušiť slučku.</string>
+    <string name="cl_phase_see">Vidieť jasne.</string>
+    <string name="cl_phase_choose">Rozhodnúť sa.</string>
+    <string-array name="cl_yes_no">
+        <item>Áno</item>
+        <item>Nie</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Áno</item>
+        <item>Nie som si istá</item>
+        <item>Nie</item>
+    </string-array>
+    <string name="cl_d1_title">Prerušiť slučku kontaktu</string>
+    <string name="cl_d1_sub">Prečo je nutkanie napísať také silné</string>
+    <string name="cl_d2_title">Postaviť sa skutočnému rozchodu</string>
+    <string name="cl_d3_title">Láska, alebo strach?</string>
+    <string name="cl_d4_title">Priznať svoj podiel</string>
+    <string name="cl_d5_title">Rešpektovať hranicu</string>
+    <string name="cl_d5_q1">Požiadal ťa o priestor alebo o to, aby si prestala písať?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Áno</item>
+        <item>Nie</item>
+        <item>Nie som si istá</item>
+    </string-array>
+    <string name="cl_d5_q2">Si teraz zablokovaná?</string>
+    <string name="cl_d5_q3">Povedal jasne, že vzťah sa skončil?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Áno</item>
+        <item>Nie</item>
+        <item>Nebolo to jasné</item>
+    </string-array>
+    <string name="cl_d5_insight">Úzkosť chce istotu.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Odmietnutie a neistota zvyšujú citlivosť na odmietnutie, takže sa odpoveď začne javiť ako naliehavo potrebná.</item>
+        <item>Hlava ti môže hovoriť: \"Keby som len mohla vysvetliť ešte jednu vec…\"</item>
+        <item>Ale ďalšia správa nevytvorí vzájomný záujem. Hranica nie je úloha, ktorú máš vyriešiť.</item>
+    </string-array>
+    <string name="cl_d5_done">Deň 5 hotový</string>
+    <string name="cl_d5_done_body">Vedieť, kadiaľ vedie hranica, je prvý krok k tomu ju rešpektovať.</string>
+    <string name="cl_d6_title">Urobiť zmenu skutočnou</string>
+    <string name="cl_d6_insight">\"Zmením sa\" nie je plán.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Skutočná zmena je konkrétna.</item>
+        <item>Namiesto sľubu, že sa staneš úplne iným človekom, rozhodni, čo naozaj urobíš, keď sa tie isté situácie vrátia.</item>
+    </string-array>
+    <string name="cl_d6_done">Deň 6 hotový</string>
+    <string name="cl_d6_done_body">Premenila si \"zmením sa\" na niečo, čo naozaj môžeš urobiť inak.</string>
+    <string name="cl_d7_title">Tvoje prvé overenie reality</string>
+    <string name="cl_d7_q1">Chceš stále späť presne tento vzťah?</string>
+    <string name="cl_d7_q2">Dokázala by si prijať \"nie\", bez toho, aby si ho presviedčala?</string>
+    <string name="cl_d7_insight">Odstup nie je trik, aby za tebou niekto zaťúžil.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Bez kontaktu dostane tvoja citová sústava čas usadiť sa, aby si vzťah videla jasnejšie.</item>
+        <item>Cieľom nie je: \"Ako ho dostanem späť?\"</item>
+        <item>Ale: \"Dokážem ďalšie rozhodnutie urobiť bez paniky?\"</item>
+    </string-array>
+    <string name="cl_d7_done">Deň 7 hotový</string>
+    <string name="cl_d7_done_body">Týždeň za tebou — vidíš, čo sa naozaj zmenilo, nielen to, v čo dúfaš.</string>
+    <string name="cl_d8_title">Hľadaj vzájomnosť</string>
+    <string name="cl_d8_q1">Od rozchodu, ozval sa…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Napísal prvý</item>
+        <item>Pýtal sa na môj život</item>
+        <item>Udržiaval rozhovory</item>
+        <item>Navrhol sa vidieť</item>
+        <item>Odpovedal vrelo</item>
+        <item>Odpovedal stroho</item>
+        <item>Ignoroval ma</item>
+        <item>Požiadal, nech nepíšem</item>
+    </string-array>
+    <string name="cl_d8_insight">Nádej je pocit. Vzájomnosť je správanie.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Platí to najmä po nejasnom vzťahu, kde už samotná neistota robí puto nezvyčajne silným.</item>
+        <item>Namiesto otázky: \"Nemiluje ma stále potajme?\"\npozri sa: kto robí prvý krok? Kto sa pýta? Kto navrhuje? Kto drží spojenie nažive?</item>
+        <item>Vzájomný záujem sa skôr či neskôr ukáže v správaní.</item>
+    </string-array>
+    <string name="cl_d8_done">Deň 8 hotový</string>
+    <string name="cl_d8_done_body">Učíš sa čítať správanie namiesto toho, aby si si odpoveď vyrobila z nádeje.</string>
+    <string name="cl_d9_title">Prever svoje zámery</string>
+    <string name="cl_d9_q1">Prečo chceš napísať?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Chcem obnoviť kontakt</item>
+        <item>Chcem sa ospravedlniť</item>
+        <item>Potrebujem to uzavrieť</item>
+        <item>Chcem vedieť, či mu chýbam</item>
+        <item>Chcem ďalšiu šancu</item>
+        <item>Napísal mi prvý</item>
+    </string-array>
+    <string name="cl_d9_q2">Čo má cítiť, keď si tvoju správu prečíta?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Že je bezpečné odpovedať</item>
+        <item>Zvedavosť</item>
+        <item>Lásku</item>
+        <item>Vinu</item>
+        <item>Strach, že ma stratí</item>
+        <item>Že je pochopený</item>
+    </string-array>
+    <string name="cl_d9_q3">Bolo by ti dobre, keby si ju prečítal a nikdy neodpovedal?</string>
+    <string name="cl_d9_insight">Správa môže vyzerať pokojne a predsa tlačiť.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Tlak prichádza cez vinu, citové vyjednávanie alebo prenesenie zodpovednosti za tvoje pocity na druhého.</item>
+        <item>Bezpečný pokus necháva miesto pre jednu možnosť: môže sa rozhodnúť nevrátiť sa.</item>
+    </string-array>
+    <string name="cl_d9_done">Deň 9 hotový</string>
+    <string name="cl_d9_done_body">Prevericť zámery teraz znamená menšiu ľútosť nad tým, čo pošleš potom.</string>
+    <string name="cl_d10_title">Vydržať ticho</string>
+    <string name="cl_d10_timer">90 sekúnd nerob nič.</string>
+    <string name="cl_d10_timer_sub">Nechaj nepohodlie byť, bez toho, aby si ho opravovala.</string>
+    <string name="cl_d10_q1">Kde nepohodlie cítiš najviac?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Hrudník</item>
+        <item>Žalúdok</item>
+        <item>Hrdlo</item>
+        <item>Všade</item>
+        <item>Nie som si istá</item>
+    </string-array>
+    <string name="cl_d10_q2">Čo ti pomôže prejsť nutkanie bez písania?</string>
+    <string name="cl_d10_q2_sub">Vyber to, čo naozaj urobíš.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Odložiť telefón</item>
+        <item>Ísť sa prejsť</item>
+        <item>Pustiť si hudbu</item>
+        <item>Napísať namiesto toho kamarátke</item>
+        <item>Písať do „Neodoslaných“</item>
+        <item>Otvoriť SOS</item>
+        <item>Dať si sprchu</item>
+        <item>Ísť spať a znovu nekontrolovať</item>
+    </string-array>
+    <string name="cl_d10_insight">Ticho vytvára informačnú medzeru. A mozog medzery neznáša.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Keď citovo dôležitý človek neodpovedá, neistota spustí ruminovanie — opakované kontrolovanie, rozoberanie a vymýšľanie vysvetlení.</item>
+        <item>Ďalšia odpoveď tú úzkosť utíši len nakrátko.</item>
+        <item>Vedieť vydržať, že nevieš, ti vracia kontrolu.</item>
+    </string-array>
+    <string name="cl_d10_done">Deň 10 hotový</string>
+    <string name="cl_d10_done_body">Prešla si tichom, bez toho, aby si potrebovala ďalšiu odpoveď, aby ti bolo dobre.</string>
+    <string name="cl_d11_title">Si pripravená?</string>
+    <string name="cl_d11_q1">Požiadal ťa, aby si nepísala?</string>
+    <string name="cl_d11_q2">Si zablokovaná?</string>
+    <string name="cl_d11_q3">Dokázala by si prijať, že odpoveď nepríde?</string>
+    <string name="cl_d11_q4">Dokázala by si prijať priame \"nie\"?</string>
+    <string name="cl_d11_q5">Dokázala by si prestať po jednej správe?</string>
+    <string name="cl_d11_q6">Píšeš, aby si obnovila kontakt — alebo aby si umlčala úzkosť?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Aby som obnovila kontakt</item>
+        <item>Hlavne aby som sa cítila lepšie</item>
+        <item>Nie som si istá</item>
+    </string-array>
+    <string name="cl_d11_insight">Byť pripravená neznamená nemať strach.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Znamená to, že môžeš napísať bez toho, aby si potrebovala konkrétnu odpoveď, aby ti bolo dobre.</item>
+        <item>Obnovenie vzťahu potrebuje dvoch ľudí, a obaja si to musia môcť slobodne zvoliť.</item>
+    </string-array>
+    <string name="cl_d11_done">Deň 11 hotový</string>
+    <string name="cl_d11_done_body">Teraz úprimne vieš, či si pripravená napísať.</string>
+    <string name="cl_d12_title">Jedna správa. To je všetko.</string>
+    <string name="cl_d12_sub">Len ak dni 1–11 stále hovoria áno</string>
+    <string name="cl_d12_done">Deň 12 hotový</string>
+    <string name="cl_d12_done_body">Nech tento deň dopadol akokoľvek, tvoja časť je hotová.</string>
+    <string name="cl_d13_title">Nebehaj za odpoveďou</string>
+    <string name="cl_d13_q1">Čo sa stalo?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Odpovedal vrelo</item>
+        <item>Odpovedal neutrálne</item>
+        <item>Odpovedal chladne</item>
+        <item>Povedal, že kontakt nechce</item>
+        <item>Neodpovedal</item>
+    </string-array>
+    <string name="cl_d13_insight">Hlava bude chcieť premeniť náznaky na odpovede.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Po rozchode — najmä po nejasnom vzťahu — sa malé signály zdajú oveľa väčšie, než sú.</item>
+        <item>Prečo mu to trvalo tak dlho? Prečo to emoji? Prečo sa na mňa nespýtal?</item>
+        <item>To mozog skúša odstrániť neistotu. Hľadaj vzorce, nie náznaky.</item>
+    </string-array>
+    <string name="cl_d13_done">Deň 13 hotový</string>
+    <string name="cl_d13_done_body">Prečítala si situáciu namiesto honby za jasnejšou odpoveďou.</string>
+    <string name="cl_d14_title">Vyber, čo bude ďalej</string>
+    <string name="clr_d3_fear_title">Strach zo straty</string>
+    <string name="clr_d3_fear_p1">To, čo ťa ťahá späť, vyzerá menej ako láska k nemu a viac ako strach z toho, čo by znamenalo pustiť — zostať sama, začať znova, alebo prísť o budúcnosť, ktorú si si predstavovala.</string>
+    <string name="clr_d3_love_title">Citová väzba</string>
+    <string name="clr_d3_love_p1">V tom, prečo to chceš späť, je skutočná láska aj spojenie — ale väzba býva najsilnejšia práve vtedy, keď je ohrozená, takže stojí za to overiť, či fungoval samotný vzťah, a nie len to puto.</string>
+    <string name="clr_d3_mixed_title">Láska a strach sa prelínajú</string>
+    <string name="clr_d3_mixed_p1">Teraz ťa oboje ťahá zhruba rovnako — ozajstná láska a strach z toho, čo by strata znamenala. Najbližšie dni sú na to, aby sa to rozmotalo.</string>
+    <string name="clr_d5_clear_title">Jeho hranica je jasná.</string>
+    <string name="clr_d5_clear_p1">Napísať znova by zblíženie nevytvorilo. Teraz je ohľaduplným krokom dať mu priestor.</string>
+    <string name="clr_d5_open_title">Výslovný zákaz kontaktu neexistuje.</string>
+    <string name="clr_d5_open_p1">To neznamená, že máš písať hneď. Stále máš čas rozhodnúť, či by kontakt bol zdravý pre oboch.</string>
+    <string name="clr_d8_strong_title">Jasné znaky vzájomnosti</string>
+    <string name="clr_d8_strong_p1">Vidieť to na správaní, nielen na slovách — ozýva sa, pýta sa, zapája sa.</string>
+    <string name="clr_d8_low_title">Vzájomnosti je teraz málo</string>
+    <string name="clr_d8_low_p1">To, čo teraz vidíš, nevyzerá na vzájomný záujem — je to informácia, nie rozsudok nad tebou.</string>
+    <string name="clr_d8_mixed_title">Zmiešané signály</string>
+    <string name="clr_d8_mixed_p1">Nejaké zapojenie tu je, ale zatiaľ nie je dosť stále, aby sa dalo čítať ako jasná vzájomnosť.</string>
+    <string name="clr_d9_pressure_title">Možno dúfaš, že správa zmení jeho rozhodnutie.</string>
+    <string name="clr_d9_pressure_p1">Stojí za to si to všimnúť, kým niečo napíšeš — správa, ktorá má presvedčiť, málokedy pôsobí bezpečne.</string>
+    <string name="clr_d9_connection_title">Hľadáš spojenie.</string>
+    <string name="clr_d9_connection_p1">To je zdravší východiskový bod než u väčšiny.</string>
+    <string name="clr_d9_reassurance_title">Možno stále hľadáš uistenie.</string>
+    <string name="clr_d9_reassurance_p1">Po rozchode je to normálne — len buď k sebe úprimná v tom, čo teraz naozaj potrebuješ.</string>
+    <string name="clr_d11_ready_title">Možno si pripravená na jeden ohľaduplný pokus.</string>
+    <string name="clr_d11_ready_p1">Byť pripravená neznamená nemať strach — znamená to vedieť napísať bez toho, aby si potrebovala konkrétnu odpoveď, aby ti bolo dobre.</string>
+    <string name="clr_d11_notready_title">Ešte nie si pripravená napísať.</string>
+    <string name="clr_d11_notready_boundary">Požiadal o priestor, alebo si zablokovaná — to je jasný signál, nie prekážka, ktorá sa dá obísť.</string>
+    <string name="clr_d11_notready_silence">Ticho stále pôsobí ako niečo, čo by si mala opraviť.</string>
+    <string name="clr_d12_hold_title">Neposlať je tiež voľba</string>
+    <string name="clr_d12_hold_boundary">Teraz je tu jasný signál, že kontakt nie je vítaný. Správa by nebola zblížením — bola by prekročením už nastavenej hranice.</string>
+    <string name="clr_d12_hold_notready">Nie si úplne pripravená na akúkoľvek odpoveď. Poslať to skôr obvykle prinesie viac úzkosti, nie viac jasna.</string>
+    <string name="clr_d12_hold_p2">Čakať na správnu chvíľu nie je vyhýbanie. Správa poslaná preto, aby utíšila tvoju vlastnú úzkosť, málokedy pôsobí pokojne na druhej strane.</string>
+    <string name="clr_d12_send_title">Jedna správa. To je všetko.</string>
+    <string name="clr_d12_send_p1">Pošli jednu správu. Hneď potom nevolaj. Neposielaj ďalšie vysvetlenie. Nepýtaj sa, prečo neodpovedal. Nechaj mu priestor rozhodnúť sa.</string>
+    <string name="clr_d12_msg_apology">Ahoj, [meno]. Premýšľala som o tom, čo sa stalo, a chápem, že som ti ublížila. Nečakám odpoveď a nechcem na teba tlačiť. Len som sa chcela úprimne ospravedlniť a priznať svoj podiel.</string>
+    <string name="clr_d12_msg_they_first">Ahoj. Vďaka, že si sa ozval. Je fajn o tebe počuť. Aj ja som mala čas premýšľať a som otvorená pokojnému rozhovoru, bez tlaku a bez náhlenia.</string>
+    <string name="clr_d12_msg_default">Ahoj, [meno]. Vzala som si čas premyslieť si, čo sa stalo a aký som v tom mala podiel. Nechcem na teba tlačiť ani ti meniť názor. Keby si niekedy chcel hovoriť, budem otvorená. Ak nie, chápem to a budem to rešpektovať.</string>
+    <string name="clr_d12_send_p3">Poslať správu znamená vzdať sa kontroly nad tým, čo bude ďalej. Tvoja časť končí vo chvíli, keď odíde.</string>
+    <string name="clr_d13_warm_title">Reaguje na spojenie.</string>
+    <string name="clr_d13_warm_p1">Nevrhaj sa hneď na rozhovor o vzťahu.</string>
+    <string name="clr_d13_neutral_title">Odpovedal, ale jeho zámer je stále nejasný.</string>
+    <string name="clr_d13_neutral_p1">Drž jeho tempo namiesto vytvárania väčšej blízkosti.</string>
+    <string name="clr_d13_cold_title">Odpoveď naznačuje, že potrebuje väčší odstup.</string>
+    <string name="clr_d13_cold_p1">Neskúšaj premeniť chladnú odpoveď na vrelú.</string>
+    <string name="clr_d13_no_title">Dal ti jasnú odpoveď.</string>
+    <string name="clr_d13_no_p1">Rešpektovať ju je ďalší krok.</string>
+    <string name="clr_d13_silence_title">Ticho je tiež informácia.</string>
+    <string name="clr_d13_silence_p1">Neposielaj ďalšiu správu, aby si vynútila jasno.</string>
+    <string name="clr_d14_warm_title">Choď pomaly</string>
+    <string name="clr_d14_warm_p1">Sú tu znaky vzájomného záujmu. Nevracaj sa behom do starého vzťahu. Nech skutky ukážu, či môže vyrásť niečo zdravšie.</string>
+    <string name="clr_d14_warm_cta">Pokračovať opatrne</string>
+    <string name="clr_d14_neutral_title">Nech jasno vytvoria skutky</string>
+    <string name="clr_d14_neutral_p1">Spojenie je stále neisté. Drž jeho tempo a netlač na okamžitý rozhovor o vzťahu.</string>
+    <string name="clr_d14_neutral_cta">Dať tomu čas</string>
+    <string name="clr_d14_cold_title">Urobiť priestor</string>
+    <string name="clr_d14_cold_p1">Jeho odpoveď ti hovorí, že teraz žiadne zbližovanie nie je. Nikoho nemusíš presviedčať.</string>
+    <string name="clr_d14_cold_cta">Ustúpiť</string>
+    <string name="clr_d14_no_title">Rešpektuj odpoveď</string>
+    <string name="clr_d14_no_p1">Dostala si jasno, aj keď to nebola odpoveď, v akú si dúfala. Neozývaj sa znova.</string>
+    <string name="clr_d14_no_cta">Ísť ďalej</string>
+    <string name="clr_d14_silence_title">Neposielaj druhú správu</string>
+    <string name="clr_d14_silence_p1">Žiadna odpoveď je tiež informácia. Vráť sa k plánu, ktorý si napísala desiaty deň, namiesto zháňania ďalšej odpovede.</string>
+    <string name="clr_d14_silence_cta">Otvoriť môj plán</string>
+    <string-array name="je_triggers">
+        <item>Videla som ho</item>
+        <item>Napísal mi</item>
+        <item>Cítila som sa sama</item>
+        <item>Pozerala som jeho profil</item>
+        <item>Niečo iné</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Sama</item>
+        <item>Úzkostne</item>
+        <item>Smutno</item>
+        <item>Hnev</item>
+        <item>Nádej</item>
+        <item>Zlomená</item>
+    </string-array>
+    <string name="je_situation_placeholder">Videla som ho o polnoci online…</string>
+    <string name="je_thought_placeholder">Píše si s niekým novým.</string>
+    <string name="safety_detail_us_988">Zavolaj alebo napíš na 988 · nonstop · anglicky a španielsky</string>
+    <string name="safety_detail_us_ctl">Pošli HOME na 741741 · odpovie vyškolený poradca</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · pošli START na 88788 · ak sa pri ňom necítiš bezpečne</string>
+    <string name="safety_detail_ca_988">Zavolaj alebo napíš na 988 · nonstop · anglicky a francúzsky</string>
+    <string name="safety_detail_gb_samaritans">Zavolaj 116 123 · zadarmo, nonstop</string>
+    <string name="safety_detail_gb_shout">Pošli SHOUT na 85258 · zadarmo, nonstop</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · zadarmo, nonstop</string>
+    <string name="safety_detail_ie_samaritans">Zavolaj 116 123 · zadarmo, nonstop</string>
+    <string name="safety_detail_ie_text">Pošli HELLO na 50808 · zadarmo, nonstop</string>
+    <string name="safety_detail_au_lifeline">Zavolaj 13 11 14 · nonstop</string>
+    <string name="safety_detail_au_respect">1800 737 732 · domáce, rodinné a sexuálne násilie</string>
+    <string name="safety_detail_nz_1737">Zavolaj alebo napíš na 1737 · zadarmo, nonstop</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · zadarmo, nonstop</string>
+    <string name="md_coach">Kouč</string>
+    <string name="md_coach_body">Pamäť kouča pochádza len z toho, čo je uvedené vyššie. Nič sa nepredáva. Odpovede píšu naši AI poskytovatelia, ktorí tvoje slová nepoužívajú na trénovanie svojich modelov.</string>
+    <string name="md_how_ai_works">Ako funguje AI ›</string>
+    <string name="md_actions">Akcie</string>
+    <string name="md_export">Exportovať všetko</string>
+    <string name="md_export_sub">Čitateľný súbor, do pár minút na tvojom e-maile</string>
+    <string name="md_delete_all">Zmazať všetky moje údaje</string>
+    <string name="md_delete_all_sub">Aj účet. Spýtame sa dvakrát. Nedá sa vrátiť.</string>
+    <string name="md_privacy">Zásady ochrany súkromia · aktualizované %1$s</string>
+    <string name="md_read">Čítať ›</string>
+    <string name="safety_quick_exit">Rýchly odchod</string>
+    <string name="safety_h1">Dnešný večer nemusíš niesť sama.</string>
+    <string name="safety_lede">Lovence je svojpomoc, nie terapia. Títo ľudia sú skutoční, zadarmo a hore.</string>
+    <string name="safety_right_now">Práve teraz · %1$s</string>
+    <string name="safety_text">Napísať</string>
+    <string name="safety_call">Zavolať</string>
+    <string name="safety_danger">Ak si v bezprostrednom nebezpečenstve, volaj %1$s.</string>
+    <string name="safety_danger_local">Ak si v bezprostrednom nebezpečenstve, volaj miestne tiesňové číslo.</string>
+    <string name="safety_right_now_anywhere">Práve teraz</string>
+    <string name="safety_directory">Nájsť linku pomoci</string>
+    <string name="safety_directory_sub">Svetový zoznam bezplatných, dôverných liniek · findahelpline.com</string>
+    <string name="safety_open">Otvoriť</string>
+    <string name="safety_choose_country">Vyber krajinu</string>
+    <string name="safety_other_country">Niekde inde</string>
+    <string name="safety_friend_draft">Ahoj — dnešok je ťažký. Mohla by si mi zavolať alebo napísať, keď budeš môcť?</string>
+    <string name="safety_change_country">Nie si tu? Zmeniť krajinu ›</string>
+    <string name="safety_someone">Niekto, kto ťa pozná</string>
+    <string name="safety_text_friend">Napíš kamarátke</string>
+    <string name="safety_text_friend_sub">Pripravíme jeden úprimný riadok — pošleš ho, alebo nie</string>
+    <string name="safety_therapist">Nájdi terapeuta</string>
+    <string name="safety_therapist_sub">Zoznamy, možnosti s pohyblivou cenou</string>
+    <string name="safety_breathe">Dýchaj so mnou minútu</string>
+    <string name="journal_h1">Daj svojim myšlienkam priestor.</string>
+    <string name="journal_lede">Situácia → myšlienka → pocit → preformulovanie. Asi tri minúty, a pamätá si to.</string>
+    <string name="journal_lede_empty">Situácia → myšlienka → pocit → preformulovanie. Asi tri minúty.</string>
+    <string name="journal_whats_on_mind">Čo máš práve teraz na mysli?</string>
+    <string name="journal_new_entry">Nový záznam</string>
+    <string name="journal_coach_note">Kouč to prepojí s tým, čo si napísala predtým — nič neopúšťa tvoj účet.</string>
+    <string name="journal_this_week">Tento týždeň</string>
+    <string name="journal_n_entries">Záznamov: %1$d</string>
+    <string name="journal_entries">Záznamy</string>
+    <string name="journal_all_n">Všetkých %1$d ›</string>
+    <string name="journal_thought_label">Myšlienka:</string>
+    <string name="journal_reframe_label">Preformulovanie:</string>
+    <string name="journal_empty_h">Zatiaľ tu nič nie je — presne o to ide.</string>
+    <string name="journal_empty_sub">Prvý záznam býva tou najhlasnejšou myšlienkou večera. Vzorce sa ukážu po troch či štyroch.</string>
+    <string name="journal_private_lead">Súkromné v predvolenom nastavení.</string>
+    <string name="journal_private_body">Záznamy zostávajú v tvojom účte; kouč ich číta len preto, aby ti ich odzrkadlil. Čokoľvek môžeš kedykoľvek zmazať v Mojich údajoch.</string>
+    <string name="journal_write_first">Napíš prvý</string>
+    <string name="journal_not_now_breathe">Teraz nie — len dýchať</string>
+    <string name="je_step1">1 · Situácia</string>
+    <string name="je_step2">2 · Myšlienka</string>
+    <string name="je_step3">3 · Pocit</string>
+    <string name="je_step4">4 · Preformulovanie</string>
+    <string name="je_step5">5 · Úvaha</string>
+    <string name="je_saved">Uložené</string>
+    <string name="je_t1">Čo sa stalo?</string>
+    <string name="je_t2">Čo ti preletelo hlavou?</string>
+    <string name="je_t3">Aké to bolo?</string>
+    <string name="je_t4">Pozrime sa na tú myšlienku znova.</string>
+    <string name="je_t5">Niečo, čo ti mohlo uniknúť.</string>
+    <string name="je_t6">Ponechané.</string>
+    <string name="je_s1">Stačí jeden riadok.</string>
+    <string name="je_s2">Prvá myšlienka, neupravená. Nemusí byť spravodlivá.</string>
+    <string name="je_s3">Vyber, čo sedí. Silu nastav posuvníkom.</string>
+    <string name="je_s4">Kouč pomenuje vzorec. Ty napíšeš pravdivejšiu verziu.</string>
+    <string name="je_s6">Záznam 24. Kedykoľvek ho nájdeš v Záznamoch.</string>
+    <string name="je_or_your_words">Alebo vlastnými slovami</string>
+    <string name="je_consent_lead">Zostáva v tvojom účte.</string>
+    <string name="je_consent_body">Kouč to číta, aby ti to odzrkadlil — s nikým sa nič nezdieľa a každý záznam môžeš zmazať v Mojich údajoch.</string>
+    <string name="je_raw_hint">Surová verzia pomôže viac než tá zdvorilá.</string>
+    <string name="je_how_strong">Ako silno, práve teraz</string>
+    <string name="je_barely">sotva</string>
+    <string name="je_n_of_10">%1$d z 10</string>
+    <string name="je_all_of_me">celá ja</string>
+    <string name="je_truer_version">Pravdivejšia a láskavejšia verzia</string>
+    <string name="je_starter_hint">Začiatok z tvojho vlastného preformulovania z %1$s. Pokojne uprav.</string>
+    <string name="je_feeling_now">Pocit teraz: %1$s · %2$d z 10 (bolo %3$d)</string>
+    <string name="je_scope">Svojpomoc, nie terapia. Ak je dnešný večer ťažší — porozprávaj sa s človekom.</string>
+    <string name="je_breathe_minute">Dýchaj minútu</string>
+    <string name="je_breathe_minute_sub">Skôr než odložíš telefón</string>
+    <string name="je_log_urge">Zaznač to ako zadržané nutkanie</string>
+    <string name="je_log_urge_sub">Ráta sa v tvoj prospech, nikdy proti tebe</string>
+    <string name="je_save_reframe">Uložiť preformulovanie</string>
+    <string name="je_keep_entry">Ponechať tento záznam</string>
+    <string name="je_back_to_journal">Späť do denníka</string>
+    <string name="je_skip_step">Preskočiť tento krok</string>
+    <string name="pt_seg_week">Tento týždeň</string>
+    <string name="pt_seg_month">Mesiac</string>
+    <string name="pt_seg_since">Od %1$s</string>
+    <string name="pt_h1">%1$s, jednoducho povedané.</string>
+    <string name="pt_lede">Zostavené na tomto zariadení z tvojich check-inov, denníka, SOS a záznamu Bez kontaktu. Nič tu nie je známka.</string>
+    <string name="pt_lead_up">Pokojnejší úsek, než sa zdalo.</string>
+    <string name="pt_lead_down">Ťažší úsek — a ty si sa stále ozývala.</string>
+    <string name="pt_lead_even">Držíš sa pomerne stabilne.</string>
+    <string name="pt_lead_unknown">Prvý pohľad na tvoje vzorce.</string>
+    <string name="pt_lead_empty">Zatiaľ je toho málo na čítanie.</string>
+    <string name="pt_story_sos_one">Jeden okamih SOS a ty si ho ustála.</string>
+    <string name="pt_story_sos">Okamihov SOS: %1$d, každý ustátý.</string>
+    <string name="pt_story_sos_late">Okamihov SOS: %1$d, väčšina po 22:00 — a každý si ustála.</string>
+    <string name="pt_story_letter_one">Jeden list napísaný a ponechaný, neodoslaný.</string>
+    <string name="pt_story_letters">Listov napísaných a ponechaných, neodoslaných: %1$d.</string>
+    <string name="pt_story_mood_up">Nálada sa ku koncu zdvihla.</string>
+    <string name="pt_story_mood_down">Nálada ku koncu klesla.</string>
+    <string name="pt_story_mood_even">Nálada sa držala pomerne vyrovnane.</string>
+    <string name="pt_story_thought">%1$s sa vrátila %2$d-krát.</string>
+    <string name="pt_story_eased">Zakaždým to po preformulovaní poľavilo.</string>
+    <string name="pt_story_empty">Urob check-in na Domove alebo napíš záznam do denníka a toto sa naplní tvojimi vlastnými slovami a číslami.</string>
+    <string name="pt_when_it_hits">Kedy to prichádza</string>
+    <string name="pt_sos_journal_by_hour">SOS + denník, po hodinách</string>
+    <string name="pt_quiet_legend">Tiché hodiny %1$s–%2$s</string>
+    <string name="pt_peak">Najviac okamihov pripadá na %1$s.</string>
+    <string name="pt_when_few">Zatiaľ len pár okamihov — tvar bude jasnejší, keď ich bude viac.</string>
+    <string name="pt_how_heart_felt">Ako bolo tvojmu srdcu</string>
+    <string name="pt_checkins">%1$d z %2$d dní</string>
+    <string name="pt_mood_empty">V tomto úseku zatiaľ žiadne check-iny.</string>
+    <string name="pt_thoughts_back">Myšlienky, ktoré sa vracali</string>
+    <string name="pt_journal_link">Denník ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">zakaždým poľavilo</string>
+    <string name="pt_space_kept">Udržaný priestor</string>
+    <string name="pt_nocontact_link">Bez kontaktu ›</string>
+    <string name="pt_contact_free">bez kontaktu</string>
+    <string name="pt_urges_held">zadržaných nutkaní</string>
+    <string name="pt_letters_kept">listov ponechaných, neodoslaných</string>
+    <string name="pt_one_thing">Jedna vec, ktorú skús nabudúce</string>
+    <string name="pt_try_breathe">Najviac okamihov prichádza okolo %1$s. Skús minútu dýchania o %2$s — pred vrcholom, nie počas neho.</string>
+    <string name="pt_try_journal">Keď sa %1$s objaví nabudúce, zapíš si to skôr, než na to odpovieš.</string>
+    <string name="pt_try_checkin">Rob check-in na Domove raz denne. Správa je o to presnejšia, čím viac dní zaznačíš.</string>
+    <string name="pt_breathe_now">Dýchať teraz</string>
+    <string name="pt_new_entry">Nový záznam</string>
+    <string name="pt_check_in">Check-in</string>
+    <string name="pt_not_now">Teraz nie</string>
+    <string name="pt_keep_week">Dobre, počká to na inokedy.</string>
+    <string name="pt_undo">Vrátiť späť</string>
+    <string name="pt_closing">Urobila si check-in %1$d z %2$d dní. To znamená viac než ktorékoľvek číslo tu.</string>
+    <string name="pt_closing_hard">Urobila si check-in %1$d z %2$d dní, aj v tých ťažkých. To znamená viac než ktorékoľvek číslo tu.</string>
+    <string name="pt_closing_none">Aj to, že si sa sem vrátila pozrieť, sa ráta.</string>
+    <string name="pt_signature">— tvoj kouč</string>
+    <string name="pt_scope">Súčasť Plus · svojpomoc, nie terapia.</string>
+    <string name="cs_title">Než začneme</string>
+    <string name="cs_eyebrow">Plán jasna · 14 dní</string>
+    <string name="cs_h1">Najprv jedna úprimná minúta.</string>
+    <string name="cs_lede">Rozmýšľať o obnovení vzťahu je v poriadku. Ale o niektorých vzťahoch by sa znova uvažovať nemalo, a radšej sa spýtame teraz, než by sme okolo takého stavali plán.</string>
+    <string name="cs_question">Stalo sa v tom vzťahu niečo z tohto — hoci len raz?</string>
+    <string name="cs_i1">Udrel ma, kopol, sotil alebo mi fyzicky ublížil</string>
+    <string name="cs_i2">Tlačil ma alebo ma nútil do sexu</string>
+    <string name="cs_i3">Často ma urážal, ponižoval alebo zhadzoval</string>
+    <string name="cs_i4">Bála som sa ho alebo toho, čo urobí</string>
+    <string name="cs_i5">Kontroloval mi peniaze, telefón alebo to, s kým sa stýkam</string>
+    <string name="cs_i6">Vyhrážal sa, že ublíži mne, sebe alebo niekomu, na kom mi záleží</string>
+    <string name="cs_unsure">Nie som si istá</string>
+    <string name="cs_none">Nič z toho</string>
+    <string name="cs_warn_h">Potom tento plán nie je ten správny nástroj.</string>
+    <string name="cs_warn_unsure">Ak si nie si istá, najprv sa o tom porozprávaj.</string>
+    <string name="cs_warn_body">To, čo opisuješ, je násilie, a s rozhodovaním o návrate by appka pomáhať nemala. Ľudia, ktorí sa v tom vyznajú, môžu — zadarmo, dnes večer a bez odsudzovania.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Hrozí ti nebezpečenstvo práve teraz? Volaj %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Nájdi bezplatnú dôvernú linku vo svojom okolí na findahelpline.com. Hrozí ti nebezpečenstvo práve teraz? Volaj miestne tiesňové číslo.</string>
+    <string name="cs_scope">Tento krok sa nedá preskočiť a pýtame sa naň pri každom spustení plánu. Tvoja odpoveď sa neukladá.</string>
+    <string name="cs_continue">Pokračovať na otázky</string>
+    <string name="cs_answer_to_continue">Pokračuj odpoveďou vyššie</string>
+    <string name="cq_eyebrow">Jasno · pred plánom</string>
+    <string name="cq_free_placeholder">Napríklad: rozprávať sa bez hádok, znova si vybudovať dôveru, rešpektovať hranice…</string>
+    <string name="cq_free_hint">Rozmýšľaj nad tým, čo by muselo byť inak — nie nad tým, čo by si si priala.</string>
+    <string name="cq_see_result">Pozrieť, čo z toho vyplýva</string>
+    <string name="cr_what_you_told">Čo si nám povedala</string>
+    <string name="cr_your_focus">Tvoje ťažisko</string>
+    <string name="cr_possible_h">Stojí za preskúmanie — pomaly.</string>
+    <string name="cr_possible_lede">Dôvod pozrieť sa, nie dôvod ponáhľať sa.</string>
+    <string name="cr_possible_focus">Či ste obaja ochotní riešiť to, čo to spôsobilo — nie či vám po sebe stále je smutno.</string>
+    <string name="cr_notyet_h">Ešte nie. Najprv odstup.</string>
+    <string name="cr_notyet_lede">Obnoviť vzťah odtiaľto zvyčajne znamená viac bolesti, nie viac jasna.</string>
+    <string name="cr_notyet_focus">30 dní priestoru, jedna malá úloha za večer. Potom sa rozhodni s jasnejšou hlavou.</string>
+    <string name="cr_notyet_comfort">O 30 dní si to môžeš zopakovať. Odpovede môžu vyzerať inak.</string>
+    <string name="cr_boundary_h">Požiadal o priestor. To je odpoveď.</string>
+    <string name="cr_boundary_lede">Uveriť mu je najláskavejší krok — preňho aj pre teba. Tento plán ti nepomôže zmeniť jeho názor, a ani by sa o to nemal pokúšať.</string>
+    <string name="cr_boundary_focus">Priestor pre teba, nie stratégia naňho. Jedna malá úloha za večer.</string>
+    <string name="cr_boundary_comfort">To, že ti chýba, je skutočné. S touto časťou ti pomôcť vieme, večer po večeri.</string>
+    <string name="cr_scope_possible">Nie je to predpoveď toho, čo urobí. Svojpomoc, nie terapia.</string>
+    <string name="cr_scope_other">Nemusíš sa rozhodnúť práve teraz. Svojpomoc, nie terapia.</string>
+    <string name="cr_build_plan">Zostaviť môj 14-dňový plán jasna</string>
+    <string name="cr_sit_with_this">Najprv si to nechaj usadiť</string>
+    <string name="cr_start_nocontact">Začať s Bez kontaktu</string>
+    <string name="cr_text_anyway">Aj tak mu chcem napísať → SOS</string>
+    <string name="cp_h1">Zisti, čo naozaj chceš — skôr než napíšeš.</string>
+    <string name="cp_lede">14 dní, jedna úloha denne. Nie plán, ako ho získať späť. Plán, ako sa rozhodnúť s jasnou hlavou. Obe odpovede sú dobré.</string>
+    <string name="cp_how_it_works">Ako to funguje</string>
+    <string name="cp_day12_rule">12. deň = najviac jedna správa</string>
+    <string name="cp_the_14_days">Tých 14 dní</string>
+    <string name="cp_scope">Každý deň ide ruka v ruke s počítadlom Bez kontaktu. Zobrazuje sa, pretože tvoj cieľ je „jasno“; nástroje na odstup zostávajú jedno ťuknutie ďaleko v SOS. Svojpomoc, nie terapia.</string>
+    <string name="cp_start_day1">Začať 1. deň</string>
+    <string name="cd_keep_for_day14">Nechaj si to na 14. deň</string>
+    <string name="cd_tonight_want">Čo dnes večer chceš najviac?</string>
+    <string name="cd_one_line">V jednom riadku. Prečítaš si to znova na 14. deň.</string>
+    <string name="cd_done_tonight">Na dnes hotovo</string>
+    <string name="cd_sort_n">Roztrieď spomienky (%1$d)</string>
+    <string name="cd_n_left">ostáva %1$d</string>
+    <string name="cd_i_miss_this">Toto mi chýba</string>
+    <string name="cd_this_hurt">Toto bolelo</string>
+    <string name="cd_what_you_sorted">Čo si roztriedila</string>
+    <string name="cd_sorted_note">To, že ti niekto chýba, automaticky neznamená, že to fungovalo.</string>
+    <string name="cd_what_i_miss">Čo mi chýba</string>
+    <string name="cd_what_hurt">Čo bolelo</string>
+    <string name="cd_sort_hint">Bežné položky na začiatok. Ťuknutím na roztriedenú ju vrátiš späť.</string>
+    <string name="cd_keep_unsent">Nechaj to neodoslané</string>
+    <string name="cd_release_hint">Uložené k tvojim neodoslaným listom zo SOS. Prečítať to môžeš len ty.</string>
+    <string name="cd_never_sent_lead">Nikdy neodoslané, nikdy nezdieľané.</string>
+    <string name="cd_never_sent_body">Kedykoľvek to zmažeš v Mojich údajoch.</string>
+    <string name="cd_what_happened">Čo sa stalo</string>
+    <string name="cd_instead_of">Namiesto</string>
+    <string name="cd_next_time">Nabudúce by som</string>
+    <string name="cd_keep_see_choices">Ponechať · pozrieť moje možnosti</string>
+    <string name="cd_on_day1_you_wrote">Prvý deň si napísala</string>
+    <string name="cd_example_note">Príklad — v skutočný 14. deň je tu tvoj vlastný riadok.</string>
+    <string name="cd_dear_day1">Milá ja z prvého dňa,</string>
+    <string name="cd_start_anywhere">Začni kdekoľvek.</string>
+    <string name="cd_next_choose">Ďalej si vyberieš: jedna pokojná správa, viac priestoru, alebo uzavretie — s poznámkami z plánu po ruke.</string>
+    <string name="explore_open_clarity">Otvoriť plán jasna (prototyp) ›</string>
+    <string name="nocontact_start_h1">Vezmi si priestor, s podporou.</string>
+    <string name="nocontact_start_lede">Počítame dni, keď si si priestor udržala — kumulatívne. Zakopnutie sa zaznačí, netrestá sa.</string>
+    <string name="nocontact_start_counter_sub">Tvoj prvý deň bez kontaktu začína dnes večer.</string>
+    <string name="nocontact_from_onboarding">z úvodných otázok</string>
+    <string name="nocontact_profile_hint">Zaznačené ako nutkanie</string>
+    <string name="nocontact_start_tonight">Začať počítať dnes večer</string>
+    <string-array name="contact_rule_names">
+        <item>Správy</item>
+        <item>Hovory</item>
+        <item>Stretnutia</item>
+        <item>Reagovanie na jeho príspevky</item>
+        <item>Pozeranie jeho profilu</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Prvý krok</item>
+        <item>Týždeň sily</item>
+        <item>Naberám tempo</item>
+        <item>Mesačný míľnik</item>
+        <item>Emocionálna rovnováha</item>
+        <item>Vnútorný rast</item>
+        <item>Nová kapitola</item>
+        <item>Silnejšia než predtým</item>
+        <item>Úplne späť u seba</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d z posledných 30 dní · vezmi si priestor, s podporou</string>
+    <string name="milestone_recap_counts">Zadržaných nutkaní: %1$d, zakopnutí: %2$d — a stále si sa vracala. Práve to sa ráta.</string>
+    <string name="journal_week_quiet">Zatiaľ tichý týždeň. Prvý záznam býva tou najhlasnejšou myšlienkou večera.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Tento týždeň sa vzorec objavil raz — %2$s — a napísala si pravdivejšiu verziu. Tak to začína.</item>
+        <item quantity="few">Tento týždeň sa rovnaký vzorec objavil %1$d-krát — %2$s. Zakaždým si napísala pravdivejšiu verziu. Stáva sa tvojím.</item>
+        <item quantity="many">Tento týždeň sa rovnaký vzorec objavil %1$d-krát — %2$s. Zakaždým si napísala pravdivejšiu verziu. Stáva sa tvojím.</item>
+        <item quantity="other">Tento týždeň sa rovnaký vzorec objavil %1$d-krát — %2$s. Zakaždým si napísala pravdivejšiu verziu. Stáva sa tvojím.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× tento týždeň</string>
+    <string name="je_distortion_explainer">„%1$s“ je dohad o tom, čo sa deje na jeho strane. To, čo naozaj vieš, je menšie — zvyšok si doplnila.</string>
+    <string name="je_reflection_with_past">%2$s sa tento týždeň objavila %1$d-krát — a zakaždým si si to v priebehu pár riadkov rozmyslela. Naposledy si napísala:</string>
+    <string name="je_reflection_close">To nie je náhoda. To je zručnosť, ktorá sa rodí.</string>
+    <string name="je_reflection_first">Prvýkrát si tu pomenovala %1$s. Pomenovať to je väčšina práce; nabudúce príde preformulovanie rýchlejšie.</string>
+    <string name="je_waiting_situation">Vyber alebo napíš, čo sa stalo</string>
+    <string name="je_waiting_thought">Pokračuj napísaním myšlienky</string>
+    <string name="md_export_sub_local">Čitateľný text, ktorý si môžeš uložiť alebo poslať kamkoľvek</string>
+    <string name="md_confirm1_title">Zmazať všetko?</string>
+    <string name="md_confirm1_body">Záznamov v denníku: %1$d, neodoslaných listov: %2$d, dôvodov: %3$d, tvoje počítadlo Bez kontaktu a tvoje nastavenia. Nedá sa to vrátiť.</string>
+    <string name="md_confirm1_cta">Áno, zmazať všetko</string>
+    <string name="md_confirm2_title">Posledná kontrola.</string>
+    <string name="md_confirm2_body">Zmizne všetko vrátane %2$d listov, ktoré si mohla čítať len ty. Ak chceš, môžeš dnes večer začať odznova.</string>
+    <string name="md_confirm2_cta">Zmazať, som si istá</string>
+    <string name="md_keep_my_data">Ponechať moje údaje</string>
+    <string name="profile_patterns_none">Tento týždeň zatiaľ žiadne check-iny. Ten prvý je na Domove — jedno ťuknutie.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Jeden check-in tento týždeň. Vzorce kouč číta až od troch alebo štyroch.</item>
+        <item quantity="few">%1$d check-iny tento týždeň. Čo v nich kouč prečíta, príde s týždenným prehľadom.</item>
+        <item quantity="many">%1$d check-inu tento týždeň. Čo v nich kouč prečíta, príde s týždenným prehľadom.</item>
+        <item quantity="other">%1$d check-inov tento týždeň. Čo v nich kouč prečíta, príde s týždenným prehľadom.</item>
+    </plurals>
+    <string name="programs_lede_empty">Vyber jeden program. Domov ukáže jeho dnešnú úlohu; spúšťa sa tu.</string>
+    <string name="programs_empty_sub">Žiadny program nebeží. Na začiatok úplne stačí jeden.</string>
+    <string name="programs_for_stage">Pre fázu %1$s</string>
+    <string name="programs_recommended">Odporúčané</string>
+    <string name="programs_day1_tonight">Dnes večer 1. deň.</string>
+    <string name="programs_start_30">Spustiť 30-dňový plán</string>
+    <string name="programs_next_step">Ďalší krok</string>
+    <string name="programs_next_prefix">Ďalej:</string>
+    <string name="programs_steps_done">%1$d z %2$d krokov</string>
+    <string name="programs_day_of">Deň %1$d z %2$d</string>
+    <string name="programs_ends">Končí %1$s</string>
+    <string name="programs_no_rush">Pozastavené · bez náhlenia</string>
+    <string name="programs_pause">Pozastaviť program</string>
+    <string name="programs_done_skipped">%1$d hotových · %2$d preskočených</string>
+    <string name="pd_start_plain">Začať</string>
+    <string name="pd_done_tonight">Na dnes hotovo</string>
+    <string name="pd_do_it_anyway">Aj tak to urobiť</string>
+    <string name="course_n_done">%1$d z %2$d hotových</string>
+    <string name="course_finished">Dokončené · späť na programy</string>
+    <string name="cl_taken_line">Každý kurz, v ktorom si otvoril aspoň jeden krok. Pokračuj tam, kde si skončil.</string>
+    <string name="cl_saved_line">Odložené na pokojnejší večer. Nič neexpiruje.</string>
+    <string name="cl_taken_empty_h">Zatiaľ žiadny kurz.</string>
+    <string name="cl_taken_empty_line">Každý je pár krátkych krokov po niekoľkých minútach. Na začiatok stačí jeden.</string>
+    <string name="cl_saved_empty_h">Zatiaľ nič uložené.</string>
+    <string name="cl_saved_empty_line">Ťukni na záložku pri kurze, aby tu zostal na neskôr.</string>
+    <string name="cl_browse">Pozrieť kurzy</string>
+    <string name="cl_finished">Dokončené</string>
+    <string name="cl_save">Uložiť na neskôr</string>
+    <string name="cl_unsave">Odstrániť z uložených</string>
+    <string name="si_nav">Prihlásenie</string>
+    <string name="si_title">Kúpil si Lovence na webe?</string>
+    <string name="si_note">Na túto adresu pošleme šesťmiestny kód. Slúži len na nájdenie tvojho predplatného.</string>
+    <string name="si_email_hint">E-mail</string>
+    <string name="si_code_title">Skontroluj e-mail.</string>
+    <string name="si_code_sub">Šesťmiestny kód sme poslali na %1$s</string>
+    <string name="si_code_hint">Nič neprišlo? Môže to trvať minútu — pozri aj spam.</string>
+    <string name="si_verify">Potvrdiť</string>
+    <string name="si_resend">Poslať kód znova</string>
+    <string name="si_resend_in">Nový kód o %1$d s</string>
+    <string name="si_err_code">Kód nesedí. Skús to znova.</string>
+    <string name="si_err_attempts">Priveľa pokusov. Vyžiadaj si nový kód.</string>
+    <string name="si_err_network">Spojenie sa prerušilo. Skontroluj ho a skús znova.</string>
+    <string name="si_found">Tvoje predplatné je späť.</string>
+    <string name="si_found_line">E-mail je prepojený na tomto zariadení.</string>
+    <string name="si_no_plan_h">Si prihlásený.</string>
+    <string name="si_no_plan_line">K tomuto e-mailu nie je predplatné. V Lovence je aj tak všetko zadarmo.</string>
+    <string name="home_no_programs">Nebeží žiadny program. Vyber si jeden v časti Všetky programy — jeden stačí.</string>
+    <string name="home_paused_task">Pozastavené — pokračuj, kedy budeš chcieť.</string>
+    <string name="home_done_today">Dnes hotové</string>
+    <string name="explore_no_programs">Zatiaľ nič nebeží. Vyber si jeden v časti Všetky programy.</string>
+    <string name="ntf_channel_name">Denné pripomenutie</string>
+    <string name="ntf_channel_desc">Najviac jedno denne, nikdy v tichých hodinách.</string>
+    <string name="ntf_push_checkin_title">Ako je dnes tvojmu srdcu?</string>
+    <string name="ntf_push_checkin_body">Jedno ťuknutie. Niet série, o ktorú by si prišla.</string>
+    <string name="ntf_push_task_title">Dnes večer · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d deň bez kontaktu</item>
+        <item quantity="few">%1$d dni bez kontaktu</item>
+        <item quantity="many">%1$d dňa bez kontaktu</item>
+        <item quantity="other">%1$d dní bez kontaktu</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kumulatívne. Nič sa nevynulovalo.</string>
+    <string name="ntf_push_coach_title">Tvoj týždeň vo vzorcoch</string>
+    <string name="ntf_push_coach_body">Tri check-iny alebo viac — kouč má pre teba krátku poznámku.</string>
+    <string name="legal_privacy">Súkromie</string>
+    <string name="legal_terms">Podmienky</string>
+    <string name="legal_refund">Vrátenie peňazí</string>
+    <string name="md_privacy_short">Zásady ochrany súkromia</string>
+    <string name="support_mail_subject">Lovence Android · podpora</string>
+    <string name="je_coach_reading">Čítam tvoju myšlienku…</string>
+    <string name="je_starter_coach">Začiatok od kouča. Pokojne uprav — tvoje slová majú prednosť.</string>
+    <string name="pd_takeaways">Čo si odniesť</string>
+    <string name="pd_mission">Dnešná misia</string>
+    <string name="cdf_continue">Pokračovať</string>
+    <string name="cdf_done_tonight">Na dnes hotovo</string>
+    <string name="cdf_insight">Pauza na uvedomenie</string>
+    <string name="cdf_pick_up_to">Vyber najviac %1$d.</string>
+    <string name="cdf_mood_title">Ako sa dnes cítiš ohľadom rozchodu?</string>
+    <string name="cdf_mood_line">Jedno ťuknutie. Pridá sa k tvojim check-inom.</string>
+    <string name="cdf_compare_title">Porovnaj sa.</string>
+    <string name="cdf_compare_day1">Prvý deň som sa cítila</string>
+    <string name="cdf_compare_today">Deň %1$d sa cítim</string>
+    <string name="cdf_no_mood_yet">Zatiaľ žiadny zaznamenaný check-in.</string>
+    <string name="cdf_seconds_left">%1$d s · zostaň pri tom</string>
+    <string name="cdf_timer_done">Zostala si pri tom.</string>
+    <string name="cdf_changes_title">Čo by si urobila inak?</string>
+    <string name="cdf_changes_line">Doplň vety činmi, ktoré závisia od teba. Stačí jedna.</string>
+    <string name="cdf_when">Keď…</string>
+    <string name="cdf_when_placeholder">celý deň neodpíše</string>
+    <string name="cdf_will">urobím…</string>
+    <string name="cdf_will_placeholder">počkám a nepošlem druhú správu</string>
+    <string name="cdf_save_changes">Uložiť moje zmeny</string>
+    <string name="cdf_my_changes">Moje zmeny</string>
+    <string name="cp_finished">Späť na plán</string>
+    <string name="cp_continue_day">Pokračovať · deň %1$d</string>
+    <string name="ob_continue">Pokračovať</string>
+    <string name="ob_see_result">Pozrieť, kde som</string>
+    <string name="ob_your_goal">Tvoj cieľ</string>
+    <string name="ob_eyebrow_feeling">Práve teraz</string>
+    <string name="ob_eyebrow_loop">Slučka</string>
+    <string name="ob_eyebrow_goal">Tvoj cieľ</string>
+    <string name="ob_eyebrow_time">Čas</string>
+    <string name="ob_eyebrow_nocontact">Bez kontaktu</string>
+    <string name="ob_eyebrow_quiet">Tiché hodiny</string>
+    <string name="ob_feeling_title">Ako sa práve teraz cítiš?</string>
+    <string name="ob_feeling_line">Niet zlých odpovedí. Určí to len to, kde začneme.</string>
+    <string name="ob_feeling_cant_accept">Stále neviem prijať, že je koniec</string>
+    <string name="ob_feeling_miss_them">Chýba mi každý deň</string>
+    <string name="ob_feeling_moving_on">Snažím sa ísť ďalej</string>
+    <string name="ob_feeling_better">Cítim sa o niečo lepšie</string>
+    <string name="ob_feeling_new_chapter">Som pripravená na novú kapitolu</string>
+    <string name="ob_loop_title">Čo sa v ťažký večer stáva najčastejšie?</string>
+    <string name="ob_loop_line">Vyber všetko, čo ti je povedomé.</string>
+    <string name="ob_loop_text">Chcem mu napísať</string>
+    <string name="ob_loop_profile">Pozerám si jeho profil</string>
+    <string name="ob_loop_replay">Prehrávam si, čo sa pokazilo</string>
+    <string name="ob_loop_blame">Obviňujem sa</string>
+    <string name="ob_loop_hurts">Jednoducho všetko bolí</string>
+    <string name="ob_goal_title">Čo chceš od najbližších týždňov?</string>
+    <string name="ob_goal_line">Môžeš to kedykoľvek zmeniť v časti Ty. Určuje, čo ti ukážeme — a čo nie.</string>
+    <string name="ob_goal_edit_line">Určuje, čo ti ukážeme — a čo nie.</string>
+    <string name="ob_time_title">Ako dávno bol rozchod?</string>
+    <string name="ob_time_line">Stačí približne.</string>
+    <string name="ob_time_days">Dni</string>
+    <string name="ob_time_weeks">Pár týždňov</string>
+    <string name="ob_time_months">Jeden až tri mesiace</string>
+    <string name="ob_time_longer">Dlhšie</string>
+    <string name="ob_rule_title">Čo sa pre teba ráta ako kontakt?</string>
+    <string name="ob_rule_line">Toto je tvoje pravidlo. Neskôr ho môžeš upraviť.</string>
+    <string name="ob_hardest_title">Kedy je to najťažšie?</string>
+    <string name="ob_hardest_line">Vtedy budeme jemnejší — a v noci neposielame nikdy nič.</string>
+    <string name="ob_hardest_night">Neskoro v noci</string>
+    <string name="ob_hardest_mornings">Ráno</string>
+    <string name="ob_hardest_weekends">Cez víkendy</string>
+    <string name="ob_hardest_post">Keď niečo zverejní</string>
+    <string name="ob_result_from_answers">Z tvojich odpovedí</string>
+    <string name="ob_result_title">Si vo fáze %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, fáza %2$d z %3$d</string>
+    <string name="ob_result_looks_like">Ako to vyzerá</string>
+    <string name="ob_obs_night">Povedala si, že najťažšie sú neskoré večery.</string>
+    <string name="ob_obs_mornings">Povedala si, že najťažšie sú rána — prvé minúty po prebudení.</string>
+    <string name="ob_obs_weekends">Povedala si, že najťažšie sú víkendy, keď dni nemajú toľko tvaru.</string>
+    <string name="ob_obs_post">Povedala si, že najťažšie je to, keď niečo zverejní. To je spúšťač, nie znamenie.</string>
+    <string name="ob_obs_text">Chuť napísať mu je tým najhlasnejším ťahom. Chcieť nie je to isté ako urobiť.</string>
+    <string name="ob_obs_profile">Pozeranie jeho profilu pôsobí automaticky. Je to slučka odmeny, nie slabosť.</string>
+    <string name="ob_obs_replay">Prehrávanie toho, čo sa pokazilo, je hľadanie odpovede — nie dôkaz, že si zlyhala.</string>
+    <string name="ob_obs_blame">Práve teraz sa veľa obviňuješ. Táto časť si zaslúži jemnejší hlas.</string>
+    <string name="ob_obs_hurts">Že bolí všetko naraz, je presne to, ako tento úsek vyzerá. Takto hlasný nezostane.</string>
+    <string name="ob_obs_stage_feel">Cieľ je zatiaľ malý: prežiť dnešný večer. Porozumenie príde potom.</string>
+    <string name="ob_obs_stage_understand">Začínaš vidieť vzorec. Ďalej je na rade všimnúť si ho, keď sa objaví.</string>
+    <string name="ob_obs_stage_rebuild">Teraz je priestor znova si postaviť svoje večery — jeden po druhom.</string>
+    <string name="ob_obs_stage_grow">Si pripravená premýšľať o tom, čo chceš ďalej — za svojich podmienok.</string>
+    <string name="ob_result_tonight">Jedna vec na dnešný večer</string>
+    <string name="ob_result_tonight_line">Všetko ostatné počká.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Odlož telefón na 30 minút do inej miestnosti.</string>
+    <string name="ob_task_write">Zapíš si tú najhlasnejšiu myšlienku raz do Denníka myšlienok.</string>
+    <string name="ob_task_breathe">Pred spaním minútu dýchaj.</string>
+    <string name="ob_result_not_therapy">Svojpomoc, nie terapia.</string>
+    <string name="ob_result_start">Začni dnešným večerom</string>
+    <string name="ob_result_skip">Zatiaľ preskočiť</string>
+    <string name="portrait_nav">Budúca láska</string>
+    <string name="portrait_lead">Portrét lásky, ktorá ti sadne.</string>
+    <string name="portrait_body">Sedem otázok o tom, ako chceš, aby sa k tebe správali — nie o ňom.</string>
+    <string name="portrait_duration">Asi 3 minúty.</string>
+    <string name="portrait_what_you_get">Napísaný portrét jedného zo štyroch spôsobov lásky a čo si všímať. Žiadne tváre, žiadne predpoklady o pohlaví.</string>
+    <string name="portrait_plus_note_b">Zadarmo: nadpis a prvý odsek.</string>
+    <string name="portrait_plus_note">Celý portrét je súčasťou Plus.</string>
+    <string name="portrait_scope">Cvičenie na zamyslenie, nie predpoveď. Svojpomoc, nie terapia.</string>
+    <string name="portrait_start">Začať otázky</string>
+    <string name="portrait_step_of">%1$d z %2$d</string>
+    <string name="portrait_pick_closest">Vyber, čo je najbližšie.</string>
+    <string name="portrait_waiting">Pokračuj výberom jednej</string>
+    <string name="portrait_write">Napíš môj portrét</string>
+    <string name="portrait_loading_title">Píšem tvoj portrét</string>
+    <string name="portrait_loading_sub">Meníme sedem odpovedí na jeden spôsob lásky…</string>
+    <string name="portrait_stage1">Chápeme, čo potrebuješ</string>
+    <string name="portrait_stage2">Tvarujeme tvoj vzťahový profil</string>
+    <string name="portrait_stage3">Hľadáme slová</string>
+    <string name="portrait_match_type">JEDEN ZO ŠTYROCH SPÔSOBOV LÁSKY</string>
+    <string name="portrait_sec_qualities">Čo si všímať</string>
+    <string name="portrait_sec_healthy">Ako bude zdravá láska pôsobiť</string>
+    <string name="portrait_sec_red_flags">Čo už nikdy nechceš</string>
+    <string name="portrait_unlock_cap">Povedali sme to pred kvízom. Portrét vyššie zostáva tvoj tak či tak.</string>
+    <string name="portrait_result_footer">Cvičenie na zamyslenie zostavené z tvojich odpovedí — nie test, nie predpoveď. Kedykoľvek si ho zopakuj.</string>
+    <string name="portrait_finish">Dokončiť</string>
+    <string name="portrait_share">Zdieľať portrét</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Odraz, nie veštba.</string>
+    <string name="palm_body">Čítanie z dlane je starý príbeh, nie predpoveď. Berieme ho ako zrkadlo: línie sú podnety o tom, ako sa zbližuješ a dôveruješ.</string>
+    <string name="palm_lines_caption">1 · Srdcová línia — ako miluješ.\n2 · Línia hlavy — ako sa rozhoduješ.\n3 · Línia života — čo ťa drží.\nPo čítaní ťukni na ktorúkoľvek líniu.</string>
+    <string name="palm_consent_b">Skôr než nahráš fotku:</string>
+    <string name="palm_consent">použije sa raz na nájdenie línií a hneď potom sa zmaže. Uchová sa len napísaná úvaha. Žiadna tretia strana ju neukladá.</string>
+    <string name="palm_plus_note_b">Zadarmo: čo odráža každá z troch línií.</string>
+    <string name="palm_plus_note">Ako sa čítajú spolu, je súčasťou Plus.</string>
+    <string name="palm_start">Rozumiem — odfotiť</string>
+    <string name="palm_maybe_later">Možno neskôr</string>
+    <string name="palm_capture_lead">Umiestni jednu dlaň do rámu.</string>
+    <string name="palm_capture_body">Mäkké, rovnomerné svetlo. Žiadne tiene cez línie.</string>
+    <string name="palm_capture_hint">Uvoľnené prsty, plochá dlaň</string>
+    <string name="palm_left">Ľavá dlaň</string>
+    <string name="palm_right">Pravá dlaň</string>
+    <string name="palm_either">Ktorákoľvek</string>
+    <string name="palm_take_photo">Odfotiť</string>
+    <string name="palm_choose_photo">Vybrať z galérie</string>
+    <string name="palm_used_once">Použije sa raz na obkreslenie línií, potom sa zmaže. Uchová sa len napísaná úvaha.</string>
+    <string name="palm_review_title">Skontroluj fotku</string>
+    <string name="palm_review_sub">Uisti sa, že je vidieť celú dlaň.</string>
+    <string name="palm_use_photo">Použiť túto fotku</string>
+    <string name="palm_retake">Odfotiť znova</string>
+    <string name="palm_loading_title">Čítam tvoje línie…</string>
+    <string name="palm_loading_sub">Chvíľu to potrvá. Je to odraz, nie veštba.</string>
+    <string name="palm_cancel_delete">Zrušiť — zmazať fotku</string>
+    <string name="palm_stage_heart">Srdcová línia</string>
+    <string name="palm_stage_heart_done">Srdcová línia nájdená</string>
+    <string name="palm_stage_head">Línia hlavy</string>
+    <string name="palm_stage_head_sub">Mapujeme, ako sa rozhoduješ</string>
+    <string name="palm_stage_life">Línia života</string>
+    <string name="palm_stage_deleted">Fotka zmazaná</string>
+    <string name="palm_stage_deleted_sub">Deje sa to skôr, než sa čítanie otvorí</string>
+    <string name="palm_result_lead">Tri línie, tri otázky o tom, ako miluješ.</string>
+    <string name="palm_result_sub">Fotka zmazaná. Ťuknutím na líniu si prečítaš, čo odráža.</string>
+    <string name="palm_line_heart">Srdcová línia — ako miluješ</string>
+    <string name="palm_line_head">Línia hlavy — ako sa rozhoduješ</string>
+    <string name="palm_line_life">Línia života — čo ťa drží</string>
+    <string name="palm_part_of_plus">Súčasť Plus</string>
+    <string name="palm_plus_together">Ako sa tie tri línie medzi sebou rozprávajú</string>
+    <string name="palm_plus_question">Jedna otázka na tento týždeň</string>
+    <string name="palm_unlock">Odomknúť s 3 dňami zadarmo</string>
+    <string name="palm_unlock_cap">Povedali sme to pred fotkou. Čítanie línií vyššie zostáva tvoje tak či tak.</string>
+    <string name="palm_scope">Chiromantia je príbeh, nie veda. Berieme ju ako súbor podnetov. Svojpomoc, nie terapia.</string>
+    <string name="palm_error_refused">Túto fotku sa nám nepodarilo prečítať.</string>
+    <string name="palm_error_refused_body">Skús jasnejšiu fotku otvorenej dlane. Nič sa neuchovalo.</string>
+    <string name="palm_error_network">Spojenie sa prerušilo.</string>
+    <string name="palm_error_network_body">Nič sa neuchovalo. Skontroluj pripojenie a skús to znova.</string>
+    <string name="common_try_again">Skúsiť znova</string>
+    <string name="fw_title">Nájdi slová</string>
+    <string name="fw_history">História</string>
+    <string name="fw_start_h1">Na čo potrebuješ slová?</string>
+    <string name="fw_start_lede">Jedna odpoveď a možnosti za ňou. Naladené na tvoj cieľ — práve teraz %1$s.</string>
+    <string name="fw_mode_reply">Pomôž mi odpovedať</string>
+    <string name="fw_mode_reply_sub">Napísal. Nerozbiehaj slučku nanovo.</string>
+    <string name="fw_mode_sayno">Povedz nie, láskavo</string>
+    <string name="fw_mode_sayno_sub">Pozvanie alebo „môžeme sa porozprávať“.</string>
+    <string name="fw_mode_close">Ukonči rozhovor</string>
+    <string name="fw_mode_close_sub">Ukonči to, bez hádky, bez otvorených dverí.</string>
+    <string name="fw_mode_start">Začať rozhovor</string>
+    <string name="fw_mode_start_sub">Ozveš sa prvý. Jedna správa, žiadny tlak.</string>
+    <string name="fw_tone_title">Ako chceš znieť</string>
+    <string name="fw_tone_warm">Vrelo</string>
+    <string name="fw_tone_plain">Vecne</string>
+    <string name="fw_tone_firm">Pevne</string>
+    <string name="fw_tone_note">Kým je tvojím cieľom odstup, nie je tu „flirtovne“ — kouč nebude písať návnadu.</string>
+    <string name="fw_add_message">Pridaj správu</string>
+    <string name="fw_input_h1">Čo povedal?</string>
+    <string name="fw_input_lede">Snímka obrazovky s konverzáciou. Pridaj čokoľvek, čo pomôže odpovedi sadnúť.</string>
+    <string name="fw_add_screenshot">Pridať snímku obrazovky</string>
+    <string name="fw_screenshot_note">Prečíta sa raz, potom sa zmaže</string>
+    <string name="fw_screenshots_added">Pridaných snímok: %1$d · prečítajú sa raz, potom sa zmažú</string>
+    <string name="fw_add_another">Pridať ďalšiu</string>
+    <string name="fw_their_message">Jeho posledná správa, v texte (nepovinné)</string>
+    <string name="fw_their_placeholder">občas mi to chýba</string>
+    <string name="fw_context">Kontext (nepovinné)</string>
+    <string name="fw_context_placeholder">Kto to je, čo sa deje, čo chceš dosiahnuť.</string>
+    <string name="fw_kept_note">Uchováva sa len tvoja požiadavka a odpoveď, v Histórii.</string>
+    <string name="fw_cta_waiting">Pridaj jeho správu</string>
+    <string name="fw_cta">Nájdi slová</string>
+    <string name="fw_loading_title">Čítam správu…</string>
+    <string name="fw_loading_sub">Zvyčajne pár sekúnd. Píšem odpovede, ktoré znejú ako ty.</string>
+    <string name="fw_error_unreadable">Túto snímku obrazovky sa nám nepodarilo prečítať.</string>
+    <string name="fw_error_unreadable_body">Skús jasnejší obrázok alebo opíš správu textom. Nič sa neuchovalo.</string>
+    <string name="fw_error_network">Spojenie sa prerušilo.</string>
+    <string name="fw_error_network_body">Tvoja správa a kontext sú v bezpečí v tomto telefóne. Skontroluj pripojenie a skús to znova.</string>
+    <string name="fw_result_h1">Jeden spôsob, ako odpovedať · neodoslané</string>
+    <string name="fw_result_sub">Odtiaľto sa nič neodosiela. Vyber, čo znie ako ty.</string>
+    <string name="fw_see_more">Zobraziť ďalšie (%1$d)</string>
+    <string name="fw_copy">Skopírovať odpoveď</string>
+    <string name="fw_copied">Skopírované. Vlož to do svojho chatu.</string>
+    <string name="fw_dont_reply">Neodpovedať · zaznačiť ako zadržané nutkanie</string>
+    <string name="fw_history_lede">Čo si sa pýtala, čo si poslala.</string>
+    <string name="fw_history_sub">Len požiadavky a odpovede. Snímky obrazovky sa nikdy neuchovávali.</string>
+    <string name="fw_history_empty">Zatiaľ žiadne požiadavky.</string>
+    <string name="fw_history_empty_body">Odpoveď sa tu objaví po tvojej prvej požiadavke. Snímky obrazovky nikdy.</string>
+    <string name="fw_history_clear">Vymazať…</string>
+    <string name="fw_history_clear_title">Vymazať históriu?</string>
+    <string name="fw_history_clear_body">Zmaže to z tohto telefónu každú požiadavku aj odpoveď.</string>
+    <string name="fw_history_clear_confirm">Vymazať históriu</string>
+    <string name="fw_history_keep">Ponechať</string>
+    <string name="fw_outcome_copied">Skopírované</string>
+    <string name="fw_outcome_not_copied">Neskopírované</string>
+    <string name="fw_outcome_no_reply">Neodpovedala · zaznačené ako zadržané nutkanie</string>
+    <string name="fw_find_something">Nájsť slová na niečo</string>
+    <string name="pt_share_line">Týždeň vzorcov, ponechaný. Lovence — svojpomoc po rozchode.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d deň bez kontaktu, započítaný do celku. Lovence.</item>
+        <item quantity="few">%1$d dni bez kontaktu, započítané do celku. Lovence.</item>
+        <item quantity="many">%1$d dňa bez kontaktu, započítaného do celku. Lovence.</item>
+        <item quantity="other">%1$d dní bez kontaktu, započítaných do celku. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Ako funguje kouč</string>
+    <string name="md_how_ai_body">Keď dokončíš záznam v denníku, modelu, ktorý pomenuje vzorec, sa pošle len situácia, myšlienka a pocity. Nič iné telefón neopúšťa a žiadna snímka obrazovky ani fotka sa nikdy neuchováva. Nájdi slová a Love Palm pošlú obrázok raz a nechajú si len text, ktorý príde späť. Kouč si na serveri o tebe neuchováva žiadnu pamäť.</string>
+    <string name="roadmap_lens_sheet_body">Vychádza to len z toho, čo si vybrala pri otázke „Čo sa v ťažký večer stáva najčastejšie?“ — chuť napísať mu alebo pozeranie jeho profilu. Oboje smeruje k hľadaniu kontaktu, keď nastane ticho.</string>
+    <string name="roadmap_lens_sheet_note">Štýly vzťahovej väzby sú spôsob, ako sa pozerať na vzorce blízkosti, nie nálepka. Terapeut to s tebou môže poriadne preskúmať.</string>
+    <string name="cat_recovery_name">30-dňový akčný plán</string>
+    <string name="cat_recovery_caption">30 dní · jedna úloha za večer</string>
+    <string name="cat_recovery_about">Tridsať krátkych lekcií o tom, z čoho je ten ťah k bývalému zložený, každá s jednou malou misiou na večer.</string>
+    <string name="cat_recovery_tagline">Každý večer jedna úloha na 3–10 minút: telefón preč, jedna dobrá vec, jedna kontrola reality.</string>
+    <string name="cat_ready_name">Keď budeš pripravená</string>
+    <string name="cat_ready_caption">30 dní · krátka misia denne</string>
+    <string name="cat_ready_about">Pre čas, keď je zoznamovanie opäť na stole: tridsať malých misií o tom, vedieť, čo chceš, a povedať to.</string>
+    <string name="cat_quest">Výzva</string>
+    <string name="cat_day_n">Deň %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d krokov · %2$d min</string>
+    <string name="cat_level_stabilise">Stabilizovať sa</string>
+    <string name="cat_level_understand">Porozumieť sebe</string>
+    <string name="cat_level_rebuild">Znova sa postaviť</string>
+    <string name="cat_level_forward">Ísť ďalej</string>
+</resources>

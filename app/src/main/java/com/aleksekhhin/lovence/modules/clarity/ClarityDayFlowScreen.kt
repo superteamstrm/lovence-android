@@ -31,6 +31,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.TextFieldValue
@@ -41,7 +42,6 @@ import com.aleksekhhin.lovence.domain.clarity.CScreen
 import com.aleksekhhin.lovence.domain.clarity.ClarityContent
 import com.aleksekhhin.lovence.domain.clarity.ClarityProgress
 import com.aleksekhhin.lovence.domain.clarity.ClarityResults
-import com.aleksekhhin.lovence.domain.clarity.optionId
 import com.aleksekhhin.lovence.navigation.NavigationManager
 import com.aleksekhhin.lovence.ui.components.AppButton
 import com.aleksekhhin.lovence.ui.components.BottomDock
@@ -96,7 +96,7 @@ fun ClarityDayFlowScreen(day: Int, nav: NavigationManager = koinInject(), progre
     val cta = when (screen) {
         is CScreen.DayComplete -> stringResource(R.string.cdf_done_tonight)
         is CScreen.Commitments -> stringResource(R.string.cdf_save_changes)
-        is CScreen.Result -> ClarityResults.content(screen.kind, state.answers).cta
+        is CScreen.Result -> stringResource(ClarityResults.content(screen.kind, state.answers).ctaRes)
         is CScreen.Timer -> if (secondsLeft != 0) stringResource(R.string.cdf_seconds_left, secondsLeft.coerceAtLeast(0)) else stringResource(R.string.cdf_continue)
         else -> stringResource(R.string.cdf_continue)
     }
@@ -105,8 +105,8 @@ fun ClarityDayFlowScreen(day: Int, nav: NavigationManager = koinInject(), progre
     fun commit() {
         val now = content.screens[step.coerceIn(0, content.screens.lastIndex)]
         when (now) {
-            is CScreen.Single -> progress.answer(now.field, picks.map { optionId(now.options[it]) })
-            is CScreen.Multi -> progress.answer(now.field, picks.sorted().map { optionId(now.options[it]) })
+            is CScreen.Single -> progress.answer(now.field, picks.map { now.optionIds[it] })
+            is CScreen.Multi -> progress.answer(now.field, picks.sorted().map { now.optionIds[it] })
             is CScreen.MoodRing -> progress.mood(day, mood)
             is CScreen.Commitments -> progress.commitments(whenRows.zip(willRows).map { (w, i) -> w.value.text.trim() to i.value.text.trim() }.filter { it.first.isNotBlank() || it.second.isNotBlank() })
             else -> Unit
@@ -122,22 +122,22 @@ fun ClarityDayFlowScreen(day: Int, nav: NavigationManager = koinInject(), progre
                 Text(stringResource(R.string.common_n_of_m, day, 14), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted, modifier = Modifier.padding(end = 8.dp))
             }
             Column(Modifier.padding(horizontal = AppSpacing.md), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Eyebrow("Day $day · ${content.title}", accent = true)
+                Eyebrow(stringResource(R.string.cdf_day_eyebrow, day, stringResource(content.title)), accent = true)
                 when (screen) {
-                    is CScreen.Single -> { PageHeader(screen.question); screen.options.forEachIndexed { i, o -> OptionRow(o, i in picks, { picks = setOf(i) }) } }
+                    is CScreen.Single -> { PageHeader(stringResource(screen.question)); stringArrayResource(screen.options).forEachIndexed { i, o -> OptionRow(o, i in picks, { picks = setOf(i) }) } }
                     is CScreen.Multi -> {
-                        PageHeader(screen.question, screen.subtitle ?: screen.max?.let { stringResource(R.string.cdf_pick_up_to, it) })
-                        screen.options.forEachIndexed { i, o -> OptionRow(o, i in picks, { picks = if (i in picks) picks - i else if (screen.max != null && picks.size >= screen.max) picks else picks + i }, multi = true) }
+                        PageHeader(stringResource(screen.question), screen.subtitle?.let { stringResource(it) } ?: screen.max?.let { stringResource(R.string.cdf_pick_up_to, it) })
+                        stringArrayResource(screen.options).forEachIndexed { i, o -> OptionRow(o, i in picks, { picks = if (i in picks) picks - i else if (screen.max != null && picks.size >= screen.max) picks else picks + i }, multi = true) }
                     }
                     is CScreen.Insight -> {
                         Eyebrow(stringResource(R.string.cdf_insight))
-                        PageHeader(screen.title)
-                        SurfaceCard(kind = SurfaceKind.Blush) { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { screen.paragraphs.forEach { Text(it, style = t.callout, color = c.text2) } } }
+                        PageHeader(stringResource(screen.title))
+                        SurfaceCard(kind = SurfaceKind.Blush) { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { stringArrayResource(screen.paragraphs).forEach { Text(it, style = t.callout, color = c.text2) } } }
                     }
                     is CScreen.Result -> {
                         val r = ClarityResults.content(screen.kind, state.answers)
-                        PageHeader(r.title)
-                        SurfaceCard(kind = SurfaceKind.Sage) { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { r.paragraphs.forEachIndexed { i, p -> Text(p, style = if (screen.kind.name == "Day12Message" && i == 1) t.yourWords else t.callout, color = if (screen.kind.name == "Day12Message" && i == 1) c.text else c.text2) } } }
+                        PageHeader(stringResource(r.titleRes))
+                        SurfaceCard(kind = SurfaceKind.Sage) { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { r.paragraphs.forEachIndexed { i, p -> Text(stringResource(p), style = if (screen.kind.name == "Day12Message" && i == 1) t.yourWords else t.callout, color = if (screen.kind.name == "Day12Message" && i == 1) c.text else c.text2) } } }
                     }
                     is CScreen.MoodRing -> {
                         PageHeader(stringResource(R.string.cdf_mood_title), stringResource(R.string.cdf_mood_line))
@@ -154,7 +154,7 @@ fun ClarityDayFlowScreen(day: Int, nav: NavigationManager = koinInject(), progre
                         } }
                     }
                     is CScreen.Timer -> {
-                        PageHeader(screen.title, screen.subtitle)
+                        PageHeader(stringResource(screen.title), stringResource(screen.subtitle))
                         Box(Modifier.fillMaxWidth().padding(vertical = 24.dp), contentAlignment = Alignment.Center) {
                             Text(if (secondsLeft != 0) "%d:%02d".format(secondsLeft.coerceAtLeast(0) / 60, secondsLeft.coerceAtLeast(0) % 60) else stringResource(R.string.cdf_timer_done), style = t.displayL.copy(fontSize = 34.ssp, lineHeight = 40.ssp), color = c.text)
                         }
@@ -169,10 +169,10 @@ fun ClarityDayFlowScreen(day: Int, nav: NavigationManager = koinInject(), progre
                         }
                     }
                     is CScreen.DayComplete -> {
-                        PageHeader(screen.title, screen.body)
+                        PageHeader(stringResource(screen.title), stringResource(screen.body))
                         if (state.commitments.isNotEmpty() && day == 6) SurfaceCard(kind = SurfaceKind.Sage) { Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             Eyebrow(stringResource(R.string.cdf_my_changes), accent = true)
-                            state.commitments.forEach { (w, i) -> Text("When $w, I will $i.", style = t.callout, color = c.text2) }
+                            state.commitments.forEach { (w, i) -> Text(stringResource(R.string.cdf_commitment_line, w, i), style = t.callout, color = c.text2) }
                         } }
                     }
                 }

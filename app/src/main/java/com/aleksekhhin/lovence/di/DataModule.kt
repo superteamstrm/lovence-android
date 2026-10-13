@@ -23,7 +23,7 @@ val dataModule = module {
     single { AnalyticsRepository(Firebase.analytics) }
     single { FirebaseAuthTokenProvider(FirebaseAuth.getInstance()) } bind AuthTokenProvider::class   // FirebaseAuth is not a Koin definition (same reason as FirebaseAnalytics)
     single { ProxyClientImpl(get()) } bind ProxyClient::class   // FirebaseAnalytics itself is not a Koin definition: verify() cannot reflect its internal ctor
-    single { Room.databaseBuilder(androidContext(), AppDatabase::class.java, "lovence.db").build() }
+    single { Room.databaseBuilder(androidContext(), AppDatabase::class.java, "lovence.db").addMigrations(com.aleksekhhin.lovence.data.MIGRATION_1_2).build() }
     single { get<AppDatabase>().letters() }
     single { get<AppDatabase>().reasons() }
     single { get<AppDatabase>().urges() }
@@ -31,4 +31,7 @@ val dataModule = module {
     single { get<AppDatabase>().journal() }
     single { get<AppDatabase>().checkIns() }
     single { get<AppDatabase>().programs() }
+    single { get<AppDatabase>().findWords() }
+    single { com.aleksekhhin.lovence.data.network.ImageEncoder(androidContext()) }
+    single { com.aleksekhhin.lovence.data.network.BackendClientImpl(get()) } bind com.aleksekhhin.lovence.data.network.BackendClient::class
 }

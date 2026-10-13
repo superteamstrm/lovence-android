@@ -51,6 +51,10 @@ fun NotificationsScreen(nav: NavigationManager = koinInject(), prefs: com.alekse
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     val quiet = rememberSaveable { mutableStateOf(prefs.notificationFlag("quiet", true)) }
+    val from = rememberSaveable { mutableStateOf(prefs.quietFrom()) }
+    val until = rememberSaveable { mutableStateOf(prefs.quietUntil()) }
+    val picking = rememberSaveable { mutableStateOf(0) }   // 0 none, 1 from, 2 until
+    fun hh(h: Int) = "%02d:00".format(h)
     val toggles = listOf(R.string.ntf_task to R.string.ntf_task_sub, R.string.ntf_checkin to R.string.ntf_checkin_sub, R.string.ntf_milestones to R.string.ntf_milestones_sub, R.string.ntf_coach to R.string.ntf_coach_sub, R.string.ntf_offers to R.string.ntf_offers_sub)
     val icons = listOf(Icons.Default.CheckCircleOutline, Icons.Default.FavoriteBorder, Icons.Default.WorkspacePremium, Icons.Default.ChatBubbleOutline, Icons.Default.LocalOffer)
     val keys = listOf("task", "checkin", "milestones", "coach", "offers")
@@ -69,8 +73,8 @@ fun NotificationsScreen(nav: NavigationManager = koinInject(), prefs: com.alekse
                 SectionHeader(stringResource(R.string.ntf_quiet_hours))
                 SurfaceCard(padding = false) {
                     SettingsRow(stringResource(R.string.ntf_quiet_hours), Icons.Default.NightsStay, { setQuiet(!quiet.value) }, subtitle = stringResource(R.string.ntf_quiet_sub), chevron = false, first = true, trailing = { AppSwitch(quiet.value, { setQuiet(it) }) })
-                    SettingsRow(stringResource(R.string.ntf_from), Icons.Default.Schedule, { }, chevron = false, trailing = { TimeChip("22:00") })
-                    SettingsRow(stringResource(R.string.ntf_until), Icons.Default.Schedule, { }, chevron = false, trailing = { TimeChip("08:00") })
+                    SettingsRow(stringResource(R.string.ntf_from), Icons.Default.Schedule, { picking.value = 1 }, chevron = false, trailing = { TimeChip(hh(from.value)) })
+                    SettingsRow(stringResource(R.string.ntf_until), Icons.Default.Schedule, { picking.value = 2 }, chevron = false, trailing = { TimeChip(hh(until.value)) })
                 }
                 Text(stringResource(R.string.ntf_quiet_note), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted, modifier = Modifier.padding(top = 8.dp))
             }
@@ -85,6 +89,14 @@ fun NotificationsScreen(nav: NavigationManager = koinInject(), prefs: com.alekse
             }
             Tail(stringResource(R.string.ntf_tail))
             Spacer(Modifier.navigationBarsPadding().height(AppSpacing.lg))
+        }
+    }
+    if (picking.value > 0) com.aleksekhhin.lovence.ui.components.AppSheet(stringResource(if (picking.value == 1) R.string.ntf_from else R.string.ntf_until), { picking.value = 0 }) {
+        Column(Modifier.verticalScroll(rememberScrollState())) {
+            (0..23).forEach { h ->
+                val sel = if (picking.value == 1) from.value == h else until.value == h
+                com.aleksekhhin.lovence.ui.components.OptionRow(hh(h), sel, { if (picking.value == 1) from.value = h else until.value = h; prefs.setQuietHours(from.value, until.value); picking.value = 0 })
+            }
         }
     }
 }

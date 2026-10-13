@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -38,7 +39,11 @@ import com.aleksekhhin.lovence.R
 import com.aleksekhhin.lovence.ui.theme.AppMotion
 import com.aleksekhhin.lovence.ui.theme.AppShapes
 import com.aleksekhhin.lovence.ui.theme.LovenceTheme
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.ui.unit.sp
 import com.aleksekhhin.lovence.ui.theme.sdp
+import com.aleksekhhin.lovence.ui.theme.ssp
 
 enum class Mood(val labelRes: Int, val faceRes: Int) {
     Hopeful(R.string.mood_hopeful, R.drawable.mood_hopeful), Calm(R.string.mood_calm, R.drawable.mood_calm),
@@ -49,6 +54,9 @@ enum class Mood(val labelRes: Int, val faceRes: Int) {
 @Composable
 fun MoodSection(selected: Mood?, onPick: (Mood?) -> Unit, modifier: Modifier = Modifier) {
     val c = LovenceTheme.colors
+    // The chip keeps animating out after "change" set `selected` to null — keep the last mood for that frame (measured NPE).
+    var lastMood by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(selected) }
+    if (selected != null) lastMood = selected
     AnimatedContent(selected != null, transitionSpec = { fadeIn(AppMotion.standard()) togetherWith fadeOut(AppMotion.standard()) }, label = "mood", modifier = modifier) { picked ->
         if (!picked) Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             SectionTitle(stringResource(R.string.home_mood_question))
@@ -63,14 +71,27 @@ fun MoodSection(selected: Mood?, onPick: (Mood?) -> Unit, modifier: Modifier = M
                         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp),
                     ) {
                         Image(painterResource(m.faceRes), null, Modifier.size(31.sdp))
-                        Text(stringResource(m.labelRes), style = LovenceTheme.type.footnote.copy(fontWeight = FontWeight.SemiBold), color = if (on) c.accentText else c.text2, textAlign = TextAlign.Center, maxLines = 1)
+                        // The five slots split the row evenly, so a label has ~63 dp whatever the face
+                        // size is. English fits; "Hoffnungsvoll", "Rauhallinen" and the Indic words do
+                        // not, and a plain Text would clip them mid-word with no ellipsis. Shrink first,
+                        // as iOS does with minimumScaleFactor — the words themselves were shortened too.
+                        BasicText(
+                            stringResource(m.labelRes),
+                            style = LovenceTheme.type.footnote.copy(
+                                fontWeight = FontWeight.SemiBold,
+                                color = if (on) c.accentText else c.text2,
+                                textAlign = TextAlign.Center,
+                            ),
+                            maxLines = 1,
+                            autoSize = TextAutoSize.StepBased(minFontSize = 8.ssp, maxFontSize = 10.ssp, stepSize = 1.sp),
+                        )
                     }
                 }
             }
         } else Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
             SectionTitle(stringResource(R.string.home_mood_today))
             Row(Modifier.height(40.dp).background(c.tint, AppShapes.pill).padding(start = 12.dp, end = 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(stringResource(selected!!.labelRes), style = LovenceTheme.type.subhead.copy(fontWeight = FontWeight.SemiBold), color = c.text)
+                Text(stringResource((selected ?: lastMood ?: Mood.Calm).labelRes), style = LovenceTheme.type.subhead.copy(fontWeight = FontWeight.SemiBold), color = c.text)
                 TextLink(stringResource(R.string.home_mood_change), { onPick(null) }, small = true)
             }
         }

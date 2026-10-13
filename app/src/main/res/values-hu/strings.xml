@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Vissza</string>
+    <string name="common_clear">Törlés</string>
+    <string name="common_close">Bezárás</string>
+    <string name="common_edit">Szerkesztés</string>
+    <string name="common_done">Kész</string>
+    <string name="common_delete">Törlés</string>
+    <string name="common_cancel">Mégse</string>
+    <string name="common_save">Mentés</string>
+    <string name="common_leave_quietly">Csendes kilépés</string>
+    <string name="tab_home">Főoldal</string>
+    <string name="tab_explore">Felfedezés</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — írni akarok neki</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Üdv a Lovence-ben.</string>
+    <string name="welcome_lede">Nyugodt hely a szakítás utáni hetekre: vészeld át a mai estét, értsd meg a mintázatot, légy újra önmagad.</string>
+    <string name="welcome_scope">Önsegítés, nem terápia. Alapértelmezetten privát. Az SOS és az emberi segítség mindig ingyenes.</string>
+    <string name="welcome_start">Indulás</string>
+    <string name="welcome_have_account">Már van fiókom</string>
+    <string name="safety_title">Beszélj egy emberrel</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Szünet</string>
+    <string name="sos_pause_h1">Először csak lélegezzünk.</string>
+    <string name="sos_pause_lede">Most nem kell semmit eldöntened.</string>
+    <string name="breath_in">Belégzés</string>
+    <string name="breath_hold">Tartsd</string>
+    <string name="breath_out">Kilégzés</string>
+    <string name="sos_pause_round_note">Ez egy kör volt. Bármit érzel most, az rendben van.</string>
+    <string name="sos_pause_pause">Szünet</string>
+    <string name="sos_pause_resume">Folytatás</string>
+    <string name="sos_pause_pause_a11y">Légzés szüneteltetése</string>
+    <string name="sos_pause_resume_a11y">Légzés folytatása</string>
+    <string name="sos_pause_skip">Légzés kihagyása</string>
+    <string name="sos_pause_calmer">Egy kicsit nyugodtabb vagyok</string>
+    <string name="sos_talk_human_instead">Inkább egy emberrel beszélnék</string>
+    <string name="human_title">Beszélj egy emberrel</string>
+    <string name="human_lede">Ha a mai este nehezebbnek tűnik egy szakításnál, kérlek, kérj segítséget. Ezek ingyenesek és bizalmasak.</string>
+    <string name="human_988">Hívd vagy írj a 988-ra</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · USA, 24/7</string>
+    <string name="human_text">Írd meg: HOME a 741741-re</string>
+    <string name="human_text_sub">Crisis Text Line · USA</string>
+    <string name="human_local">Segítség a lakóhelyeden</string>
+    <string name="human_local_sub">Helyi segélyvonalak az országodban</string>
+    <string name="human_friend">Írj valakinek, akiben megbízol</string>
+    <string name="human_friend_sub">Egy barát, egy testvér, bárki, aki mellett biztonságban vagy</string>
+    <string name="human_footnote">A Lovence önsegítés, nem terápia és nem sürgősségi ellátás. A megjelenített források a boltodtól függenek, és változhatnak.</string>
+    <string name="leave_title">A leveled biztonságban van</string>
+    <string name="leave_body">Piszkozatként mentettük. Itt lesz, amikor legközelebb megnyitod az El nem küldött részt.</string>
+    <string name="leave_leave">Kilépés</string>
+    <string name="leave_keep_writing">Írok tovább</string>
+    <string name="sos_options_h1">Még mindig írnál neki?</string>
+    <string name="sos_options_lede">Válaszd azt, ami ma este segít. Innen semmi sem lesz elküldve.</string>
+    <string name="sos_opt_write">Írd le inkább itt</string>
+    <string name="sos_opt_write_sub">Nálad marad. Soha nem lesz elküldve.</string>
+    <string name="sos_opt_sim">Nézd meg, hogyan alakulna</string>
+    <string name="sos_opt_sim_sub">Annak a beszélgetésnek a legvalószínűbb változata.</string>
+    <string name="sos_opt_reasons">Emlékeztess, miért lett vége</string>
+    <string name="sos_opt_reasons_sub">A saját szavaid, egy tisztább napról.</string>
+    <string name="sos_opt_breathe">Lélegezz újra</string>
+    <string name="sos_opt_breathe_sub">Még egy perc, semmi sietség.</string>
+    <string name="sos_opt_human">Beszélj egy emberrel</string>
+    <string name="sos_opt_human_sub">Ingyenes, bizalmas, azonnal.</string>
+    <string name="sos_options_footnote">Önsegítés, nem terápia. Semmi nem megy el abból, amit ide írsz.</string>
+    <string name="sos_vault_title">El nem küldött</string>
+    <string name="sos_vault_h1">Mondj el mindent. Itt.</string>
+    <string name="sos_vault_lede">Az üzeneted nem lesz elküldve. Egyszerűen kap egy biztonságos helyet, ahol létezhet.</string>
+    <string name="sos_vault_restored">A(z) %1$s napon írt leveled még mindig itt van.</string>
+    <string name="sos_vault_start_fresh">Újrakezdés</string>
+    <string name="sos_vault_field_label">Neki — soha nem lesz elküldve</string>
+    <string name="sos_vault_placeholder">Folyton elkezdem, aztán kitörlöm…</string>
+    <string name="sos_vault_private">Csak te olvashatod · az El nem küldött levelekben törölheted</string>
+    <string name="sos_vault_cta_waiting">Írj legalább egy sort a mentéshez</string>
+    <string name="sos_vault_cta">Megtartom itt</string>
+    <string-array name="sos_vault_starters">
+        <item>Sosem mondtam el neked</item>
+        <item>Hiányzik</item>
+        <item>Még mindig fáj, hogy</item>
+        <item>Bárcsak tudnád</item>
+    </string-array>
+    <string name="sos_kept_h1">Jó. Most ne küldd el.</string>
+    <string name="sos_kept_body">Úgy döntöttél, hogy megállsz, ahelyett hogy reagálnál. Ehhez erő kell — és számít, ma este és holnap is.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">legyőzött késztetés ezen a héten</item>
+        <item quantity="other">legyőzött késztetés ezen a héten</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">kapcsolatmentes nap</item>
+        <item quantity="other">kapcsolatmentes nap</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Elmentve az el nem küldött leveleid közé (%1$d) ›</string>
+    <string name="sos_kept_done">Egyelőre ennyi</string>
+    <string name="sos_kept_write_another">Írok még egyet</string>
+    <string name="sos_kept_write_instead">Inkább leírom</string>
+    <string name="sos_letters_title">El nem küldött levelek</string>
+    <string name="sos_letters_h1">Megtartva, nem elküldve.</string>
+    <string name="sos_letters_lede">Ezeket csak te olvashatod. Koppints a Szerkesztésre, ha bármelyiket törölnéd.</string>
+    <string name="sos_letters_empty">Még nincs semmi megőrizve.</string>
+    <string name="sos_sim_title">Hogyan alakulna</string>
+    <string name="sos_sim_lede">Így alakulhatna a mai este.</string>
+    <string name="sos_sim_frame_label">Szimuláció · semmi sem lesz elküldve</string>
+    <string name="sos_sim_frame_a11y">Szimulált beszélgetés, semmi nem megy el</string>
+    <string name="sos_sim_q_title">Még mindig elküldenéd?</string>
+    <string name="sos_sim_q_body">Már tudod, hogy ennek mi a vége. Ma este nem kell újra átélned.</string>
+    <string name="sos_sim_keep_unsent">Nem — maradjon elküldetlen</string>
+    <string name="sos_sim_talk">Beszélnem kell valakivel</string>
+    <string name="sos_reasons_title">Miért lett vége</string>
+    <string name="sos_reasons_empty_h1">Írd le, amíg tisztán látod.</string>
+    <string name="sos_reasons_empty_lede">A nehezebb éjszakákon itt találod majd a saját okaidat.</string>
+    <string name="sos_reasons_h1">Ezeket egy tisztább napon írtad.</string>
+    <string name="sos_reasons_lede">Nem azért, hogy feltépd a sebeket — hanem hogy emlékezz: okod volt rá.</string>
+    <string name="sos_reasons_written">Írva: %1$s</string>
+    <string name="sos_reasons_add_more">+ Adj hozzá egyet legközelebbre</string>
+    <string name="sos_reasons_add_first">Add hozzá az első okot</string>
+    <string name="sos_reasons_leave">Emlékszem. Nem írok.</string>
+    <string name="sos_reasons_add_title">Ok hozzáadása</string>
+    <string name="sos_reasons_add_hint">Írd le, amíg tisztán látod. A nehezebb éjszakákon itt megtalálod.</string>
+    <string name="sos_reasons_add_label">Egy ok, amiért vége lett</string>
+    <string name="sos_reasons_add_placeholder">Amit nem akarok elfelejteni, az…</string>
+    <string name="common_see_more">Több ›</string>
+    <string name="common_see_all">Összes ›</string>
+    <string name="common_change">módosítás</string>
+    <string name="stub_line">Ez a képernyő később készül el.</string>
+    <string name="goal_distance">távolság</string>
+    <string name="goal_clarity">tisztánlátás</string>
+    <string name="goal_unsure">még bizonytalan</string>
+    <string name="goal_distance_title">Távolságot szeretnék tőle</string>
+    <string name="goal_clarity_title">Tisztán szeretnék látni az újrakapcsolódásról</string>
+    <string name="goal_unsure_title">Őszintén szólva még nem tudom</string>
+    <string name="goal_distance_detail">Támogatás, kapcsolatmentesség, először a ma esti feladatok</string>
+    <string name="goal_clarity_detail">14 napos tisztánlátási terv, előtte biztonsági ellenőrzéssel</string>
+    <string name="goal_unsure_detail">Azzal kezdünk, hogy átvészeled a mai estét</string>
+    <string name="nocontact_title">Kapcsolat nélkül</string>
+    <string name="breathe_title">Légzés</string>
+    <string name="roadmap_title">Útiterv</string>
+    <string name="milestones_title">Mérföldkövek</string>
+    <string name="programs_title">Programok</string>
+    <string name="course_title">Kurzus</string>
+    <string name="journal_title">Gondolatnapló</string>
+    <string name="patterns_title">Mintázatok</string>
+    <string name="notifications_title">Értesítések</string>
+    <string name="mydata_title">Adataim</string>
+    <string name="clarity_title">Tisztánlátás-terv</string>
+    <string name="later_portrait">A jövőbeli szerelmed portréja</string>
+    <string name="later_findwords">Találd meg a szavakat</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Jó estét, %1$s</string>
+    <string name="home_sub">Ma este elég, ha átvészeled.</string>
+    <string name="home_stage">Szakasz: %1$s</string>
+    <string name="home_programs_active">%1$d aktív program</string>
+    <string name="home_roadmap_link">Útiterv ›</string>
+    <string name="home_mood_question">Hogy érzi magát ma a szíved?</string>
+    <string name="home_mood_today">A szíved ma</string>
+    <string name="home_mood_change">módosítás</string>
+    <string name="mood_hopeful">Remény</string>
+    <string name="mood_calm">Nyugodt</string>
+    <string name="mood_uncertain">Kétség</string>
+    <string name="mood_tired">Fáradt</string>
+    <string name="mood_sad">Szomorú</string>
+    <string name="home_tonight">Ma este</string>
+    <string name="home_all_programs">Összes program</string>
+    <string name="home_space_for_you">Egy kis tér neked</string>
+    <string name="home_here_when">Itt vagyunk, ha szükséged van ránk</string>
+    <string name="explore_optional">Felfedezés · nem kötelező</string>
+    <string name="home_tail">Elég vagy.</string>
+    <string name="tool_text_your_ex">Írj az exednek</string>
+    <string name="tool_text_your_ex_sub">Állj meg, és találd meg a megfelelő szavakat</string>
+    <string name="tool_no_contact">Kapcsolat nélkül</string>
+    <string name="tool_no_contact_sub">Távolság, támogatással</string>
+    <string name="tool_journal">Gondolatnapló</string>
+    <string name="tool_journal_sub">Adj teret a gondolataidnak · CBT</string>
+    <string name="tool_breathe">Légzés</string>
+    <string name="tool_breathe_sub">60 másodperc, egy gomb</string>
+    <string name="tool_roadmap">Útiterv</string>
+    <string name="tool_roadmap_sub">Szakasz: Érezni · mi segít most</string>
+    <string name="tool_portrait">A jövőbeli szerelmed portréja</string>
+    <string name="tool_portrait_sub">Egy kis tér az álmodozásra</string>
+    <string name="tool_portrait_sub_plus">Egy kis hely az álmodozásra · az eredmény a Plus része</string>
+    <string name="tool_findwords">Találd meg a szavakat</string>
+    <string name="tool_findwords_sub">Amikor nem tudod, mit válaszolj</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Tükör, nem jóslat</string>
+    <string name="explore_sub">Minden itt van, a saját tempódban.</string>
+    <string name="explore_goal_prefix">A célodhoz igazítva:</string>
+    <string name="explore_your_programs">A programjaid</string>
+    <string name="explore_tools">Eszközök</string>
+    <string name="explore_mind_mood">Elme és hangulat</string>
+    <string name="explore_clarity_hidden">A Tisztánlátás terv rejtve van a célod mellett. Változtasd meg a célt a «Te» alatt, hogy lásd.</string>
+    <string name="explore_tail">Itt semmi sem házi feladat.</string>
+    <string name="program_active">Aktív</string>
+    <string name="program_done_today">Ma kész</string>
+    <string name="program_tonight">Ma este</string>
+    <string name="profile_title">Te</string>
+    <string name="profile_since">%1$s · velünk %2$s óta</string>
+    <string name="profile_stage_line">Most az érzések vezetnek. Ez a legnehezebb szakasz, és elmúlik.</string>
+    <string name="profile_goal">Cél: %1$s</string>
+    <string name="profile_change_goal">cél módosítása</string>
+    <string name="profile_patterns">A mintázataid</string>
+    <string name="profile_full_report">Teljes jelentés ›</string>
+    <string name="profile_days_of_30">%1$d kapcsolatmentes nap az utóbbi 30-ból</string>
+    <string name="profile_to_next">Még %1$d a következőig</string>
+    <string name="profile_courses">Kurzusok</string>
+    <string name="profile_courses_taken">Elvégzett kurzusok</string>
+    <string name="profile_saved">Mentve későbbre</string>
+    <string name="profile_account">Fiók</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktív · kezelés a Google Playben</string>
+    <string name="profile_plus_inactive">Nem aktív · csomagok megtekintése</string>
+    <string name="profile_notifications_sub">Csendes órák 22:00–08:00 · napi egy</string>
+    <string name="profile_mydata_sub">Exportálás, törlés, meddig őrzi meg a dolgokat az egyes eszközök</string>
+    <string name="profile_safety">Biztonsági források</string>
+    <string name="profile_safety_sub">Beszélj egy emberrel · helyi vonalak</string>
+    <string name="profile_support">Támogatás</string>
+    <string name="profile_tail">Önsegítés, nem terápia.</string>
+    <string name="common_continue">Tovább</string>
+    <string name="common_n_of_m">%1$d / %2$d</string>
+    <string name="nocontact_h1">Megvéded a nyugalmadat.</string>
+    <string name="nocontact_lede">A napokat összesítve számoljuk. Egy pillanat nem törli el a fejlődésed.</string>
+    <string name="nocontact_of_last_30">az elmúlt 30 napból</string>
+    <string name="nocontact_counter_sub">kapcsolatmentes · leghosszabb sorozat %1$d nap · %2$s óta</string>
+    <string name="nocontact_legend_free">kapcsolatmentes</string>
+    <string name="nocontact_legend_urge">késztetés, legyőzve</string>
+    <string name="nocontact_legend_contact">kapcsolat</string>
+    <string name="nocontact_next">Következő: %1$d nap</string>
+    <string name="nocontact_to_go">Még %1$d</string>
+    <string name="nocontact_next_body">„%1$s” — az összesítésből számol, nem sorozatból.</string>
+    <string name="nocontact_something_happened">Történt valami?</string>
+    <string name="nocontact_had_urge">Késztetést éreztem</string>
+    <string name="nocontact_had_contact">Volt kapcsolatom</string>
+    <string name="nocontact_log_note">Akárhogy is: ez rendben van. A rögzítés megnyitja az SOS-eszközöket, ha szeretnéd. A legyőzött késztetések melletted szólnak, sosem ellened.</string>
+    <string name="nocontact_what_counts">Mi számít kapcsolatnak</string>
+    <string name="nocontact_rule_profile">A profiljuk nézegetése</string>
+    <string name="nocontact_rule_note">A profiljuk megnézését késztetésként jegyezzük, nem kapcsolatfelvételként — így választottad az 1. napon.</string>
+    <string name="ncs_when_h1">Mikor kezdődött a távolság?</string>
+    <string name="ncs_when_lede">Az utolsó alkalom, amikor kapcsolatban voltatok. Elég nagyjából — a számlálás összesít, nem stopperóra.</string>
+    <string name="ncs_prev_month">Előző hónap</string>
+    <string name="ncs_next_month">Következő hónap</string>
+    <string name="ncs_today">Ma</string>
+    <string name="ncs_yesterday">Tegnap</string>
+    <string name="ncs_week_ago">Egy hete</string>
+    <string name="ncs_month_ago">Kb. egy hónapja</string>
+    <string name="ncs_dont_remember">Nem emlékszem</string>
+    <string name="ncs_rule_h1">Mi számít kapcsolatfelvételnek nálad?</string>
+    <string name="ncs_rule_lede">A te szabályod. Ami nincs bejelölve, késztetésként rögzül — melletted szól, sosem ellened.</string>
+    <string name="rule_messages">Üzenetek</string>
+    <string name="rule_calls">Hívások</string>
+    <string name="rule_meeting">Találkozás</string>
+    <string name="rule_reacting">Reagálás a posztjaira</string>
+    <string name="rule_profile">A profiljuk nézegetése</string>
+    <string name="rule_profile_hint">A legtöbben ezt késztetésként hagyják</string>
+    <string name="ncs_rule_note">A bevezetőből átvéve. Bármikor módosítható a Kapcsolat nélkül képernyőn.</string>
+    <string name="ncs_start_counting">Számlálás indítása</string>
+    <string name="breathe_h1">Hatvan másodperc. Egy gomb.</string>
+    <string name="breathe_ready">Készen állsz</string>
+    <string name="breathe_well_done">Szép munka.</string>
+    <string name="breathe_how_now">Hogy érzed magad most?</string>
+    <string name="breathe_left">Még %1$d mp</string>
+    <string name="breathe_start">Indulás</string>
+    <string name="breathe_again">Újra</string>
+    <string name="breathe_skip">Kihagyás</string>
+    <string name="breathe_static_version">Statikus változat</string>
+    <string name="breathe_animated_version">Animált változat</string>
+    <string name="roadmap_retake">Újrafotózás</string>
+    <string name="roadmap_h1">Hol tartasz, igékben.</string>
+    <string name="roadmap_lede">Öt állapot, nem verseny. Teljesen normális, ha egy napra visszalépsz.</string>
+    <string name="roadmap_here_since">itt vagy %1$s óta</string>
+    <string name="roadmap_feel_body">Most az érzések vezetnek. Az értesítések, az emlékek és a csend hangosabbnak hallatszanak, mint amilyenek. Nincs veled semmi baj — ez a legnehezebb szakasz, és elmúlik.</string>
+    <string name="roadmap_what_helps">Ami most segít</string>
+    <string name="roadmap_tonight_task">A ma esti feladat · 30 napos terv ›</string>
+    <string name="roadmap_the_path">Az út</string>
+    <string name="roadmap_now">Most</string>
+    <string name="roadmap_next">Tovább</string>
+    <string name="stage_feel">Érezni</string>
+    <string name="stage_feel_sub">Vészeld át a késztetést. A mai este az időegység.</string>
+    <string name="stage_understand">Megérteni</string>
+    <string name="stage_understand_sub">Lásd a mintázatot: mikor tör rád, és mit mondasz magadnak.</string>
+    <string name="stage_rebuild">Újjáépíteni</string>
+    <string name="stage_rebuild_sub">Az estéid, a helyeid, az embereid — egyenként vissza.</string>
+    <string name="stage_grow">Fejlődni</string>
+    <string name="stage_grow_sub">Tudd, mit szeretnél legközelebb, és mit nem fogadsz el.</string>
+    <string name="stage_open">Megnyílni</string>
+    <string name="stage_open_sub">Hely valaki újnak — a te feltételeid szerint.</string>
+    <string name="stage_feel_line">Most az érzések vezetnek. Ez a legnehezebb szakasz, és elmúlik.</string>
+    <string name="stage_understand_line">Kezded látni a mintázatot — mikor tör rád, és mit mondasz magadnak.</string>
+    <string name="stage_rebuild_line">Az estéid, a helyeid, az embereid egyenként visszatérnek.</string>
+    <string name="stage_grow_line">Többet tudsz arról, mit szeretnél legközelebb — és mit nem fogadsz el.</string>
+    <string name="stage_open_line">Van hely valaki újnak, a te feltételeid szerint és a te tempódban.</string>
+    <string name="roadmap_attachment">Kötődési nézőpont</string>
+    <string name="roadmap_hypothesis">Feltevés</string>
+    <string name="roadmap_attachment_body">A válaszaid a szorongó felé húznak: megnyugtatást keresel, amikor elcsendesedik. Ez stílus, nem hiba — és ez dönti el, mely feladatokat ajánljuk először.</string>
+    <string name="roadmap_how_we_read">Hogyan olvassuk ezt ›</string>
+    <string name="roadmap_talk_human">Beszélj egy emberrel ›</string>
+    <string name="milestones_h1">Az összesítés számít.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Eddig %1$d kapcsolatmentes nap. Egy megbotlás egy napra megállítja a számlálást — soha nem küld vissza a nullára.</item>
+        <item quantity="other">Eddig %1$d kapcsolatmentes nap. Egy megbotlás egy napra megállítja a számlálást — soha nem küld vissza a nullára.</item>
+    </plurals>
+    <string name="milestones_next">Következő: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d a %2$d-ből · körülbelül %3$d nap a te tempódban</item>
+        <item quantity="other">%1$d a %2$d-ből · körülbelül %3$d nap a te tempódban</item>
+    </plurals>
+    <string name="milestones_tail">Egyetlen jelvényt sem veszünk el soha.</string>
+    <string-array name="milestone_copy">
+        <item>Minden út egyetlen döntéssel kezdődik.</item>
+        <item>Egy teljes hét, amikor magadat választottad.</item>
+        <item>Bebizonyítod magadnak, hogy menni fog.</item>
+        <item>Egy teljes hónap a gyógyulásodnak szentelve.</item>
+        <item>Megtanulsz tiszta fejjel válaszolni, nem indulatból.</item>
+        <item>A gyógyulás a hétköznapok részévé válik.</item>
+        <item>Szilárdabb alapot építettél a jövődnek.</item>
+        <item>A kitartásod maradandó erővé vált.</item>
+        <item>Egy év, amikor magadat választottad. Nézd, milyen messzire jutottál.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d nap</item>
+        <item quantity="other">%1$d nap</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Az összesítés számít, így ez örökre a tiéd.</string>
+    <string name="milestone_since_day1">Az 1. nap óta</string>
+    <string name="milestone_next_line">Következik: %1$s · %2$d nap a te tempódban.</string>
+    <string name="milestone_keep_going">Csak így tovább</string>
+    <string name="milestone_share">Megosztás (róla nincs benne szám)</string>
+    <string name="programs_h1">Napi egy kis feladat.</string>
+    <string name="programs_lede">Minden program egy feladatot ad a Főoldalnak. A feladat elindítása itt történik, a programon belül.</string>
+    <string name="programs_active">Aktív</string>
+    <string name="programs_slots">%1$d / %2$d hely</string>
+    <string name="programs_tonight_prefix">Ma este:</string>
+    <string name="programs_paused">Szüneteltetve</string>
+    <string name="programs_resume">Folytatás</string>
+    <string name="programs_start">Program indítása</string>
+    <string name="programs_tail">Legfeljebb három lehet aktív. Kevesebb is elég.</string>
+    <string name="pd_why">Miért segít</string>
+    <string name="pd_how">Hogyan</string>
+    <string name="pd_start">Indulás · %1$d perc</string>
+    <string name="pd_not_tonight">Ma este nem</string>
+    <string name="course_about">Leírás</string>
+    <string name="course_steps">Lépések</string>
+    <string name="course_continue_step">Folytatás · %1$d. lépés</string>
+    <string name="lesson_done_next">Kész · következő lépés</string>
+    <string name="ntf_h1">Napi egy, éjszaka soha.</string>
+    <string name="ntf_lede">Ez az alapbeállítás. Kérhetsz kevesebbet is. Soha nem küldünk olyat, hogy „mindjárt elveszíted a sorozatodat” — nincs sorozat, amit elveszíthetnél.</string>
+    <string name="ntf_quiet_hours">Csendes órák</string>
+    <string name="ntf_quiet_sub">Ebben az időszakban semmi sem érkezik — a napi feladat sem</string>
+    <string name="ntf_from">Ettől</string>
+    <string name="ntf_until">Eddig</string>
+    <string name="ntf_quiet_note">A legnehezebb órád 22:00–23:59 — az ablak lefedi. Csúcs a mintázatjelentésedből.</string>
+    <string name="ntf_what_you_get">Amit kapsz</string>
+    <string name="ntf_task">A ma esti feladat</string>
+    <string name="ntf_task_sub">Egy sor, 21:30-kor · az aktív programjaidból</string>
+    <string name="ntf_checkin">Check-in emlékeztető</string>
+    <string name="ntf_checkin_sub">Csak ha 20:00-ig nem nyitod meg az appot</string>
+    <string name="ntf_milestones">Mérföldkövek</string>
+    <string name="ntf_milestones_sub">Amikor elérsz egy összesített mérföldkövet</string>
+    <string name="ntf_coach">A coach jegyzetei</string>
+    <string name="ntf_coach_sub">Heti jegyzet a mintázataidról, vasárnap reggel</string>
+    <string name="ntf_offers">Ajánlatok</string>
+    <string name="ntf_offers_sub">Plus-kedvezmények. Alapból kikapcsolva.</string>
+    <string name="ntf_cap_note">Korlát: napi egy értesítés, amelyik előbb jön. A mérföldkövek nem számítanak bele a korlátba.</string>
+    <string name="ntf_tail">Mindent kikapcsolhatsz, és a Lovence akkor is működik.</string>
+    <string name="md_h1">Mit tárolunk, és meddig.</string>
+    <string name="md_lede">Minden, ami alább van, a tiéd. Exportáld, rövidítsd vagy töröld — eszközönként vagy egyszerre az egészet.</string>
+    <string name="md_per_tool">Eszközönként</string>
+    <string name="md_tool_note">Koppints egy eszközre, hogy lerövidítsd, meddig őriz meg dolgokat, vagy hogy kiürítsd.</string>
+    <string name="md_tool_journal">Gondolatnapló</string>
+    <string name="md_tool_journal_sub">%1$d bejegyzés · megmarad, amíg nem törlöd</string>
+    <string name="md_tool_letters">El nem küldött levelek (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d levél · soha senkinek nem ment el</string>
+    <string name="md_tool_letters_sub_draft">%1$d levél, 1 piszkozat · soha senkinek nem ment el</string>
+    <string name="md_tool_reasons">Okok (miért lett vége)</string>
+    <string name="md_tool_reasons_sub">%1$d ok · a nehezebb estéken jelenik meg</string>
+    <string name="md_tool_screenshots">Beszélgetés képernyőképei (Megtalálni a szavakat)</string>
+    <string name="md_tool_screenshots_sub">Feldolgozás után törlődik</string>
+    <string name="md_tool_palm">Tenyérfotók</string>
+    <string name="md_tool_palm_sub">Az elemzés után törlődnek; csak a szöveg marad</string>
+    <string name="md_tool_mood">Hangulat és bejelentkezések</string>
+    <string name="md_tool_mood_sub">Ebből készül a mintázatjelentésed</string>
+    <string name="md_tool_nocontact">Kapcsolatmentes napló</string>
+    <string name="md_tool_nocontact_sub">Napok, késztetések, kapcsolat — csak számok</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d nap, %2$d késztetés, %3$d kapcsolatfelvétel — csak számok</string>
+    <string name="md_kept_forever">Mindig</string>
+    <string name="md_kept_not">Nem őrizzük meg</string>
+    <string name="md_kept_text_only">Csak szöveg</string>
+    <string name="md_kept_12_months">12 hónap</string>
+    <string name="md_export_subject">Lovence-exportálás</string>
+    <string name="cd_d1_title">Miért ilyen erős a késztetés, hogy írj.</string>
+    <string name="cd_d1_sub">Egy perc a megértésre · 2 perc</string>
+    <string name="cd_d1_p1">Egy szakítás után — vagy miután egy tisztázatlan kapcsolat véget ért — az agy továbbra is várja a figyelmet, az üzeneteket és az apró jutalmakat, amelyekhez hozzászokott. Amikor ez eltűnik, a különbség zuhanásnak érződik.</string>
+    <string name="cd_d1_p2">Ezért tűnik szinte önműködőnek ránézni a profiljára vagy írni akarni.</string>
+    <string name="cd_d1_p3">Nem kell az érzés szerint cselekedned ahhoz, hogy elmúljon.</string>
+    <string-array name="cd_d1_tags">
+        <item>Tudni, hiányzom-e neki</item>
+        <item>Abbahagyni a nézegetést</item>
+        <item>Rendben érezni magam</item>
+    </string-array>
+    <string name="cd_d2_title">Rakd helyre az emlékeket.</string>
+    <string name="cd_d2_sub">Valóságellenőrzés · egyszerre egy emlék</string>
+    <string name="cd_d2_lede">A fejed újrajátssza a szép részeket, és kivágja, ami fájt. Tedd minden emléket oda, ahová tényleg tartozik.</string>
+    <string-array name="cd_memories">
+        <item>Vasárnap reggelek</item>
+        <item>Ahogy nevetett a vicceimen</item>
+        <item>Valakinek az embere lenni</item>
+        <item>Órákat várni egy válaszra</item>
+        <item>Azt hallani, hogy „túl sok” vagyok</item>
+    </string-array>
+    <string name="cd_d3_title">Írj le mindent, amit el szeretnél mondani.</string>
+    <string name="cd_d3_sub">Elengedő levél · nem lesz elküldve. Biztonságos helyet ad az érzésnek.</string>
+    <string name="cd_d4_title">Egy pillanat, amit újracsinálnál.</string>
+    <string name="cd_d4_sub">Nem azért, hogy hibáztasd magad. Hogy lásd, mit tennél másképp.</string>
+    <string name="cd_d4_ph1">Az éjszaka, amikor hat üzenetet küldtem egymás után…</string>
+    <string name="cd_d4_ph2">Éjfél előtt választ követelni</string>
+    <string name="cd_d4_ph3">Egyszer kimondani, hogy fájt — és letenni a telefont</string>
+    <string name="cd_d14_title">Levél az első napi önmagadnak.</string>
+    <string name="cd_d14_sub">Mit szeretnél, hogy az első napi te tudjon?</string>
+    <string name="cd_d14_example">Tudni, gondol-e még rám</string>
+    <string name="common_tonight">Ma este</string>
+    <string name="common_today">Ma</string>
+    <string name="cr_line_respond">Hogyan válaszol most</string>
+    <string name="cr_line_accept_no">Ha nemet mondana</string>
+    <string name="cr_line_reason">A fő ok</string>
+    <string name="cr_note_respect">Ennek tiszteletben tartása az elengedés része.</string>
+    <string name="cr_note_reaching_out">Te vagy az, aki lép.</string>
+    <string name="cr_note_loop">Ebből a körből lépünk ki először.</string>
+    <string name="cr_note_four_days">A terv négy napja először erre megy.</string>
+    <string name="cq_q1">Mennyi ideje szakítottatok?</string>
+    <string-array name="cq_q1_options">
+        <item>Kevesebb mint egy hete</item>
+        <item>1–4 hete</item>
+        <item>1–3 hónapja</item>
+        <item>Több mint 3 hónapja</item>
+    </string-array>
+    <string name="cq_q2">Ki fejezte be?</string>
+    <string-array name="cq_q2_options">
+        <item>Ő</item>
+        <item>Én</item>
+        <item>Közösen döntöttünk</item>
+        <item>Bonyolult</item>
+    </string-array>
+    <string name="cq_q3">Mi volt a fő ok?</string>
+    <string name="cq_q3_sub">Ami elsőre eszedbe jut.</string>
+    <string-array name="cq_q3_options">
+        <item>A gondok a fejünkre nőttek</item>
+        <item>Egyikünk már nem érezte a közelséget</item>
+        <item>Megtört a bizalom</item>
+        <item>Mást akartunk</item>
+        <item>Indulatban lett vége</item>
+        <item>Már nem vagyok biztos benne</item>
+        <item>Valami más</item>
+    </string-array>
+    <string name="cq_q4">Mi változott azóta benned?</string>
+    <string name="cq_q4_sub">Jelöld be mindet, ami igaz.</string>
+    <string-array name="cq_q4_options">
+        <item>Rájöttem, hogy még akarom ezt a kapcsolatot</item>
+        <item>Hiányzik, de bizonytalan vagyok a visszatérésben</item>
+        <item>Most másképp látom a gondjainkat</item>
+        <item>Bűntudatom van</item>
+        <item>Leginkább magányt érzek</item>
+        <item>Felmerül bennem, hogy jó döntés volt-e</item>
+    </string-array>
+    <string name="cq_q5">Mi történt a szakítás óta?</string>
+    <string-array name="cq_q5_options">
+        <item>Többször írtam vagy hívtam</item>
+        <item>Kértem még egy esélyt</item>
+        <item>Összejöttünk, majd újra szétmentünk</item>
+        <item>Találkoztunk vagy együtt voltunk</item>
+        <item>Ő keresett meg először</item>
+        <item>Voltak nyugodt beszélgetéseink</item>
+        <item>Mindketten tartottuk a távolságot</item>
+        <item>Semmi — nem voltunk kapcsolatban</item>
+    </string-array>
+    <string name="cq_q6">Hogyan reagál rád most?</string>
+    <string-array name="cq_q6_options">
+        <item>Melegen, valódi érdeklődéssel</item>
+        <item>Szokásosan — néha ő ír először</item>
+        <item>Válaszol, de én kezdeményezek</item>
+        <item>Hidegen vagy távolságtartóan</item>
+        <item>Nem vesz rólam tudomást</item>
+        <item>Megkért, hogy hagyjam békén</item>
+        <item>Már nem válaszol</item>
+        <item>Én döntöttem úgy, hogy nem tartom a kapcsolatot</item>
+    </string-array>
+    <string name="cq_q7">Mit remélsz most?</string>
+    <string-array name="cq_q7_options">
+        <item>Hogy visszakapjam a kapcsolatot</item>
+        <item>Egy nyugodt beszélgetést</item>
+        <item>Hogy bocsánatot kérjek</item>
+        <item>Hogy megtudjam, van-e még esély</item>
+        <item>Lezárást</item>
+        <item>Hogy ne gondoljak rá</item>
+    </string-array>
+    <string name="cq_q8">Ha azt mondaná, nem akar visszajönni — el tudnád fogadni?</string>
+    <string name="cq_q8_sub">Őszinte válasz. Megváltoztatja, mit javaslunk.</string>
+    <string-array name="cq_q8_options">
+        <item>Igen, még ha fájna is</item>
+        <item>Azt hiszem igen, de nehéz lenne</item>
+        <item>Nem vagyok biztos benne</item>
+        <item>Nem, tovább próbálkoznék</item>
+    </string-array>
+    <string name="cq_q9">Minek kellene megváltoznia, hogy ez egészséges legyen?</string>
+    <string name="cq_q9_sub">A saját szavaiddal.</string>
+    <string name="cdf_day_eyebrow">%1$d. nap · %2$s</string>
+    <string name="cdf_commitment_line">Amikor %1$s, akkor %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1–4. nap · Törd meg a kört.</item>
+        <item>5–9. nap · Láss tisztán.</item>
+        <item>10–14. nap · Válassz.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Nincs kapcsolat, amíg nézed. Szembenézni a valódi szakítással, elismerni a saját részed.</item>
+        <item>Valóságellenőrzések, kölcsönösség, a szándékaid.</item>
+        <item>Kibírni a csendet, egy üzenet, ha még akarod, és nem futni a válasz után.</item>
+    </string-array>
+    <string name="cl_phase_break">Törd meg a kört.</string>
+    <string name="cl_phase_see">Láss tisztán.</string>
+    <string name="cl_phase_choose">Válassz.</string>
+    <string-array name="cl_yes_no">
+        <item>Igen</item>
+        <item>Nem</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Igen</item>
+        <item>Nem vagyok biztos</item>
+        <item>Nem</item>
+    </string-array>
+    <string name="cl_d1_title">Törd meg a kapcsolattartás körét</string>
+    <string name="cl_d1_sub">Miért ilyen erős a késztetés, hogy írj</string>
+    <string name="cl_d2_title">Nézz szembe a valódi szakítással</string>
+    <string name="cl_d3_title">Szeretet vagy félelem?</string>
+    <string name="cl_d4_title">Ismerd el a saját részed</string>
+    <string name="cl_d5_title">Tiszteld a határt</string>
+    <string name="cl_d5_q1">Kért teret, vagy azt, hogy ne írj neki?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Igen</item>
+        <item>Nem</item>
+        <item>Nem vagyok biztos</item>
+    </string-array>
+    <string name="cl_d5_q2">Le vagy most tiltva?</string>
+    <string name="cl_d5_q3">Világosan megmondta, hogy vége a kapcsolatnak?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Igen</item>
+        <item>Nem</item>
+        <item>Nem volt egyértelmű</item>
+    </string-array>
+    <string name="cl_d5_insight">A szorongás bizonyosságot akar.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Az elutasítás és a bizonytalanság felerősítheti az elutasításra való érzékenységet, és a válasz sürgősen szükségesnek tűnik.</item>
+        <item>A fejed azt mondhatja: „Ha még egy dolgot elmagyarázhatnék…”</item>
+        <item>De még egy üzenet nem teremt kölcsönös érdeklődést. A határ nem feladat, amit meg kell oldanod.</item>
+    </string-array>
+    <string name="cl_d5_done">5. nap kész</string>
+    <string name="cl_d5_done_body">Tudni, hol húzódik a határ, az első lépés afelé, hogy tiszteld.</string>
+    <string name="cl_d6_title">Tedd valóságossá a változást</string>
+    <string name="cl_d6_insight">A „megváltozom” nem terv.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>A valódi változás konkrét.</item>
+        <item>Ahelyett, hogy teljesen más emberré válást ígérnél, döntsd el, mit teszel majd ténylegesen, amikor ugyanazok a helyzetek visszatérnek.</item>
+    </string-array>
+    <string name="cl_d6_done">6. nap kész</string>
+    <string name="cl_d6_done_body">A „megváltozom”-ból olyat csináltál, amit tényleg másképp tudsz csinálni.</string>
+    <string name="cl_d7_title">Az első valóságellenőrzésed</string>
+    <string name="cl_d7_q1">Tényleg ugyanezt a kapcsolatot akarod még vissza?</string>
+    <string name="cl_d7_q2">El tudnál fogadni egy „nemet” anélkül, hogy meggyőzni próbálnád?</string>
+    <string name="cl_d7_insight">A távolság nem trükk, hogy hiányozz.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>A kapcsolat szüneteltetése időt ad az érzelmeidnek leülepedni, hogy tisztábban lásd a kapcsolatot.</item>
+        <item>A cél nem az: „Hogyan hozom vissza?”</item>
+        <item>Hanem: „Meg tudom hozni a következő döntést pánik nélkül?”</item>
+    </string-array>
+    <string name="cl_d7_done">7. nap kész</string>
+    <string name="cl_d7_done_body">Egy hét telt el — azt látod, mi változott valóban, nem csak azt, amit remélsz.</string>
+    <string name="cl_d8_title">Keresd a kölcsönösséget</string>
+    <string name="cl_d8_q1">A szakítás óta vajon…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Ő írt először</item>
+        <item>Kérdezett az életemről</item>
+        <item>Fenntartotta a beszélgetést</item>
+        <item>Javasolta, hogy találkozzunk</item>
+        <item>Melegen válaszolt</item>
+        <item>Kurtán válaszolt</item>
+        <item>Nem vett rólam tudomást</item>
+        <item>Kérte, hogy ne írjak</item>
+    </string-array>
+    <string name="cl_d8_insight">A remény érzés. A kölcsönösség viselkedés.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Ez különösen igaz egy tisztázatlan kapcsolat után, ahol épp a bizonytalanság teszi a köteléket szokatlanul erőssé.</item>
+        <item>Ahelyett, hogy azt kérdeznéd: „Vajon titokban még szeret?”\nnézd: ki lép először? Ki kérdez? Ki javasol programot? Ki tartja életben a kapcsolatot?</item>
+        <item>A kölcsönös érdeklődés előbb-utóbb megjelenik a viselkedésben.</item>
+    </string-array>
+    <string name="cl_d8_done">8. nap kész</string>
+    <string name="cl_d8_done_body">Megtanulsz viselkedést olvasni ahelyett, hogy reményből raknál össze egy választ.</string>
+    <string name="cl_d9_title">Ellenőrizd a szándékaidat</string>
+    <string name="cl_d9_q1">Miért akarsz írni?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Újra kapcsolódni akarok</item>
+        <item>Bocsánatot akarok kérni</item>
+        <item>Lezárásra van szükségem</item>
+        <item>Tudni akarom, hiányzom-e</item>
+        <item>Még egy esélyt akarok</item>
+        <item>Ő keresett meg először</item>
+    </string-array>
+    <string name="cl_d9_q2">Mit szeretnél, hogy érezzen, miután elolvasta?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Hogy biztonságos válaszolni</item>
+        <item>Kíváncsiságot</item>
+        <item>Szeretetet</item>
+        <item>Bűntudatot</item>
+        <item>Félelmet, hogy elveszít</item>
+        <item>Hogy megértették</item>
+    </string-array>
+    <string name="cl_d9_q3">Rendben lennél, ha elolvasná, és sosem válaszolna?</string>
+    <string name="cl_d9_insight">Egy üzenet tűnhet nyugodtnak, és mégis nyomást gyakorolhat.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>A nyomás jöhet bűntudaton, érzelmi alkudozáson vagy azon keresztül, hogy valakit felelőssé teszel az érzéseidért.</item>
+        <item>Egy biztonságos próbálkozás helyet hagy egyetlen lehetőségnek: dönthet úgy, hogy nem jön vissza.</item>
+    </string-array>
+    <string name="cl_d9_done">9. nap kész</string>
+    <string name="cl_d9_done_body">Most ellenőrizni a szándékaidat azt jelenti, kevesebbet bánsz majd abból, amit elküldesz.</string>
+    <string name="cl_d10_title">Bírd ki a csendet</string>
+    <string name="cl_d10_timer">Ne csinálj semmit 90 másodpercig.</string>
+    <string name="cl_d10_timer_sub">Hagyd, hogy a kényelmetlenség ott legyen, anélkül hogy javítanád.</string>
+    <string name="cl_d10_q1">Hol érzed legerősebben a kényelmetlenséget?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Mellkas</item>
+        <item>Gyomor</item>
+        <item>Torok</item>
+        <item>Mindenhol</item>
+        <item>Nem vagyok biztos</item>
+    </string-array>
+    <string name="cl_d10_q2">Mi segít átvészelni a késztetést anélkül, hogy írnál?</string>
+    <string name="cl_d10_q2_sub">Azt válaszd, amit tényleg megtennél.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Elrakni a telefont</item>
+        <item>Elmenni sétálni</item>
+        <item>Zenét tenni</item>
+        <item>Inkább egy barátnőnek írni</item>
+        <item>Írni az „El nem küldöttekbe”</item>
+        <item>Megnyitni az SOS-t</item>
+        <item>Lezuhanyozni</item>
+        <item>Lefeküdni, és nem nézni rá újra</item>
+    </string-array>
+    <string name="cl_d10_insight">A csend információs űrt hagy. Az agy pedig utálja az űrt.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Amikor egy érzelmileg fontos ember nem válaszol, a bizonytalanság beindíthatja a rágódást — újra és újra ellenőrizni, elemezni, magyarázatokat kitalálni.</item>
+        <item>Még egy válasz csak rövid időre csillapítja ezt a szorongást.</item>
+        <item>Ha megtanulod elviselni, hogy nem tudod, visszakapod az irányítást.</item>
+    </string-array>
+    <string name="cl_d10_done">10. nap kész</string>
+    <string name="cl_d10_done_body">Átjutottál a csenden anélkül, hogy még egy válaszra lett volna szükséged.</string>
+    <string name="cl_d11_title">Készen állsz?</string>
+    <string name="cl_d11_q1">Kérte, hogy ne írj neki?</string>
+    <string name="cl_d11_q2">Le vagy tiltva?</string>
+    <string name="cl_d11_q3">El tudnád fogadni, ha nem jön válasz?</string>
+    <string name="cl_d11_q4">El tudnál fogadni egy egyenes „nemet”?</string>
+    <string name="cl_d11_q5">Meg tudnál állni egy üzenet után?</string>
+    <string name="cl_d11_q6">Azért írsz, hogy kapcsolódj — vagy hogy elhallgattasd a szorongást?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Hogy kapcsolódjak</item>
+        <item>Főleg hogy jobban legyek</item>
+        <item>Nem vagyok biztos</item>
+    </string-array>
+    <string name="cl_d11_insight">Készen állni nem azt jelenti, hogy nem félsz.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Azt jelenti, hogy tudsz írni anélkül, hogy egy bizonyos válaszra lenne szükséged ahhoz, hogy rendben legyél.</item>
+        <item>Az újrakapcsolódáshoz két ember kell, és mindkettőnek szabadon kell tudnia választani.</item>
+    </string-array>
+    <string name="cl_d11_done">11. nap kész</string>
+    <string name="cl_d11_done_body">Most őszintén tudod, készen állsz-e írni.</string>
+    <string name="cl_d12_title">Egy üzenet. Ennyi.</string>
+    <string name="cl_d12_sub">Csak ha az 1–11. nap még mindig igent mond</string>
+    <string name="cl_d12_done">12. nap kész</string>
+    <string name="cl_d12_done_body">Bárhogy alakult ez a nap, a te részed kész.</string>
+    <string name="cl_d13_title">Ne fuss a válasz után</string>
+    <string name="cl_d13_q1">Mi történt?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Melegen válaszolt</item>
+        <item>Semlegesen válaszolt</item>
+        <item>Hidegen válaszolt</item>
+        <item>Azt mondta, nem akar kapcsolatot</item>
+        <item>Nem válaszolt</item>
+    </string-array>
+    <string name="cl_d13_insight">A fejed jelekből válaszokat akar csinálni.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Egy szakítás után — különösen egy tisztázatlan kapcsolat után — a kis jelek sokkal nagyobbnak tűnnek, mint amekkorák.</item>
+        <item>Miért tartott ilyen sokáig? Miért az az emodzsi? Miért nem kérdezett rólam semmit?</item>
+        <item>Ez az agy, amely el akarja tüntetni a bizonytalanságot. Mintázatokat keress, ne jeleket.</item>
+    </string-array>
+    <string name="cl_d13_done">13. nap kész</string>
+    <string name="cl_d13_done_body">Elolvastad a helyzetet ahelyett, hogy tisztább válasz után futottál volna.</string>
+    <string name="cl_d14_title">Válaszd meg, mi jön ezután</string>
+    <string name="clr_d3_fear_title">Veszteségtől való félelem</string>
+    <string name="clr_d3_fear_p1">Ami visszahúz, kevésbé hasonlít a hozzá fűződő szeretetre, és inkább arra a félelemre, hogy mit jelentene elengedni — egyedül maradni, újrakezdeni, vagy elveszíteni azt a jövőt, amit elképzeltél.</string>
+    <string name="clr_d3_love_title">Érzelmi kötődés</string>
+    <string name="clr_d3_love_p1">Valódi szeretet és kapcsolódás van abban, miért akarod ezt vissza — de a kötődés gyakran épp akkor erősödik, amikor veszélyben van, ezért érdemes megnézni, működött-e maga a kapcsolat, nemcsak a kötelék.</string>
+    <string name="clr_d3_mixed_title">Szeretet és félelem keveredik</string>
+    <string name="clr_d3_mixed_p1">Most nagyjából ugyanakkora erővel húz mindkettő — valódi szeretet és félelem attól, mit jelentene elveszíteni. A következő napok arra valók, hogy ezt kibogozzuk.</string>
+    <string name="clr_d5_clear_title">A határa egyértelmű.</string>
+    <string name="clr_d5_clear_p1">Újra írni nem hozna közeledést. Most a tiszteletteljes lépés az, hogy teret adsz neki.</string>
+    <string name="clr_d5_open_title">Nincs kimondott kapcsolattartási tilalom.</string>
+    <string name="clr_d5_open_p1">Ez nem azt jelenti, hogy most kellene írnod. Még van időd eldönteni, egészséges lenne-e a kapcsolat mindkettőtöknek.</string>
+    <string name="clr_d8_strong_title">A kölcsönösség egyértelmű jelei</string>
+    <string name="clr_d8_strong_p1">Ez a viselkedésben látszik, nem csak a szavakban — kezdeményez, kérdez, részt vesz.</string>
+    <string name="clr_d8_low_title">Most kevés a kölcsönösség</string>
+    <string name="clr_d8_low_p1">Amit most látsz, nem tűnik kölcsönös érdeklődésnek — ez információ, nem ítélet rólad.</string>
+    <string name="clr_d8_mixed_title">Vegyes jelek</string>
+    <string name="clr_d8_mixed_p1">Van némi részvétel, de még nem elég egyenletes ahhoz, hogy egyértelmű kölcsönösségként olvasd.</string>
+    <string name="clr_d9_pressure_title">Talán abban reménykedsz, hogy az üzenet megváltoztatja a döntését.</string>
+    <string name="clr_d9_pressure_p1">Érdemes ezt észrevenni, mielőtt bármit írnál — egy üzenet, aminek meg kell győznie, ritkán érződik biztonságosnak.</string>
+    <string name="clr_d9_connection_title">Kapcsolódást keresel.</string>
+    <string name="clr_d9_connection_p1">Ez egészségesebb kiindulópont, mint a legtöbbeknél.</string>
+    <string name="clr_d9_reassurance_title">Talán még mindig megnyugtatást keresel.</string>
+    <string name="clr_d9_reassurance_p1">Ez normális szakítás után — csak legyél őszinte magaddal, mire van most valójában szükséged.</string>
+    <string name="clr_d11_ready_title">Talán készen állsz egy tiszteletteljes próbálkozásra.</string>
+    <string name="clr_d11_ready_p1">Készen állni nem azt jelenti, hogy nem félsz — hanem hogy tudsz írni anélkül, hogy egy bizonyos válaszra lenne szükséged.</string>
+    <string name="clr_d11_notready_title">Még nem állsz készen az írásra.</string>
+    <string name="clr_d11_notready_boundary">Teret kért, vagy le vagy tiltva — ez egyértelmű jelzés, nem akadály, amit meg kell kerülni.</string>
+    <string name="clr_d11_notready_silence">A csend még mindig olyan, mintha neked kellene megjavítanod.</string>
+    <string name="clr_d12_hold_title">A nem küldés is döntés</string>
+    <string name="clr_d12_hold_boundary">Most egyértelmű jel van arra, hogy a kapcsolatfelvétel nem kívánatos. Egy üzenet nem közeledés lenne — átlépne egy már meghúzott határt.</string>
+    <string name="clr_d12_hold_notready">Nem állsz teljesen készen bármilyen válaszra. Az ennél korábbi küldés általában több szorongást hoz, nem több tisztaságot.</string>
+    <string name="clr_d12_hold_p2">A megfelelő pillanatra várni nem elkerülés. A saját szorongásod csillapítására küldött üzenet ritkán hat nyugodtnak a másik oldalon.</string>
+    <string name="clr_d12_send_title">Egy üzenet. Ennyi.</string>
+    <string name="clr_d12_send_p1">Küldj egy üzenetet. Ne hívd fel rögtön utána. Ne küldj másik magyarázatot. Ne kérdezd, miért nem válaszolt. Hagyj teret a döntésre.</string>
+    <string name="clr_d12_msg_apology">Szia, [Név]. Átgondoltam, ami történt, és értem, hogy megbántottalak. Nem várok választ, és nem akarlak nyomás alá helyezni. Csak őszintén bocsánatot akartam kérni, és vállalni a saját részem.</string>
+    <string name="clr_d12_msg_they_first">Szia. Köszönöm, hogy írtál. Jó hallani felőled. Nekem is volt időm gondolkodni, és nyitott vagyok egy nyugodt beszélgetésre, nyomás és sietség nélkül.</string>
+    <string name="clr_d12_msg_default">Szia, [Név]. Szántam időt arra, hogy végiggondoljam, mi történt, és mi volt ebben az én részem. Nem akarlak nyomás alá helyezni, és nem akarom megváltoztatni a döntésedet. Ha valaha beszélgetnél, én nyitott vagyok rá. Ha nem, megértem és tiszteletben tartom.</string>
+    <string name="clr_d12_send_p3">Elküldeni az üzenetet azt jelenti, hogy lemondasz az irányításról afelett, mi lesz utána. A te részed akkor ér véget, amikor elment.</string>
+    <string name="clr_d13_warm_title">Válaszol a kapcsolódásra.</string>
+    <string name="clr_d13_warm_p1">Ne ugorj rögtön a kapcsolatról szóló beszélgetésbe.</string>
+    <string name="clr_d13_neutral_title">Válaszolt, de a szándéka továbbra sem világos.</string>
+    <string name="clr_d13_neutral_p1">Tartsd az ő tempóját ahelyett, hogy több közelséget próbálnál teremteni.</string>
+    <string name="clr_d13_cold_title">A válasza arra utal, hogy több távolságra van szüksége.</string>
+    <string name="clr_d13_cold_p1">Ne próbáld hideg válaszból meleggé alakítani.</string>
+    <string name="clr_d13_no_title">Egyértelmű választ adott.</string>
+    <string name="clr_d13_no_p1">Tiszteletben tartani a következő lépés.</string>
+    <string name="clr_d13_silence_title">A csend is információ.</string>
+    <string name="clr_d13_silence_p1">Ne küldj újabb üzenetet, hogy kikényszerítsd a tisztaságot.</string>
+    <string name="clr_d14_warm_title">Haladj lassan</string>
+    <string name="clr_d14_warm_p1">Vannak jelei a kölcsönös érdeklődésnek. Ne rohanj vissza a régi kapcsolatba. Hadd mutassák meg a tettek, nőhet-e valami egészségesebb.</string>
+    <string name="clr_d14_warm_cta">Óvatosan tovább</string>
+    <string name="clr_d14_neutral_title">Hadd a tettek teremtsék a tisztaságot</string>
+    <string name="clr_d14_neutral_p1">A kapcsolódás még bizonytalan. Tartsd az ő tempóját, és ne siettess beszélgetést a kapcsolatról.</string>
+    <string name="clr_d14_neutral_cta">Adj rá időt</string>
+    <string name="clr_d14_cold_title">Teremts teret</string>
+    <string name="clr_d14_cold_p1">A válasza azt mondja, most nincs közeledés. Senkit nem kell meggyőznöd.</string>
+    <string name="clr_d14_cold_cta">Lépj hátra</string>
+    <string name="clr_d14_no_title">Tiszteld a választ</string>
+    <string name="clr_d14_no_p1">Tisztán látsz, még ha nem is ez volt a remélt válasz. Ne kezdeményezz újra.</string>
+    <string name="clr_d14_no_cta">Menj tovább</string>
+    <string name="clr_d14_silence_title">Ne küldd el a 2. üzenetet</string>
+    <string name="clr_d14_silence_p1">A válasz hiánya is információ. Térj vissza a tervhez, amit a 10. napon írtál, ahelyett hogy újabb választ keresnél.</string>
+    <string name="clr_d14_silence_cta">A tervem megnyitása</string>
+    <string-array name="je_triggers">
+        <item>Láttam őt</item>
+        <item>Írt nekem</item>
+        <item>Magányosnak éreztem magam</item>
+        <item>Megnéztem a profilját</item>
+        <item>Valami más</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Magányos</item>
+        <item>Szorongó</item>
+        <item>Szomorú</item>
+        <item>Dühös</item>
+        <item>Reménykedő</item>
+        <item>Összetört</item>
+    </string-array>
+    <string name="je_situation_placeholder">Éjfélkor láttam, hogy fent van…</string>
+    <string name="je_thought_placeholder">Valaki újjal beszélget.</string>
+    <string name="safety_detail_us_988">Hívd vagy írj a 988-ra · éjjel-nappal · angol és spanyol</string>
+    <string name="safety_detail_us_ctl">Küldd el: HOME a 741741-re · képzett tanácsadó válaszol</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · küldd el: START a 88788-ra · ha nem érzed magad biztonságban mellette</string>
+    <string name="safety_detail_ca_988">Hívd vagy írj a 988-ra · éjjel-nappal · angol és francia</string>
+    <string name="safety_detail_gb_samaritans">Hívd a 116 123-at · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_gb_shout">Küldd el: SHOUT a 85258-ra · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_ie_samaritans">Hívd a 116 123-at · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_ie_text">Küldd el: HELLO a 50808-ra · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_au_lifeline">Hívd a 13 11 14-et · éjjel-nappal</string>
+    <string name="safety_detail_au_respect">1800 737 732 · családon belüli és szexuális erőszak</string>
+    <string name="safety_detail_nz_1737">Hívd vagy írj az 1737-re · ingyenes, éjjel-nappal</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · ingyenes, éjjel-nappal</string>
+    <string name="md_coach">A coach</string>
+    <string name="md_coach_body">A coach emlékezete csak abból táplálkozik, ami fent szerepel. Semmit nem adunk el. A válaszokat az AI-szolgáltatóink írják, akik nem használják a szavaidat a modelljeik tanítására.</string>
+    <string name="md_how_ai_works">Hogyan működik az AI ›</string>
+    <string name="md_actions">Műveletek</string>
+    <string name="md_export">Minden exportálása</string>
+    <string name="md_export_sub">Olvasható fájl, pár percen belül az e-mail-címedre</string>
+    <string name="md_delete_all">Összes adatom törlése</string>
+    <string name="md_delete_all_sub">A fiókot is. Kétszer rákérdezünk. Nem vonható vissza.</string>
+    <string name="md_privacy">Adatvédelmi tájékoztató · frissítve: %1$s</string>
+    <string name="md_read">Elolvasom ›</string>
+    <string name="safety_quick_exit">Gyors kilépés</string>
+    <string name="safety_h1">Ma este nem kell egyedül cipelned ezt.</string>
+    <string name="safety_lede">A Lovence önsegítés, nem terápia. Ezek az emberek valódiak, ingyenesek és ébren vannak.</string>
+    <string name="safety_right_now">Azonnal · %1$s</string>
+    <string name="safety_text">Üzenet</string>
+    <string name="safety_call">Hívás</string>
+    <string name="safety_danger">Ha közvetlen veszélyben vagy, hívd a(z) %1$s számot.</string>
+    <string name="safety_danger_local">Ha közvetlen veszélyben vagy, hívd a helyi segélyhívó számot.</string>
+    <string name="safety_right_now_anywhere">Azonnal</string>
+    <string name="safety_directory">Segélyvonal keresése</string>
+    <string name="safety_directory_sub">Ingyenes, bizalmas vonalak világméretű jegyzéke · findahelpline.com</string>
+    <string name="safety_open">Megnyílni</string>
+    <string name="safety_choose_country">Válassz országot</string>
+    <string name="safety_other_country">Máshol</string>
+    <string name="safety_friend_draft">Szia — nehéz estém volt. Felhívnál vagy írnál, amikor tudsz?</string>
+    <string name="safety_change_country">Nem itt? Ország módosítása ›</string>
+    <string name="safety_someone">Valaki, aki ismer téged</string>
+    <string name="safety_text_friend">Írj egy barátodnak</string>
+    <string name="safety_text_friend_sub">Megírunk egy őszinte sort — te elküldöd, vagy nem</string>
+    <string name="safety_therapist">Keress terapeutát</string>
+    <string name="safety_therapist_sub">Címtárak, jövedelemfüggő díjas lehetőségek</string>
+    <string name="safety_breathe">Lélegezz velem egy percig</string>
+    <string name="journal_h1">Adj teret a gondolataidnak.</string>
+    <string name="journal_lede">Helyzet → gondolat → érzés → átkeretezés. Körülbelül három perc, és emlékszik.</string>
+    <string name="journal_lede_empty">Helyzet → gondolat → érzés → átkeretezés. Körülbelül három perc.</string>
+    <string name="journal_whats_on_mind">Mi jár most a fejedben?</string>
+    <string name="journal_new_entry">Új bejegyzés</string>
+    <string name="journal_coach_note">A coach összeköti azzal, amit korábban írtál — semmi nem hagyja el a fiókodat.</string>
+    <string name="journal_this_week">Ezen a héten</string>
+    <string name="journal_n_entries">%1$d bejegyzés</string>
+    <string name="journal_entries">Bejegyzések</string>
+    <string name="journal_all_n">Mind a %1$d ›</string>
+    <string name="journal_thought_label">Gondolat:</string>
+    <string name="journal_reframe_label">Átkeretezés:</string>
+    <string name="journal_empty_h">Még nincs itt semmi — és épp ez a lényeg.</string>
+    <string name="journal_empty_sub">Az első bejegyzés általában az este leghangosabb gondolata. A mintázatok három-négy bejegyzés után rajzolódnak ki.</string>
+    <string name="journal_private_lead">Alapból privát.</string>
+    <string name="journal_private_body">A bejegyzések a fiókodban maradnak; a coach csak azért olvassa őket, hogy visszatükrözze. Törölj bármit, bármikor, az Adataim alatt.</string>
+    <string name="journal_write_first">Írd meg az elsőt</string>
+    <string name="journal_not_now_breathe">Most nem — csak lélegzem</string>
+    <string name="je_step1">1 · Helyzet</string>
+    <string name="je_step2">2 · Gondolat</string>
+    <string name="je_step3">3 · Érzés</string>
+    <string name="je_step4">4 · Átkeretezés</string>
+    <string name="je_step5">5 · Reflexió</string>
+    <string name="je_saved">Elmentve</string>
+    <string name="je_t1">Mi történt?</string>
+    <string name="je_t2">Mi járt a fejedben?</string>
+    <string name="je_t3">Milyen érzés volt?</string>
+    <string name="je_t4">Nézzük meg újra a gondolatot.</string>
+    <string name="je_t5">Valami, amit talán nem vettél észre.</string>
+    <string name="je_t6">Megtartva.</string>
+    <string name="je_s1">Egy sor is elég.</string>
+    <string name="je_s2">Az első gondolat, szerkesztés nélkül. Nem kell igazságosnak lennie.</string>
+    <string name="je_s3">Válaszd ki, ami illik. Az erősségét csúszkával állítsd be.</string>
+    <string name="je_s4">A coach megnevezi a mintázatot. Te megírod az igazabb változatot.</string>
+    <string name="je_s6">24. bejegyzés. Bármikor megtalálod a Bejegyzések alatt.</string>
+    <string name="je_or_your_words">Vagy a saját szavaiddal</string>
+    <string name="je_consent_lead">A fiókodban marad.</string>
+    <string name="je_consent_body">A coach azért olvassa, hogy visszatükrözze — senkivel nem osztjuk meg, és bármelyik bejegyzést törölheted az Adataim alatt.</string>
+    <string name="je_raw_hint">A nyers változat többet segít, mint az udvarias.</string>
+    <string name="je_how_strong">Mennyire erős most</string>
+    <string name="je_barely">alig</string>
+    <string name="je_n_of_10">%1$d / 10</string>
+    <string name="je_all_of_me">teljesen</string>
+    <string name="je_truer_version">Egy igazabb, kedvesebb változat</string>
+    <string name="je_starter_hint">Kiindulópont a(z) %1$s napon írt saját átkeretezésedből. Szabadon szerkesztheted.</string>
+    <string name="je_feeling_now">Érzés most: %1$s · %2$d / 10 (korábban %3$d)</string>
+    <string name="je_scope">Önsegítés, nem terápia. Ha a ma este ennél nehezebb — beszélj egy emberrel.</string>
+    <string name="je_breathe_minute">Lélegezz egy percig</string>
+    <string name="je_breathe_minute_sub">Mielőtt leteszed a telefont</string>
+    <string name="je_log_urge">Rögzítsd legyőzött késztetésként</string>
+    <string name="je_log_urge_sub">Melletted szól, sosem ellened</string>
+    <string name="je_save_reframe">Átkeretezés mentése</string>
+    <string name="je_keep_entry">Bejegyzés megtartása</string>
+    <string name="je_back_to_journal">Vissza a naplóhoz</string>
+    <string name="je_skip_step">Lépés kihagyása</string>
+    <string name="pt_seg_week">Ezen a héten</string>
+    <string name="pt_seg_month">Hónap</string>
+    <string name="pt_seg_since">%1$s óta</string>
+    <string name="pt_h1">%1$s, egyszerűen elmondva.</string>
+    <string name="pt_lede">Ezen az eszközön állt össze a check-injeidből, a naplódból, az SOS-ből és a Kapcsolat nélkül naplódból. Itt semmi sem osztályzat.</string>
+    <string name="pt_lead_up">Kiegyensúlyozottabb időszak, mint amilyennek tűnt.</string>
+    <string name="pt_lead_down">Nehezebb időszak — és te mégis kitartottál.</string>
+    <string name="pt_lead_even">Viszonylag stabil.</string>
+    <string name="pt_lead_unknown">Első pillantás a mintázataidra.</string>
+    <string name="pt_lead_empty">Még nincs sok, amit kiolvashatnánk.</string>
+    <string name="pt_story_sos_one">Egy SOS-pillanat, és kitartottál.</string>
+    <string name="pt_story_sos">%1$d SOS-pillanat, és mindegyiknél kitartottál.</string>
+    <string name="pt_story_sos_late">%1$d SOS-pillanat, többségük este 10 után — mindegyiknél kitartottál.</string>
+    <string name="pt_story_letter_one">Egy megírt és megtartott, el nem küldött levél.</string>
+    <string name="pt_story_letters">%1$d megírt és megtartott, el nem küldött levél.</string>
+    <string name="pt_story_mood_up">A hangulat a végére javult.</string>
+    <string name="pt_story_mood_down">A hangulat a végére visszaesett.</string>
+    <string name="pt_story_mood_even">A hangulat viszonylag kiegyensúlyozott maradt.</string>
+    <string name="pt_story_thought">A(z) %1$s %2$d alkalommal tért vissza.</string>
+    <string name="pt_story_eased">Minden alkalommal enyhült az átkeretezés után.</string>
+    <string name="pt_story_empty">Végezz egy check-int a Főoldalon, vagy írj egy naplóbejegyzést, és ez megtelik a saját szavaiddal és számaiddal.</string>
+    <string name="pt_when_it_hits">Mikor tör rád</string>
+    <string name="pt_sos_journal_by_hour">SOS + napló, óránként</string>
+    <string name="pt_quiet_legend">Csendes órák %1$s–%2$s</string>
+    <string name="pt_peak">A legtöbb pillanat ebben az időszakban van: %1$s.</string>
+    <string name="pt_when_few">Eddig csak néhány pillanat — több adattal tisztább lesz a kép.</string>
+    <string name="pt_how_heart_felt">Hogy érezte magát a szíved</string>
+    <string name="pt_checkins">%1$d / %2$d nap</string>
+    <string name="pt_mood_empty">Ebben az időszakban még nincs check-in.</string>
+    <string name="pt_thoughts_back">Visszatérő gondolatok</string>
+    <string name="pt_journal_link">Napló ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">minden alkalommal enyhült</string>
+    <string name="pt_space_kept">Megtartott távolság</string>
+    <string name="pt_nocontact_link">Kapcsolat nélkül ›</string>
+    <string name="pt_contact_free">kapcsolatmentes</string>
+    <string name="pt_urges_held">legyőzött késztetés</string>
+    <string name="pt_letters_kept">megtartott, el nem küldött levél</string>
+    <string name="pt_one_thing">Egy dolog, amit legközelebb kipróbálhatsz</string>
+    <string name="pt_try_breathe">A legtöbb pillanat %1$s körül érkezik. Próbálj ki egy perc légzést %2$s időpontban — a csúcs előtt, nem közben.</string>
+    <string name="pt_try_journal">Amikor legközelebb felbukkan a(z) %1$s, írd le, mielőtt reagálsz rá.</string>
+    <string name="pt_try_checkin">Végezz naponta egy check-int a Főoldalon. A jelentés minden rögzített nappal pontosabb lesz.</string>
+    <string name="pt_breathe_now">Lélegezz most</string>
+    <string name="pt_new_entry">Új bejegyzés</string>
+    <string name="pt_check_in">Check-in</string>
+    <string name="pt_not_now">Most nem</string>
+    <string name="pt_keep_week">Rendben, megvár egy másik alkalomra.</string>
+    <string name="pt_undo">Visszavonás</string>
+    <string name="pt_closing">%1$d / %2$d napon végeztél check-int. Ez többet számít bármelyik itteni számnál.</string>
+    <string name="pt_closing_hard">%1$d / %2$d napon végeztél check-int, a nehezeket is beleértve. Ez többet számít bármelyik itteni számnál.</string>
+    <string name="pt_closing_none">Az is számít, hogy visszajöttél megnézni.</string>
+    <string name="pt_signature">— a coachod</string>
+    <string name="pt_scope">A Plus része · önsegítés, nem terápia.</string>
+    <string name="cs_title">Mielőtt elkezdjük</string>
+    <string name="cs_eyebrow">Tisztánlátás-terv · 14 nap</string>
+    <string name="cs_h1">Először egy őszinte perc.</string>
+    <string name="cs_lede">Szabad azon gondolkodni, hogy újra összejöjjetek. De vannak kapcsolatok, amelyeket nem szabadna újragondolni, és inkább most kérdezünk, mint hogy egy ilyen köré tervet építsünk.</string>
+    <string name="cs_question">Abban a kapcsolatban történt-e ezek közül bármi — akár csak egyszer is?</string>
+    <string name="cs_i1">Megütött, megrúgott, meglökött vagy fizikailag bántott</string>
+    <string name="cs_i2">Szexre kényszerített vagy nyomást gyakorolt rám</string>
+    <string name="cs_i3">Gyakran sértegetett, megalázott vagy lekicsinyelt</string>
+    <string name="cs_i4">Féltem tőle, vagy attól, mit tenne</string>
+    <string name="cs_i5">Ellenőrizte a pénzemet, a telefonomat, vagy hogy kivel találkozom</string>
+    <string name="cs_i6">Megfenyegetett, hogy bánt engem, önmagát vagy valakit, aki fontos nekem</string>
+    <string name="cs_unsure">Nem vagyok biztos benne</string>
+    <string name="cs_none">Egyik sem</string>
+    <string name="cs_warn_h">Akkor ez a terv nem a megfelelő eszköz.</string>
+    <string name="cs_warn_unsure">Ha nem vagy biztos benne, előbb beszéld át valakivel.</string>
+    <string name="cs_warn_body">Amit leírsz, az bántalmazás, és abban, hogy visszamenj-e, nem egy alkalmazásnak kell segítenie. Olyan emberek, akik ezt jól ismerik, tudnak segíteni — ingyen, még ma este, és ítélkezés nélkül.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Most van veszélyben? Hívd a(z) %3$s számot.</string>
+    <string name="cs_warn_lines_anywhere">Keress ingyenes, bizalmas segélyvonalat a közeledben a findahelpline.com oldalon. Most van veszélyben? Hívd a helyi segélyhívót.</string>
+    <string name="cs_scope">Ezt a lépést nem lehet kihagyni, és minden alkalommal megkérdezzük, amikor elindítod a tervet. A válaszodat nem tároljuk.</string>
+    <string name="cs_continue">Tovább a kérdésekhez</string>
+    <string name="cs_answer_to_continue">A folytatáshoz válaszolj fent</string>
+    <string name="cq_eyebrow">Tisztánlátás · a terv előtt</string>
+    <string name="cq_free_placeholder">Például: beszélgetni veszekedés nélkül, újjáépíteni a bizalmat, tiszteletben tartani a határokat…</string>
+    <string name="cq_free_hint">Arra gondolj, minek kellene másként lennie — ne arra, amit szeretnél, hogy történjen.</string>
+    <string name="cq_see_result">Lássuk, mit mutat</string>
+    <string name="cr_what_you_told">Amit elmondtál</string>
+    <string name="cr_your_focus">A fókuszod</string>
+    <string name="cr_possible_h">Érdemes megvizsgálni — lassan.</string>
+    <string name="cr_possible_lede">Ok arra, hogy megnézd, nem arra, hogy siess.</string>
+    <string name="cr_possible_focus">Az, hogy mindketten hajlandók vagytok-e foglalkozni azzal, ami miatt vége lett — nem az, hogy hiányoztok-e még egymásnak.</string>
+    <string name="cr_notyet_h">Még nem. Előbb a távolság.</string>
+    <string name="cr_notyet_lede">Innen újrakapcsolódni általában több fájdalmat jelent, nem több tisztánlátást.</string>
+    <string name="cr_notyet_focus">30 nap távolság, esténként egy kis feladat. Utána dönts tisztább fejjel.</string>
+    <string name="cr_notyet_comfort">30 nap múlva újra kitöltheted. A válaszok lehet, hogy mások lesznek.</string>
+    <string name="cr_boundary_h">Távolságot kért. Ez is válasz.</string>
+    <string name="cr_boundary_lede">Ha hiszel neki, az a legkedvesebb lépés — neki is és neked is. Ez a terv nem segíthet abban, hogy meggondolja magát, és nem is kell, hogy megpróbálja.</string>
+    <string name="cr_boundary_focus">Tér neked, nem stratégia vele szemben. Esténként egy kis feladat.</string>
+    <string name="cr_boundary_comfort">Valódi, hogy hiányzik. Ebben tudunk segíteni, egyik estéről a másikra.</string>
+    <string name="cr_scope_possible">Nem jóslat arról, mit fog tenni. Önsegítés, nem terápia.</string>
+    <string name="cr_scope_other">Most nem kell döntést hoznod. Önsegítés, nem terápia.</string>
+    <string name="cr_build_plan">Kérem a 14 napos tisztánlátási tervemet</string>
+    <string name="cr_sit_with_this">Előbb ülök ezzel egy kicsit</string>
+    <string name="cr_start_nocontact">Kezdés a Kapcsolat nélkül funkcióval</string>
+    <string name="cr_text_anyway">Mégis írni akarok neki → SOS</string>
+    <string name="cp_h1">Tudd meg, mit akarsz valójában — mielőtt írsz.</string>
+    <string name="cp_lede">14 nap, napi egy feladat. Nem egy terv arra, hogy visszaszerezd. Egy terv arra, hogy tiszta fejjel dönts. Bármelyik válasz jó válasz.</string>
+    <string name="cp_how_it_works">Hogyan működik</string>
+    <string name="cp_day12_rule">12. nap = legfeljebb egy üzenet</string>
+    <string name="cp_the_14_days">A 14 nap</string>
+    <string name="cp_scope">Minden nap a Kapcsolat nélkül számlálóhoz kapcsolódik. Azért látod, mert a célod a „tisztánlátás”; a távolságtartás eszközei egy koppintásra maradnak az SOS-ben. Önsegítés, nem terápia.</string>
+    <string name="cp_start_day1">1. nap kezdése</string>
+    <string name="cd_keep_for_day14">Megtartom a 14. napra</string>
+    <string name="cd_tonight_want">Ma este mit szeretnél a legjobban?</string>
+    <string name="cd_one_line">Egy sorban. A 14. napon újra elolvasod.</string>
+    <string name="cd_done_tonight">Mára kész</string>
+    <string name="cd_sort_n">%1$d emlék rendezése</string>
+    <string name="cd_n_left">Még %1$d</string>
+    <string name="cd_i_miss_this">Ez hiányzik</string>
+    <string name="cd_this_hurt">Ez fájt</string>
+    <string name="cd_what_you_sorted">Amit rendeztél</string>
+    <string name="cd_sorted_note">Ha hiányzik valaki, az nem jelenti automatikusan, hogy működött.</string>
+    <string name="cd_what_i_miss">Ami hiányzik</string>
+    <string name="cd_what_hurt">Ami fájt</string>
+    <string name="cd_sort_hint">Néhány szokásos kezdésnek. Koppints egy rendezettre, hogy visszatedd.</string>
+    <string name="cd_keep_unsent">Maradjon elküldetlen</string>
+    <string name="cd_release_hint">Az SOS-ből származó el nem küldött leveleiddel együtt mentve. Csak te olvashatod.</string>
+    <string name="cd_never_sent_lead">Soha nem elküldve, soha nem megosztva.</string>
+    <string name="cd_never_sent_body">Bármikor töröld az Adataim alatt.</string>
+    <string name="cd_what_happened">Mi történt</string>
+    <string name="cd_instead_of">Ahelyett, hogy</string>
+    <string name="cd_next_time">Legközelebb</string>
+    <string name="cd_keep_see_choices">Megtartom · lássam a lehetőségeimet</string>
+    <string name="cd_on_day1_you_wrote">Az 1. napon ezt írtad</string>
+    <string name="cd_example_note">Példa — egy valódi 14. napon itt a saját sorod áll.</string>
+    <string name="cd_dear_day1">Kedves 1. napi önmagam,</string>
+    <string name="cd_start_anywhere">Kezdd bárhol.</string>
+    <string name="cd_next_choose">Utána választasz: egy nyugodt üzenet, több tér, vagy lezárás — a terv jegyzeteivel magad mellett.</string>
+    <string name="explore_open_clarity">Tisztánlátás terv megnyitása (prototípus) ›</string>
+    <string name="nocontact_start_h1">Vegyél teret, támogatással.</string>
+    <string name="nocontact_start_lede">Azokat a napokat számoljuk, amikor megtartottad a teredet — összesítve. A megcsúszást feljegyezzük, nem büntetjük.</string>
+    <string name="nocontact_start_counter_sub">Az első kapcsolatmentes napod ma este kezdődik.</string>
+    <string name="nocontact_from_onboarding">a bevezetőből</string>
+    <string name="nocontact_profile_hint">Helyette késztetésként jegyezzük</string>
+    <string name="nocontact_start_tonight">Kezdjük a számolást ma este</string>
+    <string-array name="contact_rule_names">
+        <item>Üzenetek</item>
+        <item>Hívások</item>
+        <item>Találkozás</item>
+        <item>Reagálás a posztjaira</item>
+        <item>A profilja nézegetése</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Első lépés</item>
+        <item>Egy hét erősen</item>
+        <item>Lendületben</item>
+        <item>Egy hónapos mérföldkő</item>
+        <item>Érzelmi egyensúly</item>
+        <item>Belső fejlődés</item>
+        <item>Új fejezet</item>
+        <item>Erősebben, mint valaha</item>
+        <item>Teljesen visszanyerted magad</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d az utóbbi 30 napból · vegyél teret, támogatással</string>
+    <string name="milestone_recap_counts">%1$d késztetés kibírva, %2$d megcsúszás — és mindig visszajöttél. Ez az a rész, ami számít.</string>
+    <string name="journal_week_quiet">Eddig csendes hét. Az első bejegyzés általában az este leghangosabb gondolata.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Egyszer bukkant fel a minta ezen a héten — %2$s — és írtál egy igazabb változatot. Így kezdődik.</item>
+        <item quantity="other">%1$d alkalommal bukkant fel ugyanaz a minta ezen a héten — %2$s. Minden alkalommal írtál egy igazabb változatot. Kezd a tiéd lenni.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× ezen a héten</string>
+    <string name="je_distortion_explainer">A „%1$s” egy feltevés arról, mi történik az ő oldalukon. Amit valóban tudsz, kevesebb ennél — a többit te töltötted ki.</string>
+    <string name="je_reflection_with_past">A(z) %2$s ezen a héten %1$d alkalommal tért vissza — és minden alkalommal pár soron belül lebeszélted magad róla. Legutóbb ezt írtad:</string>
+    <string name="je_reflection_close">Ez nem véletlen. Egy készség formálódik.</string>
+    <string name="je_reflection_first">Most nevezted meg először itt a(z) %1$s mintát. A megnevezés a munka nagyobbik fele; legközelebb gyorsabban jön majd az új változat.</string>
+    <string name="je_waiting_situation">Válaszd ki vagy írd le, mi történt</string>
+    <string name="je_waiting_thought">Írd le a gondolatot a folytatáshoz</string>
+    <string name="md_export_sub_local">Olvasható szöveg, amit elmenthetsz vagy bárhová elküldhetsz</string>
+    <string name="md_confirm1_title">Mindent törlünk?</string>
+    <string name="md_confirm1_body">%1$d naplóbejegyzés, %2$d el nem küldött levél, %3$d indok, a Kapcsolat nélkül számlálód és a beállításaid. Ezt nem lehet visszavonni.</string>
+    <string name="md_confirm1_cta">Igen, töröljünk mindent</string>
+    <string name="md_confirm2_title">Utolsó ellenőrzés.</string>
+    <string name="md_confirm2_body">Minden elvész, köztük %2$d levél, amit csak te olvashattál. Ha akarod, ma este újrakezdheted.</string>
+    <string name="md_confirm2_cta">Törlés, biztos vagyok benne</string>
+    <string name="md_keep_my_data">Megtartom az adataimat</string>
+    <string name="profile_patterns_none">Ezen a héten még nincs bejelentkezés. Az első a Kezdőlapon van — egy koppintás.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Egy bejelentkezés ezen a héten. A mintákat a coach három-négy után kezdi olvasni.</item>
+        <item quantity="other">%1$d bejelentkezés ezen a héten. Amit a coach kiolvas belőlük, a heti összegzéssel érkezik.</item>
+    </plurals>
+    <string name="programs_lede_empty">Válassz egy programot. A Kezdőlap mutatja majd a ma esti feladatát; az indítás itt történik.</string>
+    <string name="programs_empty_sub">Nincs futó program. Kezdésnek egy is bőven elég.</string>
+    <string name="programs_for_stage">A(z) „%1$s” szakaszhoz</string>
+    <string name="programs_recommended">Ajánlott</string>
+    <string name="programs_day1_tonight">Ma este az 1. nap.</string>
+    <string name="programs_start_30">A 30 napos terv indítása</string>
+    <string name="programs_next_step">Következő lépés</string>
+    <string name="programs_next_prefix">Következik:</string>
+    <string name="programs_steps_done">%1$d / %2$d lépés</string>
+    <string name="programs_day_of">%1$d. nap / %2$d</string>
+    <string name="programs_ends">Vége: %1$s</string>
+    <string name="programs_no_rush">Szüneteltetve · nincs sietség</string>
+    <string name="programs_pause">Program szüneteltetése</string>
+    <string name="programs_done_skipped">%1$d kész · %2$d kihagyva</string>
+    <string name="pd_start_plain">Indulás</string>
+    <string name="pd_done_tonight">Mára kész</string>
+    <string name="pd_do_it_anyway">Mégis megcsinálom</string>
+    <string name="course_n_done">%1$d / %2$d kész</string>
+    <string name="course_finished">Befejezve · vissza a programokhoz</string>
+    <string name="cl_taken_line">Minden kurzus, amelynek megnyitottál egy lépését. Folytasd ott, ahol abbahagytad.</string>
+    <string name="cl_saved_line">Félretéve egy nyugodtabb estére. Semmi nem jár le.</string>
+    <string name="cl_taken_empty_h">Még egy kurzust sem kezdtél el.</string>
+    <string name="cl_taken_empty_line">Mindegyik néhány rövid, pár perces lépés. Kezdésnek egy is elég.</string>
+    <string name="cl_saved_empty_h">Még nincs elmentve semmi.</string>
+    <string name="cl_saved_empty_line">Érintsd meg a könyvjelzőt egy kurzuson, hogy itt maradjon későbbre.</string>
+    <string name="cl_browse">Kurzusok böngészése</string>
+    <string name="cl_finished">Befejezve</string>
+    <string name="cl_save">Mentés későbbre</string>
+    <string name="cl_unsave">Eltávolítás a mentettekből</string>
+    <string name="si_nav">Belépés</string>
+    <string name="si_title">A weben vetted meg a Lovence-t?</string>
+    <string name="si_note">Hatjegyű kódot küldünk erre a címre. Csak arra kell, hogy megtaláljuk az előfizetésedet.</string>
+    <string name="si_email_hint">E-mail</string>
+    <string name="si_code_title">Nézd meg a leveleidet.</string>
+    <string name="si_code_sub">Hatjegyű kódot küldtünk ide: %1$s</string>
+    <string name="si_code_hint">Nem jött meg? Eltarthat egy percig — nézd meg a spam mappát is.</string>
+    <string name="si_verify">Megerősítés</string>
+    <string name="si_resend">Kód újraküldése</string>
+    <string name="si_resend_in">Új kód %1$d mp múlva</string>
+    <string name="si_err_code">A kód nem egyezik. Próbáld újra.</string>
+    <string name="si_err_attempts">Túl sok próbálkozás. Kérj új kódot.</string>
+    <string name="si_err_network">Megszakadt a kapcsolat. Ellenőrizd és próbáld újra.</string>
+    <string name="si_found">Az előfizetésed visszatért.</string>
+    <string name="si_found_line">Az e-mail össze van kapcsolva ezen az eszközön.</string>
+    <string name="si_no_plan_h">Beléptél.</string>
+    <string name="si_no_plan_line">Ehhez az e-mailhez nem tartozik előfizetés. A Lovence-ben amúgy is minden ingyenes.</string>
+    <string name="home_no_programs">Nem fut program. Válassz egyet az Összes program alatt — egy is bőven elég.</string>
+    <string name="home_paused_task">Szüneteltetve — vedd fel, amikor kedved van.</string>
+    <string name="home_done_today">Ma kész</string>
+    <string name="explore_no_programs">Még semmi nem fut. Válassz egyet az Összes program alatt.</string>
+    <string name="ntf_channel_name">Napi emlékeztető</string>
+    <string name="ntf_channel_desc">Legfeljebb napi egy, soha a csendes órákban.</string>
+    <string name="ntf_push_checkin_title">Hogy van ma a szíved?</string>
+    <string name="ntf_push_checkin_body">Egy koppintás. Nincs sorozat, amit elveszíthetnél.</string>
+    <string name="ntf_push_task_title">Ma este · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d kapcsolatmentes nap</item>
+        <item quantity="other">%1$d kapcsolatmentes nap</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Összesítve. Semmi nem nullázódott.</string>
+    <string name="ntf_push_coach_title">A heted mintázatokban</string>
+    <string name="ntf_push_coach_body">Három bejelentkezés vagy több — a coachnak van egy rövid jegyzete neked.</string>
+    <string name="legal_privacy">Adatvédelem</string>
+    <string name="legal_terms">Feltételek</string>
+    <string name="legal_refund">Visszatérítések</string>
+    <string name="md_privacy_short">Adatvédelmi irányelvek</string>
+    <string name="support_mail_subject">Lovence Android · támogatás</string>
+    <string name="je_coach_reading">Olvasom a gondolatodat…</string>
+    <string name="je_starter_coach">Egy kezdet a coachtól. Nyugodtan írd át — a te szavaid nyernek.</string>
+    <string name="pd_takeaways">Amit érdemes elvinni</string>
+    <string name="pd_mission">A ma esti küldetés</string>
+    <string name="cdf_continue">Tovább</string>
+    <string name="cdf_done_tonight">Mára kész</string>
+    <string name="cdf_insight">Gondolatszünet</string>
+    <string name="cdf_pick_up_to">Válassz legfeljebb %1$d dolgot.</string>
+    <string name="cdf_mood_title">Hogy érzed magad ma a szakítással kapcsolatban?</string>
+    <string name="cdf_mood_line">Egy koppintás. Bekerül a check-injeid közé.</string>
+    <string name="cdf_compare_title">Hasonlítsd össze magad.</string>
+    <string name="cdf_compare_day1">Az 1. napon így éreztem</string>
+    <string name="cdf_compare_today">A(z) %1$d. napon így érzem</string>
+    <string name="cdf_no_mood_yet">Még nincs rögzített bejelentkezés.</string>
+    <string name="cdf_seconds_left">%1$d mp · maradj vele</string>
+    <string name="cdf_timer_done">Kitartottál mellette.</string>
+    <string name="cdf_changes_title">Mit csinálnál másként?</string>
+    <string name="cdf_changes_line">Fejezd be a mondatokat olyan cselekvésekkel, amelyek rajtad múlnak. Egy is elég.</string>
+    <string name="cdf_when">Amikor…</string>
+    <string name="cdf_when_placeholder">egy napig nem válaszolnak</string>
+    <string name="cdf_will">Akkor én…</string>
+    <string name="cdf_will_placeholder">várok, és nem küldök második üzenetet</string>
+    <string name="cdf_save_changes">Változtatásaim mentése</string>
+    <string name="cdf_my_changes">A módosításaim</string>
+    <string name="cp_finished">Vissza a tervhez</string>
+    <string name="cp_continue_day">Folytatás · %1$d. nap</string>
+    <string name="ob_continue">Tovább</string>
+    <string name="ob_see_result">Mutasd, hol tartok</string>
+    <string name="ob_your_goal">A célod</string>
+    <string name="ob_eyebrow_feeling">Azonnal</string>
+    <string name="ob_eyebrow_loop">A kör</string>
+    <string name="ob_eyebrow_goal">A célod</string>
+    <string name="ob_eyebrow_time">Idő</string>
+    <string name="ob_eyebrow_nocontact">Kapcsolat nélkül</string>
+    <string name="ob_eyebrow_quiet">Csendes órák</string>
+    <string name="ob_feeling_title">Hogy érzed magad most?</string>
+    <string name="ob_feeling_line">Nincsenek rossz válaszok. Ez csak azt határozza meg, honnan indulunk.</string>
+    <string name="ob_feeling_cant_accept">Még mindig nem tudom elfogadni, hogy vége</string>
+    <string name="ob_feeling_miss_them">Minden nap hiányoznak</string>
+    <string name="ob_feeling_moving_on">Próbálok továbblépni</string>
+    <string name="ob_feeling_better">Egy kicsit jobban érzem magam</string>
+    <string name="ob_feeling_new_chapter">Készen állok egy új fejezetre</string>
+    <string name="ob_loop_title">Mi történik leggyakrabban egy nehéz estén?</string>
+    <string name="ob_loop_line">Válassz ki mindent, ami ismerősen hangzik.</string>
+    <string name="ob_loop_text">Írni szeretnék nekik</string>
+    <string name="ob_loop_profile">Megnézem a profilját</string>
+    <string name="ob_loop_replay">Újra és újra lejátszom, mi ment rosszul</string>
+    <string name="ob_loop_blame">Magamat hibáztatom</string>
+    <string name="ob_loop_hurts">Egyszerűen minden fáj</string>
+    <string name="ob_goal_title">Mit szeretnél a következő néhány héttől?</string>
+    <string name="ob_goal_line">Ezt bármikor módosíthatod a Te menüben. Ez dönti el, mit mutatunk — és mit nem.</string>
+    <string name="ob_goal_edit_line">Ez dönti el, mit mutatunk — és mit nem.</string>
+    <string name="ob_time_title">Mennyi ideje volt a szakítás?</string>
+    <string name="ob_time_line">Elég nagyjából.</string>
+    <string name="ob_time_days">Nap</string>
+    <string name="ob_time_weeks">Néhány hét</string>
+    <string name="ob_time_months">Egy-három hónap</string>
+    <string name="ob_time_longer">Régebben</string>
+    <string name="ob_rule_title">Mi számít kapcsolatfelvételnek nálad?</string>
+    <string name="ob_rule_line">Ez a te szabályod. Később módosíthatod.</string>
+    <string name="ob_hardest_title">Mikor a legnehezebb?</string>
+    <string name="ob_hardest_line">Akkor szelídebbek leszünk — és éjszaka soha nem küldünk semmit.</string>
+    <string name="ob_hardest_night">Késő éjszaka</string>
+    <string name="ob_hardest_mornings">Reggelente</string>
+    <string name="ob_hardest_weekends">Hétvégente</string>
+    <string name="ob_hardest_post">Amikor posztol valamit</string>
+    <string name="ob_result_from_answers">A válaszaid alapján</string>
+    <string name="ob_result_title">A(z) „%1$s” szakaszban vagy.</string>
+    <string name="ob_result_stage_of">%1$s, %2$d. szakasz / %3$d</string>
+    <string name="ob_result_looks_like">Hogyan néz ki</string>
+    <string name="ob_obs_night">Azt mondtad, a késő esték a legnehezebbek.</string>
+    <string name="ob_obs_mornings">Azt mondtad, a reggelek a legnehezebbek — az ébredés utáni első percek.</string>
+    <string name="ob_obs_weekends">Azt mondtad, a hétvégék a legnehezebbek, amikor a napoknak kevesebb kerete van.</string>
+    <string name="ob_obs_post">Azt mondtad, akkor a legnehezebb, amikor posztol valamit. Ez egy kiváltó ok, nem jel.</string>
+    <string name="ob_obs_text">Az, hogy írni szeretnél neki, a leghangosabb vonzás. Akarni nem ugyanaz, mint megtenni.</string>
+    <string name="ob_obs_profile">A profilja nézegetése automatikusnak tűnik. Ez a jutalmazási kör, nem gyengeség.</string>
+    <string name="ob_obs_replay">Amikor újra lejátszod, mi ment rosszul, az elméd választ keres — nem annak bizonyítéka, hogy kudarcot vallottál.</string>
+    <string name="ob_obs_blame">Most sokat hibáztatod magad. Ez a részed szelídebb hangot érdemel.</string>
+    <string name="ob_obs_hurts">Hogy egyszerre fáj minden, ilyen ez a szakasz. Nem marad ilyen hangos.</string>
+    <string name="ob_obs_stage_feel">A cél most kicsi: vészeld át a mai estét. A megértés ezután jön.</string>
+    <string name="ob_obs_stage_understand">Kezded látni a mintázatot. A következő lépés, hogy észrevedd, amikor felbukkan.</string>
+    <string name="ob_obs_stage_rebuild">Most már van tér újjáépíteni az estéidet — egyszerre egyet.</string>
+    <string name="ob_obs_stage_grow">Készen állsz átgondolni, mit szeretnél ezután — a saját feltételeid szerint.</string>
+    <string name="ob_result_tonight">Egy dolog a mai estére</string>
+    <string name="ob_result_tonight_line">Minden más várhat.</string>
+    <string name="ob_result_minutes">%1$d perc</string>
+    <string name="ob_task_phone">Tedd a telefont egy másik szobába 30 percre.</string>
+    <string name="ob_task_write">Írd le egyszer a leghangosabb gondolatot a Gondolatnaplóba.</string>
+    <string name="ob_task_breathe">Lélegezz egy percig lefekvés előtt.</string>
+    <string name="ob_result_not_therapy">Önsegítés, nem terápia.</string>
+    <string name="ob_result_start">Kezdjük a mai estével</string>
+    <string name="ob_result_skip">Most kihagyom</string>
+    <string name="portrait_nav">Jövőbeli szerelem</string>
+    <string name="portrait_lead">A hozzád illő szerelem portréja.</string>
+    <string name="portrait_body">Hét kérdés arról, hogyan szeretnéd, hogy bánjanak veled — nem róla.</string>
+    <string name="portrait_duration">Körülbelül 3 perc.</string>
+    <string name="portrait_what_you_get">Írott portré a szeretet négy módjának egyikéről, és arról, mire figyelj. Nincsenek arcok, és nem feltételezünk nemet.</string>
+    <string name="portrait_plus_note_b">Ingyen: a cím és az első bekezdés.</string>
+    <string name="portrait_plus_note">A teljes portré a Plus része.</string>
+    <string name="portrait_scope">Önreflexiós gyakorlat, nem jóslat. Önsegítés, nem terápia.</string>
+    <string name="portrait_start">Kérdések indítása</string>
+    <string name="portrait_step_of">%1$d / %2$d</string>
+    <string name="portrait_pick_closest">Válaszd a legközelebbit.</string>
+    <string name="portrait_waiting">Válassz egyet a folytatáshoz</string>
+    <string name="portrait_write">Kérem a portrémat</string>
+    <string name="portrait_loading_title">Írjuk a portrédat</string>
+    <string name="portrait_loading_sub">Hét válaszból egy szeretetmód lesz…</string>
+    <string name="portrait_stage1">Megértjük, mire van szükséged</string>
+    <string name="portrait_stage2">Alakítjuk a kapcsolati profilodat</string>
+    <string name="portrait_stage3">Keressük a szavakat</string>
+    <string name="portrait_match_type">A SZERETET NÉGY MÓDJÁNAK EGYIKE</string>
+    <string name="portrait_sec_qualities">Mire figyelj</string>
+    <string name="portrait_sec_healthy">Milyen érzés az egészséges szerelem</string>
+    <string name="portrait_sec_red_flags">Amit soha többé nem akarsz</string>
+    <string name="portrait_unlock_cap">Ezt a kvíz előtt megmondtuk. A fenti portré így is a tiéd marad.</string>
+    <string name="portrait_result_footer">A válaszaidból készült önreflexiós gyakorlat — nem teszt és nem jóslat. Bármikor újra kitöltheted.</string>
+    <string name="portrait_finish">Befejezés</string>
+    <string name="portrait_share">Portré megosztása</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Tükör, nem jóslat.</string>
+    <string name="palm_body">A tenyérjóslás régi történet, nem jóslat. Tükörként használjuk: a vonalak kérdések arról, hogyan kötődsz és hogyan bízol.</string>
+    <string name="palm_lines_caption">1 · Szívvonal — hogyan szeretsz.\n2 · Fejvonal — hogyan döntesz.\n3 · Életvonal — mi tart meg.\nAz olvasat után koppints bármelyik vonalra.</string>
+    <string name="palm_consent_b">Mielőtt feltöltöd:</string>
+    <string name="palm_consent">a fotót egyszer használjuk a vonalak megkereséséhez, és rögtön utána töröljük. Csak a leírt olvasat marad meg. Harmadik fél nem tárolja.</string>
+    <string name="palm_plus_note_b">Ingyen: mit tükröz a három vonal mindegyike.</string>
+    <string name="palm_plus_note">Az, hogy együtt hogyan olvashatók, a Plus része.</string>
+    <string name="palm_start">Értem — jöhet a fotó</string>
+    <string name="palm_maybe_later">Talán később</string>
+    <string name="palm_capture_lead">Helyezd az egyik tenyered a keretbe.</string>
+    <string name="palm_capture_body">Lágy, egyenletes fény. Ne legyen árnyék a vonalakon.</string>
+    <string name="palm_capture_hint">Lazított ujjak, kisimított tenyér</string>
+    <string name="palm_left">Bal tenyér</string>
+    <string name="palm_right">Jobb tenyér</string>
+    <string name="palm_either">Mindegy</string>
+    <string name="palm_take_photo">Fotó készítése</string>
+    <string name="palm_choose_photo">Választás a fotótárból</string>
+    <string name="palm_used_once">Egyszer használjuk a vonalak kirajzolásához, aztán töröljük. Csak a leírt olvasat marad meg.</string>
+    <string name="palm_review_title">Ellenőrizd a fotót</string>
+    <string name="palm_review_sub">Győződj meg róla, hogy a teljes tenyér látszik.</string>
+    <string name="palm_use_photo">Ezt a fotót használom</string>
+    <string name="palm_retake">Újrafotózás</string>
+    <string name="palm_loading_title">Olvassuk a vonalaidat…</string>
+    <string name="palm_loading_sub">Ez eltart egy pillanatig. Tükröződés ez, nem jóslat.</string>
+    <string name="palm_cancel_delete">Mégse — fotó törlése</string>
+    <string name="palm_stage_heart">Szívvonal</string>
+    <string name="palm_stage_heart_done">Szívvonal megtalálva</string>
+    <string name="palm_stage_head">Fejvonal</string>
+    <string name="palm_stage_head_sub">Feltérképezzük, hogyan döntesz</string>
+    <string name="palm_stage_life">Életvonal</string>
+    <string name="palm_stage_deleted">Fotó törölve</string>
+    <string name="palm_stage_deleted_sub">Az olvasat megnyílása előtt történik</string>
+    <string name="palm_result_lead">Három vonal, három kérdés arról, hogyan szeretsz.</string>
+    <string name="palm_result_sub">Fotó törölve. Koppints egy vonalra, hogy elolvasd, mit tükröz.</string>
+    <string name="palm_line_heart">Szívvonal — hogyan szeretsz</string>
+    <string name="palm_line_head">Fejvonal — hogyan döntesz</string>
+    <string name="palm_line_life">Életvonal — mi tart meg</string>
+    <string name="palm_part_of_plus">A Plus része</string>
+    <string name="palm_plus_together">Hogyan beszélget egymással a három vonal</string>
+    <string name="palm_plus_question">Egy kérdés erre a hétre</string>
+    <string name="palm_unlock">Feloldás 3 nap ingyenessel</string>
+    <string name="palm_unlock_cap">Ezt a fotó előtt megmondtuk. A fenti vonalolvasatok így is a tieid maradnak.</string>
+    <string name="palm_scope">A tenyérjóslás történet, nem tudomány. Kérdések sorozataként használjuk. Önsegítés, nem terápia.</string>
+    <string name="palm_error_refused">Nem tudtuk elolvasni ezt a fotót.</string>
+    <string name="palm_error_refused_body">Próbálj egy élesebb fotót a nyitott tenyérről. Semmit nem őriztünk meg.</string>
+    <string name="palm_error_network">A kapcsolat megszakadt.</string>
+    <string name="palm_error_network_body">Semmit nem őriztünk meg. Ellenőrizd a kapcsolatot, és próbáld újra.</string>
+    <string name="common_try_again">Újra</string>
+    <string name="fw_title">Találd meg a szavakat</string>
+    <string name="fw_history">Előzmények</string>
+    <string name="fw_start_h1">Mihez kellenek szavak?</string>
+    <string name="fw_start_lede">Egy válasz és a mögötte álló lehetőségek. A célodhoz hangolva — most: %1$s.</string>
+    <string name="fw_mode_reply">Segíts válaszolni</string>
+    <string name="fw_mode_reply_sub">Írtak. Ne indítsd újra a kört.</string>
+    <string name="fw_mode_sayno">Nemet mondani, kedvesen</string>
+    <string name="fw_mode_sayno_sub">Egy meghívás vagy egy „beszélhetnénk”.</string>
+    <string name="fw_mode_close">Lezárni egy beszélgetést</string>
+    <string name="fw_mode_close_sub">Véget vetni neki, veszekedés nélkül, nyitva hagyott ajtó nélkül.</string>
+    <string name="fw_mode_start">Beszélgetést kezdeni</string>
+    <string name="fw_mode_start_sub">Te lépsz először. Egy üzenet, nyomás nélkül.</string>
+    <string name="fw_tone_title">Hogyan szeretnél hangzani</string>
+    <string name="fw_tone_warm">Meleg</string>
+    <string name="fw_tone_plain">Egyszerű</string>
+    <string name="fw_tone_firm">Határozott</string>
+    <string name="fw_tone_note">Semmi „flörtölős”, amíg a célod a távolság — a coach nem ír csalit.</string>
+    <string name="fw_add_message">Üzenet hozzáadása</string>
+    <string name="fw_input_h1">Mit mondtak?</string>
+    <string name="fw_input_lede">Egy képernyőkép a beszélgetésről. Írd hozzá, ami segít, hogy a válasz jól találjon.</string>
+    <string name="fw_add_screenshot">Képernyőkép hozzáadása</string>
+    <string name="fw_screenshot_note">Egyszer elolvassuk, aztán töröljük</string>
+    <string name="fw_screenshots_added">%1$d képernyőkép hozzáadva · egyszer elolvassuk, aztán töröljük</string>
+    <string name="fw_add_another">Még egyet</string>
+    <string name="fw_their_message">Az utolsó üzenetük, szövegként (nem kötelező)</string>
+    <string name="fw_their_placeholder">néha hiányzik ez</string>
+    <string name="fw_context">Háttér (nem kötelező)</string>
+    <string name="fw_context_placeholder">Kik ők, mi történik, mit szeretnél elérni.</string>
+    <string name="fw_kept_note">Csak a kérésed és a válasz marad meg, az Előzményekben.</string>
+    <string name="fw_cta_waiting">Add hozzá az üzenetét</string>
+    <string name="fw_cta">Találd meg a szavakat</string>
+    <string name="fw_loading_title">Olvassuk az üzenetet…</string>
+    <string name="fw_loading_sub">Általában pár másodperc. Olyan válaszokat írunk, amelyek rád vallanak.</string>
+    <string name="fw_error_unreadable">Nem tudtuk elolvasni ezt a képernyőképet.</string>
+    <string name="fw_error_unreadable_body">Próbálj élesebb képet, vagy írd le az üzenetet szövegként. Semmit nem őriztünk meg.</string>
+    <string name="fw_error_network">A kapcsolat megszakadt.</string>
+    <string name="fw_error_network_body">Az üzeneted és a háttér biztonságban van ezen a telefonon. Ellenőrizd a kapcsolatot, és próbáld újra.</string>
+    <string name="fw_result_h1">Egy lehetséges válasz · nincs elküldve</string>
+    <string name="fw_result_sub">Innen semmi nem megy el. Válaszd azt, ami rád vall.</string>
+    <string name="fw_see_more">%1$d további megtekintése</string>
+    <string name="fw_copy">Válasz másolása</string>
+    <string name="fw_copied">Kimásolva. Illeszd be a beszélgetésedbe.</string>
+    <string name="fw_dont_reply">Ne válaszolj · jegyezzük kibírt késztetésként</string>
+    <string name="fw_history_lede">Amit kérdeztél, és amit elküldtél.</string>
+    <string name="fw_history_sub">Csak kérések és válaszok. Képernyőképeket sosem őriztünk meg.</string>
+    <string name="fw_history_empty">Még nincs kérés.</string>
+    <string name="fw_history_empty_body">A válasz az első kérésed után jelenik meg itt. Képernyőkép soha.</string>
+    <string name="fw_history_clear">Törlés…</string>
+    <string name="fw_history_clear_title">Töröljük az előzményeket?</string>
+    <string name="fw_history_clear_body">Ez minden kérést és választ töröl erről a telefonról.</string>
+    <string name="fw_history_clear_confirm">Előzmények törlése</string>
+    <string name="fw_history_keep">Megtartom</string>
+    <string name="fw_outcome_copied">Másolva</string>
+    <string name="fw_outcome_not_copied">Nincs kimásolva</string>
+    <string name="fw_outcome_no_reply">Nem válaszoltál · kibírt késztetésként jegyezve</string>
+    <string name="fw_find_something">Keress szavakat valamihez</string>
+    <string name="pt_share_line">Egy hétnyi mintázat, megőrizve. Lovence — önsegítés szakítás után.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d kapcsolatmentes nap, beleszámítva az összesbe. Lovence.</item>
+        <item quantity="other">%1$d kapcsolatmentes nap, beleszámítva az összesbe. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Hogyan dolgozik a coach</string>
+    <string name="md_how_ai_body">Amikor befejezel egy naplóbejegyzést, csak a helyzet, a gondolat és az érzések mennek el a modellhez, amely megnevezi a mintázatot. Semmi más nem hagyja el a telefont, és képernyőképet vagy fotót sosem őrzünk meg. A Keresd a szavakat és a Love Palm egyszer küldi el a képet, és csak a visszaérkező szöveget tartja meg. A coach semmilyen rólad szóló emléket nem őriz a szerveren.</string>
+    <string name="roadmap_lens_sheet_body">Ez kizárólag abból jön, amit a „Mi történik leggyakrabban egy nehéz estén?” kérdésnél választottál — írni akarsz nekik, vagy megnézed a profiljukat. Mindkettő arra mutat, hogy kapcsolat után nyúlsz, amikor elcsendesedik.</string>
+    <string name="roadmap_lens_sheet_note">A kötődési stílusok a közelséggel kapcsolatos mintázatok egyfajta szemlélete, nem címke. Egy terapeuta alaposan feltárhatja ezt veled.</string>
+    <string name="cat_recovery_name">30 napos cselekvési terv</string>
+    <string name="cat_recovery_caption">30 nap · esténként egy feladat</string>
+    <string name="cat_recovery_about">Harminc rövid lecke arról, miből áll az exed felé húzó erő, mindegyikhez egy apró esti küldetéssel.</string>
+    <string name="cat_recovery_tagline">Minden este egy 3–10 perces feladat: telefon félre, egy jó dolog, egy valóságellenőrzés.</string>
+    <string name="cat_ready_name">Akkor, amikor készen állsz</string>
+    <string name="cat_ready_caption">30 nap · naponta egy rövid küldetés</string>
+    <string name="cat_ready_about">Amikor a randizás újra szóba jöhet: harminc apró küldetés arról, hogy tudd, mit akarsz, és ki is mondd.</string>
+    <string name="cat_quest">Küldetés</string>
+    <string name="cat_day_n">%1$d. nap</string>
+    <string name="cat_minutes">%1$d perc</string>
+    <string name="cat_steps_minutes">%1$d lépés · %2$d perc</string>
+    <string name="cat_level_stabilise">Megnyugodni</string>
+    <string name="cat_level_understand">Megérteni magad</string>
+    <string name="cat_level_rebuild">Újraépíteni magad</string>
+    <string name="cat_level_forward">Továbblépni</string>
+</resources>

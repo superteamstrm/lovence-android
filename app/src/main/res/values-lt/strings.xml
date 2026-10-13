@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Atgal</string>
+    <string name="common_clear">Išvalyti</string>
+    <string name="common_close">Uždaryti</string>
+    <string name="common_edit">Redaguoti</string>
+    <string name="common_done">Atlikta</string>
+    <string name="common_delete">Ištrinti</string>
+    <string name="common_cancel">Atšaukti</string>
+    <string name="common_save">Išsaugoti</string>
+    <string name="common_leave_quietly">Išeiti tyliai</string>
+    <string name="tab_home">Pradžia</string>
+    <string name="tab_explore">Atrask</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — noriu jam parašyti</string>
+    <string name="tab_profile">Profilis</string>
+    <string name="welcome_title">Sveika atvykusi į Lovence.</string>
+    <string name="welcome_lede">Rami vieta savaitėms po išsiskyrimo: ištverti šį vakarą, suprasti modelį, vėl tapti savimi.</string>
+    <string name="welcome_scope">Savipagalba, ne terapija. Pagal numatymą privatu. SOS ir žmogaus pagalba visada nemokama.</string>
+    <string name="welcome_start">Pradėti</string>
+    <string name="welcome_have_account">Jau turiu paskyrą</string>
+    <string name="safety_title">Pasikalbėk su žmogumi</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pauzė</string>
+    <string name="sos_pause_h1">Pirmiausia tiesiog įkvėpkime.</string>
+    <string name="sos_pause_lede">Dabar tau nereikia nieko nuspręsti.</string>
+    <string name="breath_in">Įkvėpk</string>
+    <string name="breath_hold">Sulaikyk</string>
+    <string name="breath_out">Iškvėpk</string>
+    <string name="sos_pause_round_note">Tai buvo vienas ratas. Ką bejaustum dabar, viskas gerai.</string>
+    <string name="sos_pause_pause">Pauzė</string>
+    <string name="sos_pause_resume">Tęsti</string>
+    <string name="sos_pause_pause_a11y">Sustabdyti kvėpavimą</string>
+    <string name="sos_pause_resume_a11y">Tęsti kvėpavimą</string>
+    <string name="sos_pause_skip">Praleisti kvėpavimą</string>
+    <string name="sos_pause_calmer">Jaučiuosi šiek tiek ramiau</string>
+    <string name="sos_talk_human_instead">Geriau pasikalbėk su žmogumi</string>
+    <string name="human_title">Pasikalbėk su žmogumi</string>
+    <string name="human_lede">Jei šis vakaras sunkesnis už patį išsiskyrimą, kreipkis į ką nors. Tai nemokama ir konfidencialu.</string>
+    <string name="human_988">Skambink arba rašyk numeriu 988</string>
+    <string name="human_988_sub">Krizių linija · JAV, visą parą</string>
+    <string name="human_text">Siųsk HOME numeriu 741741</string>
+    <string name="human_text_sub">Crisis Text Line · JAV</string>
+    <string name="human_local">Rask pagalbą ten, kur gyveni</string>
+    <string name="human_local_sub">Vietinės linijos tavo šalyje</string>
+    <string name="human_friend">Parašyk tam, kuriuo pasitiki</string>
+    <string name="human_friend_sub">Draugei, broliui ar seseriai, bet kam, su kuo saugu</string>
+    <string name="human_footnote">Lovence yra savipagalba, ne terapija ar skubioji pagalba. Rodomi ištekliai priklauso nuo tavo parduotuvės šalies ir gali keistis.</string>
+    <string name="leave_title">Tavo laiškas saugus</string>
+    <string name="leave_body">Jis išsaugotas kaip juodraštis ir laukia tavęs Neišsiųstuose.</string>
+    <string name="leave_leave">Išeiti</string>
+    <string name="leave_keep_writing">Rašyti toliau</string>
+    <string name="sos_options_h1">Vis dar nori jam parašyti?</string>
+    <string name="sos_options_lede">Pasirink, kas šiandien padės. Iš čia niekas nesiunčiama.</string>
+    <string name="sos_opt_write">Geriau parašyk čia</string>
+    <string name="sos_opt_write_sub">Liks pas tave. Niekada nebus išsiųsta.</string>
+    <string name="sos_opt_sim">Pažiūrėk, kuo tai baigtųsi</string>
+    <string name="sos_opt_sim_sub">Tikėtiniausia to pokalbio versija.</string>
+    <string name="sos_opt_reasons">Priminti, kodėl tai baigėsi</string>
+    <string name="sos_opt_reasons_sub">Tavo pačios žodžiai, iš aiškesnės dienos.</string>
+    <string name="sos_opt_breathe">Pakvėpuok dar kartą</string>
+    <string name="sos_opt_breathe_sub">Dar viena minutė, neskubant.</string>
+    <string name="sos_opt_human">Pasikalbėk su žmogumi</string>
+    <string name="sos_opt_human_sub">Nemokamai, konfidencialiai, dabar pat.</string>
+    <string name="sos_options_footnote">Savipagalba, ne terapija. Niekas, ką čia parašysi, nebus išsiųsta.</string>
+    <string name="sos_vault_title">Neišsiųsta</string>
+    <string name="sos_vault_h1">Pasakyk viską. Čia.</string>
+    <string name="sos_vault_lede">Tavo žinutė nebus išsiųsta. Ji tiesiog gaus saugią vietą, kur gali egzistuoti.</string>
+    <string name="sos_vault_restored">Tavo laiškas iš %1$s vis dar čia.</string>
+    <string name="sos_vault_start_fresh">Pradėti iš naujo</string>
+    <string name="sos_vault_field_label">Jam — niekada neišsiųsta</string>
+    <string name="sos_vault_placeholder">Vis pradedu ir ištrinu…</string>
+    <string name="sos_vault_private">Perskaityti gali tik tu · ištrink Neišsiųstuose laiškuose</string>
+    <string name="sos_vault_cta_waiting">Parašyk eilutę, kad išsaugotume</string>
+    <string name="sos_vault_cta">Palik tai čia</string>
+    <string-array name="sos_vault_starters">
+        <item>Taip tau ir nepasakiau</item>
+        <item>Man trūksta</item>
+        <item>Vis dar skauda, kad</item>
+        <item>Noriu, kad žinotum</item>
+    </string-array>
+    <string name="sos_kept_h1">Gerai. Dabar to nesiųsk.</string>
+    <string name="sos_kept_body">Pasirinkai pauzę, o ne reakciją. Tam reikia jėgų — ir tai skaičiuojasi, šiandien ir rytoj.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">sulaikytas impulsas šią savaitę</item>
+        <item quantity="few">sulaikyti impulsai šią savaitę</item>
+        <item quantity="many">sulaikyto impulso šią savaitę</item>
+        <item quantity="other">sulaikytų impulsų šią savaitę</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">diena be kontakto</item>
+        <item quantity="few">dienos be kontakto</item>
+        <item quantity="many">dienos be kontakto</item>
+        <item quantity="other">dienų be kontakto</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Išsaugota tavo neišsiųstuose laiškuose (%1$d) ›</string>
+    <string name="sos_kept_done">Šiandienai gana</string>
+    <string name="sos_kept_write_another">Parašyk dar vieną</string>
+    <string name="sos_kept_write_instead">Geriau užsirašyk</string>
+    <string name="sos_letters_title">Neišsiųsti laiškai</string>
+    <string name="sos_letters_h1">Pasilikti, neišsiųsti.</string>
+    <string name="sos_letters_lede">Perskaityti gali tik tu. Palieskite Redaguoti, kad ištrintum bet kurį.</string>
+    <string name="sos_letters_empty">Kol kas nieko nepasilikta.</string>
+    <string name="sos_sim_title">Kuo tai baigtųsi</string>
+    <string name="sos_sim_lede">Vienas būdas, kaip šis vakaras galėtų pakrypti.</string>
+    <string name="sos_sim_frame_label">Simuliacija · niekas nesiunčiama</string>
+    <string name="sos_sim_frame_a11y">Simuliuotas pokalbis, niekas nesiunčiama</string>
+    <string name="sos_sim_q_title">Vis dar nori išsiųsti?</string>
+    <string name="sos_sim_q_body">Tu jau žinai, kuo tai baigiasi. Šįvakar to išgyventi iš naujo nereikia.</string>
+    <string name="sos_sim_keep_unsent">Ne — tegul lieka neišsiųsta</string>
+    <string name="sos_sim_talk">Man reikia su kuo nors pasikalbėti</string>
+    <string name="sos_reasons_title">Kodėl tai baigėsi</string>
+    <string name="sos_reasons_empty_h1">Užsirašyk, kol aišku.</string>
+    <string name="sos_reasons_empty_lede">Sunkesniais vakarais čia rasi savo priežastis.</string>
+    <string name="sos_reasons_h1">Tai parašei aiškesnę dieną.</string>
+    <string name="sos_reasons_lede">Ne tam, kad atvertume žaizdas — kad prisimintum, jog turėjai priežasčių.</string>
+    <string name="sos_reasons_written">Parašyta %1$s</string>
+    <string name="sos_reasons_add_more">+ Pridėk dar vieną kitam kartui</string>
+    <string name="sos_reasons_add_first">Pridėk savo pirmąją priežastį</string>
+    <string name="sos_reasons_leave">Prisimenu. Paliksiu taip.</string>
+    <string name="sos_reasons_add_title">Pridėti priežastį</string>
+    <string name="sos_reasons_add_hint">Užsirašyk, kol aišku. Rasi tai čia sunkesniais vakarais.</string>
+    <string name="sos_reasons_add_label">Priežastis, kodėl tai baigėsi</string>
+    <string name="sos_reasons_add_placeholder">Ko nenoriu pamiršti, yra…</string>
+    <string name="common_see_more">Žiūrėti daugiau ›</string>
+    <string name="common_see_all">Žiūrėti viską ›</string>
+    <string name="common_change">keisti</string>
+    <string name="stub_line">Šis ekranas bus padarytas vėliau.</string>
+    <string name="goal_distance">atstumas</string>
+    <string name="goal_clarity">aiškumas</string>
+    <string name="goal_unsure">dar nežinau</string>
+    <string name="goal_distance_title">Noriu atstumo nuo jo</string>
+    <string name="goal_clarity_title">Noriu aiškumo, ar grįžti</string>
+    <string name="goal_unsure_title">Atvirai, dar nežinau</string>
+    <string name="goal_distance_detail">Parama, be kontakto, užduotys šiam vakarui</string>
+    <string name="goal_clarity_detail">Keturiolikos dienų aiškumo planas, pirmiausia saugumo patikra</string>
+    <string name="goal_unsure_detail">Pradedame nuo to, kad ištvertum šį vakarą</string>
+    <string name="nocontact_title">Be kontakto</string>
+    <string name="breathe_title">Kvėpuok</string>
+    <string name="roadmap_title">Kelias</string>
+    <string name="milestones_title">Etapai</string>
+    <string name="programs_title">Programos</string>
+    <string name="course_title">Kursas</string>
+    <string name="journal_title">Minčių dienoraštis</string>
+    <string name="patterns_title">Modeliai</string>
+    <string name="notifications_title">Pranešimai</string>
+    <string name="mydata_title">Mano duomenys</string>
+    <string name="clarity_title">Aiškumo planas</string>
+    <string name="later_portrait">Tavo būsimos meilės portretas</string>
+    <string name="later_findwords">Rask žodžius</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Labas vakaras, %1$s</string>
+    <string name="home_sub">Šiandien pakanka tiesiog jį ištverti.</string>
+    <string name="home_stage">Etapas: %1$s</string>
+    <string name="home_programs_active">Aktyvių programų: %1$d</string>
+    <string name="home_roadmap_link">Kelias ›</string>
+    <string name="home_mood_question">Kaip šiandien tavo širdžiai?</string>
+    <string name="home_mood_today">Tavo širdis šiandien</string>
+    <string name="home_mood_change">keisti</string>
+    <string name="mood_hopeful">Viltis</string>
+    <string name="mood_calm">Ramiai</string>
+    <string name="mood_uncertain">Nežinia</string>
+    <string name="mood_tired">Nuovargis</string>
+    <string name="mood_sad">Liūdesys</string>
+    <string name="home_tonight">Šįvakar</string>
+    <string name="home_all_programs">Visos programos</string>
+    <string name="home_space_for_you">Šiek tiek erdvės tau</string>
+    <string name="home_here_when">Esame čia, kai mūsų reikia</string>
+    <string name="explore_optional">ATRASK · PASIRINKTINAI</string>
+    <string name="home_tail">Tu esi pakankama.</string>
+    <string name="tool_text_your_ex">Parašyk buvusiam</string>
+    <string name="tool_text_your_ex_sub">Stabtelėk ir rask tinkamus žodžius</string>
+    <string name="tool_no_contact">Be kontakto</string>
+    <string name="tool_no_contact_sub">Pasiimk erdvės, su parama</string>
+    <string name="tool_journal">Minčių dienoraštis</string>
+    <string name="tool_journal_sub">Duok mintims erdvės · KET</string>
+    <string name="tool_breathe">Kvėpuok</string>
+    <string name="tool_breathe_sub">60 sekundžių, vienas mygtukas</string>
+    <string name="tool_roadmap">Kelias</string>
+    <string name="tool_roadmap_sub">Etapas: Jausti · kas dabar padeda</string>
+    <string name="tool_portrait">Tavo būsimos meilės portretas</string>
+    <string name="tool_portrait_sub">Šiek tiek erdvės svajonėms</string>
+    <string name="tool_portrait_sub_plus">Šiek tiek erdvės svajonėms · rezultatas yra Plus dalis</string>
+    <string name="tool_findwords">Rask žodžius</string>
+    <string name="tool_findwords_sub">Kai nežinai, ką atsakyti</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Atspindys, ne pranašystė</string>
+    <string name="explore_sub">Viskas čia, tavo tempu.</string>
+    <string name="explore_goal_prefix">Sudėliota pagal tavo tikslą:</string>
+    <string name="explore_your_programs">Tavo programos</string>
+    <string name="explore_tools">Įrankiai</string>
+    <string name="explore_mind_mood">Protas ir nuotaika</string>
+    <string name="explore_clarity_hidden">Aiškumo planas prie tavo tikslo paslėptas. Pakeisk tikslą skiltyje Tu, kad jį matytum.</string>
+    <string name="explore_tail">Niekas čia nėra namų darbai.</string>
+    <string name="program_active">Aktyvu</string>
+    <string name="program_done_today">Šiandien atlikta</string>
+    <string name="program_tonight">Šįvakar</string>
+    <string name="profile_title">Tu</string>
+    <string name="profile_since">%1$s · su mumis nuo %2$s</string>
+    <string name="profile_stage_line">Dabar vadovauja jausmai. Tai sunkiausia atkarpa ir ji praeis.</string>
+    <string name="profile_goal">Tikslas: %1$s</string>
+    <string name="profile_change_goal">keisti tikslą</string>
+    <string name="profile_patterns">Tavo modeliai</string>
+    <string name="profile_full_report">Visa ataskaita ›</string>
+    <string name="profile_days_of_30">Dienų be kontakto iš paskutinių 30: %1$d</string>
+    <string name="profile_to_next">Iki kito: %1$d</string>
+    <string name="profile_courses">Kursai</string>
+    <string name="profile_courses_taken">Baigti kursai</string>
+    <string name="profile_saved">Išsaugota vėlesniam laikui</string>
+    <string name="profile_account">Paskyra</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktyvu · tvarkyk Google Play</string>
+    <string name="profile_plus_inactive">Neaktyvu · peržiūrėk paketus</string>
+    <string name="profile_notifications_sub">Tylos valandos 22.00–08.00 · vienas per dieną</string>
+    <string name="profile_mydata_sub">Eksportas, trynimas ir kiek laiko kiekvienas įrankis ką saugo</string>
+    <string name="profile_safety">Pagalbos ištekliai</string>
+    <string name="profile_safety_sub">Pasikalbėk su žmogumi · vietinės linijos</string>
+    <string name="profile_support">Pagalba</string>
+    <string name="profile_tail">Savipagalba, ne terapija.</string>
+    <string name="common_continue">Tęsti</string>
+    <string name="common_n_of_m">%1$d iš %2$d</string>
+    <string name="nocontact_h1">Tu saugai savo ramybę.</string>
+    <string name="nocontact_lede">Dienos skaičiuojamos kaupiamai. Viena akimirka neištrina tavo pažangos.</string>
+    <string name="nocontact_of_last_30">iš paskutinių 30 dienų</string>
+    <string name="nocontact_counter_sub">be kontakto · ilgiausia atkarpa %1$d d. · nuo %2$s</string>
+    <string name="nocontact_legend_free">be kontakto</string>
+    <string name="nocontact_legend_urge">impulsas, sulaikytas</string>
+    <string name="nocontact_legend_contact">kontaktas</string>
+    <string name="nocontact_next">Toliau: %1$d d.</string>
+    <string name="nocontact_to_go">dar %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — skaičiuojama iš bendros sumos, ne iš nepertraukiamos sekos.</string>
+    <string name="nocontact_something_happened">Kažkas atsitiko?</string>
+    <string name="nocontact_had_urge">Turėjau impulsą</string>
+    <string name="nocontact_had_contact">Turėjau kontaktą</string>
+    <string name="nocontact_log_note">Bet kuriuo atveju viskas gerai. Pažymėjimas atvers SOS įrankius, jei jų nori. Sulaikyti impulsai skaičiuojasi tavo naudai, niekada prieš tave.</string>
+    <string name="nocontact_what_counts">Kas laikoma kontaktu</string>
+    <string name="nocontact_rule_profile">Jo profilio žiūrėjimas</string>
+    <string name="nocontact_rule_note">Jo profilio žiūrėjimas žymimas kaip impulsas, ne kaip kontaktas — taip pasirinkai pirmą dieną.</string>
+    <string name="ncs_when_h1">Kada prasidėjo tavo atstumas?</string>
+    <string name="ncs_when_lede">Paskutinis kartas, kai bendravote. Apytiksliai pakanka — skaičiavimas kaupiamasis, ne chronometras.</string>
+    <string name="ncs_prev_month">Ankstesnis mėnuo</string>
+    <string name="ncs_next_month">Kitas mėnuo</string>
+    <string name="ncs_today">Šiandien</string>
+    <string name="ncs_yesterday">Vakar</string>
+    <string name="ncs_week_ago">Prieš savaitę</string>
+    <string name="ncs_month_ago">Maždaug mėnuo</string>
+    <string name="ncs_dont_remember">Neprisimenu</string>
+    <string name="ncs_rule_h1">Kas tau laikoma kontaktu?</string>
+    <string name="ncs_rule_lede">Tavo taisyklė. Viskas nepažymėta bus užfiksuota kaip impulsas — tavo naudai, niekada prieš tave.</string>
+    <string name="rule_messages">Žinutės</string>
+    <string name="rule_calls">Skambučiai</string>
+    <string name="rule_meeting">Susitikimas</string>
+    <string name="rule_reacting">Reagavimas į jo įrašus</string>
+    <string name="rule_profile">Jo profilio žiūrėjimas</string>
+    <string name="rule_profile_hint">Daugelis palieka tai kaip impulsą</string>
+    <string name="ncs_rule_note">Paimta iš pradinių klausimų. Bet kada gali pakeisti ekrane Be kontakto.</string>
+    <string name="ncs_start_counting">Pradėti skaičiuoti</string>
+    <string name="breathe_h1">Šešiasdešimt sekundžių. Vienas mygtukas.</string>
+    <string name="breathe_ready">Pasiruošta</string>
+    <string name="breathe_well_done">Šaunu.</string>
+    <string name="breathe_how_now">Kaip dabar?</string>
+    <string name="breathe_left">liko %1$d s</string>
+    <string name="breathe_start">Pradėti</string>
+    <string name="breathe_again">Dar kartą</string>
+    <string name="breathe_skip">Praleisti</string>
+    <string name="breathe_static_version">Statinė versija</string>
+    <string name="breathe_animated_version">Animuota versija</string>
+    <string name="roadmap_retake">Atlikti iš naujo</string>
+    <string name="roadmap_h1">Kur tu esi, veiksmažodžiais.</string>
+    <string name="roadmap_lede">Penkios būsenos, ne lenktynės. Žingsnis atgal vienai dienai yra visiškai įprastas.</string>
+    <string name="roadmap_here_since">čia nuo %1$s</string>
+    <string name="roadmap_feel_body">Dabar vadovauja jausmai. Pranešimai, prisiminimai ir tyla skamba garsiau, nei iš tikrųjų yra. Su tavimi viskas gerai — tai sunkiausia atkarpa ir ji praeis.</string>
+    <string name="roadmap_what_helps">Kas dabar padeda</string>
+    <string name="roadmap_tonight_task">Šio vakaro užduotis · 30 dienų planas ›</string>
+    <string name="roadmap_the_path">Kelias</string>
+    <string name="roadmap_now">Dabar</string>
+    <string name="roadmap_next">Toliau</string>
+    <string name="stage_feel">Jausti</string>
+    <string name="stage_feel_sub">Pereiti impulsą. Laiko vienetas — šis vakaras.</string>
+    <string name="stage_understand">Suprasti</string>
+    <string name="stage_understand_sub">Pamatyti modelį: kada tai užklumpa ir ką sau sakai.</string>
+    <string name="stage_rebuild">Statyti iš naujo</string>
+    <string name="stage_rebuild_sub">Tavo vakarai, tavo vietos, tavo žmonės — po vieną atgal.</string>
+    <string name="stage_grow">Augti</string>
+    <string name="stage_grow_sub">Žinoti, ko nori kitą kartą ir ko nebepriimsi.</string>
+    <string name="stage_open">Atsiverti</string>
+    <string name="stage_open_sub">Erdvė kažkam naujam — tavo sąlygomis.</string>
+    <string name="stage_feel_line">Dabar vadovauja jausmai. Tai sunkiausia atkarpa ir ji praeis.</string>
+    <string name="stage_understand_line">Tu pradedi matyti modelį — kada tai užklumpa ir ką sau sakai.</string>
+    <string name="stage_rebuild_line">Tavo vakarai, tavo vietos ir tavo žmonės grįžta po vieną.</string>
+    <string name="stage_grow_line">Tu daugiau žinai, ko nori kitą kartą — ir ko nepriimsi.</string>
+    <string name="stage_open_line">Erdvė kažkam naujam yra, tavo sąlygomis ir tavo tempu.</string>
+    <string name="roadmap_attachment">Žvilgsnis per prieraišumą</string>
+    <string name="roadmap_hypothesis">Hipotezė</string>
+    <string name="roadmap_attachment_body">Tavo atsakymai linksta į nerimastingą: kai užeina tyla, ieškai patikinimo. Tai stilius, ne klaida — ir tai nulemia, kurias užduotis siūlome pirmiausia.</string>
+    <string name="roadmap_how_we_read">Kaip mes tai skaitome ›</string>
+    <string name="roadmap_talk_human">Pasikalbėk su žmogumi ›</string>
+    <string name="milestones_h1">Skaičiuojama iš bendros sumos.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">Jau %1$d diena be kontakto. Suklupimas sustabdo skaičių vienai dienai — bet niekada negrąžina į nulį.</item>
+        <item quantity="few">Jau %1$d dienos be kontakto. Suklupimas sustabdo skaičių vienai dienai — bet niekada negrąžina į nulį.</item>
+        <item quantity="many">Jau %1$d dienos be kontakto. Suklupimas sustabdo skaičių vienai dienai — bet niekada negrąžina į nulį.</item>
+        <item quantity="other">Jau %1$d dienų be kontakto. Suklupimas sustabdo skaičių vienai dienai — bet niekada negrąžina į nulį.</item>
+    </plurals>
+    <string name="milestones_next">Toliau: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d iš %2$d · maždaug %3$d diena tavo tempu</item>
+        <item quantity="few">%1$d iš %2$d · maždaug %3$d dienos tavo tempu</item>
+        <item quantity="many">%1$d iš %2$d · maždaug %3$d dienos tavo tempu</item>
+        <item quantity="other">%1$d iš %2$d · maždaug %3$d dienų tavo tempu</item>
+    </plurals>
+    <string name="milestones_tail">Nė vienas etapas niekada neatimamas.</string>
+    <string-array name="milestone_copy">
+        <item>Kiekvienas kelias prasideda nuo vieno sprendimo.</item>
+        <item>Visa savaitė, kurią rinkaisi save.</item>
+        <item>Įrodai sau, kad tau tai pavyksta.</item>
+        <item>Visas mėnuo, skirtas tavo gijimui.</item>
+        <item>Mokaisi reaguoti blaiviai, o ne impulsyviai.</item>
+        <item>Gijimas tampa tavo kasdienybės dalimi.</item>
+        <item>Pastatei tvirtesnį pamatą savo ateičiai.</item>
+        <item>Tavo nuoseklumas virto tvirtu atsparumu.</item>
+        <item>Metai, kuriuos rinkaisi save. Pažiūrėk, kiek nuėjai.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d diena</item>
+        <item quantity="few">%1$d dienos</item>
+        <item quantity="many">%1$d dienos</item>
+        <item quantity="other">%1$d dienų</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Skaičiuojama iš bendros sumos, tad tai tavo amžiams.</string>
+    <string name="milestone_since_day1">Nuo pirmos dienos</string>
+    <string name="milestone_next_line">Toliau: %1$s · %2$d d. tavo tempu.</string>
+    <string name="milestone_keep_going">Tęsk</string>
+    <string name="milestone_share">Dalintis (be skaičių apie jį)</string>
+    <string name="programs_h1">Viena maža užduotis per dieną.</string>
+    <string name="programs_lede">Kiekviena programa duoda Pradžiai po vieną užduotį. Užduotis pradedama čia, programos viduje.</string>
+    <string name="programs_active">Aktyvu</string>
+    <string name="programs_slots">%1$d iš %2$d vietų</string>
+    <string name="programs_tonight_prefix">Šįvakar:</string>
+    <string name="programs_paused">Pristabdyta</string>
+    <string name="programs_resume">Tęsti</string>
+    <string name="programs_start">Pradėti programą</string>
+    <string name="programs_tail">Daugiausia trys vienu metu. Mažiau — visiškai gerai.</string>
+    <string name="pd_why">Kodėl tai padeda</string>
+    <string name="pd_how">Kaip</string>
+    <string name="pd_start">Pradėti · %1$d min</string>
+    <string name="pd_not_tonight">Ne šįvakar</string>
+    <string name="course_about">Apie kursą</string>
+    <string name="course_steps">Žingsniai</string>
+    <string name="course_continue_step">Tęsti · %1$d žingsnis</string>
+    <string name="lesson_done_next">Atlikta · kitas žingsnis</string>
+    <string name="ntf_h1">Vienas per dieną, niekada naktį.</string>
+    <string name="ntf_lede">Tai numatytasis nustatymas. Gali būti ir mažiau. Niekada nesiunčiame „tuoj prarasi savo seriją“ — čia nėra serijos, kurią galėtum prarasti.</string>
+    <string name="ntf_quiet_hours">Tylos valandos</string>
+    <string name="ntf_quiet_sub">Šiuo laikotarpiu neateina niekas — įskaitant dienos užduotį</string>
+    <string name="ntf_from">Nuo</string>
+    <string name="ntf_until">Iki</string>
+    <string name="ntf_quiet_note">Tavo sunkiausia valanda yra 22.00–23.59 — laikotarpis ją apima. Pikas iš tavo modelių ataskaitos.</string>
+    <string name="ntf_what_you_get">Ką gausi</string>
+    <string name="ntf_task">Šio vakaro užduotis</string>
+    <string name="ntf_task_sub">Viena eilutė 21.30 · iš tavo aktyvių programų</string>
+    <string name="ntf_checkin">Priminimas pasitikrinti</string>
+    <string name="ntf_checkin_sub">Tik jei neatidarei programėlės iki 20.00</string>
+    <string name="ntf_milestones">Etapai</string>
+    <string name="ntf_milestones_sub">Kai pasiekiamas kaupiamasis etapas</string>
+    <string name="ntf_coach">Trenerio apmąstymai</string>
+    <string name="ntf_coach_sub">Savaitinė pastaba apie modelius, sekmadienio rytą</string>
+    <string name="ntf_offers">Pasiūlymai</string>
+    <string name="ntf_offers_sub">Plus nuolaidos. Pagal numatymą išjungta.</string>
+    <string name="ntf_cap_note">Riba: vienas pranešimas per dieną, kuris ateina pirmas. Etapai į ribą neįskaičiuojami.</string>
+    <string name="ntf_tail">Gali viską išjungti ir Lovence vis tiek veiks.</string>
+    <string name="md_h1">Ką saugome ir kiek laiko.</string>
+    <string name="md_lede">Viskas žemiau yra tavo. Eksportuok, sutrumpink arba ištrink — pagal įrankius arba iš karto viską.</string>
+    <string name="md_per_tool">Pagal įrankį</string>
+    <string name="md_tool_note">Palieskite įrankį, kad sutrumpintum, kiek laiko jis saugo dalykus, arba kad jį išvalytum.</string>
+    <string name="md_tool_journal">Minčių dienoraštis</string>
+    <string name="md_tool_journal_sub">Įrašų: %1$d · saugoma, kol ištrinsi</string>
+    <string name="md_tool_letters">Neišsiųsti laiškai (SOS)</string>
+    <string name="md_tool_letters_sub">Laiškų: %1$d · niekam niekada neišsiųsta</string>
+    <string name="md_tool_letters_sub_draft">Laiškų: %1$d, juodraščių: 1 · niekam niekada neišsiųsta</string>
+    <string name="md_tool_reasons">Priežastys (Kodėl tai baigėsi)</string>
+    <string name="md_tool_reasons_sub">Priežasčių: %1$d · rodoma sunkesniais vakarais</string>
+    <string name="md_tool_screenshots">Pokalbių ekrano nuotraukos (Rask žodžius)</string>
+    <string name="md_tool_screenshots_sub">Apdorojama, paskui ištrinama</string>
+    <string name="md_tool_palm">Delno nuotraukos</string>
+    <string name="md_tool_palm_sub">Ištrinamos po skaitymo; lieka tik tekstas</string>
+    <string name="md_tool_mood">Nuotaika ir pasitikrinimai</string>
+    <string name="md_tool_mood_sub">Iš to sudaroma tavo modelių ataskaita</string>
+    <string name="md_tool_nocontact">Be kontakto žurnalas</string>
+    <string name="md_tool_nocontact_sub">Dienos, impulsai, kontaktai — tik skaičiai</string>
+    <string name="md_tool_nocontact_sub_counted">Dienų: %1$d, impulsų: %2$d, kontaktų: %3$d — tik skaičiai</string>
+    <string name="md_kept_forever">Visam laikui</string>
+    <string name="md_kept_not">Nesaugoma</string>
+    <string name="md_kept_text_only">Tik tekstas</string>
+    <string name="md_kept_12_months">12 mėnesių</string>
+    <string name="md_export_subject">Lovence eksportas</string>
+    <string name="cd_d1_title">Kodėl noras parašyti toks stiprus.</string>
+    <string name="cd_d1_sub">Įžvalgos pertrauka · 2 min</string>
+    <string name="cd_d1_p1">Po išsiskyrimo — ar pasibaigus neapibrėžtiems santykiams — smegenys vis dar laukia dėmesio, žinučių ir mažų apdovanojimų, prie kurių priprato. Kai to nebelieka, skirtumas jaučiasi kaip kritimas.</string>
+    <string name="cd_d1_p2">Todėl jo profilio tikrinimas ar noras parašyti atrodo beveik automatiškas.</string>
+    <string name="cd_d1_p3">Kad jausmas praeitų, pagal jį veikti nebūtina.</string>
+    <string-array name="cd_d1_tags">
+        <item>Sužinoti, ar manęs pasiilgo</item>
+        <item>Nustoti tikrinti</item>
+        <item>Jaustis gerai</item>
+    </string-array>
+    <string name="cd_d2_title">Surūšiuok prisiminimus.</string>
+    <string name="cd_d2_sub">Tikrovės patikra · po vieną prisiminimą</string>
+    <string name="cd_d2_lede">Galva kartoja gerąsias dalis ir nukerpa tai, kas skaudėjo. Padėk kiekvieną prisiminimą ten, kur jis iš tikrųjų priklauso.</string>
+    <string-array name="cd_memories">
+        <item>Sekmadienio rytai</item>
+        <item>Kaip jis juokdavosi iš mano juokelių</item>
+        <item>Būti kažkieno žmogumi</item>
+        <item>Valandos laukiant atsakymo</item>
+        <item>Kai man sakydavo, kad esu „per daug“</item>
+    </string-array>
+    <string name="cd_d3_title">Parašyk viską, ką norėtum pasakyti.</string>
+    <string name="cd_d3_sub">Paleidimo žinutė · ji nebus išsiųsta. Tai saugi vieta jausmui pabūti.</string>
+    <string name="cd_d4_title">Viena akimirka, kurią norėtum perdaryti.</string>
+    <string name="cd_d4_sub">Ne tam, kad kaltintum save. Tam, kad pamatytum, ką darytum kitaip.</string>
+    <string name="cd_d4_ph1">Vakaras, kai išsiunčiau šešias žinutes iš eilės…</string>
+    <string name="cd_d4_ph2">Reikalauti atsakymo iki vidurnakčio</string>
+    <string name="cd_d4_ph3">Pasakyti, kad skauda, vieną kartą — ir padėti telefoną</string>
+    <string name="cd_d14_title">Laiškas sau pirmąją dieną.</string>
+    <string name="cd_d14_sub">Ką nori, kad pirmos dienos tu žinotum?</string>
+    <string name="cd_d14_example">Sužinoti, ar jis dar apie mane galvoja</string>
+    <string name="common_tonight">Šįvakar</string>
+    <string name="common_today">Šiandien</string>
+    <string name="cr_line_respond">Kaip jis dabar atsako</string>
+    <string name="cr_line_accept_no">Jei jis pasakytų ne</string>
+    <string name="cr_line_reason">Pagrindinė priežastis</string>
+    <string name="cr_note_respect">Tai gerbti — dalis paleidimo.</string>
+    <string name="cr_note_reaching_out">Kreipiesi tu.</string>
+    <string name="cr_note_loop">Iš šito rato verta išeiti pirmiausia.</string>
+    <string name="cr_note_four_days">Tam skirtos pirmos keturios plano dienos.</string>
+    <string name="cq_q1">Kiek laiko praėjo nuo išsiskyrimo?</string>
+    <string-array name="cq_q1_options">
+        <item>Mažiau nei savaitė</item>
+        <item>1–4 savaitės</item>
+        <item>1–3 mėnesiai</item>
+        <item>Daugiau nei 3 mėnesiai</item>
+    </string-array>
+    <string name="cq_q2">Kas nutraukė?</string>
+    <string-array name="cq_q2_options">
+        <item>Jis</item>
+        <item>Aš</item>
+        <item>Nusprendėme kartu</item>
+        <item>Sudėtinga</item>
+    </string-array>
+    <string name="cq_q3">Kokia buvo pagrindinė priežastis?</string>
+    <string name="cq_q3_sub">Ta, kuri ateina pirma.</string>
+    <string-array name="cq_q3_options">
+        <item>Mus prislėgė problemos</item>
+        <item>Vienas iš mūsų nustojo jausti artumą</item>
+        <item>Buvo sugriautas pasitikėjimas</item>
+        <item>Norėjome skirtingų dalykų</item>
+        <item>Baigėsi įkarštyje</item>
+        <item>Nebesu tikra</item>
+        <item>Kažkas kita</item>
+    </string-array>
+    <string name="cq_q4">Kas nuo tada tau pasikeitė?</string>
+    <string name="cq_q4_sub">Pažymėk viską, kas tinka.</string>
+    <string-array name="cq_q4_options">
+        <item>Supratau, kad vis dar noriu šių santykių</item>
+        <item>Jo ilgiuosi, bet nežinau, ar noriu grįžti</item>
+        <item>Dabar į mūsų problemas žiūriu kitaip</item>
+        <item>Jaučiu kaltę</item>
+        <item>Dažniausiai jaučiuosi vieniša</item>
+        <item>Abejoju, ar tai buvo teisingas sprendimas</item>
+    </string-array>
+    <string name="cq_q5">Kas nutiko po išsiskyrimo?</string>
+    <string-array name="cq_q5_options">
+        <item>Daug kartų jam rašiau ar skambinau</item>
+        <item>Prašiau dar vieno šanso</item>
+        <item>Susitaikėme ir vėl išsiskyrėme</item>
+        <item>Susitikome arba permiegojome</item>
+        <item>Jis kreipėsi pirmas</item>
+        <item>Ramiai pasikalbėjome</item>
+        <item>Abu laikėmės atstumo</item>
+        <item>Nieko — nebendravome</item>
+    </string-array>
+    <string name="cq_q6">Kaip jis dabar tau atsako?</string>
+    <string-array name="cq_q6_options">
+        <item>Šiltai ir nuoširdžiai domisi</item>
+        <item>Normaliai — kartais parašo pirmas</item>
+        <item>Atsako, bet kreipiuosi visada aš</item>
+        <item>Šaltai arba atsainiai</item>
+        <item>Ignoruoja mane</item>
+        <item>Paprašė palikti jį ramybėje</item>
+        <item>Nustojo atsakinėti</item>
+        <item>Pati pasirinkau nebendrauti</item>
+    </string-array>
+    <string name="cq_q7">Ko dabar tikiesi?</string>
+    <string-array name="cq_q7_options">
+        <item>Susigrąžinti santykius</item>
+        <item>Vieno ramaus pokalbio</item>
+        <item>Atsiprašyti</item>
+        <item>Sužinoti, ar dar yra šansas</item>
+        <item>Užbaigtumo</item>
+        <item>Nustoti apie jį galvoti</item>
+    </string-array>
+    <string name="cq_q8">Jei jis pasakytų, kad grįžti nenori — ar galėtum tai priimti?</string>
+    <string name="cq_q8_sub">Atsakyk nuoširdžiai. Nuo to priklauso, ką pasiūlysime.</string>
+    <string-array name="cq_q8_options">
+        <item>Taip, nors ir skaudėtų</item>
+        <item>Turbūt taip, bet būtų sunku</item>
+        <item>Nesu tikra</item>
+        <item>Ne, bandyčiau toliau</item>
+    </string-array>
+    <string name="cq_q9">Kas turėtų pasikeisti, kad santykiai būtų sveiki?</string>
+    <string name="cq_q9_sub">Savais žodžiais.</string>
+    <string name="cdf_day_eyebrow">%1$d diena · %2$s</string>
+    <string name="cdf_commitment_line">Kai %1$s, aš %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1–4 dienos · Nutraukti ratą.</item>
+        <item>5–9 dienos · Pamatyti aiškiai.</item>
+        <item>10–14 dienos · Pasirinkti.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Jokio kontakto, kol žiūri iš šalies. Susidurk su tikru išsiskyrimu, pripažink savo dalį.</item>
+        <item>Tikrovės patikros, abipusiškumas, tavo ketinimai.</item>
+        <item>Ištverti tylą, viena žinutė, jei vis dar nori, ir nesivyti atsakymo.</item>
+    </string-array>
+    <string name="cl_phase_break">Nutraukti ratą.</string>
+    <string name="cl_phase_see">Pamatyti aiškiai.</string>
+    <string name="cl_phase_choose">Pasirinkti.</string>
+    <string-array name="cl_yes_no">
+        <item>Taip</item>
+        <item>Ne</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Taip</item>
+        <item>Nesu tikra</item>
+        <item>Ne</item>
+    </string-array>
+    <string name="cl_d1_title">Nutrauk kontakto ratą</string>
+    <string name="cl_d1_sub">Kodėl noras parašyti toks stiprus</string>
+    <string name="cl_d2_title">Susidurk su tikru išsiskyrimu</string>
+    <string name="cl_d3_title">Meilė ar baimė?</string>
+    <string name="cl_d4_title">Pripažink savo dalį</string>
+    <string name="cl_d5_title">Gerbk ribą</string>
+    <string name="cl_d5_q1">Ar buvęs prašė duoti jam erdvės arba nustoti rašyti?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Taip</item>
+        <item>Ne</item>
+        <item>Nesu tikra</item>
+    </string-array>
+    <string name="cl_d5_q2">Ar šiuo metu esi užblokuota?</string>
+    <string name="cl_d5_q3">Ar jis aiškiai pasakė, kad santykiai baigėsi?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Taip</item>
+        <item>Ne</item>
+        <item>Buvo neaišku</item>
+    </string-array>
+    <string name="cl_d5_insight">Nerimas nori tikrumo.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Atstūmimas ir neapibrėžtumas gali suaktyvinti jautrumą atstūmimui, ir tada atsakymas atrodo būtinas nedelsiant.</item>
+        <item>Smegenys gali kuždėti: „Jei tik galėčiau paaiškinti dar vieną dalyką…“</item>
+        <item>Bet dar viena žinutė abipusio noro nesukurs. Riba nėra uždavinys, kurį privalai išspręsti.</item>
+    </string-array>
+    <string name="cl_d5_done">5 diena baigta</string>
+    <string name="cl_d5_done_body">Žinoti, kur eina riba, — pirmas žingsnis ją gerbti.</string>
+    <string name="cl_d6_title">Padaryk pokytį tikrą</string>
+    <string name="cl_d6_insight">„Aš pasikeisiu“ nėra planas.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Tikras pokytis yra konkretus.</item>
+        <item>Užuot žadėjusi tapti visai kitu žmogumi, nuspręsk, ką iš tikrųjų darysi, kai tos pačios situacijos pasikartos.</item>
+    </string-array>
+    <string name="cl_d6_done">6 diena baigta</string>
+    <string name="cl_d6_done_body">„Aš pasikeisiu“ virto kažkuo, ką iš tikrųjų gali padaryti kitaip.</string>
+    <string name="cl_d7_title">Pirmoji tikrovės patikra</string>
+    <string name="cl_d7_q1">Ar vis dar nori susigrąžinti būtent šiuos santykius?</string>
+    <string name="cl_d7_q2">Ar galėtum priimti „ne“ ir nebandyti pakeisti jo nuomonės?</string>
+    <string name="cl_d7_insight">Atstumas nėra gudrybė, kad kitas tavęs pasiilgtų.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Be kontakto emocijos spėja nurimti, ir santykius pamatai aiškiau.</item>
+        <item>Tikslas ne: „Kaip priversti jį grįžti?“</item>
+        <item>O: „Ar galiu priimti kitą sprendimą be panikos?“</item>
+    </string-array>
+    <string name="cl_d7_done">7 diena baigta</string>
+    <string name="cl_d7_done_body">Savaitė praėjo — matai, kas iš tikrųjų pasikeitė, o ne tai, ko tikiesi.</string>
+    <string name="cl_d8_title">Ieškok abipusiškumo</string>
+    <string name="cl_d8_q1">Ar po išsiskyrimo jis…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Parašė pirmas</item>
+        <item>Klausė apie mano gyvenimą</item>
+        <item>Palaikė pokalbį</item>
+        <item>Siūlė susitikti</item>
+        <item>Atsakė šiltai</item>
+        <item>Atsakė trumpai</item>
+        <item>Ignoravo mane</item>
+        <item>Paprašė jam nerašyti</item>
+    </string-array>
+    <string name="cl_d8_insight">Viltis yra jausmas. Abipusiškumas yra elgesys.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Tai ypač svarbu po neapibrėžtų santykių, kur pats neaiškumas ryšį gali daryti neįprastai stiprų.</item>
+        <item>Užuot klaususi: „Ar jis slapta vis dar mane myli?“\npažiūrėk: kas rašo pirmas? Kas klausinėja? Kas siūlo planus? Kas palaiko ryšį gyvą?</item>
+        <item>Abipusis noras galiausiai pasimato elgesyje.</item>
+    </string-array>
+    <string name="cl_d8_done">8 diena baigta</string>
+    <string name="cl_d8_done_body">Mokaisi skaityti elgesį, o ne prisigalvoti atsakymą iš vilties.</string>
+    <string name="cl_d9_title">Pasitikrink ketinimus</string>
+    <string name="cl_d9_q1">Kodėl nori parašyti?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Noriu atnaujinti ryšį</item>
+        <item>Noriu atsiprašyti</item>
+        <item>Man reikia užbaigtumo</item>
+        <item>Noriu žinoti, ar jis manęs pasiilgo</item>
+        <item>Noriu dar vieno šanso</item>
+        <item>Jis kreipėsi pirmas</item>
+    </string-array>
+    <string name="cl_d9_q2">Ką nori, kad jis pajustų perskaitęs tavo žinutę?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Kad saugu atsakyti</item>
+        <item>Smalsumą</item>
+        <item>Meilę</item>
+        <item>Kaltę</item>
+        <item>Baimę mane prarasti</item>
+        <item>Supratimą</item>
+    </string-array>
+    <string name="cl_d9_q3">Ar tau būtų gerai, jei jis perskaitytų ir niekada neatsakytų?</string>
+    <string name="cl_d9_insight">Žinutė gali atrodyti rami ir vis tiek spausti.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Spaudimas ateina per kaltę, emocinį derėjimąsi arba atsakomybės už savo savijautą permetimą kitam.</item>
+        <item>Saugus bandymas atnaujinti ryšį palieka vietos vienai galimybei: jis gali pasirinkti ryšio neatnaujinti.</item>
+    </string-array>
+    <string name="cl_d9_done">9 diena baigta</string>
+    <string name="cl_d9_done_body">Pasitikrinti ketinimus dabar — mažiau gailesčio dėl to, ką išsiųsi vėliau.</string>
+    <string name="cl_d10_title">Ištverk tylą</string>
+    <string name="cl_d10_timer">90 sekundžių nedaryk nieko.</string>
+    <string name="cl_d10_timer_sub">Leisk nemalonumui tiesiog būti ir nebandyk jo taisyti.</string>
+    <string name="cl_d10_q1">Kur labiausiai jauti tą nemalonumą?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Krūtinėje</item>
+        <item>Skrandyje</item>
+        <item>Gerklėje</item>
+        <item>Visur</item>
+        <item>Nesu tikra</item>
+    </string-array>
+    <string name="cl_d10_q2">Kas padėtų pereiti impulsą ir neparašyti?</string>
+    <string name="cl_d10_q2_sub">Pasirink tai, ką iš tikrųjų darytum.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Padėti telefoną</item>
+        <item>Eiti pasivaikščioti</item>
+        <item>Pasiklausyti muzikos</item>
+        <item>Parašyti draugei</item>
+        <item>Rašyti Neišsiųstose žinutėse</item>
+        <item>Naudoti SOS</item>
+        <item>Nusiprausti po dušu</item>
+        <item>Eiti miegoti nebetikrinus</item>
+    </string-array>
+    <string name="cl_d10_insight">Tyla palieka informacijos spragą. O smegenys informacijos spragų nekenčia.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Kai emociškai svarbus žmogus neatsako, neapibrėžtumas gali sukelti minčių sukimąsi — nuolatinį tikrinimą, analizavimą ir paaiškinimų prasimanymą.</item>
+        <item>Bandymas išgauti dar vieną atsakymą tą nerimą nuramina tik laikinai.</item>
+        <item>Išmokus pakęsti nežinojimą, kontrolė grįžta tau.</item>
+    </string-array>
+    <string name="cl_d10_done">10 diena baigta</string>
+    <string name="cl_d10_done_body">Ištvėrei tylą, ir tam, kad jaustumeisi gerai, neprireikė dar vieno atsakymo.</string>
+    <string name="cl_d11_title">Ar esi pasiruošusi?</string>
+    <string name="cl_d11_q1">Ar jis prašė jam nerašyti?</string>
+    <string name="cl_d11_q2">Ar esi užblokuota?</string>
+    <string name="cl_d11_q3">Ar galėtum priimti tylą?</string>
+    <string name="cl_d11_q4">Ar galėtum priimti tiesų „ne“?</string>
+    <string name="cl_d11_q5">Ar sugebėtum sustoti po vienos žinutės?</string>
+    <string name="cl_d11_q6">Rašai, kad užmegztum ryšį — ar kad nuslopintum nerimą?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Kad užmegzčiau ryšį</item>
+        <item>Daugiausia kad palengvėtų</item>
+        <item>Nesu tikra</item>
+    </string-array>
+    <string name="cl_d11_insight">Pasiruošimas parašyti nereiškia, kad nebijai.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Jis reiškia, kad gali parašyti ir tau nereikia konkretaus atsakymo, kad jaustumeisi gerai.</item>
+        <item>Ryšiui atnaujinti reikia dviejų žmonių, kurie abu laisvi tai pasirinkti.</item>
+    </string-array>
+    <string name="cl_d11_done">11 diena baigta</string>
+    <string name="cl_d11_done_body">Dabar nuoširdžiai žinai, ar esi pasiruošusi parašyti.</string>
+    <string name="cl_d12_title">Viena žinutė. Ir viskas.</string>
+    <string name="cl_d12_sub">Tik jei 1–11 dienos vis dar sako taip</string>
+    <string name="cl_d12_done">12 diena baigta</string>
+    <string name="cl_d12_done_body">Kad ir kaip ši diena susiklostė, tavo dalis atlikta.</string>
+    <string name="cl_d13_title">Nesivyk atsakymo</string>
+    <string name="cl_d13_q1">Kas nutiko?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Atsakė šiltai</item>
+        <item>Atsakė neutraliai</item>
+        <item>Atsakė šaltai</item>
+        <item>Pasakė, kad nenori bendrauti</item>
+        <item>Neatsakė</item>
+    </string-array>
+    <string name="cl_d13_insight">Smegenys norės užuominas paversti atsakymais.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Po išsiskyrimo — ypač po neapibrėžtų santykių — maži ženklai atrodo daug didesni, nei yra iš tikrųjų.</item>
+        <item>Kodėl jis taip ilgai neatsakė? Kodėl ta emoji? Kodėl nieko manęs nepaklausė?</item>
+        <item>Taip smegenys bando išspręsti neapibrėžtumą. Ieškok dėsningumų, o ne užuominų.</item>
+    </string-array>
+    <string name="cl_d13_done">13 diena baigta</string>
+    <string name="cl_d13_done_body">Perskaitei situaciją, o ne vijaisi aiškesnio atsakymo.</string>
+    <string name="cl_d14_title">Pasirink, kas bus toliau</string>
+    <string name="clr_d3_fear_title">Netekties baimė</string>
+    <string name="clr_d3_fear_p1">Tai, kas tave traukia atgal, mažiau panašu į meilę jam ir labiau į baimę, ką reikštų paleisti — vienatvę, pradžią iš naujo ar įsivaizduotos ateities praradimą.</string>
+    <string name="clr_d3_love_title">Emocinis prisirišimas</string>
+    <string name="clr_d3_love_p1">Tavo noras tai susigrąžinti kyla iš tikros meilės ir ryšio — bet prisirišimas stipriausias būna kaip tik tada, kai jam gresia pavojus, tad verta pasitikrinti, ar veikė patys santykiai, o ne tik ryšys.</string>
+    <string name="clr_d3_mixed_title">Meilė ir baimė susipynusios</string>
+    <string name="clr_d3_mixed_p1">Dabar abi traukia maždaug vienodai — tikra meilė jam ir baimė, ką reikštų jo netekti. Artimiausios dienos skirtos jas atskirti.</string>
+    <string name="clr_d5_clear_title">Jo riba aiški.</string>
+    <string name="clr_d5_clear_p1">Dar vienas kreipimasis ryšio neatkurtų. Dabar pagarbus žingsnis — duoti jam erdvės.</string>
+    <string name="clr_d5_open_title">Aiškaus prašymo nebendrauti nėra.</string>
+    <string name="clr_d5_open_p1">Tai nereiškia, kad jau reikia rašyti. Dar turi laiko nuspręsti, ar kontaktas būtų sveikas jums abiem.</string>
+    <string name="clr_d8_strong_title">Aiškūs abipusiškumo ženklai</string>
+    <string name="clr_d8_strong_p1">Tai matyti ne tik žodžiuose, bet ir elgesyje — rašo pirmas, klausinėja, įsitraukia.</string>
+    <string name="clr_d8_low_title">Abipusiškumo kol kas mažai</string>
+    <string name="clr_d8_low_p1">Tai, ką matai dabar, nepanašu į abipusį norą — tai informacija, o ne nuosprendis tau.</string>
+    <string name="clr_d8_mixed_title">Prieštaringi ženklai</string>
+    <string name="clr_d8_mixed_p1">Įsitraukimo yra, bet jis dar per nenuoseklus, kad būtų galima skaityti kaip aiškų abipusiškumą.</string>
+    <string name="clr_d9_pressure_title">Gali būti, kad tikiesi žinute pakeisti jo sprendimą.</string>
+    <string name="clr_d9_pressure_p1">Verta tai pastebėti prieš ką nors rašant — žinutė, skirta perkalbėti, gavėjui retai atrodo saugi.</string>
+    <string name="clr_d9_connection_title">Ieškai ryšio.</string>
+    <string name="clr_d9_connection_p1">Tai sveikesnė vieta kreiptis nei dauguma kitų.</string>
+    <string name="clr_d9_reassurance_title">Gali būti, kad vis dar ieškai nuraminimo.</string>
+    <string name="clr_d9_reassurance_p1">Po išsiskyrimo tai normalu — tik būk sau sąžininga dėl to, ko iš tikrųjų dabar reikia.</string>
+    <string name="clr_d11_ready_title">Galbūt jau gali vieną kartą pagarbiai kreiptis.</string>
+    <string name="clr_d11_ready_p1">Būti pasiruošusiai nereiškia nebijoti — tai reiškia, kad gali parašyti ir tau nereikia konkretaus atsakymo, kad jaustumeisi gerai.</string>
+    <string name="clr_d11_notready_title">Rašyti dar ne laikas.</string>
+    <string name="clr_d11_notready_boundary">Jis paprašė erdvės arba tave užblokavo — tai aiškus ženklas, o ne kliūtis, kurią reikia apeiti.</string>
+    <string name="clr_d11_notready_silence">Tyla tau vis dar atrodo kaip kažkas, ką reikia sutvarkyti.</string>
+    <string name="clr_d12_hold_title">Neišsiųsti — irgi pasirinkimas</string>
+    <string name="clr_d12_hold_boundary">Dabar yra aiškus ženklas, kad kontakto nelaukiama. Išsiųsta žinutė būtų ne ryšio atnaujinimas — ji peržengtų jo jau nubrėžtą ribą.</string>
+    <string name="clr_d12_hold_notready">Dar nesi iki galo pasiruošusi bet kokiam atsakymui. Žinutė, išsiųsta anksčiau laiko, paprastai sukelia daugiau nerimo, o ne daugiau aiškumo.</string>
+    <string name="clr_d12_hold_p2">Laukti tinkamo momento nėra vengimas. Žinutė, išsiųsta savo nerimui numalšinti, kitam žmogui retai atrodo rami.</string>
+    <string name="clr_d12_send_title">Viena žinutė. Ir viskas.</string>
+    <string name="clr_d12_send_p1">Išsiųsk vieną žinutę. Iškart po to neskambink. Nesiųsk dar vieno paaiškinimo. Neklausk, kodėl neatsako. Palik jam erdvės apsispręsti.</string>
+    <string name="clr_d12_msg_apology">Labas, [Vardas]. Pagalvojau apie tai, kas nutiko, ir suprantu, kad tave įskaudinau. Atsakymo nesitikiu ir spausti nenoriu. Tiesiog norėjau nuoširdžiai atsiprašyti ir prisiimti atsakomybę už savo dalį.</string>
+    <string name="clr_d12_msg_they_first">Labas. Ačiū, kad parašei. Smagu tave girdėti. Aš irgi turėjau laiko pagalvoti ir mielai ramiai pasikalbėčiau — be spaudimo ir be skubėjimo.</string>
+    <string name="clr_d12_msg_default">Labas, [Vardas]. Skyriau laiko pagalvoti apie tai, kas nutiko, ir apie savo dalį. Nenoriu tavęs spausti ar perkalbėti. Jei kada norėtum pasikalbėti, aš irgi norėčiau. Jei ne — suprantu ir tai gerbsiu.</string>
+    <string name="clr_d12_send_p3">Išsiųsti žinutę reiškia atsisakyti kontrolės dėl to, kas bus toliau. Tavo dalis baigiasi tada, kai žinutė išsiųsta.</string>
+    <string name="clr_d13_warm_title">Jis įsitraukia į ryšį.</string>
+    <string name="clr_d13_warm_p1">Neskubėk iškart kalbėti apie santykius.</string>
+    <string name="clr_d13_neutral_title">Atsakė, bet jo ketinimai vis dar neaiškūs.</string>
+    <string name="clr_d13_neutral_p1">Laikykis jo tempo, o ne bandyk kurti daugiau artumo.</string>
+    <string name="clr_d13_cold_title">Jo atsakymas rodo, kad jam reikia daugiau atstumo.</string>
+    <string name="clr_d13_cold_p1">Nebandyk šalto atsakymo paversti šiltu.</string>
+    <string name="clr_d13_no_title">Jis davė tau aiškų atsakymą.</string>
+    <string name="clr_d13_no_p1">Kitas žingsnis — jį gerbti.</string>
+    <string name="clr_d13_silence_title">Tyla irgi yra informacija.</string>
+    <string name="clr_d13_silence_p1">Nesiųsk dar vienos žinutės, kad išpeštum aiškumą.</string>
+    <string name="clr_d14_warm_title">Neskubėk</string>
+    <string name="clr_d14_warm_p1">Abipusio noro ženklų yra. Neskubėk grįžti į senus santykius. Leiskite abu veiksmais parodyti, ar gali užaugti kažkas sveikesnio.</string>
+    <string name="clr_d14_warm_cta">Tęsti atsargiai</string>
+    <string name="clr_d14_neutral_title">Tegul aiškumą sukuria jo veiksmai</string>
+    <string name="clr_d14_neutral_p1">Ryšys vis dar neaiškus. Laikykis jo tempo ir nespausk iškart kalbėtis apie santykius.</string>
+    <string name="clr_d14_neutral_cta">Duoti laiko</string>
+    <string name="clr_d14_cold_title">Palik erdvės</string>
+    <string name="clr_d14_cold_p1">Jo atsakymas sako, kad dabar prie ryšio atnaujinimo jis nejuda. Įtikinėti jo nereikia.</string>
+    <string name="clr_d14_cold_cta">Atsitraukti</string>
+    <string name="clr_d14_no_title">Gerbk atsakymą</string>
+    <string name="clr_d14_no_p1">Gavai aiškumą, net jei tai ne tas atsakymas, kurio tikėjaisi. Daugiau nerašyk pirma.</string>
+    <string name="clr_d14_no_cta">Eiti pirmyn</string>
+    <string name="clr_d14_silence_title">Nesiųsk antros žinutės</string>
+    <string name="clr_d14_silence_p1">Atsakymo nebuvimas irgi yra informacija. Grįžk prie plano, kurį susidarei 10 dieną, užuot bandžiusi išgauti dar vieną atsakymą.</string>
+    <string name="clr_d14_silence_cta">Mano planas</string>
+    <string-array name="je_triggers">
+        <item>Pamačiau jį</item>
+        <item>Jis man parašė</item>
+        <item>Pasijutau vieniša</item>
+        <item>Patikrinau jo profilį</item>
+        <item>Kažkas kita</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Vienatvė</item>
+        <item>Nerimas</item>
+        <item>Liūdesys</item>
+        <item>Pyktis</item>
+        <item>Viltis</item>
+        <item>Sudaužyta širdis</item>
+    </string-array>
+    <string name="je_situation_placeholder">Pamačiau, kad vidurnaktį buvo prisijungęs…</string>
+    <string name="je_thought_placeholder">Jis jau bendrauja su kažkuo nauju.</string>
+    <string name="safety_detail_us_988">Skambink arba rašyk 988 · 24/7 · anglų ir ispanų k.</string>
+    <string name="safety_detail_us_ctl">Rašyk HOME numeriu 741741 · atsako parengtas konsultantas</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · rašyk START numeriu 88788 · jei šalia jo nesijauti saugiai</string>
+    <string name="safety_detail_ca_988">Skambink arba rašyk 988 · 24/7 · anglų ir prancūzų k.</string>
+    <string name="safety_detail_gb_samaritans">Skambink 116 123 · nemokamai, 24/7</string>
+    <string name="safety_detail_gb_shout">Rašyk SHOUT numeriu 85258 · nemokamai, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · nemokamai, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Skambink 116 123 · nemokamai, 24/7</string>
+    <string name="safety_detail_ie_text">Rašyk HELLO numeriu 50808 · nemokamai, 24/7</string>
+    <string name="safety_detail_au_lifeline">Skambink 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · smurtas artimoje aplinkoje, šeimoje ir seksualinis smurtas</string>
+    <string name="safety_detail_nz_1737">Skambink arba rašyk 1737 · nemokamai, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · nemokamai, 24/7</string>
+    <string name="md_coach">Treneris</string>
+    <string name="md_coach_body">Trenerio atmintis ateina tik iš to, kas išvardyta aukščiau. Niekas neparduodama. Atsakymus rašo mūsų DI tiekėjai, kurie tavo žodžių nenaudoja savo modeliams mokyti.</string>
+    <string name="md_how_ai_works">Kaip veikia DI ›</string>
+    <string name="md_actions">Veiksmai</string>
+    <string name="md_export">Eksportuoti viską</string>
+    <string name="md_export_sub">Skaitomas failas, per kelias minutes į tavo el. paštą</string>
+    <string name="md_delete_all">Ištrinti visus mano duomenis</string>
+    <string name="md_delete_all_sub">Ir paskyrą. Paklausia du kartus. Negrįžtama.</string>
+    <string name="md_privacy">Privatumo politika · atnaujinta %1$s</string>
+    <string name="md_read">Skaityti ›</string>
+    <string name="safety_quick_exit">Greitas išėjimas</string>
+    <string name="safety_h1">Šįvakar tau nereikia to nešti vienai.</string>
+    <string name="safety_lede">Lovence yra savipagalba, ne terapija. Šie žmonės tikri, nemokami ir budrūs.</string>
+    <string name="safety_right_now">Dabar pat · %1$s</string>
+    <string name="safety_text">Rašyk</string>
+    <string name="safety_call">Skambink</string>
+    <string name="safety_danger">Jei tau gresia tiesioginis pavojus, skambink %1$s.</string>
+    <string name="safety_danger_local">Jei tau gresia tiesioginis pavojus, skambink vietiniam pagalbos numeriui.</string>
+    <string name="safety_right_now_anywhere">Dabar pat</string>
+    <string name="safety_directory">Rask pagalbos liniją</string>
+    <string name="safety_directory_sub">Pasaulinis nemokamų, konfidencialių linijų katalogas · findahelpline.com</string>
+    <string name="safety_open">Atidaryti</string>
+    <string name="safety_choose_country">Pasirink šalį</string>
+    <string name="safety_other_country">Kažkur kitur</string>
+    <string name="safety_friend_draft">Labas — šis vakaras sunkus. Gal galėtum man paskambinti ar parašyti, kai galėsi?</string>
+    <string name="safety_change_country">Ne čia? Pakeisk šalį ›</string>
+    <string name="safety_someone">Kažkas, kas tave pažįsta</string>
+    <string name="safety_text_friend">Parašyk draugei</string>
+    <string name="safety_text_friend_sub">Paruošime vieną nuoširdžią eilutę — tu ją siunti arba ne</string>
+    <string name="safety_therapist">Rask terapeutą</string>
+    <string name="safety_therapist_sub">Katalogai, lanksčios kainos galimybės</string>
+    <string name="safety_breathe">Pakvėpuok su manimi minutę</string>
+    <string name="journal_h1">Suteik savo mintims erdvės.</string>
+    <string name="journal_lede">Situacija → mintis → jausmas → perfrazavimas. Maždaug trys minutės, ir tai įsimena.</string>
+    <string name="journal_lede_empty">Situacija → mintis → jausmas → perfrazavimas. Maždaug trys minutės.</string>
+    <string name="journal_whats_on_mind">Kas tau dabar galvoje?</string>
+    <string name="journal_new_entry">Naujas įrašas</string>
+    <string name="journal_coach_note">Treneris susies tai su tuo, ką rašei anksčiau — niekas neišeina iš tavo paskyros.</string>
+    <string name="journal_this_week">Šią savaitę</string>
+    <string name="journal_n_entries">Įrašų: %1$d</string>
+    <string name="journal_entries">Įrašai</string>
+    <string name="journal_all_n">Visi %1$d ›</string>
+    <string name="journal_thought_label">Mintis:</string>
+    <string name="journal_reframe_label">Perfrazavimas:</string>
+    <string name="journal_empty_h">Čia dar nieko nėra — būtent tai ir yra esmė.</string>
+    <string name="journal_empty_sub">Pirmas įrašas paprastai būna garsiausia vakaro mintis. Modeliai išryškėja po trijų ar keturių.</string>
+    <string name="journal_private_lead">Pagal numatymą privatu.</string>
+    <string name="journal_private_body">Įrašai lieka tavo paskyroje; treneris juos skaito tik tam, kad atspindėtų. Ištrink bet ką, bet kada, skiltyje Mano duomenys.</string>
+    <string name="journal_write_first">Parašyk pirmąjį</string>
+    <string name="journal_not_now_breathe">Ne dabar — tiesiog pakvėpuok</string>
+    <string name="je_step1">1 · Situacija</string>
+    <string name="je_step2">2 · Mintis</string>
+    <string name="je_step3">3 · Jausmas</string>
+    <string name="je_step4">4 · Perfrazavimas</string>
+    <string name="je_step5">5 · Apmąstymas</string>
+    <string name="je_saved">Išsaugota</string>
+    <string name="je_t1">Kas atsitiko?</string>
+    <string name="je_t2">Kas perbėgo per galvą?</string>
+    <string name="je_t3">Koks buvo jausmas?</string>
+    <string name="je_t4">Pažvelkime į tą mintį dar kartą.</string>
+    <string name="je_t5">Kažkas, ko galbūt nepastebėjai.</string>
+    <string name="je_t6">Pasilikta.</string>
+    <string name="je_s1">Vienos eilutės pakanka.</string>
+    <string name="je_s2">Pirma mintis, neredaguota. Jai nebūtina būti teisingai.</string>
+    <string name="je_s3">Pasirink, kas tinka. Stiprumą nustatyk slankikliu.</string>
+    <string name="je_s4">Treneris įvardija modelį. Tu parašai tikresnę versiją.</string>
+    <string name="je_s6">Įrašas 24. Rasi jį skiltyje Įrašai bet kada.</string>
+    <string name="je_or_your_words">Arba savais žodžiais</string>
+    <string name="je_consent_lead">Lieka tavo paskyroje.</string>
+    <string name="je_consent_body">Treneris tai skaito, kad atspindėtų — su niekuo nieko nesidalijama, ir kiekvieną įrašą gali ištrinti skiltyje Mano duomenys.</string>
+    <string name="je_raw_hint">Žalia versija padeda labiau nei mandagi.</string>
+    <string name="je_how_strong">Kaip stipriai, dabar pat</string>
+    <string name="je_barely">vos</string>
+    <string name="je_n_of_10">%1$d iš 10</string>
+    <string name="je_all_of_me">visa aš</string>
+    <string name="je_truer_version">Tikresnė, švelnesnė versija</string>
+    <string name="je_starter_hint">Pradžia iš tavo pačios perfrazavimo %1$s. Laisvai redaguok.</string>
+    <string name="je_feeling_now">Jausmas dabar: %1$s · %2$d iš 10 (buvo %3$d)</string>
+    <string name="je_scope">Savipagalba, ne terapija. Jei šis vakaras sunkesnis už tai — pasikalbėk su žmogumi.</string>
+    <string name="je_breathe_minute">Pakvėpuok minutę</string>
+    <string name="je_breathe_minute_sub">Prieš padėdama telefoną</string>
+    <string name="je_log_urge">Pažymėk tai kaip sulaikytą impulsą</string>
+    <string name="je_log_urge_sub">Skaičiuojasi tavo naudai, niekada prieš tave</string>
+    <string name="je_save_reframe">Išsaugoti perfrazavimą</string>
+    <string name="je_keep_entry">Pasilikti šį įrašą</string>
+    <string name="je_back_to_journal">Atgal į dienoraštį</string>
+    <string name="je_skip_step">Praleisti šį žingsnį</string>
+    <string name="pt_seg_week">Šią savaitę</string>
+    <string name="pt_seg_month">Mėnuo</string>
+    <string name="pt_seg_since">Nuo %1$s</string>
+    <string name="pt_h1">%1$s, paprastais žodžiais.</string>
+    <string name="pt_lede">Sudėta šiame įrenginyje iš tavo pasitikrinimų, dienoraščio, SOS ir Be kontakto žurnalo. Niekas čia nėra pažymys.</string>
+    <string name="pt_lead_up">Ramesnė atkarpa, nei atrodė.</string>
+    <string name="pt_lead_down">Sunkesnė atkarpa — ir tu vis tiek grįždavai.</string>
+    <string name="pt_lead_even">Laikaisi gana stabiliai.</string>
+    <string name="pt_lead_unknown">Pirmas žvilgsnis į tavo modelius.</string>
+    <string name="pt_lead_empty">Skaityti dar nedaug ko yra.</string>
+    <string name="pt_story_sos_one">Viena SOS akimirka, ir tu ją atlaikei.</string>
+    <string name="pt_story_sos">SOS akimirkų: %1$d, kiekvieną atlaikei.</string>
+    <string name="pt_story_sos_late">SOS akimirkų: %1$d, dauguma po 22 val. — ir kiekvieną atlaikei.</string>
+    <string name="pt_story_letter_one">Vienas laiškas parašytas ir pasiliktas, neišsiųstas.</string>
+    <string name="pt_story_letters">Laiškų parašyta ir pasilikta, neišsiųsta: %1$d.</string>
+    <string name="pt_story_mood_up">Nuotaika pakilo link pabaigos.</string>
+    <string name="pt_story_mood_down">Nuotaika krito link pabaigos.</string>
+    <string name="pt_story_mood_even">Nuotaika išliko gana tolygi.</string>
+    <string name="pt_story_thought">%1$s sugrįžo %2$d kartus.</string>
+    <string name="pt_story_eased">Kiekvieną kartą po perfrazavimo palengvėdavo.</string>
+    <string name="pt_story_empty">Pasitikrink Pradžioje arba parašyk dienoraščio įrašą, ir tai užsipildys tavo pačios žodžiais bei skaičiais.</string>
+    <string name="pt_when_it_hits">Kada tai užklumpa</string>
+    <string name="pt_sos_journal_by_hour">SOS + dienoraštis, pagal valandas</string>
+    <string name="pt_quiet_legend">Tylos valandos %1$s–%2$s</string>
+    <string name="pt_peak">Dauguma akimirkų patenka tarp %1$s.</string>
+    <string name="pt_when_few">Kol kas tik kelios akimirkos — vaizdas ryškėja, kai jų daugiau.</string>
+    <string name="pt_how_heart_felt">Kaip jautėsi tavo širdis</string>
+    <string name="pt_checkins">%1$d iš %2$d dienų</string>
+    <string name="pt_mood_empty">Šioje atkarpoje dar nėra pasitikrinimų.</string>
+    <string name="pt_thoughts_back">Mintys, kurios sugrįžo</string>
+    <string name="pt_journal_link">Dienoraštis ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">kiekvieną kartą palengvėdavo</string>
+    <string name="pt_space_kept">Išlaikyta erdvė</string>
+    <string name="pt_nocontact_link">Be kontakto ›</string>
+    <string name="pt_contact_free">be kontakto</string>
+    <string name="pt_urges_held">sulaikyti impulsai</string>
+    <string name="pt_letters_kept">laiškai pasilikti, neišsiųsti</string>
+    <string name="pt_one_thing">Vienas dalykas, kurį pabandyti toliau</string>
+    <string name="pt_try_breathe">Dauguma akimirkų ateina apie %1$s. Pabandyk minutę kvėpavimo %2$s — prieš piką, o ne jo metu.</string>
+    <string name="pt_try_journal">Kitą kartą, kai %1$s pasirodys, užsirašyk ją prieš atsakydama.</string>
+    <string name="pt_try_checkin">Pasitikrink Pradžioje kartą per dieną. Ataskaita tampa tikslesnė su kiekviena pažymėta diena.</string>
+    <string name="pt_breathe_now">Kvėpuok dabar</string>
+    <string name="pt_new_entry">Naujas įrašas</string>
+    <string name="pt_check_in">Pasitikrinti</string>
+    <string name="pt_not_now">Ne dabar</string>
+    <string name="pt_keep_week">Gerai, palauks kito karto.</string>
+    <string name="pt_undo">Anuliuoti</string>
+    <string name="pt_closing">Pasitikrinai %1$d iš %2$d dienų. Tai reiškia daugiau nei bet koks skaičius čia.</string>
+    <string name="pt_closing_hard">Pasitikrinai %1$d iš %2$d dienų, įskaitant sunkias. Tai reiškia daugiau nei bet koks skaičius čia.</string>
+    <string name="pt_closing_none">Tai, kad grįžai į tai pažiūrėti, irgi skaičiuojasi.</string>
+    <string name="pt_signature">— tavo treneris</string>
+    <string name="pt_scope">Plus dalis · savipagalba, ne terapija.</string>
+    <string name="cs_title">Prieš pradedant</string>
+    <string name="cs_eyebrow">Aiškumo planas · 14 dienų</string>
+    <string name="cs_h1">Pirmiausia viena nuoširdi minutė.</string>
+    <string name="cs_lede">Galvoti apie santykių atkūrimą leidžiama. Bet kai kurių santykių persvarstyti nederėtų, ir verčiau paklausiame dabar, nei kurtume planą apie tokį.</string>
+    <string name="cs_question">Ar tuose santykiuose nutiko kas nors iš šito — kad ir vieną kartą?</string>
+    <string name="cs_i1">Jis mušė, spyrė, stūmė arba fiziškai skaudino</string>
+    <string name="cs_i2">Jis spaudė arba vertė mane lytiškai santykiauti</string>
+    <string name="cs_i3">Jis dažnai įžeidinėjo, žemino arba menkino</string>
+    <string name="cs_i4">Aš bijojau jo arba to, ką jis padarys</string>
+    <string name="cs_i5">Jis kontroliavo mano pinigus, telefoną arba su kuo matausi</string>
+    <string name="cs_i6">Jis grasino pakenkti man, sau arba kam nors, kas man brangus</string>
+    <string name="cs_unsure">Nesu tikra</string>
+    <string name="cs_none">Nieko iš šito</string>
+    <string name="cs_warn_h">Tada šis planas nėra tinkamas įrankis.</string>
+    <string name="cs_warn_unsure">Jei nesi tikra, pirmiausia apie tai pasikalbėk.</string>
+    <string name="cs_warn_body">Tai, ką aprašai, yra smurtas, ir aiškumo dėl grįžimo programėlė padėti neturėtų. Žmonės, kurie tai gerai išmano, gali — nemokamai, šįvakar ir tavęs nesmerkdami.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Gresia pavojus dabar pat? Skambink %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Rask nemokamą, konfidencialią liniją netoliese adresu findahelpline.com. Gresia pavojus dabar pat? Skambink vietiniam pagalbos numeriui.</string>
+    <string name="cs_scope">Šio žingsnio praleisti negalima, ir mes jo klausiame kaskart pradedant planą. Tavo atsakymas nesaugomas.</string>
+    <string name="cs_continue">Tęsti prie klausimų</string>
+    <string name="cs_answer_to_continue">Atsakyk aukščiau, kad tęstum</string>
+    <string name="cq_eyebrow">Aiškumas · prieš planą</string>
+    <string name="cq_free_placeholder">Pavyzdžiui: kalbėtis nesipykstant, atkurti pasitikėjimą, gerbti ribas…</string>
+    <string name="cq_free_hint">Pagalvok, kas turėtų būti kitaip — ne ko norėtum, kad įvyktų.</string>
+    <string name="cq_see_result">Pažiūrėti, ką tai sako</string>
+    <string name="cr_what_you_told">Ką mums pasakei</string>
+    <string name="cr_your_focus">Tavo akcentas</string>
+    <string name="cr_possible_h">Verta panagrinėti — lėtai.</string>
+    <string name="cr_possible_lede">Priežastis pažiūrėti, ne priežastis skubėti.</string>
+    <string name="cr_possible_focus">Ar jūs abu pasiryžę spręsti tai, kas tai sukėlė — o ne ar vis dar vienas kito ilgitės.</string>
+    <string name="cr_notyet_h">Dar ne. Pirmiausia atstumas.</string>
+    <string name="cr_notyet_lede">Santykių atkūrimas iš čia paprastai reiškia daugiau skausmo, ne daugiau aiškumo.</string>
+    <string name="cr_notyet_focus">30 dienų erdvės, po vieną mažą užduotį kas vakarą. Tada apsispręsk šviesesne galva.</string>
+    <string name="cr_notyet_comfort">Gali tai pakartoti po 30 dienų. Atsakymai gali atrodyti kitaip.</string>
+    <string name="cr_boundary_h">Jis paprašė erdvės. Tai yra atsakymas.</string>
+    <string name="cr_boundary_lede">Patikėti juo yra maloniausias žingsnis — jam ir tau. Šis planas negali padėti pakeisti jo nuomonės, ir neturėtų to bandyti.</string>
+    <string name="cr_boundary_focus">Erdvė tau, ne strategija jam. Po vieną mažą užduotį kas vakarą.</string>
+    <string name="cr_boundary_comfort">Tai, kad jo pasiilgsti, yra tikra. Su ta dalimi galime padėti, vakaras po vakaro.</string>
+    <string name="cr_scope_possible">Tai ne pranašystė, ką jis padarys. Savipagalba, ne terapija.</string>
+    <string name="cr_scope_other">Tau nereikia apsispręsti dabar pat. Savipagalba, ne terapija.</string>
+    <string name="cr_build_plan">Sudaryk mano 14 dienų aiškumo planą</string>
+    <string name="cr_sit_with_this">Pirmiausia leisk tam nusėsti</string>
+    <string name="cr_start_nocontact">Pradėti nuo Be kontakto</string>
+    <string name="cr_text_anyway">Vis tiek noriu jam parašyti → SOS</string>
+    <string name="cp_h1">Išsiaiškink, ko iš tikrųjų nori — prieš rašydama.</string>
+    <string name="cp_lede">14 dienų, po vieną užduotį per dieną. Ne planas jį susigrąžinti. Planas apsispręsti šviesia galva. Abu atsakymai geri.</string>
+    <string name="cp_how_it_works">Kaip tai veikia</string>
+    <string name="cp_day12_rule">12 diena = daugiausia viena žinutė</string>
+    <string name="cp_the_14_days">Tos 14 dienų</string>
+    <string name="cp_scope">Kiekviena diena dera su Be kontakto skaitikliu. Rodoma, nes tavo tikslas yra „aiškumas“; atstumo įrankiai lieka per vieną palietimą SOS. Savipagalba, ne terapija.</string>
+    <string name="cp_start_day1">Pradėti 1 dieną</string>
+    <string name="cd_keep_for_day14">Pasilik tai 14 dienai</string>
+    <string name="cd_tonight_want">Ko šįvakar nori labiausiai?</string>
+    <string name="cd_one_line">Viena eilute. Perskaitysi ją dar kartą 14 dieną.</string>
+    <string name="cd_done_tonight">Šiam vakarui atlikta</string>
+    <string name="cd_sort_n">Surūšiuok prisiminimus (%1$d)</string>
+    <string name="cd_n_left">liko %1$d</string>
+    <string name="cd_i_miss_this">Šito pasiilgstu</string>
+    <string name="cd_this_hurt">Tai skaudino</string>
+    <string name="cd_what_you_sorted">Ką surūšiavai</string>
+    <string name="cd_sorted_note">Tai, kad ko nors pasiilgsti, automatiškai nereiškia, kad tai veikė.</string>
+    <string name="cd_what_i_miss">Ko pasiilgstu</string>
+    <string name="cd_what_hurt">Kas skaudino</string>
+    <string name="cd_sort_hint">Dažni pradžiai. Palieskite surūšiuotą, kad grąžintum atgal.</string>
+    <string name="cd_keep_unsent">Palik neišsiųstą</string>
+    <string name="cd_release_hint">Išsaugota su tavo neišsiųstais laiškais iš SOS. Perskaityti gali tik tu.</string>
+    <string name="cd_never_sent_lead">Niekada neišsiųsta, niekada nepasidalinta.</string>
+    <string name="cd_never_sent_body">Ištrink bet kada skiltyje Mano duomenys.</string>
+    <string name="cd_what_happened">Kas atsitiko</string>
+    <string name="cd_instead_of">Vietoj</string>
+    <string name="cd_next_time">Kitą kartą aš</string>
+    <string name="cd_keep_see_choices">Pasilikti · peržiūrėti mano pasirinkimus</string>
+    <string name="cd_on_day1_you_wrote">1 dieną parašei</string>
+    <string name="cd_example_note">Pavyzdys — tikrą 14 dieną čia bus tavo pačios eilutė.</string>
+    <string name="cd_dear_day1">Brangioji aš iš pirmos dienos,</string>
+    <string name="cd_start_anywhere">Pradėk nuo bet kur.</string>
+    <string name="cd_next_choose">Toliau pasirinksi: viena rami žinutė, daugiau erdvės ar užbaigimas — su plano užrašais šalia.</string>
+    <string name="explore_open_clarity">Atidaryti aiškumo planą (prototipas) ›</string>
+    <string name="nocontact_start_h1">Pasiimk erdvės, su parama.</string>
+    <string name="nocontact_start_lede">Skaičiuojame dienas, kai išlaikei savo erdvę — kaupiamai. Suklupimas pažymimas, o ne baudžiamas.</string>
+    <string name="nocontact_start_counter_sub">Tavo pirma diena be kontakto prasideda šįvakar.</string>
+    <string name="nocontact_from_onboarding">iš pradinių klausimų</string>
+    <string name="nocontact_profile_hint">Pažymėta kaip impulsas</string>
+    <string name="nocontact_start_tonight">Pradėti skaičiuoti šįvakar</string>
+    <string-array name="contact_rule_names">
+        <item>Žinutės</item>
+        <item>Skambučiai</item>
+        <item>Susitikimai</item>
+        <item>Reagavimas į jo įrašus</item>
+        <item>Jo profilio žiūrėjimas</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Pirmas žingsnis</item>
+        <item>Stiprybės savaitė</item>
+        <item>Įsibėgėju</item>
+        <item>Mėnesio riba</item>
+        <item>Emocinė pusiausvyra</item>
+        <item>Vidinis augimas</item>
+        <item>Naujas skyrius</item>
+        <item>Stipresnė nei anksčiau</item>
+        <item>Visiškai susigrąžinta</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d iš paskutinių 30 dienų · pasiimk erdvės, su parama</string>
+    <string name="milestone_recap_counts">Sulaikytų impulsų: %1$d, suklupimų: %2$d — ir tu vis grįždavai. Būtent tai ir skaičiuojasi.</string>
+    <string name="journal_week_quiet">Kol kas tyli savaitė. Pirmas įrašas paprastai būna garsiausia vakaro mintis.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Šią savaitę modelis pasirodė vieną kartą — %2$s — ir užrašei teisingesnę versiją. Taip ir prasideda.</item>
+        <item quantity="few">Šią savaitę tas pats modelis pasirodė %1$d kartus — %2$s. Kiekvieną kartą užrašei teisingesnę versiją. Jis tampa tavo.</item>
+        <item quantity="many">Šią savaitę tas pats modelis pasirodė %1$d karto — %2$s. Kiekvieną kartą užrašei teisingesnę versiją. Jis tampa tavo.</item>
+        <item quantity="other">Šią savaitę tas pats modelis pasirodė %1$d kartų — %2$s. Kiekvieną kartą užrašei teisingesnę versiją. Jis tampa tavo.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× šią savaitę</string>
+    <string name="je_distortion_explainer">„%1$s“ yra spėjimas apie tai, kas vyksta jo pusėje. Tai, ką iš tikrųjų žinai, yra mažiau — likusį užpildei pati.</string>
+    <string name="je_reflection_with_past">%2$s šią savaitę iškilo %1$d kartus — ir kaskart per kelias eilutes pati save nuo to atkalbėjai. Paskutinį kartą rašei:</string>
+    <string name="je_reflection_close">Tai ne sutapimas. Tai formuojasi įgūdis.</string>
+    <string name="je_reflection_first">Pirmą kartą čia įvardijai %1$s. Įvardinti tai yra didžioji darbo dalis; kitą kartą perfrazavimas ateis greičiau.</string>
+    <string name="je_waiting_situation">Pasirink arba parašyk, kas atsitiko</string>
+    <string name="je_waiting_thought">Parašyk mintį, kad tęstum</string>
+    <string name="md_export_sub_local">Skaitomas tekstas, kurį gali išsaugoti ar nusiųsti bet kur</string>
+    <string name="md_confirm1_title">Ištrinti viską?</string>
+    <string name="md_confirm1_body">Dienoraščio įrašų: %1$d, neišsiųstų laiškų: %2$d, priežasčių: %3$d, tavo Be kontakto skaičius ir tavo nustatymai. Tai negrįžtama.</string>
+    <string name="md_confirm1_cta">Taip, ištrink viską</string>
+    <string name="md_confirm2_title">Paskutinis patikrinimas.</string>
+    <string name="md_confirm2_body">Dings viskas, įskaitant %2$d laiškus, kuriuos galėjai perskaityti tik tu. Jei nori, gali pradėti iš naujo šįvakar.</string>
+    <string name="md_confirm2_cta">Ištrink, esu tikra</string>
+    <string name="md_keep_my_data">Palikti mano duomenis</string>
+    <string name="profile_patterns_none">Šią savaitę pasitikrinimų dar nėra. Pirmas yra Pradžioje — vienas palietimas.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Vienas pasitikrinimas šią savaitę. Modelius treneris skaito tik po trijų ar keturių.</item>
+        <item quantity="few">%1$d pasitikrinimai šią savaitę. Ką treneris juose perskaito, ateis su savaitės ataskaita.</item>
+        <item quantity="many">%1$d pasitikrinimo šią savaitę. Ką treneris juose perskaito, ateis su savaitės ataskaita.</item>
+        <item quantity="other">%1$d pasitikrinimų šią savaitę. Ką treneris juose perskaito, ateis su savaitės ataskaita.</item>
+    </plurals>
+    <string name="programs_lede_empty">Pasirink vieną programą. Pradžia parodys jos šio vakaro užduotį; pradedama čia.</string>
+    <string name="programs_empty_sub">Nė viena programa neveikia. Pradžiai visiškai pakanka vienos.</string>
+    <string name="programs_for_stage">Etapui %1$s</string>
+    <string name="programs_recommended">Rekomenduojama</string>
+    <string name="programs_day1_tonight">Šįvakar 1 diena.</string>
+    <string name="programs_start_30">Pradėti 30 dienų planą</string>
+    <string name="programs_next_step">Kitas žingsnis</string>
+    <string name="programs_next_prefix">Toliau:</string>
+    <string name="programs_steps_done">%1$d iš %2$d žingsnių</string>
+    <string name="programs_day_of">%1$d diena iš %2$d</string>
+    <string name="programs_ends">Baigiasi %1$s</string>
+    <string name="programs_no_rush">Pristabdyta · neskubant</string>
+    <string name="programs_pause">Pristabdyti programą</string>
+    <string name="programs_done_skipped">%1$d atlikta · %2$d praleista</string>
+    <string name="pd_start_plain">Pradėti</string>
+    <string name="pd_done_tonight">Šiam vakarui atlikta</string>
+    <string name="pd_do_it_anyway">Vis tiek padaryk</string>
+    <string name="course_n_done">%1$d iš %2$d atlikta</string>
+    <string name="course_finished">Baigta · atgal į programas</string>
+    <string name="cl_taken_line">Kiekvienas kursas, kurio bent vieną žingsnį atvėrei. Tęsk ten, kur baigei.</string>
+    <string name="cl_saved_line">Palikta ramesniam vakarui. Niekas nebaigia galioti.</string>
+    <string name="cl_taken_empty_h">Dar nepradėtas nė vienas kursas.</string>
+    <string name="cl_taken_empty_line">Kiekvienas yra keli trumpi, poros minučių žingsniai. Pradžiai užtenka vieno.</string>
+    <string name="cl_saved_empty_h">Dar nieko neišsaugota.</string>
+    <string name="cl_saved_empty_line">Palieskite kurso žymelę, kad jis liktų čia vėlesniam laikui.</string>
+    <string name="cl_browse">Peržiūrėti kursus</string>
+    <string name="cl_finished">Baigta</string>
+    <string name="cl_save">Išsaugoti vėliau</string>
+    <string name="cl_unsave">Pašalinti iš išsaugotų</string>
+    <string name="si_nav">Prisijungimas</string>
+    <string name="si_title">Pirkai Lovence internete?</string>
+    <string name="si_note">Siunčiame šešių skaitmenų kodą šiuo adresu. Jis reikalingas tik tavo planui rasti.</string>
+    <string name="si_email_hint">El. paštas</string>
+    <string name="si_code_title">Patikrink paštą.</string>
+    <string name="si_code_sub">Šešių skaitmenų kodą išsiuntėme adresu %1$s</string>
+    <string name="si_code_hint">Laiško nėra? Gali užtrukti minutę — pažiūrėk ir šlamšto aplanką.</string>
+    <string name="si_verify">Patvirtinti</string>
+    <string name="si_resend">Siųsti kodą dar kartą</string>
+    <string name="si_resend_in">Naujas kodas po %1$d s</string>
+    <string name="si_err_code">Kodas nesutampa. Bandyk dar kartą.</string>
+    <string name="si_err_attempts">Per daug bandymų. Paprašyk naujo kodo.</string>
+    <string name="si_err_network">Ryšys nutrūko. Patikrink jį ir bandyk dar kartą.</string>
+    <string name="si_found">Tavo planas grįžo.</string>
+    <string name="si_found_line">El. paštas susietas šiame įrenginyje.</string>
+    <string name="si_no_plan_h">Prisijungei.</string>
+    <string name="si_no_plan_line">Su šiuo el. paštu plano nėra. Lovence ir taip viskas nemokama.</string>
+    <string name="home_no_programs">Nė viena programa neveikia. Pasirink vieną skiltyje Visos programos — vienos pakanka.</string>
+    <string name="home_paused_task">Pristabdyta — tęsk, kada tik norėsi.</string>
+    <string name="home_done_today">Šiandien atlikta</string>
+    <string name="explore_no_programs">Kol kas niekas neveikia. Pasirink vieną skiltyje Visos programos.</string>
+    <string name="ntf_channel_name">Kasdienis priminimas</string>
+    <string name="ntf_channel_desc">Daugiausia vienas per dieną, niekada tylos valandomis.</string>
+    <string name="ntf_push_checkin_title">Kaip šiandien tavo širdžiai?</string>
+    <string name="ntf_push_checkin_body">Vienas palietimas. Nėra serijos, kurią galėtum prarasti.</string>
+    <string name="ntf_push_task_title">Šįvakar · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d diena be kontakto</item>
+        <item quantity="few">%1$d dienos be kontakto</item>
+        <item quantity="many">%1$d dienos be kontakto</item>
+        <item quantity="other">%1$d dienų be kontakto</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Kaupiamai. Niekas nebuvo atstatyta į nulį.</string>
+    <string name="ntf_push_coach_title">Tavo savaitė modeliuose</string>
+    <string name="ntf_push_coach_body">Trys pasitikrinimai ar daugiau — treneris turi tau trumpą pastabą.</string>
+    <string name="legal_privacy">Privatumas</string>
+    <string name="legal_terms">Sąlygos</string>
+    <string name="legal_refund">Grąžinimai</string>
+    <string name="md_privacy_short">Privatumo politika</string>
+    <string name="support_mail_subject">Lovence Android · pagalba</string>
+    <string name="je_coach_reading">Skaitau tavo mintį…</string>
+    <string name="je_starter_coach">Pradžia nuo trenerio. Laisvai redaguok — tavo žodžiai svarbesni.</string>
+    <string name="pd_takeaways">Ką pasiimti</string>
+    <string name="pd_mission">Šio vakaro misija</string>
+    <string name="cdf_continue">Tęsti</string>
+    <string name="cdf_done_tonight">Šiam vakarui atlikta</string>
+    <string name="cdf_insight">Pauzė įžvalgai</string>
+    <string name="cdf_pick_up_to">Pasirink iki %1$d.</string>
+    <string name="cdf_mood_title">Kaip šiandien jautiesi dėl išsiskyrimo?</string>
+    <string name="cdf_mood_line">Vienas palietimas. Tai prisijungs prie tavo pasitikrinimų.</string>
+    <string name="cdf_compare_title">Palygink save.</string>
+    <string name="cdf_compare_day1">1 dieną jaučiausi</string>
+    <string name="cdf_compare_today">%1$d dieną jaučiuosi</string>
+    <string name="cdf_no_mood_yet">Dar nėra užfiksuoto pasitikrinimo.</string>
+    <string name="cdf_seconds_left">%1$d s · pabūk su tuo</string>
+    <string name="cdf_timer_done">Tu pabuvai su tuo.</string>
+    <string name="cdf_changes_title">Ką padarytum kitaip?</string>
+    <string name="cdf_changes_line">Užbaik sakinius veiksmais, kurie priklauso nuo tavęs. Vieno pakanka.</string>
+    <string name="cdf_when">Kai…</string>
+    <string name="cdf_when_placeholder">jis neatsako visą dieną</string>
+    <string name="cdf_will">aš…</string>
+    <string name="cdf_will_placeholder">palauksiu ir nesiųsiu antros žinutės</string>
+    <string name="cdf_save_changes">Išsaugoti mano pakeitimus</string>
+    <string name="cdf_my_changes">Mano pakeitimai</string>
+    <string name="cp_finished">Atgal į planą</string>
+    <string name="cp_continue_day">Tęsti · %1$d diena</string>
+    <string name="ob_continue">Tęsti</string>
+    <string name="ob_see_result">Pažiūrėti, kur esu</string>
+    <string name="ob_your_goal">Tavo tikslas</string>
+    <string name="ob_eyebrow_feeling">Dabar pat</string>
+    <string name="ob_eyebrow_loop">Ratas</string>
+    <string name="ob_eyebrow_goal">Tavo tikslas</string>
+    <string name="ob_eyebrow_time">Laikas</string>
+    <string name="ob_eyebrow_nocontact">Be kontakto</string>
+    <string name="ob_eyebrow_quiet">Tylos valandos</string>
+    <string name="ob_feeling_title">Kaip jautiesi dabar pat?</string>
+    <string name="ob_feeling_line">Neteisingų atsakymų nėra. Tai tik nulems, nuo ko pradėsime.</string>
+    <string name="ob_feeling_cant_accept">Vis dar negaliu priimti, kad baigta</string>
+    <string name="ob_feeling_miss_them">Pasiilgstu jo kasdien</string>
+    <string name="ob_feeling_moving_on">Bandau eiti toliau</string>
+    <string name="ob_feeling_better">Jaučiuosi šiek tiek geriau</string>
+    <string name="ob_feeling_new_chapter">Esu pasiruošusi naujam skyriui</string>
+    <string name="ob_loop_title">Kas sunkų vakarą nutinka dažniausiai?</string>
+    <string name="ob_loop_line">Pasirink viską, kas skamba pažįstamai.</string>
+    <string name="ob_loop_text">Noriu jam parašyti</string>
+    <string name="ob_loop_profile">Tikrinu jo profilį</string>
+    <string name="ob_loop_replay">Vis sukuosi, kas nepavyko</string>
+    <string name="ob_loop_blame">Kaltinu save</string>
+    <string name="ob_loop_hurts">Tiesiog viskas skauda</string>
+    <string name="ob_goal_title">Ko nori iš artimiausių savaičių?</string>
+    <string name="ob_goal_line">Gali tai bet kada pakeisti skiltyje Tu. Tai lemia, ką tau rodome — ir ko ne.</string>
+    <string name="ob_goal_edit_line">Tai lemia, ką tau rodome — ir ko ne.</string>
+    <string name="ob_time_title">Kiek laiko praėjo nuo išsiskyrimo?</string>
+    <string name="ob_time_line">Apytiksliai pakanka.</string>
+    <string name="ob_time_days">Dienos</string>
+    <string name="ob_time_weeks">Kelios savaitės</string>
+    <string name="ob_time_months">Nuo vieno iki trijų mėnesių</string>
+    <string name="ob_time_longer">Ilgiau</string>
+    <string name="ob_rule_title">Kas tau laikoma kontaktu?</string>
+    <string name="ob_rule_line">Tai tavo taisyklė. Vėliau gali ją redaguoti.</string>
+    <string name="ob_hardest_title">Kada sunkiausia?</string>
+    <string name="ob_hardest_line">Tada būsime švelnesni — ir niekada nieko nesiunčiame naktį.</string>
+    <string name="ob_hardest_night">Vėlai naktį</string>
+    <string name="ob_hardest_mornings">Rytais</string>
+    <string name="ob_hardest_weekends">Savaitgaliais</string>
+    <string name="ob_hardest_post">Kai jis ką nors paskelbia</string>
+    <string name="ob_result_from_answers">Iš tavo atsakymų</string>
+    <string name="ob_result_title">Tu esi etape %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, %2$d etapas iš %3$d</string>
+    <string name="ob_result_looks_like">Kaip tai atrodo</string>
+    <string name="ob_obs_night">Sakei, kad vėlyvi vakarai yra sunkiausia valanda.</string>
+    <string name="ob_obs_mornings">Sakei, kad rytai sunkiausi — pirmos minutės po pabudimo.</string>
+    <string name="ob_obs_weekends">Sakei, kad savaitgaliai sunkiausi, kai dienos turi mažiau formos.</string>
+    <string name="ob_obs_post">Sakei, kad sunkiausia, kai jis ką nors paskelbia. Tai trigeris, ne ženklas.</string>
+    <string name="ob_obs_text">Noras jam parašyti yra garsiausias trauka. Norėti nėra tas pats, kas padaryti.</string>
+    <string name="ob_obs_profile">Jo profilio tikrinimas atrodo automatiškas. Tai atlygio ratas, ne silpnumas.</string>
+    <string name="ob_obs_replay">Sukimasis apie tai, kas nepavyko, yra tavo proto paieška atsakymo — ne įrodymas, kad nepavyko tau.</string>
+    <string name="ob_obs_blame">Dabar labai save kaltini. Ta dalis nusipelno švelnesnio balso.</string>
+    <string name="ob_obs_hurts">Kai skauda viskas iš karto — taip ši atkarpa ir jaučiasi. Tokia garsi ji neliks.</string>
+    <string name="ob_obs_stage_feel">Tikslas kol kas mažas: ištverti šį vakarą. Supratimas ateis vėliau.</string>
+    <string name="ob_obs_stage_understand">Tu pradedi matyti modelį. Toliau — pastebėti jį, kai jis pasirodo.</string>
+    <string name="ob_obs_stage_rebuild">Dabar yra vietos atstatyti savo vakarus — po vieną.</string>
+    <string name="ob_obs_stage_grow">Esi pasiruošusi pagalvoti, ko nori toliau — savo sąlygomis.</string>
+    <string name="ob_result_tonight">Vienas dalykas šiam vakarui</string>
+    <string name="ob_result_tonight_line">Visa kita gali palaukti.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Padėk telefoną į kitą kambarį 30 minučių.</string>
+    <string name="ob_task_write">Užrašyk garsiausią mintį vieną kartą Minčių dienoraštyje.</string>
+    <string name="ob_task_breathe">Pakvėpuok minutę prieš miegą.</string>
+    <string name="ob_result_not_therapy">Savipagalba, ne terapija.</string>
+    <string name="ob_result_start">Pradėk nuo šio vakaro</string>
+    <string name="ob_result_skip">Kol kas praleisti</string>
+    <string name="portrait_nav">Būsima meilė</string>
+    <string name="portrait_lead">Meilės, kuri tau tinka, portretas.</string>
+    <string name="portrait_body">Septyni klausimai apie tai, kaip nori, kad su tavimi elgtųsi — ne apie jį.</string>
+    <string name="portrait_duration">Maždaug 3 minutės.</string>
+    <string name="portrait_what_you_get">Parašytas vieno iš keturių mylėjimo būdų portretas ir ko ieškoti. Jokių veidų, jokių prielaidų apie lytį.</string>
+    <string name="portrait_plus_note_b">Nemokamai: antraštė ir pirma pastraipa.</string>
+    <string name="portrait_plus_note">Visas portretas yra Plus dalis.</string>
+    <string name="portrait_scope">Apmąstymo pratimas, ne pranašystė. Savipagalba, ne terapija.</string>
+    <string name="portrait_start">Pradėti klausimus</string>
+    <string name="portrait_step_of">%1$d iš %2$d</string>
+    <string name="portrait_pick_closest">Pasirink artimiausią.</string>
+    <string name="portrait_waiting">Pasirink vieną, kad tęstum</string>
+    <string name="portrait_write">Parašyk mano portretą</string>
+    <string name="portrait_loading_title">Rašau tavo portretą</string>
+    <string name="portrait_loading_sub">Verčiu septynis atsakymus vienu mylėjimo būdu…</string>
+    <string name="portrait_stage1">Suprantu, ko tau reikia</string>
+    <string name="portrait_stage2">Formuoju tavo santykių profilį</string>
+    <string name="portrait_stage3">Ieškau žodžių</string>
+    <string name="portrait_match_type">VIENAS IŠ KETURIŲ MYLĖJIMO BŪDŲ</string>
+    <string name="portrait_sec_qualities">Ko ieškoti</string>
+    <string name="portrait_sec_healthy">Kaip jausis sveika meilė</string>
+    <string name="portrait_sec_red_flags">Ko daugiau niekada nenori</string>
+    <string name="portrait_unlock_cap">Sakėme tai prieš klausimyną. Portretas aukščiau lieka tavo bet kuriuo atveju.</string>
+    <string name="portrait_result_footer">Apmąstymo pratimas, sudarytas iš tavo atsakymų — ne testas, ne pranašystė. Pakartok bet kada.</string>
+    <string name="portrait_finish">Baigti</string>
+    <string name="portrait_share">Dalintis portretu</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Atspindys, ne pranašystė.</string>
+    <string name="palm_body">Delno skaitymas yra sena istorija, ne pranašystė. Mes naudojame tai kaip veidrodį: linijos yra paskatos apmąstyti, kaip tu užmezgi ryšį ir pasitiki.</string>
+    <string name="palm_lines_caption">1 · Širdies linija — kaip myli.\n2 · Proto linija — kaip sprendi.\n3 · Gyvenimo linija — kas tave stabilizuoja.\nPo skaitymo palieskite bet kurią liniją.</string>
+    <string name="palm_consent_b">Prieš įkeldama nuotrauką:</string>
+    <string name="palm_consent">ji naudojama vieną kartą linijoms rasti ir iškart po to ištrinama. Lieka tik parašytas apmąstymas. Jokia trečioji šalis jos nesaugo.</string>
+    <string name="palm_plus_note_b">Nemokamai: ką atspindi kiekviena iš trijų linijų.</string>
+    <string name="palm_plus_note">Kaip jos skaitomos kartu, yra Plus dalis.</string>
+    <string name="palm_start">Supratau — fotografuoti</string>
+    <string name="palm_maybe_later">Gal vėliau</string>
+    <string name="palm_capture_lead">Įdėk vieną delną į rėmelį.</string>
+    <string name="palm_capture_body">Švelni, tolygi šviesa. Jokių šešėlių ant linijų.</string>
+    <string name="palm_capture_hint">Atpalaiduoti pirštai, plokščias delnas</string>
+    <string name="palm_left">Kairysis delnas</string>
+    <string name="palm_right">Dešinysis delnas</string>
+    <string name="palm_either">Bet kuris</string>
+    <string name="palm_take_photo">Fotografuoti</string>
+    <string name="palm_choose_photo">Pasirinkti iš galerijos</string>
+    <string name="palm_used_once">Naudojama vieną kartą linijoms atsekti, tada ištrinama. Lieka tik parašytas apmąstymas.</string>
+    <string name="palm_review_title">Patikrink nuotrauką</string>
+    <string name="palm_review_sub">Įsitikink, kad matomas visas delnas.</string>
+    <string name="palm_use_photo">Naudoti šią nuotrauką</string>
+    <string name="palm_retake">Fotografuoti iš naujo</string>
+    <string name="palm_loading_title">Skaitau tavo linijas…</string>
+    <string name="palm_loading_sub">Tai užtrunka akimirką. Tai atspindys, ne pranašystė.</string>
+    <string name="palm_cancel_delete">Atšaukti — ištrinti nuotrauką</string>
+    <string name="palm_stage_heart">Širdies linija</string>
+    <string name="palm_stage_heart_done">Širdies linija rasta</string>
+    <string name="palm_stage_head">Proto linija</string>
+    <string name="palm_stage_head_sub">Braižau, kaip tu sprendi</string>
+    <string name="palm_stage_life">Gyvenimo linija</string>
+    <string name="palm_stage_deleted">Nuotrauka ištrinta</string>
+    <string name="palm_stage_deleted_sub">Tai įvyksta prieš atsiveriant skaitymui</string>
+    <string name="palm_result_lead">Trys linijos, trys klausimai apie tai, kaip myli.</string>
+    <string name="palm_result_sub">Nuotrauka ištrinta. Palieskite liniją, kad perskaitytum, ką ji atspindi.</string>
+    <string name="palm_line_heart">Širdies linija — kaip myli</string>
+    <string name="palm_line_head">Proto linija — kaip sprendi</string>
+    <string name="palm_line_life">Gyvenimo linija — kas tave stabilizuoja</string>
+    <string name="palm_part_of_plus">Plus dalis</string>
+    <string name="palm_plus_together">Kaip tos trys linijos kalbasi tarpusavyje</string>
+    <string name="palm_plus_question">Vienas klausimas šiai savaitei</string>
+    <string name="palm_unlock">Atrakink su 3 nemokamomis dienomis</string>
+    <string name="palm_unlock_cap">Sakėme tai prieš nuotrauką. Linijų skaitymai aukščiau lieka tavo bet kuriuo atveju.</string>
+    <string name="palm_scope">Chiromantija yra istorija, ne mokslas. Mes naudojame ją kaip paskatų rinkinį. Savipagalba, ne terapija.</string>
+    <string name="palm_error_refused">Šios nuotraukos perskaityti nepavyko.</string>
+    <string name="palm_error_refused_body">Pabandyk aiškesnę atviro delno nuotrauką. Niekas nebuvo išsaugota.</string>
+    <string name="palm_error_network">Ryšys nutrūko.</string>
+    <string name="palm_error_network_body">Niekas nebuvo išsaugota. Patikrink ryšį ir bandyk dar kartą.</string>
+    <string name="common_try_again">Bandyti dar kartą</string>
+    <string name="fw_title">Rask žodžius</string>
+    <string name="fw_history">Istorija</string>
+    <string name="fw_start_h1">Kam tau reikia žodžių?</string>
+    <string name="fw_start_lede">Vienas atsakymas ir už jo esantys variantai. Suderinta su tavo tikslu — dabar %1$s.</string>
+    <string name="fw_mode_reply">Padėk man atsakyti</string>
+    <string name="fw_mode_reply_sub">Jis parašė. Nepaleisk rato iš naujo.</string>
+    <string name="fw_mode_sayno">Pasakyk ne, maloniai</string>
+    <string name="fw_mode_sayno_sub">Kvietimas arba „gal galim pasikalbėti“.</string>
+    <string name="fw_mode_close">Užbaik pokalbį</string>
+    <string name="fw_mode_close_sub">Užbaik tai, be ginčo, be atvirų durų.</string>
+    <string name="fw_mode_start">Pradėti pokalbį</string>
+    <string name="fw_mode_start_sub">Pirmas parašai tu. Viena žinutė, jokio spaudimo.</string>
+    <string name="fw_tone_title">Kaip nori skambėti</string>
+    <string name="fw_tone_warm">Šiltai</string>
+    <string name="fw_tone_plain">Paprastai</string>
+    <string name="fw_tone_firm">Tvirtai</string>
+    <string name="fw_tone_note">Jokio „flirtiško“, kol tavo tikslas yra atstumas — treneris nerašys masalo.</string>
+    <string name="fw_add_message">Pridėk žinutę</string>
+    <string name="fw_input_h1">Ką jis pasakė?</string>
+    <string name="fw_input_lede">Pokalbio ekrano nuotrauka. Pridėk viską, kas padės atsakymui pataikyti.</string>
+    <string name="fw_add_screenshot">Pridėti ekrano nuotrauką</string>
+    <string name="fw_screenshot_note">Perskaitoma vieną kartą, tada ištrinama</string>
+    <string name="fw_screenshots_added">Pridėta nuotraukų: %1$d · perskaitomos vieną kartą, tada ištrinamos</string>
+    <string name="fw_add_another">Pridėti dar vieną</string>
+    <string name="fw_their_message">Paskutinė jo žinutė tekstu (nebūtina)</string>
+    <string name="fw_their_placeholder">kartais šito pasiilgstu</string>
+    <string name="fw_context">Kontekstas (nebūtina)</string>
+    <string name="fw_context_placeholder">Kas jis, kas vyksta, ko nori pasiekti.</string>
+    <string name="fw_kept_note">Lieka tik tavo užklausa ir atsakymas, Istorijoje.</string>
+    <string name="fw_cta_waiting">Pridėk jo žinutę</string>
+    <string name="fw_cta">Rask žodžius</string>
+    <string name="fw_loading_title">Skaitau žinutę…</string>
+    <string name="fw_loading_sub">Paprastai kelios sekundės. Rašau atsakymus, kurie skamba kaip tu.</string>
+    <string name="fw_error_unreadable">Šios ekrano nuotraukos perskaityti nepavyko.</string>
+    <string name="fw_error_unreadable_body">Pabandyk aiškesnį vaizdą arba aprašyk žinutę tekstu. Niekas nebuvo išsaugota.</string>
+    <string name="fw_error_network">Ryšys nutrūko.</string>
+    <string name="fw_error_network_body">Tavo žinutė ir kontekstas saugūs šiame telefone. Patikrink ryšį ir bandyk dar kartą.</string>
+    <string name="fw_result_h1">Vienas būdas atsakyti · neišsiųsta</string>
+    <string name="fw_result_sub">Iš čia niekas nesiunčiama. Pasirink tai, kas skamba kaip tu.</string>
+    <string name="fw_see_more">Žiūrėti dar %1$d</string>
+    <string name="fw_copy">Kopijuoti atsakymą</string>
+    <string name="fw_copied">Nukopijuota. Įklijuok į savo pokalbį.</string>
+    <string name="fw_dont_reply">Neatsakyti · pažymėti kaip sulaikytą impulsą</string>
+    <string name="fw_history_lede">Ko prašei, ką išsiuntei.</string>
+    <string name="fw_history_sub">Tik užklausos ir atsakymai. Ekrano nuotraukos niekada nebuvo saugomos.</string>
+    <string name="fw_history_empty">Užklausų dar nėra.</string>
+    <string name="fw_history_empty_body">Atsakymas pasirodys čia po pirmos tavo užklausos. Ekrano nuotraukos — niekada.</string>
+    <string name="fw_history_clear">Išvalyti…</string>
+    <string name="fw_history_clear_title">Išvalyti istoriją?</string>
+    <string name="fw_history_clear_body">Tai ištrins iš šio telefono kiekvieną užklausą ir atsakymą.</string>
+    <string name="fw_history_clear_confirm">Išvalyti istoriją</string>
+    <string name="fw_history_keep">Palikti</string>
+    <string name="fw_outcome_copied">Nukopijuota</string>
+    <string name="fw_outcome_not_copied">Nenukopijuota</string>
+    <string name="fw_outcome_no_reply">Neatsakė · pažymėta kaip sulaikytas impulsas</string>
+    <string name="fw_find_something">Rask žodžius kažkam</string>
+    <string name="pt_share_line">Savaitė modelių, išsaugota. Lovence — savipagalba po išsiskyrimo.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d diena be kontakto, įskaičiuota į bendrą skaičių. Lovence.</item>
+        <item quantity="few">%1$d dienos be kontakto, įskaičiuotos į bendrą skaičių. Lovence.</item>
+        <item quantity="many">%1$d dienos be kontakto, įskaičiuotos į bendrą skaičių. Lovence.</item>
+        <item quantity="other">%1$d dienų be kontakto, įskaičiuota į bendrą skaičių. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Kaip veikia treneris</string>
+    <string name="md_how_ai_body">Kai užbaigi dienoraščio įrašą, modeliui, kuris įvardija mąstymo modelį, siunčiama tik situacija, mintis ir jausmai. Niekas kitas telefono nepalieka, ir jokia ekrano nuotrauka ar nuotrauka niekada nesaugoma. Rask žodžius ir Love Palm siunčia vaizdą vieną kartą ir pasilieka tik grįžusį tekstą. Treneris serveryje nesaugo jokios atminties apie tave.</string>
+    <string name="roadmap_lens_sheet_body">Tai kyla tik iš to, ką pasirinkai ties „Kas sunkų vakarą nutinka dažniausiai?“ — noras jam parašyti arba jo profilio tikrinimas. Abu rodo į kontakto ieškojimą, kai užeina tyla.</string>
+    <string name="roadmap_lens_sheet_note">Prieraišumo stiliai yra būdas pažvelgti į artumo modelius, ne etiketė. Terapeutas gali tai su tavimi deramai panagrinėti.</string>
+    <string name="cat_recovery_name">30 dienų veiksmų planas</string>
+    <string name="cat_recovery_caption">30 dienų · po vieną užduotį kas vakarą</string>
+    <string name="cat_recovery_about">Trisdešimt trumpų pamokų apie tai, iš ko sudarytas traukimas prie buvusio, kiekviena su viena maža misija vakarui.</string>
+    <string name="cat_recovery_tagline">Kiekvieną vakarą viena 3–10 minučių užduotis: telefoną šalin, vienas geras dalykas, vienas realybės patikrinimas.</string>
+    <string name="cat_ready_name">Kai būsi pasiruošusi</string>
+    <string name="cat_ready_caption">30 dienų · trumpa misija per dieną</string>
+    <string name="cat_ready_about">Tam laikui, kai pasimatymai vėl ant stalo: trisdešimt mažų misijų apie tai, kaip žinoti, ko nori, ir tai pasakyti.</string>
+    <string name="cat_quest">Iššūkis</string>
+    <string name="cat_day_n">%1$d diena</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d žingsniai · %2$d min</string>
+    <string name="cat_level_stabilise">Stabilizuotis</string>
+    <string name="cat_level_understand">Suprasti save</string>
+    <string name="cat_level_rebuild">Atstatyti save</string>
+    <string name="cat_level_forward">Eiti pirmyn</string>
+</resources>

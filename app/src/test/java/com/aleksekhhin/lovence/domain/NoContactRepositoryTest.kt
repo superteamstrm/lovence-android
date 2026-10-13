@@ -29,8 +29,9 @@ class NoContactRepositoryTest {
         override fun firstLaunchAt() = 0L; override fun unsentDraft(): Draft? = null; override fun setUnsentDraft(draft: Draft?) = Unit
         override fun noContactStartDay() = start; override fun setNoContactStartDay(day: Long?) { start = day }
         override fun contactRule() = rule; override fun setContactRule(rule: Set<Int>) { this.rule = rule }
+        override fun savedCourses(): Set<String> = emptySet(); override fun toggleSavedCourse(id: String) = false
         override fun moodToday(today: Long): String? = null; override fun setMoodToday(today: Long, mood: String?) = Unit
-        override fun notificationFlag(key: String, default: Boolean) = default; override fun setNotificationFlag(key: String, value: Boolean) = Unit; override fun nudgeDay() = -1L; override fun setNudgeDay(epochDay: Long) = Unit; override fun hasFinishedOnboarding() = true; override fun setHasFinishedOnboarding(value: Boolean) = Unit; override fun getOrCreateStableUserId(androidId: String?) = "test"; override fun clarityJson(): String? = null; override fun setClarityJson(value: String) = Unit; override fun profileJson(): String? = null; override fun setProfileJson(value: String) = Unit
+        override fun notificationFlag(key: String, default: Boolean) = default; override fun setNotificationFlag(key: String, value: Boolean) = Unit; override fun quietFrom() = 22; override fun quietUntil() = 8; override fun setQuietHours(from: Int, until: Int) = Unit; override fun nudgeDay() = -1L; override fun setNudgeDay(epochDay: Long) = Unit; override fun hasFinishedOnboarding() = true; override fun setHasFinishedOnboarding(value: Boolean) = Unit; override fun getOrCreateStableUserId(androidId: String?) = "test"; override fun clarityJson(): String? = null; override fun setClarityJson(value: String) = Unit; override fun profileJson(): String? = null; override fun setProfileJson(value: String) = Unit
         override fun clearAll() = Unit
         override fun clarityDay1Line(): Pair<String, Long>? = null; override fun setClarityDay1Line(text: String) = Unit
     }

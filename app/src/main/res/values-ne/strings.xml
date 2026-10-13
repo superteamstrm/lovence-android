@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">पछाडि</string>
+    <string name="common_clear">मेटाउनुहोस्</string>
+    <string name="common_close">बन्द गर्नुहोस्</string>
+    <string name="common_edit">सम्पादन</string>
+    <string name="common_done">भयो</string>
+    <string name="common_delete">हटाउनुहोस्</string>
+    <string name="common_cancel">रद्द</string>
+    <string name="common_save">सुरक्षित गर्नुहोस्</string>
+    <string name="common_leave_quietly">चुपचाप निस्कनुहोस्</string>
+    <string name="tab_home">गृह</string>
+    <string name="tab_explore">खोज्नुहोस्</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — मलाई उसलाई लेख्न मन छ</string>
+    <string name="tab_profile">प्रोफाइल</string>
+    <string name="welcome_title">Lovence मा स्वागत छ।</string>
+    <string name="welcome_lede">सम्बन्ध टुटेपछिका हप्ताहरूका लागि एउटा शान्त ठाउँ: आजको रात काट्ने, ढाँचा बुझ्ने, फेरि आफू बन्ने।</string>
+    <string name="welcome_scope">आत्म-सहायता, उपचार होइन। पूर्वनिर्धारित रूपमा निजी। SOS र मानवीय सहायता सधैँ निःशुल्क।</string>
+    <string name="welcome_start">सुरु गर्नुहोस्</string>
+    <string name="welcome_have_account">मेरो खाता छ</string>
+    <string name="safety_title">कुनै मान्छेसँग कुरा गर्नुहोस्</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">विश्राम</string>
+    <string name="sos_pause_h1">पहिले बस सास फेरौँ।</string>
+    <string name="sos_pause_lede">अहिले तिमीले केही निर्णय गर्नुपर्दैन।</string>
+    <string name="breath_in">भित्र</string>
+    <string name="breath_hold">रोक्नुहोस्</string>
+    <string name="breath_out">बाहिर</string>
+    <string name="sos_pause_round_note">त्यो एक चक्र थियो। अहिले जे महसुस भए पनि ठिकै छ।</string>
+    <string name="sos_pause_pause">विश्राम</string>
+    <string name="sos_pause_resume">जारी राख्नुहोस्</string>
+    <string name="sos_pause_pause_a11y">सास रोक्नुहोस्</string>
+    <string name="sos_pause_resume_a11y">सास जारी राख्नुहोस्</string>
+    <string name="sos_pause_skip">सास छाड्नुहोस्</string>
+    <string name="sos_pause_calmer">अलि शान्त महसुस भइरहेको छ</string>
+    <string name="sos_talk_human_instead">बरु कुनै मान्छेसँग कुरा गर्नुहोस्</string>
+    <string name="human_title">कुनै मान्छेसँग कुरा गर्नुहोस्</string>
+    <string name="human_lede">यदि आजको रात सम्बन्ध टुट्नुभन्दा पनि गह्रौँ छ भने कसैलाई सम्पर्क गर। यो निःशुल्क र गोप्य छ।</string>
+    <string name="human_988">988 मा कल वा सन्देश गर्नुहोस्</string>
+    <string name="human_988_sub">संकट लाइन · अमेरिका, चौबीसै घण्टा</string>
+    <string name="human_text">741741 मा HOME पठाउनुहोस्</string>
+    <string name="human_text_sub">Crisis Text Line · अमेरिका</string>
+    <string name="human_local">तिमी बस्ने ठाउँमा सहायता खोज</string>
+    <string name="human_local_sub">तिम्रो देशका स्थानीय लाइनहरू</string>
+    <string name="human_friend">विश्वास गर्ने कसैलाई लेख</string>
+    <string name="human_friend_sub">एक साथी, दाजु वा दिदी, जोसँग तिमी सुरक्षित महसुस गर्छौ</string>
+    <string name="human_footnote">Lovence आत्म-सहायता हो, उपचार वा आपतकालीन सेवा होइन। देखाइएका स्रोतहरू तिम्रो स्टोरको देशमा निर्भर छन् र परिवर्तन हुन सक्छन्।</string>
+    <string name="leave_title">तिम्रो पत्र सुरक्षित छ</string>
+    <string name="leave_body">यो मस्यौदाका रूपमा सुरक्षित छ र नपठाइएका मा तिमीलाई पर्खिरहेको छ।</string>
+    <string name="leave_leave">निस्कनुहोस्</string>
+    <string name="leave_keep_writing">लेखिरहनुहोस्</string>
+    <string name="sos_options_h1">अझै उसलाई लेख्न मन छ?</string>
+    <string name="sos_options_lede">आज के सहयोग गर्छ, छान। यहाँबाट केही पठाइँदैन।</string>
+    <string name="sos_opt_write">बरु यहीँ लेख</string>
+    <string name="sos_opt_write_sub">तिमीसँगै रहन्छ। कहिल्यै पठाइँदैन।</string>
+    <string name="sos_opt_sim">कसरी सकिन्थ्यो हेर</string>
+    <string name="sos_opt_sim_sub">त्यो कुराकानीको सबैभन्दा सम्भावित रूप।</string>
+    <string name="sos_opt_reasons">किन सकियो सम्झाऊ</string>
+    <string name="sos_opt_reasons_sub">तिम्रै शब्दहरू, अझ स्पष्ट एउटा दिनबाट।</string>
+    <string name="sos_opt_breathe">फेरि सास फेर</string>
+    <string name="sos_opt_breathe_sub">अर्को एक मिनेट, हतार नगरी।</string>
+    <string name="sos_opt_human">कुनै मान्छेसँग कुरा गर्नुहोस्</string>
+    <string name="sos_opt_human_sub">निःशुल्क, गोप्य, अहिल्यै।</string>
+    <string name="sos_options_footnote">आत्म-सहायता, उपचार होइन। यहाँ लेखेको केही पनि पठाइँदैन।</string>
+    <string name="sos_vault_title">नपठाइएका</string>
+    <string name="sos_vault_h1">सबै भन। यहाँ।</string>
+    <string name="sos_vault_lede">तिम्रो सन्देश पठाइने छैन। यसलाई बस रहन एउटा सुरक्षित ठाउँ मिल्नेछ।</string>
+    <string name="sos_vault_restored">%1$s को तिम्रो पत्र अझै यहीँ छ।</string>
+    <string name="sos_vault_start_fresh">नयाँ गरी सुरु गर</string>
+    <string name="sos_vault_field_label">उसलाई — कहिल्यै पठाइने छैन</string>
+    <string name="sos_vault_placeholder">म बारम्बार सुरु गरेर मेटाउँछु…</string>
+    <string name="sos_vault_private">तिमीले मात्र पढ्न सक्छौ · नपठाइएका पत्रहरूमा हटाऊ</string>
+    <string name="sos_vault_cta_waiting">सुरक्षित हुन एउटा लाइन लेख</string>
+    <string name="sos_vault_cta">यहीँ छोड</string>
+    <string-array name="sos_vault_starters">
+        <item>मैले तिमीलाई कहिल्यै भनिनँ</item>
+        <item>मलाई याद आउँछ</item>
+        <item>अझै पनि दुख्छ कि</item>
+        <item>तिमीलाई थाहा होस् भन्ने चाहन्छु</item>
+    </string-array>
+    <string name="sos_kept_h1">राम्रो। अहिले यो नपठाऊ।</string>
+    <string name="sos_kept_body">तिमीले प्रतिक्रियाको साटो विश्राम रोज्यौ। त्यसका लागि बल चाहिन्छ — र यो महत्त्वपूर्ण छ, आज पनि भोलि पनि।</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">यो हप्ता रोकिएको तीव्र इच्छा</item>
+        <item quantity="other">यो हप्ता रोकिएका तीव्र इच्छा</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">सम्पर्कविहीन दिन</item>
+        <item quantity="other">सम्पर्कविहीन दिन</item>
+    </plurals>
+    <string name="sos_kept_saved_link">तिम्रा नपठाइएका पत्रहरूमा सुरक्षित (%1$d) ›</string>
+    <string name="sos_kept_done">आजलाई पुग्यो</string>
+    <string name="sos_kept_write_another">अर्को एउटा लेख</string>
+    <string name="sos_kept_write_instead">बरु लेखेर राख</string>
+    <string name="sos_letters_title">नपठाइएका पत्रहरू</string>
+    <string name="sos_letters_h1">राखिएका, नपठाइएका।</string>
+    <string name="sos_letters_lede">तिमीले मात्र पढ्न सक्छौ। कुनै पनि हटाउन सम्पादन थिच।</string>
+    <string name="sos_letters_empty">अझै केही राखिएको छैन।</string>
+    <string name="sos_sim_title">कसरी सकिन्थ्यो</string>
+    <string name="sos_sim_lede">आजको रात कसरी बित्न सक्थ्यो भन्ने एउटा बाटो।</string>
+    <string name="sos_sim_frame_label">नक्कल · केही पठाइँदैन</string>
+    <string name="sos_sim_frame_a11y">नक्कली कुराकानी, केही पठाइँदैन</string>
+    <string name="sos_sim_q_title">अझै पठाउन मन छ?</string>
+    <string name="sos_sim_q_body">कसरी सकिन्छ तिमीलाई थाहा छ। आज राति फेरि त्यो भोग्नुपर्दैन।</string>
+    <string name="sos_sim_keep_unsent">होइन — नपठाइएकै रहोस्</string>
+    <string name="sos_sim_talk">मलाई कसैसँग कुरा गर्नु छ</string>
+    <string name="sos_reasons_title">किन सकियो</string>
+    <string name="sos_reasons_empty_h1">स्पष्ट हुँदै लेखेर राख।</string>
+    <string name="sos_reasons_empty_lede">गह्रौँ रातहरूमा तिम्रा कारणहरू यहीँ भेट्नेछौ।</string>
+    <string name="sos_reasons_h1">यो तिमीले अझ स्पष्ट एउटा दिनमा लेखेकी थियौ।</string>
+    <string name="sos_reasons_lede">घाउ उधार्न होइन — तिमीसँग कारणहरू थिए भनेर सम्झन।</string>
+    <string name="sos_reasons_written">%1$s मा लेखिएको</string>
+    <string name="sos_reasons_add_more">+ अर्को पटकका लागि अर्को थप</string>
+    <string name="sos_reasons_add_first">आफ्नो पहिलो कारण थप</string>
+    <string name="sos_reasons_leave">मलाई याद छ। यस्तै छोड्छु।</string>
+    <string name="sos_reasons_add_title">कारण थप्नुहोस्</string>
+    <string name="sos_reasons_add_hint">स्पष्ट हुँदै लेखेर राख। गह्रौँ रातहरूमा यहीँ भेट्नेछौ।</string>
+    <string name="sos_reasons_add_label">सकिनुको कारण</string>
+    <string name="sos_reasons_add_placeholder">मैले बिर्सन नचाहेको कुरा…</string>
+    <string name="common_see_more">थप हेर्नुहोस् ›</string>
+    <string name="common_see_all">सबै हेर्नुहोस् ›</string>
+    <string name="common_change">बदल्नुहोस्</string>
+    <string name="stub_line">यो स्क्रिन पछि बनाइनेछ।</string>
+    <string name="goal_distance">दूरी</string>
+    <string name="goal_clarity">स्पष्टता</string>
+    <string name="goal_unsure">अझै थाहा छैन</string>
+    <string name="goal_distance_title">मलाई उसबाट दूरी चाहिन्छ</string>
+    <string name="goal_clarity_title">फर्कने कि नफर्कने भन्ने स्पष्टता चाहिन्छ</string>
+    <string name="goal_unsure_title">साँच्चै भन्दा, अझै थाहा छैन</string>
+    <string name="goal_distance_detail">सहयोग, सम्पर्कविहीन, आजको रातका काम</string>
+    <string name="goal_clarity_detail">चौध दिने स्पष्टता योजना, पहिले सुरक्षा जाँच</string>
+    <string name="goal_unsure_detail">आजको रात काट्नेबाट सुरु गरौँ</string>
+    <string name="nocontact_title">सम्पर्कविहीन</string>
+    <string name="breathe_title">सास फेर्नुहोस्</string>
+    <string name="roadmap_title">बाटो</string>
+    <string name="milestones_title">कोसेढुङ्गा</string>
+    <string name="programs_title">कार्यक्रमहरू</string>
+    <string name="course_title">पाठ्यक्रम</string>
+    <string name="journal_title">विचार डायरी</string>
+    <string name="patterns_title">ढाँचाहरू</string>
+    <string name="notifications_title">सूचनाहरू</string>
+    <string name="mydata_title">मेरो डेटा</string>
+    <string name="clarity_title">स्पष्टता योजना</string>
+    <string name="later_portrait">तिम्रो आउँदो प्रेमको चित्र</string>
+    <string name="later_findwords">शब्द खोज्नुहोस्</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">शुभ साँझ, %1$s</string>
+    <string name="home_sub">आज बस काटिदिए पुग्छ।</string>
+    <string name="home_stage">चरण: %1$s</string>
+    <string name="home_programs_active">सक्रिय कार्यक्रम: %1$d</string>
+    <string name="home_roadmap_link">बाटो ›</string>
+    <string name="home_mood_question">आज तिम्रो मन कस्तो छ?</string>
+    <string name="home_mood_today">आज तिम्रो मन</string>
+    <string name="home_mood_change">बदल्नुहोस्</string>
+    <string name="mood_hopeful">आशावादी</string>
+    <string name="mood_calm">शान्त</string>
+    <string name="mood_uncertain">अनिश्चित</string>
+    <string name="mood_tired">थकित</string>
+    <string name="mood_sad">दुःखी</string>
+    <string name="home_tonight">आज राति</string>
+    <string name="home_all_programs">सबै कार्यक्रम</string>
+    <string name="home_space_for_you">तिम्रा लागि अलिकति ठाउँ</string>
+    <string name="home_here_when">चाहिँदा हामी यहीँ छौँ</string>
+    <string name="explore_optional">खोज्नुहोस् · ऐच्छिक</string>
+    <string name="home_tail">तिमी पर्याप्त छौ।</string>
+    <string name="tool_text_your_ex">पूर्वलाई लेख</string>
+    <string name="tool_text_your_ex_sub">रोक र सही शब्द खोज</string>
+    <string name="tool_no_contact">सम्पर्कविहीन</string>
+    <string name="tool_no_contact_sub">सहयोगसहित आफ्नो ठाउँ लिऊ</string>
+    <string name="tool_journal">विचार डायरी</string>
+    <string name="tool_journal_sub">विचारलाई ठाउँ देऊ · CBT</string>
+    <string name="tool_breathe">सास फेर्नुहोस्</string>
+    <string name="tool_breathe_sub">60 सेकेन्ड, एउटा बटन</string>
+    <string name="tool_roadmap">बाटो</string>
+    <string name="tool_roadmap_sub">चरण: महसुस गर्नु · अहिले के सहयोग गर्छ</string>
+    <string name="tool_portrait">तिम्रो आउँदो प्रेमको चित्र</string>
+    <string name="tool_portrait_sub">सपना देख्न अलिकति ठाउँ</string>
+    <string name="tool_portrait_sub_plus">सपना देख्न अलिकति ठाउँ · नतिजा Plus को भाग</string>
+    <string name="tool_findwords">शब्द खोज्नुहोस्</string>
+    <string name="tool_findwords_sub">के जवाफ दिने थाहा नहुँदा</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">प्रतिबिम्ब, भविष्यवाणी होइन</string>
+    <string name="explore_sub">सबै यहीँ, तिम्रै गतिमा।</string>
+    <string name="explore_goal_prefix">तिम्रो लक्ष्यअनुसार मिलाइएको:</string>
+    <string name="explore_your_programs">तिम्रा कार्यक्रम</string>
+    <string name="explore_tools">उपकरणहरू</string>
+    <string name="explore_mind_mood">मन र मनस्थिति</string>
+    <string name="explore_clarity_hidden">तिम्रो लक्ष्यसँगै स्पष्टता योजना लुकाइएको छ। हेर्न तिमी भागमा लक्ष्य बदल।</string>
+    <string name="explore_tail">यहाँ केही पनि गृहकार्य होइन।</string>
+    <string name="program_active">सक्रिय</string>
+    <string name="program_done_today">आज सकियो</string>
+    <string name="program_tonight">आज राति</string>
+    <string name="profile_title">तिमी</string>
+    <string name="profile_since">%1$s · %2$s देखि हामीसँग</string>
+    <string name="profile_stage_line">अहिले भावनाहरूले डोर्‍याइरहेका छन्। यो नै सबैभन्दा कठिन भाग हो र यो बित्नेछ।</string>
+    <string name="profile_goal">लक्ष्य: %1$s</string>
+    <string name="profile_change_goal">लक्ष्य बदल्नुहोस्</string>
+    <string name="profile_patterns">तिम्रा ढाँचाहरू</string>
+    <string name="profile_full_report">पूर्ण प्रतिवेदन ›</string>
+    <string name="profile_days_of_30">पछिल्ला 30 मध्ये सम्पर्कविहीन दिन: %1$d</string>
+    <string name="profile_to_next">अर्कोसम्म: %1$d</string>
+    <string name="profile_courses">पाठ्यक्रमहरू</string>
+    <string name="profile_courses_taken">पूरा गरिएका पाठ्यक्रम</string>
+    <string name="profile_saved">पछिका लागि सुरक्षित</string>
+    <string name="profile_account">खाता</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">सक्रिय · Google Play मा व्यवस्थापन गर</string>
+    <string name="profile_plus_inactive">निष्क्रिय · प्याकेजहरू हेर</string>
+    <string name="profile_notifications_sub">मौन घण्टा 22:00–08:00 · दिनमा एक</string>
+    <string name="profile_mydata_sub">निर्यात, हटाउने र हरेक उपकरणले कति समय राख्छ</string>
+    <string name="profile_safety">सहायता स्रोतहरू</string>
+    <string name="profile_safety_sub">कुनै मान्छेसँग कुरा गर · स्थानीय लाइनहरू</string>
+    <string name="profile_support">सहयोग</string>
+    <string name="profile_tail">आत्म-सहायता, उपचार होइन।</string>
+    <string name="common_continue">जारी राख्नुहोस्</string>
+    <string name="common_n_of_m">%2$d मध्ये %1$d</string>
+    <string name="nocontact_h1">तिमी आफ्नो शान्ति जोगाइरहेकी छौ।</string>
+    <string name="nocontact_lede">दिनहरू जोडेर गनिन्छन्। एक क्षणले तिम्रो प्रगति मेटाउँदैन।</string>
+    <string name="nocontact_of_last_30">पछिल्ला 30 दिनमध्ये</string>
+    <string name="nocontact_counter_sub">सम्पर्कविहीन · सबैभन्दा लामो शृङ्खला %1$d दिन · %2$s देखि</string>
+    <string name="nocontact_legend_free">सम्पर्कविहीन</string>
+    <string name="nocontact_legend_urge">तीव्र इच्छा, रोकिएको</string>
+    <string name="nocontact_legend_contact">सम्पर्क</string>
+    <string name="nocontact_next">अर्को: %1$d दिन</string>
+    <string name="nocontact_to_go">अझै %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — कुल जोडबाट गनिन्छ, शृङ्खलाबाट होइन।</string>
+    <string name="nocontact_something_happened">केही भयो?</string>
+    <string name="nocontact_had_urge">मलाई तीव्र इच्छा भयो</string>
+    <string name="nocontact_had_contact">मेरो सम्पर्क भयो</string>
+    <string name="nocontact_log_note">जे भए पनि ठिकै छ। टिपोट गर्दा चाहे SOS उपकरणहरू खुल्छन्। रोकिएका इच्छाहरू तिम्रो पक्षमा गनिन्छन्, कहिल्यै विरुद्धमा होइन।</string>
+    <string name="nocontact_what_counts">के सम्पर्क मानिन्छ</string>
+    <string name="nocontact_rule_profile">उसको प्रोफाइल हेर्नु</string>
+    <string name="nocontact_rule_note">उसको प्रोफाइल हेर्नु तीव्र इच्छाका रूपमा टिपिन्छ, सम्पर्कका रूपमा होइन — पहिलो दिन तिमीले त्यसै रोजेकी थियौ।</string>
+    <string name="ncs_when_h1">तिम्रो दूरी कहिले सुरु भयो?</string>
+    <string name="ncs_when_lede">अन्तिम पटक तिमीहरूको सम्पर्क भएको बेला। अनुमानले पनि पुग्छ — गणना जोडिँदै जान्छ, यो स्टपवाच होइन।</string>
+    <string name="ncs_prev_month">अघिल्लो महिना</string>
+    <string name="ncs_next_month">अर्को महिना</string>
+    <string name="ncs_today">आज</string>
+    <string name="ncs_yesterday">हिजो</string>
+    <string name="ncs_week_ago">एक हप्ता अघि</string>
+    <string name="ncs_month_ago">करिब एक महिना</string>
+    <string name="ncs_dont_remember">याद छैन</string>
+    <string name="ncs_rule_h1">तिम्रा लागि के सम्पर्क हो?</string>
+    <string name="ncs_rule_lede">यो तिम्रो नियम हो। नचिनिएको सबै तीव्र इच्छाका रूपमा टिपिन्छ — तिम्रो पक्षमा, कहिल्यै विरुद्धमा होइन।</string>
+    <string name="rule_messages">सन्देशहरू</string>
+    <string name="rule_calls">कलहरू</string>
+    <string name="rule_meeting">भेट</string>
+    <string name="rule_reacting">उसका पोस्टमा प्रतिक्रिया</string>
+    <string name="rule_profile">उसको प्रोफाइल हेर्नु</string>
+    <string name="rule_profile_hint">धेरैले यसलाई तीव्र इच्छा नै रहन दिन्छन्</string>
+    <string name="ncs_rule_note">सुरुका प्रश्नहरूबाट लिइएको। सम्पर्कविहीन स्क्रिनमा जहिले पनि बदल्न सक्छौ।</string>
+    <string name="ncs_start_counting">गन्न सुरु गर्नुहोस्</string>
+    <string name="breathe_h1">साठी सेकेन्ड। एउटा बटन।</string>
+    <string name="breathe_ready">तयार</string>
+    <string name="breathe_well_done">राम्रो।</string>
+    <string name="breathe_how_now">अहिले कस्तो छ?</string>
+    <string name="breathe_left">%1$d से बाँकी</string>
+    <string name="breathe_start">सुरु</string>
+    <string name="breathe_again">फेरि</string>
+    <string name="breathe_skip">छाड्नुहोस्</string>
+    <string name="breathe_static_version">स्थिर संस्करण</string>
+    <string name="breathe_animated_version">एनिमेटेड संस्करण</string>
+    <string name="roadmap_retake">फेरि गर्नुहोस्</string>
+    <string name="roadmap_h1">तिमी कहाँ छौ, क्रियाहरूमा।</string>
+    <string name="roadmap_lede">पाँच अवस्था, दौड होइन। एक दिनका लागि पछाडि पाइला पूरै सामान्य हो।</string>
+    <string name="roadmap_here_since">%1$s देखि यहाँ</string>
+    <string name="roadmap_feel_body">अहिले भावनाहरूले डोर्‍याइरहेका छन्। सूचनाहरू, सम्झनाहरू र मौनता वास्तविकभन्दा चर्को सुनिन्छन्। तिमीमा केही गलत छैन — यो नै सबैभन्दा कठिन भाग हो र यो बित्नेछ।</string>
+    <string name="roadmap_what_helps">अहिले के सहयोग गर्छ</string>
+    <string name="roadmap_tonight_task">आजको रातको काम · 30 दिने योजना ›</string>
+    <string name="roadmap_the_path">बाटो</string>
+    <string name="roadmap_now">अहिले</string>
+    <string name="roadmap_next">अर्को</string>
+    <string name="stage_feel">महसुस गर्नु</string>
+    <string name="stage_feel_sub">तीव्र इच्छा पार गर्नु। समयको एकाइ आजको रात हो।</string>
+    <string name="stage_understand">बुझ्नु</string>
+    <string name="stage_understand_sub">ढाँचा देख्नु: कहिले आउँछ र तिमी आफैँलाई के भन्छौ।</string>
+    <string name="stage_rebuild">पुनर्निर्माण</string>
+    <string name="stage_rebuild_sub">तिम्रा साँझहरू, तिम्रा ठाउँहरू, तिम्रा मान्छेहरू — एक-एक गर्दै फर्कन्छन्।</string>
+    <string name="stage_grow">बढ्नु</string>
+    <string name="stage_grow_sub">अर्को पटक के चाहिन्छ र अब के स्वीकार गर्दिनौ भन्ने थाहा पाउनु।</string>
+    <string name="stage_open">खुल्नु</string>
+    <string name="stage_open_sub">कसै नयाँका लागि ठाउँ — तिम्रै सर्तमा।</string>
+    <string name="stage_feel_line">अहिले भावनाहरूले डोर्‍याइरहेका छन्। यो नै सबैभन्दा कठिन भाग हो र यो बित्नेछ।</string>
+    <string name="stage_understand_line">तिमी ढाँचा देख्न थालेकी छौ — कहिले आउँछ र तिमी आफैँलाई के भन्छौ।</string>
+    <string name="stage_rebuild_line">तिम्रा साँझहरू, तिम्रा ठाउँहरू र तिम्रा मान्छेहरू एक-एक गर्दै फर्कँदै छन्।</string>
+    <string name="stage_grow_line">अर्को पटक के चाहिन्छ तिमीलाई बढी थाहा छ — र के स्वीकार गर्दिनौ भन्ने पनि।</string>
+    <string name="stage_open_line">कसै नयाँका लागि ठाउँ छ, तिम्रै सर्तमा र तिम्रै गतिमा।</string>
+    <string name="roadmap_attachment">आसक्तिको नजरबाट</string>
+    <string name="roadmap_hypothesis">परिकल्पना</string>
+    <string name="roadmap_attachment_body">तिम्रा जवाफहरू चिन्तित किसिमतिर ढल्किन्छन्: मौनता आउँदा तिमी आश्वासन खोज्छौ। यो एक शैली हो, गल्ती होइन — र यसैले कुन कामहरू पहिले सुझाउने भन्ने तय गर्छ।</string>
+    <string name="roadmap_how_we_read">हामी यसलाई कसरी पढ्छौँ ›</string>
+    <string name="roadmap_talk_human">कुनै मान्छेसँग कुरा गर ›</string>
+    <string name="milestones_h1">कुल जोडबाट गनिन्छ।</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">अहिलेसम्म %1$d दिन सम्पर्कविहीन। एक पटक चिप्लिँदा गिन्ती एक दिनलाई रोकिन्छ — शून्यमा फर्काउँदैन।</item>
+        <item quantity="other">अहिलेसम्म %1$d दिन सम्पर्कविहीन। एक पटक चिप्लिँदा गिन्ती एक दिनलाई रोकिन्छ — शून्यमा फर्काउँदैन।</item>
+    </plurals>
+    <string name="milestones_next">अर्को: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%2$d मध्ये %1$d · तपाईंको गतिमा करिब %3$d दिन</item>
+        <item quantity="other">%2$d मध्ये %1$d · तपाईंको गतिमा करिब %3$d दिन</item>
+    </plurals>
+    <string name="milestones_tail">कुनै पनि कोसेढुङ्गा कहिल्यै फिर्ता लिइँदैन।</string>
+    <string-array name="milestone_copy">
+        <item>हरेक यात्रा एउटै निर्णयबाट सुरु हुन्छ।</item>
+        <item>आफूलाई रोज्दै बिताएको पूरा एक हप्ता।</item>
+        <item>तपाईं आफैंलाई देखाउँदै हुनुहुन्छ — तपाईंले सक्नुहुन्छ।</item>
+        <item>पूरा एक महिना आफ्नै निको हुने क्रममा।</item>
+        <item>तपाईं झोंकमा होइन, सम्हालिएर प्रतिक्रिया दिन सिक्दै हुनुहुन्छ।</item>
+        <item>निको हुने प्रक्रिया अब दैनिक जीवनकै हिस्सा बन्दैछ।</item>
+        <item>तपाईंले आफ्नो भविष्यका लागि बलियो जग बनाउनुभयो।</item>
+        <item>तपाईंको निरन्तरता अब टिकाउ सहनशीलतामा बदलिएको छ।</item>
+        <item>आफूलाई रोज्दै बिताएको एक वर्ष। हेर्नुहोस्, कति टाढा आइपुग्नुभयो।</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d दिन</item>
+        <item quantity="other">%1$d दिन</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s कुल जोडबाट गनिन्छ, त्यसैले यो सधैँका लागि तिम्रो हो।</string>
+    <string name="milestone_since_day1">पहिलो दिनदेखि</string>
+    <string name="milestone_next_line">अर्को: %1$s · तिम्रो गतिमा %2$d दिन।</string>
+    <string name="milestone_keep_going">जारी राख</string>
+    <string name="milestone_share">साझा गर्नुहोस् (उसबारे अङ्कहरूविना)</string>
+    <string name="programs_h1">दिनमा एउटा सानो काम।</string>
+    <string name="programs_lede">हरेक कार्यक्रमले गृहलाई एउटा काम दिन्छ। काम यहीँ, कार्यक्रमभित्रै सुरु हुन्छ।</string>
+    <string name="programs_active">सक्रिय</string>
+    <string name="programs_slots">%2$d मध्ये %1$d ठाउँ</string>
+    <string name="programs_tonight_prefix">आज राति:</string>
+    <string name="programs_paused">रोकिएको</string>
+    <string name="programs_resume">जारी राख्नुहोस्</string>
+    <string name="programs_start">कार्यक्रम सुरु गर्नुहोस्</string>
+    <string name="programs_tail">बढीमा तीन। कम भए पनि ठिकै।</string>
+    <string name="pd_why">यसले किन सहयोग गर्छ</string>
+    <string name="pd_how">कसरी</string>
+    <string name="pd_start">सुरु · %1$d मिनेट</string>
+    <string name="pd_not_tonight">आज राति होइन</string>
+    <string name="course_about">पाठ्यक्रमबारे</string>
+    <string name="course_steps">चरणहरू</string>
+    <string name="course_continue_step">जारी राख्नुहोस् · चरण %1$d</string>
+    <string name="lesson_done_next">भयो · अर्को चरण</string>
+    <string name="ntf_h1">दिनमा एक, राति कहिल्यै होइन।</string>
+    <string name="ntf_lede">यही पूर्वनिर्धारित हो। कम पनि राख्न सक्छौ। हामी कहिल्यै „तिम्रो शृङ्खला टुट्नेछ“ पठाउँदैनौँ — गुमाउन शृङ्खला नै छैन।</string>
+    <string name="ntf_quiet_hours">मौन घण्टा</string>
+    <string name="ntf_quiet_sub">यो अवधिमा केही आउँदैन — दैनिक काम पनि होइन</string>
+    <string name="ntf_from">देखि</string>
+    <string name="ntf_until">सम्म</string>
+    <string name="ntf_quiet_note">तिम्रो सबैभन्दा कठिन घण्टा 22:00–23:59 हो — यो अवधिले त्यसलाई समेट्छ। शिखर तिम्रो ढाँचा प्रतिवेदनबाट।</string>
+    <string name="ntf_what_you_get">तिमीले के पाउँछौ</string>
+    <string name="ntf_task">आजको रातको काम</string>
+    <string name="ntf_task_sub">21:30 मा एउटा लाइन · तिम्रा सक्रिय कार्यक्रमहरूबाट</string>
+    <string name="ntf_checkin">टिपोट गर्ने सम्झना</string>
+    <string name="ntf_checkin_sub">20:00 सम्म एप नखोलेमा मात्र</string>
+    <string name="ntf_milestones">कोसेढुङ्गा</string>
+    <string name="ntf_milestones_sub">जोडिएको कोसेढुङ्गा पुग्दा</string>
+    <string name="ntf_coach">प्रशिक्षकका विचार</string>
+    <string name="ntf_coach_sub">ढाँचाबारे साप्ताहिक टिपोट, आइतबार बिहान</string>
+    <string name="ntf_offers">प्रस्तावहरू</string>
+    <string name="ntf_offers_sub">Plus छुटहरू। पूर्वनिर्धारित रूपमा बन्द।</string>
+    <string name="ntf_cap_note">सीमा: दिनमा एउटा सूचना, जुन पहिले आउँछ। कोसेढुङ्गा सीमामा गनिँदैनन्।</string>
+    <string name="ntf_tail">सबै बन्द गरे पनि Lovence चलिरहन्छ।</string>
+    <string name="md_h1">हामी के राख्छौँ, र कति समय।</string>
+    <string name="md_lede">तलका सबै तिम्रै हुन्। निर्यात गर, छोटो बनाऊ वा हटाऊ — उपकरणअनुसार वा सबै एकैचोटि।</string>
+    <string name="md_per_tool">उपकरणअनुसार</string>
+    <string name="md_tool_note">कुनै उपकरणमा थिचेर त्यसले कति समय राख्छ घटाऊ वा खाली गर।</string>
+    <string name="md_tool_journal">विचार डायरी</string>
+    <string name="md_tool_journal_sub">%1$d प्रविष्टि · तपाईंले नमेटुन्जेल रहन्छ</string>
+    <string name="md_tool_letters">नपठाइएका चिठी (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d चिठी · कसैलाई पठाइँदैन</string>
+    <string name="md_tool_letters_sub_draft">%1$d चिठी, 1 मस्यौदा · कसैलाई पठाइँदैन</string>
+    <string name="md_tool_reasons">कारणहरू (किन टुट्यो)</string>
+    <string name="md_tool_reasons_sub">%1$d कारण · गाह्रो रातहरूमा देखिन्छ</string>
+    <string name="md_tool_screenshots">च्याटका स्क्रिनसट (शब्दहरू भेट्टाउनुहोस्)</string>
+    <string name="md_tool_screenshots_sub">प्रशोधन गरेपछि मेटिन्छ</string>
+    <string name="md_tool_palm">हत्केलाका फोटो</string>
+    <string name="md_tool_palm_sub">पढिसकेपछि मेटिन्छ; पाठ मात्र रहन्छ</string>
+    <string name="md_tool_mood">मुड र चेक-इन</string>
+    <string name="md_tool_mood_sub">तपाईंको ढाँचा रिपोर्ट यसैबाट बन्छ</string>
+    <string name="md_tool_nocontact">सम्पर्कविहीन लग</string>
+    <string name="md_tool_nocontact_sub">दिन, तीव्र इच्छा, सम्पर्क — गिन्ती मात्र</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d दिन, %2$d तीव्र इच्छा, %3$d सम्पर्क — गिन्ती मात्र</string>
+    <string name="md_kept_forever">सधैंभरि</string>
+    <string name="md_kept_not">राखिँदैन</string>
+    <string name="md_kept_text_only">पाठ मात्र</string>
+    <string name="md_kept_12_months">12 महिना</string>
+    <string name="md_export_subject">Lovence निर्यात</string>
+    <string name="cd_d1_title">मेसेज गर्ने इच्छा किन यति बलियो लाग्छ।</string>
+    <string name="cd_d1_sub">अन्तर्दृष्टि विश्राम · 2 मिनेट</string>
+    <string name="cd_d1_p1">सम्बन्ध टुटेपछि — वा अस्पष्ट सम्बन्ध सकिएपछि — मस्तिष्कले त्यही ध्यान, मेसेज र साना खुसीहरू पर्खिरहन्छ, जसको बानी परिसकेको हुन्छ। ती हराउँदा त्यो खाली ठाउँ ठूलो झट्काजस्तो लाग्छ।</string>
+    <string name="cd_d1_p2">त्यसैले उनीहरूको प्रोफाइल हेर्न वा मेसेज गर्न मन लाग्नु लगभग आफैं हुनेजस्तो हुन्छ।</string>
+    <string name="cd_d1_p3">त्यो भाव बित्न तपाईंले त्यसअनुसार केही गर्नै पर्दैन।</string>
+    <string-array name="cd_d1_tags">
+        <item>उनीहरूले सम्झन्छन् कि भनेर थाहा पाउन</item>
+        <item>हेरिरहन छोड्न</item>
+        <item>ठीक महसुस गर्न</item>
+    </string-array>
+    <string name="cd_d2_title">सम्झनाहरू छुट्याउनुहोस्।</string>
+    <string name="cd_d2_sub">यथार्थ जाँच · एक पटक एउटा सम्झना</string>
+    <string name="cd_d2_lede">मनले राम्रा क्षणहरू मात्र दोहोर्‍याउँछ र दुखेका कुरा काटिदिन्छ। हरेक सम्झनालाई त्यसको वास्तविक ठाउँमा राख्नुहोस्।</string>
+    <string-array name="cd_memories">
+        <item>आइतबारका बिहान</item>
+        <item>मेरा ठट्टामा उनीहरूको हाँसो</item>
+        <item>कसैको आफ्नो हुनु</item>
+        <item>जवाफका लागि घण्टौं पर्खाइ</item>
+        <item>“धेरै भयौ” भनेर सुन्नु</item>
+    </string-array>
+    <string name="cd_d3_title">भन्न नपाएका सबै कुरा लेख्नुहोस्।</string>
+    <string name="cd_d3_sub">मुक्ति सन्देश · यो पठाइँदैन। यसले भावनालाई रहने सुरक्षित ठाउँ दिन्छ।</string>
+    <string name="cd_d4_title">एउटा क्षण, जुन फेरि गर्न पाए हुन्थ्यो।</string>
+    <string name="cd_d4_sub">आफैंलाई दोष दिन होइन। अर्को पटक के फरक गर्नुहुन्थ्यो, त्यो देख्न।</string>
+    <string name="cd_d4_ph1">जुन रात मैले लगातार छ वटा मेसेज पठाएँ…</string>
+    <string name="cd_d4_ph2">मध्यरातअघि नै जवाफ मागेको</string>
+    <string name="cd_d4_ph3">दुख्यो भन्ने, एक पटक — अनि फोन राख्ने</string>
+    <string name="cd_d14_title">पहिलो दिनको आफूलाई चिठी।</string>
+    <string name="cd_d14_sub">पहिलो दिनको आफूलाई के थाहा होस् भन्ने चाहनुहुन्छ?</string>
+    <string name="cd_d14_example">उनीहरू अझै मेरो बारेमा सोच्छन् कि भनेर थाहा पाउन</string>
+    <string name="common_tonight">आज राति</string>
+    <string name="common_today">आज</string>
+    <string name="cr_line_respond">अहिले उनीहरूको प्रतिक्रिया</string>
+    <string name="cr_line_accept_no">उनीहरूले नाइँ भने</string>
+    <string name="cr_line_reason">मुख्य कारण</string>
+    <string name="cr_note_respect">त्यसको सम्मान गर्नु पनि छोड्न सिक्ने एक हिस्सा हो।</string>
+    <string name="cr_note_reaching_out">सम्पर्क गर्ने तपाईं नै हुनुहुन्छ।</string>
+    <string name="cr_note_loop">पहिले त्यही चक्रबाट बाहिर निस्कनुपर्छ।</string>
+    <string name="cr_note_four_days">योजनाका पहिलो चार दिन यसैमा जान्छन्।</string>
+    <string name="cq_q1">सम्बन्ध टुटेको कति भयो?</string>
+    <string-array name="cq_q1_options">
+        <item>एक हप्ताभन्दा कम</item>
+        <item>1–4 हप्ता अघि</item>
+        <item>1–3 महिना अघि</item>
+        <item>3 महिनाभन्दा बढी</item>
+    </string-array>
+    <string name="cq_q2">कसले टुंग्यायो?</string>
+    <string-array name="cq_q2_options">
+        <item>उनीहरूले</item>
+        <item>मैले</item>
+        <item>दुवैले मिलेर</item>
+        <item>कुरा जटिल छ</item>
+    </string-array>
+    <string name="cq_q3">मुख्य कारण के थियो?</string>
+    <string name="cq_q3_sub">पहिला मनमा आउने कुरा।</string>
+    <string-array name="cq_q3_options">
+        <item>समस्याहरूले हामी थाकिसकेका थियौं</item>
+        <item>हामीमध्ये एक जनाले नजिकपन महसुस गर्न छोड्यो</item>
+        <item>विश्वास टुट्यो</item>
+        <item>हामीले फरक-फरक कुरा चाहेका थियौं</item>
+        <item>रिसको झोंकमा सकियो</item>
+        <item>अब मलाई पक्का छैन</item>
+        <item>अरू केही</item>
+    </string-array>
+    <string name="cq_q4">त्यसपछि तपाईंमा के बदलियो?</string>
+    <string name="cq_q4_sub">सत्य लाग्ने सबै छान्नुहोस्।</string>
+    <string-array name="cq_q4_options">
+        <item>मैले बुझें, म अझै यो सम्बन्ध चाहन्छु</item>
+        <item>उनीहरूको याद आउँछ, तर फर्कने कुरामा अन्योल छु</item>
+        <item>अब हाम्रा समस्या फरक ढंगले देख्छु</item>
+        <item>मलाई अपराधबोध हुन्छ</item>
+        <item>धेरैजसो एक्लो महसुस हुन्छ</item>
+        <item>यो सही निर्णय थियो कि भन्ने प्रश्न आइरहन्छ</item>
+    </string-array>
+    <string name="cq_q5">सम्बन्ध टुटेपछि के-के भयो?</string>
+    <string-array name="cq_q5_options">
+        <item>मैले बारम्बार मेसेज वा फोन गरें</item>
+        <item>मैले अर्को मौका मागें</item>
+        <item>हामी फेरि सँगै भयौं र फेरि छुट्टियौं</item>
+        <item>हामी भेट्यौं वा सँगै सुत्यौं</item>
+        <item>उनीहरूले पहिले सम्पर्क गरे</item>
+        <item>हामीबीच शान्त कुराकानी भएको छ</item>
+        <item>दुवैले केही दूरी राखेका छौं</item>
+        <item>केही पनि भएको छैन — हाम्रो सम्पर्क छैन</item>
+    </string-array>
+    <string name="cq_q6">अहिले उनीहरू तपाईंलाई कसरी जवाफ दिन्छन्?</string>
+    <string-array name="cq_q6_options">
+        <item>न्यानो र साँच्चै चासो राखेर</item>
+        <item>सामान्य रूपमा — कहिलेकाहीं आफैं सुरु गर्छन्</item>
+        <item>जवाफ दिन्छन्, तर सम्पर्क गर्ने म नै हुन्छु</item>
+        <item>चिसो वा टाढा-टाढा</item>
+        <item>मलाई बेवास्ता गर्छन्</item>
+        <item>मलाई एक्लै छोड्नू भनेका छन्</item>
+        <item>जवाफ दिन छोडेका छन्</item>
+        <item>मैले नै सम्पर्क नराख्ने रोजें</item>
+    </string-array>
+    <string name="cq_q7">अहिले तपाईं के आशा गर्दै हुनुहुन्छ?</string>
+    <string-array name="cq_q7_options">
+        <item>सम्बन्ध फर्कियोस्</item>
+        <item>एउटा शान्त कुराकानी</item>
+        <item>माफी माग्न</item>
+        <item>अझै मौका छ कि छैन थाहा पाउन</item>
+        <item>टुंगो</item>
+        <item>उनीहरूको सम्झना आउन छोडोस्</item>
+    </string-array>
+    <string name="cq_q8">उनीहरूले फेरि सँगै हुन चाहन्नँ भने — के तपाईं त्यो स्वीकार्न सक्नुहुन्छ?</string>
+    <string name="cq_q8_sub">इमानदार जवाफ दिनुहोस्। हाम्रो सुझाव यसैमा भर पर्छ।</string>
+    <string-array name="cq_q8_options">
+        <item>हो, दुखे पनि</item>
+        <item>सक्छु जस्तो लाग्छ, तर गाह्रो हुन्छ</item>
+        <item>मलाई पक्का छैन</item>
+        <item>छैन, म प्रयास गरिरहन्छु</item>
+    </string-array>
+    <string name="cq_q9">यो स्वस्थ हुन के बदलिनुपर्छ?</string>
+    <string name="cq_q9_sub">आफ्नै शब्दमा।</string>
+    <string name="cdf_day_eyebrow">दिन %1$d · %2$s</string>
+    <string name="cdf_commitment_line">जब %1$s, म %2$s।</string>
+    <string-array name="cp_phase_heads">
+        <item>दिन 1–4 · चक्र तोड्नुहोस्।</item>
+        <item>दिन 5–9 · प्रस्ट देख्नुहोस्।</item>
+        <item>दिन 10–14 · रोज्नुहोस्।</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>हेर्दै गर्दा सम्पर्क नगर्ने। वास्तविक विच्छेदको सामना, आफ्नो भाग स्वीकार।</item>
+        <item>यथार्थ जाँच, पारस्परिकता, तपाईंका नियत।</item>
+        <item>मौनता पार गर्ने, अझै चाहनुहुन्छ भने एउटा सन्देश, जवाफको पछि नदौडने।</item>
+    </string-array>
+    <string name="cl_phase_break">चक्र तोड्नुहोस्।</string>
+    <string name="cl_phase_see">प्रस्ट देख्नुहोस्।</string>
+    <string name="cl_phase_choose">रोज्नुहोस्।</string>
+    <string-array name="cl_yes_no">
+        <item>हो</item>
+        <item>होइन</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>हो</item>
+        <item>मलाई पक्का छैन</item>
+        <item>होइन</item>
+    </string-array>
+    <string name="cl_d1_title">सम्पर्कको चक्र तोड्नुहोस्</string>
+    <string name="cl_d1_sub">मेसेज गर्ने इच्छा किन यति बलियो लाग्छ</string>
+    <string name="cl_d2_title">वास्तविक विच्छेदको सामना गर्नुहोस्</string>
+    <string name="cl_d3_title">माया कि डर?</string>
+    <string name="cl_d4_title">आफ्नो भाग स्वीकार गर्नुहोस्</string>
+    <string name="cl_d5_title">सीमाको सम्मान गर्नुहोस्</string>
+    <string name="cl_d5_q1">तपाईंको पूर्व साथीले ठाउँ दिन वा सम्पर्क नगर्न भनेका छन्?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>हो</item>
+        <item>होइन</item>
+        <item>मलाई पक्का छैन</item>
+    </string-array>
+    <string name="cl_d5_q2">के तपाईं अहिले ब्लक हुनुहुन्छ?</string>
+    <string name="cl_d5_q3">उनीहरूले सम्बन्ध सकियो भनेर प्रस्ट भनेका छन्?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>हो</item>
+        <item>होइन</item>
+        <item>प्रस्ट थिएन</item>
+    </string-array>
+    <string name="cl_d5_insight">चिन्तालाई निश्चितता चाहिन्छ।</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>अस्वीकार र अनिश्चितताले अस्वीकारप्रतिको संवेदनशीलता जगाउन सक्छ, जसले जवाफ तुरुन्तै चाहिने जस्तो बनाइदिन्छ।</item>
+        <item>मस्तिष्कले भन्न सक्छ: \"अझ एउटा कुरा मात्र बुझाउन पाए…\"</item>
+        <item>तर अर्को मेसेजले दुवैतर्फको चासो बनाउन सक्दैन। सीमा भनेको तपाईंले समाधान गर्नुपर्ने कुरा होइन।</item>
+    </string-array>
+    <string name="cl_d5_done">दिन 5 पूरा</string>
+    <string name="cl_d5_done_body">सीमा कहाँ छ भनेर थाहा पाउनु नै त्यसको सम्मान गर्ने पहिलो पाइला हो।</string>
+    <string name="cl_d6_title">परिवर्तनलाई वास्तविक बनाउनुहोस्</string>
+    <string name="cl_d6_insight">\"म बदलिन्छु\" भन्नु योजना होइन।</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>वास्तविक परिवर्तन ठोस हुन्छ।</item>
+        <item>पूरै अर्कै मान्छे बन्ने वाचा गर्नुको साटो, उस्तै अवस्था फेरि आउँदा तपाईं वास्तवमा के गर्नुहुन्छ, त्यो तय गर्नुहोस्।</item>
+    </string-array>
+    <string name="cl_d6_done">दिन 6 पूरा</string>
+    <string name="cl_d6_done_body">तपाईंले \"म बदलिन्छु\" लाई साँच्चै फरक गर्न सकिने कुरामा बदल्नुभयो।</string>
+    <string name="cl_d7_title">तपाईंको पहिलो यथार्थ जाँच</string>
+    <string name="cl_d7_q1">के तपाईं अझै यही सम्बन्ध फर्काउन चाहनुहुन्छ?</string>
+    <string name="cl_d7_q2">उनीहरूको मन बदल्न नखोजी \"नाइँ\" स्वीकार्न सक्नुहुन्छ?</string>
+    <string name="cl_d7_insight">दूरी भनेको कसैलाई तपाईंको याद दिलाउने चाल होइन।</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>सम्पर्क नगर्दा तपाईंको भावनात्मक प्रणालीलाई शान्त हुने समय मिल्छ, र सम्बन्ध अझ प्रस्ट देखिन्छ।</item>
+        <item>लक्ष्य यो होइन: \"उनीहरूलाई कसरी फर्काउने?\"</item>
+        <item>लक्ष्य यो हो: \"के म आत्तिएर होइन, शान्त भएर अर्को निर्णय लिन सक्छु?\"</item>
+    </string-array>
+    <string name="cl_d7_done">दिन 7 पूरा</string>
+    <string name="cl_d7_done_body">एक हप्ता भयो — तपाईं आशा गरेको होइन, साँच्चै के बदलियो त्यो देख्दै हुनुहुन्छ।</string>
+    <string name="cl_d8_title">पारस्परिकता खोज्नुहोस्</string>
+    <string name="cl_d8_q1">सम्बन्ध टुटेपछि, उनीहरूले…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>पहिले सम्पर्क गरे</item>
+        <item>मेरो बारेमा सोधे</item>
+        <item>कुराकानी जारी राखे</item>
+        <item>भेट्ने प्रस्ताव राखे</item>
+        <item>न्यानो जवाफ दिए</item>
+        <item>छोटो जवाफ दिए</item>
+        <item>बेवास्ता गरे</item>
+        <item>सम्पर्क नगर्न भने</item>
+    </string-array>
+    <string name="cl_d8_insight">आशा भावना हो। पारस्परिकता व्यवहार हो।</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>अस्पष्ट सम्बन्धपछि यो झन् महत्त्वपूर्ण हुन्छ, किनभने अनिश्चितता आफैंले नातालाई असामान्य रूपमा तीव्र बनाइदिन्छ।</item>
+        <item>\"उनीहरू भित्रभित्रै अझै माया गर्छन् कि?\" भनेर सोध्नुको साटो\nहेर्नुहोस्: सुरुआत कसले गर्छ? प्रश्न कसले सोध्छ? योजना कसले बनाउँछ? नाता कसले जीवित राख्छ?</item>
+        <item>दुवैतर्फको चासो अन्ततः व्यवहारमै देखिन्छ।</item>
+    </string-array>
+    <string name="cl_d8_done">दिन 8 पूरा</string>
+    <string name="cl_d8_done_body">तपाईं आशामा जवाफ खोज्नुको साटो व्यवहार पढ्न सिक्दै हुनुहुन्छ।</string>
+    <string name="cl_d9_title">आफ्नो नियत जाँच्नुहोस्</string>
+    <string name="cl_d9_q1">तपाईं किन सम्पर्क गर्न चाहनुहुन्छ?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>फेरि जोडिन चाहन्छु</item>
+        <item>माफी माग्न चाहन्छु</item>
+        <item>मलाई टुंगो चाहिन्छ</item>
+        <item>उनीहरूलाई मेरो याद आउँछ कि थाहा पाउन चाहन्छु</item>
+        <item>अर्को मौका चाहन्छु</item>
+        <item>उनीहरूले नै पहिले सम्पर्क गरे</item>
+    </string-array>
+    <string name="cl_d9_q2">तपाईंको सन्देश पढेपछि उनीहरूलाई कस्तो महसुस होस् भन्ने चाहनुहुन्छ?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>जवाफ दिन सहज</item>
+        <item>जिज्ञासु</item>
+        <item>माया पाएको</item>
+        <item>दोषी</item>
+        <item>मलाई गुमाउने डर</item>
+        <item>बुझिएको</item>
+    </string-array>
+    <string name="cl_d9_q3">उनीहरूले पढेर कहिल्यै जवाफ नदिए पनि तपाईंलाई ठीक लाग्छ?</string>
+    <string name="cl_d9_insight">सन्देश शान्त देखिए पनि त्यसले दबाब बोकेको हुन सक्छ।</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>दबाब अपराधबोध, भावनात्मक सौदाबाजी वा आफ्नो भावनाको जिम्मेवारी अर्कालाई थोपर्ने तरिकाले आउन सक्छ।</item>
+        <item>सुरक्षित पुनःसम्पर्कले एउटा सम्भावनालाई ठाउँ दिन्छ: उनीहरूले फेरि नजोडिने पनि रोज्न सक्छन्।</item>
+    </string-array>
+    <string name="cl_d9_done">दिन 9 पूरा</string>
+    <string name="cl_d9_done_body">अहिले नियत जाँच्नुको अर्थ हो — पछि पठाएको कुरामा कम पछुतो।</string>
+    <string name="cl_d10_title">मौनता पार गर्नुहोस्</string>
+    <string name="cl_d10_timer">90 सेकेन्डसम्म केही नगर्नुहोस्।</string>
+    <string name="cl_d10_timer_sub">असहजतालाई सुधार्न नखोजी रहन दिनुहोस्।</string>
+    <string name="cl_d10_q1">असहजता सबैभन्दा बढी कहाँ महसुस हुन्छ?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>छाती</item>
+        <item>पेट</item>
+        <item>घाँटी</item>
+        <item>जताततै</item>
+        <item>मलाई पक्का छैन</item>
+    </string-array>
+    <string name="cl_d10_q2">सम्पर्क नगरीकनै त्यो इच्छा पार गर्न केले मद्दत गर्छ?</string>
+    <string name="cl_d10_q2_sub">तपाईंले साँच्चै गर्ने कुरा छान्नुहोस्।</string>
+    <string-array name="cl_d10_q2_options">
+        <item>फोन टाढा राख्ने</item>
+        <item>हिँड्न जाने</item>
+        <item>गीत सुन्ने</item>
+        <item>साथीलाई मेसेज गर्ने</item>
+        <item>नपठाइएका सन्देशमा लेख्ने</item>
+        <item>SOS प्रयोग गर्ने</item>
+        <item>नुहाउने</item>
+        <item>फेरि नहेरी सुत्न जाने</item>
+    </string-array>
+    <string name="cl_d10_insight">मौनताले सूचनाको खाली ठाउँ बनाउँछ। र मस्तिष्कलाई त्यो खाली ठाउँ मन पर्दैन।</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>भावनात्मक रूपमा महत्त्वपूर्ण कसैले जवाफ नदिँदा अनिश्चितताले सोचको चक्र सुरु गर्न सक्छ — बारम्बार हेर्ने, विश्लेषण गर्ने र कारण कल्पना गर्ने।</item>
+        <item>अर्को जवाफ निकाल्ने प्रयासले त्यो चिन्तालाई केही बेरका लागि मात्र शान्त पार्छ।</item>
+        <item>थाहा नहुनुलाई सहन सिक्दा नियन्त्रण फेरि तपाईंकै हातमा आउँछ।</item>
+    </string-array>
+    <string name="cl_d10_done">दिन 10 पूरा</string>
+    <string name="cl_d10_done_body">ठीक महसुस गर्न अर्को जवाफ नचाहिइकनै तपाईंले मौनता पार गर्नुभयो।</string>
+    <string name="cl_d11_title">के तपाईं तयार हुनुहुन्छ?</string>
+    <string name="cl_d11_q1">उनीहरूले सम्पर्क नगर्न भनेका छन्?</string>
+    <string name="cl_d11_q2">के तपाईं ब्लक हुनुहुन्छ?</string>
+    <string name="cl_d11_q3">जवाफै नआए पनि स्वीकार्न सक्नुहुन्छ?</string>
+    <string name="cl_d11_q4">सीधै \"नाइँ\" आए स्वीकार्न सक्नुहुन्छ?</string>
+    <string name="cl_d11_q5">एउटा सन्देशपछि रोकिन सक्नुहुन्छ?</string>
+    <string name="cl_d11_q6">तपाईं जोडिन सम्पर्क गर्दै हुनुहुन्छ — कि आफ्नो चिन्ता शान्त पार्न?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>जोडिन</item>
+        <item>धेरैजसो आफूलाई ठीक लगाउन</item>
+        <item>मलाई पक्का छैन</item>
+    </string-array>
+    <string name="cl_d11_insight">सम्पर्क गर्न तयार हुनु भनेको डर नहुनु होइन।</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>यसको अर्थ हो — ठीक महसुस गर्न कुनै खास जवाफ नचाहिइकनै तपाईं सम्पर्क गर्न सक्नुहुन्छ।</item>
+        <item>पुनःसम्पर्कका लागि दुवै जना स्वतन्त्र रूपमा रोज्न सक्ने हुनुपर्छ।</item>
+    </string-array>
+    <string name="cl_d11_done">दिन 11 पूरा</string>
+    <string name="cl_d11_done_body">अब तपाईंलाई इमानदारीपूर्वक थाहा छ — सम्पर्क गर्न तयार हुनुहुन्छ कि छैन।</string>
+    <string name="cl_d12_title">एउटा सन्देश। त्यति मात्र।</string>
+    <string name="cl_d12_sub">दिन 1–11 ले अझै हो भनेमा मात्र</string>
+    <string name="cl_d12_done">दिन 12 पूरा</string>
+    <string name="cl_d12_done_body">यो दिन जसरी बित्यो, त्यसमा तपाईंको भाग सकियो।</string>
+    <string name="cl_d13_title">जवाफको पछि नदौडनुहोस्</string>
+    <string name="cl_d13_q1">के भयो?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>न्यानो जवाफ दिए</item>
+        <item>सामान्य जवाफ दिए</item>
+        <item>चिसो जवाफ दिए</item>
+        <item>सम्पर्क चाहन्नँ भने</item>
+        <item>जवाफ दिएका छैनन्</item>
+    </string-array>
+    <string name="cl_d13_insight">मस्तिष्कले साना संकेतलाई जवाफ बनाउन खोज्छ।</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>सम्बन्ध टुटेपछि — खासगरी अनिश्चित अस्पष्ट सम्बन्धपछि — साना संकेत भएभन्दा धेरै ठूला लाग्न सक्छन्।</item>
+        <item>किन यति ढिलो गरे? त्यो इमोजी किन प्रयोग गरे? मलाई किन केही सोधेनन्?</item>
+        <item>यो मस्तिष्कले अनिश्चितता हटाउन खोजेको हो। संकेत होइन, ढाँचा हेर्नुहोस्।</item>
+    </string-array>
+    <string name="cl_d13_done">दिन 13 पूरा</string>
+    <string name="cl_d13_done_body">अझ प्रस्ट जवाफको पछि दौडनुको साटो तपाईंले अवस्था बुझ्नुभयो।</string>
+    <string name="cl_d14_title">अब के हुन्छ, रोज्नुहोस्</string>
+    <string name="clr_d3_fear_title">गुमाउने डर</string>
+    <string name="clr_d3_fear_p1">तपाईंलाई तानिरहेको कुरा उनीहरू जस्ता छन् त्यसप्रतिको मायाभन्दा बढी, छोड्दा के हुन्छ भन्ने डर जस्तो देखिन्छ — एक्लो हुने, फेरि सुरुबाट थाल्ने, वा कल्पना गरेको भविष्य गुमाउने।</string>
+    <string name="clr_d3_love_title">भावनात्मक लगाव</string>
+    <string name="clr_d3_love_p1">यो सम्बन्ध फर्काउन चाहनुमा साँचो माया र नजिकपन पनि छ — तर लगाव ठीक त्यति बेला सबैभन्दा बलियो हुन्छ जब त्यो खतरामा पर्छ, त्यसैले लगाव मात्र होइन, सम्बन्ध आफैं ठीक चलिरहेको थियो कि थिएन, त्यो जाँच्नु सार्थक हुन्छ।</string>
+    <string name="clr_d3_mixed_title">माया र डर दुवै मिसिएका छन्</string>
+    <string name="clr_d3_mixed_p1">अहिले दुवैले बराबरजस्तै तानिरहेका छन् — उनीहरूप्रति साँचो माया, र उनीहरूलाई गुमाउने डर। यी दुईलाई छुट्याउनकै लागि आउने केही दिन हुन्।</string>
+    <string name="clr_d5_clear_title">उनीहरूको सीमा प्रस्ट छ।</string>
+    <string name="clr_d5_clear_p1">फेरि सम्पर्क गर्दा नाता जोडिँदैन। अहिलेको सम्मानजनक पाइला भनेको उनीहरूलाई ठाउँ दिनु हो।</string>
+    <string name="clr_d5_open_title">सम्पर्क नगर्नू भन्ने प्रस्ट सीमा छैन।</string>
+    <string name="clr_d5_open_p1">यसको अर्थ अहिल्यै सम्पर्क गर्नुपर्छ भन्ने होइन। सम्पर्क दुवैका लागि स्वस्थ हुन्छ कि हुँदैन, सोच्ने समय अझै छ।</string>
+    <string name="clr_d8_strong_title">पारस्परिकताका बलिया संकेत</string>
+    <string name="clr_d8_strong_p1">उनीहरू शब्दमा मात्र होइन, व्यवहारमा देखिँदै छन् — आफैं सुरु गर्दै, सोध्दै, सहभागी हुँदै।</string>
+    <string name="clr_d8_low_title">अहिले पारस्परिकता थोरै छ</string>
+    <string name="clr_d8_low_p1">अहिले देखिएको कुरा दुवैतर्फको चासो जस्तो देखिँदैन — यो जानकारी हो, तपाईंमाथिको फैसला होइन।</string>
+    <string name="clr_d8_mixed_title">मिश्रित संकेत</string>
+    <string name="clr_d8_mixed_p1">केही सहभागिता छ, तर प्रस्ट पारस्परिकता भन्न पुग्ने गरी निरन्तर छैन।</string>
+    <string name="clr_d9_pressure_title">सन्देशले उनीहरूको निर्णय बदलिदेला भन्ने आशा हुन सक्छ।</string>
+    <string name="clr_d9_pressure_p1">लेख्नुअघि यो याद गर्नु राम्रो — कसैको मन बदल्न पठाइएको सन्देश उनीहरूलाई विरलै सुरक्षित लाग्छ।</string>
+    <string name="clr_d9_connection_title">तपाईं जोडिन खोज्दै हुनुहुन्छ।</string>
+    <string name="clr_d9_connection_p1">धेरैको तुलनामा सम्पर्क गर्ने यो स्वस्थ ठाउँ हो।</string>
+    <string name="clr_d9_reassurance_title">तपाईं अझै आश्वासन खोज्दै हुन सक्नुहुन्छ।</string>
+    <string name="clr_d9_reassurance_p1">सम्बन्ध टुटेपछि यो सामान्य हो — बस् अहिले साँच्चै के चाहिएको छ, त्यसमा आफूसँग इमानदार हुनुहोस्।</string>
+    <string name="clr_d11_ready_title">एक पटक सम्मानपूर्वक प्रयास गर्न तपाईं तयार हुन सक्नुहुन्छ।</string>
+    <string name="clr_d11_ready_p1">तयार हुनुको अर्थ डर नहुनु होइन — ठीक महसुस गर्न कुनै खास जवाफ नचाहिइकन सम्पर्क गर्न सक्नु हो।</string>
+    <string name="clr_d11_notready_title">तपाईं अझै सम्पर्क गर्न तयार हुनुहुन्न।</string>
+    <string name="clr_d11_notready_boundary">उनीहरूले ठाउँ मागेका छन्, वा तपाईं ब्लक हुनुहुन्छ — यो प्रस्ट संकेत हो, घुमाउरो बाटो खोज्ने कुरा होइन।</string>
+    <string name="clr_d11_notready_silence">मौनता अझै तपाईंले सुधार्नैपर्ने कुराजस्तो लाग्छ।</string>
+    <string name="clr_d12_hold_title">नपठाउनु पनि एउटा रोजाइ हो</string>
+    <string name="clr_d12_hold_boundary">अहिले प्रस्ट संकेत छ — सम्पर्क स्वागतयोग्य छैन। सन्देश पठाउनु पुनःसम्पर्क होइन, उनीहरूले राखिसकेको सीमा नाघ्नु हो।</string>
+    <string name="clr_d12_hold_notready">जे जवाफ आए पनि त्यसका लागि तपाईं पूर्ण रूपमा तयार हुनुहुन्न। त्यो तयारीअघि पठाइएको सन्देशले प्रायः प्रस्टता होइन, थप चिन्ता ल्याउँछ।</string>
+    <string name="clr_d12_hold_p2">सही समय पर्खनु पन्छिनु होइन। आफ्नै चिन्ता हल्का बनाउन पठाइएको सन्देश अर्कालाई विरलै शान्त लाग्छ।</string>
+    <string name="clr_d12_send_title">एउटा सन्देश। त्यति मात्र।</string>
+    <string name="clr_d12_send_p1">एउटा सन्देश पठाउनुहोस्। तुरुन्तै फोन नगर्नुहोस्। अर्को स्पष्टीकरण नपठाउनुहोस्। जवाफ किन आएन भनेर नसोध्नुहोस्। निर्णय गर्न उनीहरूलाई ठाउँ दिनुहोस्।</string>
+    <string name="clr_d12_msg_apology">नमस्ते, [नाम]। जे भयो त्यसबारे मैले सोचें, र मैले तिमीलाई दुःख दिएँ भन्ने बुझेको छु। म जवाफको अपेक्षा गर्दिनँ, दबाब पनि दिन चाहन्नँ। बस् साँचो मनले माफी माग्न र आफ्नो भागको जिम्मेवारी लिन चाहेको हुँ।</string>
+    <string name="clr_d12_msg_they_first">नमस्ते। सम्पर्क गरेकोमा धन्यवाद। तिम्रो खबर पाउँदा राम्रो लाग्यो। मैले पनि केही समय सोचें, र दबाब वा हतार नगरी शान्त ढंगले कुरा गर्न म तयार छु।</string>
+    <string name="clr_d12_msg_default">नमस्ते, [नाम]। जे भयो र त्यसमा मेरो भाग के थियो, त्यसबारे मैले केही समय सोचें। म तिमीलाई दबाब दिन वा तिम्रो मन बदल्न चाहन्नँ। कहिल्यै कुरा गर्न मन भयो भने, म पनि तयार छु। नभए पनि म बुझ्छु र त्यसको सम्मान गर्छु।</string>
+    <string name="clr_d12_send_p3">सन्देश पठाउनु भनेको अब के हुन्छ त्यसमाथिको नियन्त्रण छोड्नु हो। सन्देश गएपछि तपाईंको भाग सकिन्छ।</string>
+    <string name="clr_d13_warm_title">उनीहरू नातामा सहभागी हुँदै छन्।</string>
+    <string name="clr_d13_warm_p1">सम्बन्धबारे तुरुन्तै कुरा गर्न हतार नगर्नुहोस्।</string>
+    <string name="clr_d13_neutral_title">उनीहरूले जवाफ त दिए, तर नियत अझै प्रस्ट छैन।</string>
+    <string name="clr_d13_neutral_p1">थप नजिकपन बनाउन खोज्नुभन्दा उनीहरूकै गतिमा हिँड्नुहोस्।</string>
+    <string name="clr_d13_cold_title">उनीहरूको जवाफले अझ दूरी चाहिएको देखाउँछ।</string>
+    <string name="clr_d13_cold_p1">चिसो जवाफलाई न्यानो बनाउन नखोज्नुहोस्।</string>
+    <string name="clr_d13_no_title">उनीहरूले प्रस्ट जवाफ दिएका छन्।</string>
+    <string name="clr_d13_no_p1">त्यसको सम्मान गर्नु नै अर्को पाइला हो।</string>
+    <string name="clr_d13_silence_title">मौनता पनि एक जानकारी हो।</string>
+    <string name="clr_d13_silence_p1">प्रस्टताका लागि अर्को सन्देश नपठाउनुहोस्।</string>
+    <string name="clr_d14_warm_title">बिस्तारै जानुहोस्</string>
+    <string name="clr_d14_warm_p1">दुवैतर्फको चासोका संकेत छन्। पुरानै सम्बन्धमा हतारिएर नफर्कनुहोस्। केही स्वस्थ कुरा उम्रन सक्छ कि भनेर दुवैलाई व्यवहारबाटै देखाउन दिनुहोस्।</string>
+    <string name="clr_d14_warm_cta">सम्हालेर अघि बढ्नुहोस्</string>
+    <string name="clr_d14_neutral_title">उनीहरूकै व्यवहारले प्रस्ट पारोस्</string>
+    <string name="clr_d14_neutral_p1">नाता अझै अनिश्चित छ। उनीहरूकै गतिमा हिँड्नुहोस् र सम्बन्धबारे तुरुन्तै कुरा गर्न दबाब नदिनुहोस्।</string>
+    <string name="clr_d14_neutral_cta">समय दिनुहोस्</string>
+    <string name="clr_d14_cold_title">ठाउँ बनाउनुहोस्</string>
+    <string name="clr_d14_cold_p1">उनीहरूको जवाफले भन्दैछ — अहिले उनीहरू फेरि जोडिनतर्फ बढिरहेका छैनन्। तपाईंले मनाउनै पर्दैन।</string>
+    <string name="clr_d14_cold_cta">पछि हट्नुहोस्</string>
+    <string name="clr_d14_no_title">जवाफको सम्मान गर्नुहोस्</string>
+    <string name="clr_d14_no_p1">आशा गरेको जवाफ नभए पनि तपाईंले प्रस्टता पाउनुभयो। फेरि आफैंबाट सम्पर्क नगर्नुहोस्।</string>
+    <string name="clr_d14_no_cta">अघि बढ्नुहोस्</string>
+    <string name="clr_d14_silence_title">दोस्रो सन्देश नपठाउनुहोस्</string>
+    <string name="clr_d14_silence_p1">जवाफ नआउनु पनि एक जानकारी हो। अर्को जवाफ खोज्नुको साटो दिन 10 मा बनाएको योजनामा फर्कनुहोस्।</string>
+    <string name="clr_d14_silence_cta">मेरो योजना हेर्नुहोस्</string>
+    <string-array name="je_triggers">
+        <item>मैले उनीहरूलाई देखें</item>
+        <item>उनीहरूले मेसेज गरे</item>
+        <item>मलाई एक्लो लाग्यो</item>
+        <item>मैले उनीहरूको प्रोफाइल हेरें</item>
+        <item>अरू केही</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>एक्लो</item>
+        <item>चिन्तित</item>
+        <item>उदास</item>
+        <item>रिसाएको</item>
+        <item>आशावादी</item>
+        <item>मन टुटेको</item>
+    </string-array>
+    <string name="je_situation_placeholder">मध्यरातमा उनीहरू अनलाइन देखें…</string>
+    <string name="je_thought_placeholder">उनीहरू कोही नयाँसँग कुरा गर्दैछन्।</string>
+    <string name="safety_detail_us_988">988 मा कल वा मेसेज · 24/7 · अंग्रेजी र स्पेनिस</string>
+    <string name="safety_detail_us_ctl">741741 मा HOME पठाउनुहोस् · तालिमप्राप्त परामर्शदाताले जवाफ दिन्छन्</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 88788 मा START पठाउनुहोस् · उनीहरूसँग असुरक्षित महसुस भए</string>
+    <string name="safety_detail_ca_988">988 मा कल वा मेसेज · 24/7 · अंग्रेजी र फ्रेन्च</string>
+    <string name="safety_detail_gb_samaritans">116 123 मा कल · निःशुल्क, 24/7</string>
+    <string name="safety_detail_gb_shout">85258 मा SHOUT पठाउनुहोस् · निःशुल्क, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · निःशुल्क, 24/7</string>
+    <string name="safety_detail_ie_samaritans">116 123 मा कल · निःशुल्क, 24/7</string>
+    <string name="safety_detail_ie_text">50808 मा HELLO पठाउनुहोस् · निःशुल्क, 24/7</string>
+    <string name="safety_detail_au_lifeline">13 11 14 मा कल · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · घरेलु, पारिवारिक र यौनजन्य हिंसा</string>
+    <string name="safety_detail_nz_1737">1737 मा कल वा मेसेज · निःशुल्क, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · निःशुल्क, 24/7</string>
+    <string name="md_coach">प्रशिक्षक</string>
+    <string name="md_coach_body">प्रशिक्षकको स्मृति माथि सूचीबद्ध कुराहरूबाट मात्र आउँछ। केही बेचिँदैन। जवाफहरू हाम्रा AI प्रदायकहरूले लेख्छन्, जसले तिम्रा शब्दहरू आफ्ना मोडेल सिकाउन प्रयोग गर्दैनन्।</string>
+    <string name="md_how_ai_works">AI कसरी काम गर्छ ›</string>
+    <string name="md_actions">कार्यहरू</string>
+    <string name="md_export">सबै निर्यात गर्नुहोस्</string>
+    <string name="md_export_sub">पढ्न मिल्ने फाइल, केही मिनेटमै तिम्रो इमेलमा</string>
+    <string name="md_delete_all">मेरो सबै डेटा हटाउनुहोस्</string>
+    <string name="md_delete_all_sub">खाता पनि। दुई पटक सोध्छ। फिर्ता ल्याउन सकिँदैन।</string>
+    <string name="md_privacy">गोपनीयता नीति · %1$s मा अद्यावधिक</string>
+    <string name="md_read">पढ्नुहोस् ›</string>
+    <string name="safety_quick_exit">छिटो निकास</string>
+    <string name="safety_h1">आज राति यो एक्लै बोक्नुपर्दैन।</string>
+    <string name="safety_lede">Lovence आत्म-सहायता हो, उपचार होइन। यी मान्छेहरू वास्तविक छन्, निःशुल्क छन् र जागै छन्।</string>
+    <string name="safety_right_now">अहिल्यै · %1$s</string>
+    <string name="safety_text">लेख</string>
+    <string name="safety_call">कल गर</string>
+    <string name="safety_danger">तत्काल खतरामा छौ भने %1$s मा कल गर।</string>
+    <string name="safety_danger_local">तत्काल खतरामा छौ भने स्थानीय आपतकालीन नम्बरमा कल गर।</string>
+    <string name="safety_right_now_anywhere">अहिल्यै</string>
+    <string name="safety_directory">सहायता लाइन खोज्नुहोस्</string>
+    <string name="safety_directory_sub">निःशुल्क, गोप्य लाइनहरूको विश्वव्यापी सूची · findahelpline.com</string>
+    <string name="safety_open">खोल्नुहोस्</string>
+    <string name="safety_choose_country">देश छान्नुहोस्</string>
+    <string name="safety_other_country">अन्त कतै</string>
+    <string name="safety_friend_draft">हे — आजको रात गाह्रो छ। सक्दा फोन वा सन्देश गर्छौ?</string>
+    <string name="safety_change_country">यहाँ होइन? देश बदल ›</string>
+    <string name="safety_someone">तिमीलाई चिन्ने कोही</string>
+    <string name="safety_text_friend">साथीलाई लेख</string>
+    <string name="safety_text_friend_sub">हामी एउटा इमानदार लाइन तयार गर्नेछौँ — पठाउने नपठाउने तिम्रो इच्छा</string>
+    <string name="safety_therapist">थेरापिस्ट खोज्नुहोस्</string>
+    <string name="safety_therapist_sub">सूचीहरू, लचिलो शुल्कका विकल्प</string>
+    <string name="safety_breathe">मसँग एक मिनेट सास फेर</string>
+    <string name="journal_h1">आफ्ना विचारलाई ठाउँ देऊ।</string>
+    <string name="journal_lede">परिस्थिति → विचार → भावना → नयाँ दृष्टि। करिब तीन मिनेट, र यसले सम्झिन्छ।</string>
+    <string name="journal_lede_empty">परिस्थिति → विचार → भावना → नयाँ दृष्टि। करिब तीन मिनेट।</string>
+    <string name="journal_whats_on_mind">अहिले तिम्रो मनमा के छ?</string>
+    <string name="journal_new_entry">नयाँ प्रविष्टि</string>
+    <string name="journal_coach_note">प्रशिक्षकले यसलाई पहिले लेखेकोसँग जोड्नेछ — केही पनि तिम्रो खाताबाट बाहिर जाँदैन।</string>
+    <string name="journal_this_week">यो हप्ता</string>
+    <string name="journal_n_entries">प्रविष्टिहरू: %1$d</string>
+    <string name="journal_entries">प्रविष्टिहरू</string>
+    <string name="journal_all_n">सबै %1$d ›</string>
+    <string name="journal_thought_label">विचार:</string>
+    <string name="journal_reframe_label">नयाँ दृष्टि:</string>
+    <string name="journal_empty_h">यहाँ अझै केही छैन — कुरा नै यही हो।</string>
+    <string name="journal_empty_sub">पहिलो प्रविष्टि सामान्यतया साँझको सबैभन्दा चर्को विचार हुन्छ। तीन-चार पछि ढाँचाहरू देखिन्छन्।</string>
+    <string name="journal_private_lead">पूर्वनिर्धारित रूपमा निजी।</string>
+    <string name="journal_private_body">प्रविष्टिहरू तिम्रो खातामै रहन्छन्; प्रशिक्षकले तिनलाई प्रतिबिम्बित गर्न मात्र पढ्छ। जे पनि, जहिले पनि मेरो डेटा मा हटाऊ।</string>
+    <string name="journal_write_first">पहिलो लेख</string>
+    <string name="journal_not_now_breathe">अहिले होइन — बस सास फेर</string>
+    <string name="je_step1">1 · परिस्थिति</string>
+    <string name="je_step2">2 · विचार</string>
+    <string name="je_step3">3 · भावना</string>
+    <string name="je_step4">4 · नयाँ दृष्टि</string>
+    <string name="je_step5">5 · मनन</string>
+    <string name="je_saved">सुरक्षित भयो</string>
+    <string name="je_t1">के भयो?</string>
+    <string name="je_t2">तिम्रो मनमा के आयो?</string>
+    <string name="je_t3">कस्तो लाग्यो?</string>
+    <string name="je_t4">त्यो विचारलाई फेरि हेरौँ।</string>
+    <string name="je_t5">तिमीले नदेखेको केही।</string>
+    <string name="je_t6">राखियो।</string>
+    <string name="je_s1">एउटा लाइन पुग्छ।</string>
+    <string name="je_s2">पहिलो विचार, सम्पादनविना। त्यो न्यायपूर्ण हुनुपर्दैन।</string>
+    <string name="je_s3">जुन मिल्छ छान। तीव्रता स्लाइडरले मिलाऊ।</string>
+    <string name="je_s4">प्रशिक्षकले ढाँचाको नाम राख्छ। तिमीले बढी सत्य रूप लेख्छौ।</string>
+    <string name="je_s6">प्रविष्टि 24। जहिले पनि प्रविष्टिहरू मा भेट्नेछौ।</string>
+    <string name="je_or_your_words">वा आफ्नै शब्दमा</string>
+    <string name="je_consent_lead">तिम्रो खातामै रहन्छ।</string>
+    <string name="je_consent_body">प्रशिक्षकले यसलाई प्रतिबिम्बित गर्न पढ्छ — कसैसँग केही साझा गरिँदैन, र कुनै पनि प्रविष्टि मेरो डेटा मा हटाउन सक्छौ।</string>
+    <string name="je_raw_hint">काँचो रूप शिष्ट रूपभन्दा बढी सहयोगी हुन्छ।</string>
+    <string name="je_how_strong">कति बलियो, अहिल्यै</string>
+    <string name="je_barely">मुस्किलले</string>
+    <string name="je_n_of_10">10 मध्ये %1$d</string>
+    <string name="je_all_of_me">मेरो सारा अस्तित्व</string>
+    <string name="je_truer_version">बढी सत्य, बढी दयालु रूप</string>
+    <string name="je_starter_hint">%1$s को तिम्रै नयाँ दृष्टिबाट एउटा सुरुवात। स्वतन्त्र रूपमा सम्पादन गर।</string>
+    <string name="je_feeling_now">अहिलेको भावना: %1$s · 10 मध्ये %2$d (पहिले %3$d)</string>
+    <string name="je_scope">आत्म-सहायता, उपचार होइन। यदि आजको रात त्योभन्दा पनि गह्रौँ छ भने — कुनै मान्छेसँग कुरा गर।</string>
+    <string name="je_breathe_minute">एक मिनेट सास फेर</string>
+    <string name="je_breathe_minute_sub">फोन राख्नुअघि</string>
+    <string name="je_log_urge">यसलाई रोकिएको तीव्र इच्छाका रूपमा टिप</string>
+    <string name="je_log_urge_sub">तिम्रो पक्षमा गनिन्छ, कहिल्यै विरुद्धमा होइन</string>
+    <string name="je_save_reframe">नयाँ दृष्टि सुरक्षित गर</string>
+    <string name="je_keep_entry">यो प्रविष्टि राख</string>
+    <string name="je_back_to_journal">डायरीमा फर्क</string>
+    <string name="je_skip_step">यो चरण छाड</string>
+    <string name="pt_seg_week">यो हप्ता</string>
+    <string name="pt_seg_month">महिना</string>
+    <string name="pt_seg_since">%1$s देखि</string>
+    <string name="pt_h1">%1$s, सरल शब्दमा।</string>
+    <string name="pt_lede">यो यन्त्रमा तिम्रा टिपोट, डायरी, SOS र सम्पर्कविहीन अभिलेखबाट बनाइएको। यहाँ केही पनि अङ्क होइन।</string>
+    <string name="pt_lead_up">लागेभन्दा शान्त अवधि।</string>
+    <string name="pt_lead_down">बढी गह्रौँ अवधि — तैपनि तिमी आइरह्यौ।</string>
+    <string name="pt_lead_even">तिमी निकै स्थिर छौ।</string>
+    <string name="pt_lead_unknown">तिम्रा ढाँचामाथि पहिलो नजर।</string>
+    <string name="pt_lead_empty">अझै पढ्न धेरै छैन।</string>
+    <string name="pt_story_sos_one">एउटा SOS क्षण, र तिमीले त्यो थाम्यौ।</string>
+    <string name="pt_story_sos">SOS क्षणहरू: %1$d, हरेक थामियो।</string>
+    <string name="pt_story_sos_late">SOS क्षणहरू: %1$d, धेरैजसो राति 10 पछि — हरेक थामियो।</string>
+    <string name="pt_story_letter_one">एउटा पत्र लेखेर राखियो, पठाइएन।</string>
+    <string name="pt_story_letters">लेखेर राखिएका, नपठाइएका पत्रहरू: %1$d।</string>
+    <string name="pt_story_mood_up">अन्ततिर मनस्थिति उकासियो।</string>
+    <string name="pt_story_mood_down">अन्ततिर मनस्थिति ओर्लियो।</string>
+    <string name="pt_story_mood_even">मनस्थिति निकै समान रह्यो।</string>
+    <string name="pt_story_thought">%1$s %2$d पटक फर्कियो।</string>
+    <string name="pt_story_eased">हरेक पटक नयाँ दृष्टिपछि हल्का भयो।</string>
+    <string name="pt_story_empty">गृहमा टिपोट गर वा डायरीमा लेख, अनि यो तिम्रै शब्द र अङ्कले भरिनेछ।</string>
+    <string name="pt_when_it_hits">कहिले आउँछ</string>
+    <string name="pt_sos_journal_by_hour">SOS + डायरी, घण्टाअनुसार</string>
+    <string name="pt_quiet_legend">मौन घण्टा %1$s–%2$s</string>
+    <string name="pt_peak">धेरैजसो क्षण %1$s बीचमा पर्छन्।</string>
+    <string name="pt_when_few">अहिलेसम्म केही क्षण मात्र — बढी हुँदै जाँदा आकार स्पष्ट हुन्छ।</string>
+    <string name="pt_how_heart_felt">तिम्रो मनले कस्तो महसुस गर्‍यो</string>
+    <string name="pt_checkins">%2$d दिनमध्ये %1$d</string>
+    <string name="pt_mood_empty">यो अवधिमा अझै टिपोट छैन।</string>
+    <string name="pt_thoughts_back">फर्केर आएका विचार</string>
+    <string name="pt_journal_link">डायरी ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">हरेक पटक हल्का भयो</string>
+    <string name="pt_space_kept">जोगाइएको ठाउँ</string>
+    <string name="pt_nocontact_link">सम्पर्कविहीन ›</string>
+    <string name="pt_contact_free">सम्पर्कविहीन</string>
+    <string name="pt_urges_held">रोकिएका तीव्र इच्छा</string>
+    <string name="pt_letters_kept">राखिएका, नपठाइएका पत्र</string>
+    <string name="pt_one_thing">अर्कोपटक प्रयास गर्ने एउटा कुरा</string>
+    <string name="pt_try_breathe">धेरैजसो क्षण करिब %1$s तिर आउँछन्। %2$s मा एक मिनेट सास प्रयास गर — शिखरअघि, त्यसैबेला होइन।</string>
+    <string name="pt_try_journal">अर्को पटक %1$s आउँदा जवाफ दिनुअघि लेखेर राख।</string>
+    <string name="pt_try_checkin">गृहमा दिनको एक पटक टिपोट गर। टिपोट गरेको हरेक दिनसँगै प्रतिवेदन बढी सटीक हुन्छ।</string>
+    <string name="pt_breathe_now">अहिल्यै सास फेर</string>
+    <string name="pt_new_entry">नयाँ प्रविष्टि</string>
+    <string name="pt_check_in">टिपोट गर</string>
+    <string name="pt_not_now">अहिले होइन</string>
+    <string name="pt_keep_week">ठिक छ, अर्को पटकका लागि रहोस्।</string>
+    <string name="pt_undo">पूर्ववत गर</string>
+    <string name="pt_closing">तिमीले %2$d दिनमध्ये %1$d दिन टिपोट गर्‍यौ। यो यहाँको कुनै पनि अङ्कभन्दा बढी महत्त्वपूर्ण छ।</string>
+    <string name="pt_closing_hard">तिमीले %2$d दिनमध्ये %1$d दिन, कठिन दिनहरूसहित, टिपोट गर्‍यौ। यो यहाँको कुनै पनि अङ्कभन्दा बढी महत्त्वपूर्ण छ।</string>
+    <string name="pt_closing_none">यो हेर्न फर्केर आउनु पनि महत्त्वपूर्ण छ।</string>
+    <string name="pt_signature">— तिम्रो प्रशिक्षक</string>
+    <string name="pt_scope">Plus को भाग · आत्म-सहायता, उपचार होइन।</string>
+    <string name="cs_title">सुरु गर्नुअघि</string>
+    <string name="cs_eyebrow">स्पष्टता योजना · 14 दिन</string>
+    <string name="cs_h1">पहिले, एक इमानदार मिनेट।</string>
+    <string name="cs_lede">फेरि जोडिने बारे सोच्नु ठिकै हो। तर केही सम्बन्धहरू पुनर्विचार गर्नु हुँदैन, र त्यस्तै एउटाको वरिपरि योजना बनाउनुभन्दा हामी अहिल्यै सोध्न चाहन्छौँ।</string>
+    <string name="cs_question">त्यो सम्बन्धमा यीमध्ये केही भयो — एक पटक भए पनि?</string>
+    <string name="cs_i1">उसले मलाई हिर्कायो, लात हान्यो, धकेल्यो वा शारीरिक चोट पुर्‍यायो</string>
+    <string name="cs_i2">उसले मलाई यौन सम्बन्धका लागि दबाब दियो वा बाध्य पार्‍यो</string>
+    <string name="cs_i3">उसले बारम्बार मलाई अपमान गर्‍यो, होच्यायो</string>
+    <string name="cs_i4">मलाई उससँग वा उसले के गर्छ भन्ने डर लाग्थ्यो</string>
+    <string name="cs_i5">उसले मेरो पैसा, फोन वा म कोसँग भेट्छु भन्ने नियन्त्रण गर्थ्यो</string>
+    <string name="cs_i6">उसले मलाई, आफैँलाई वा मेरो प्रियजनलाई हानि गर्ने धम्की दियो</string>
+    <string name="cs_unsure">मलाई पक्का छैन</string>
+    <string name="cs_none">यीमध्ये कुनै पनि होइन</string>
+    <string name="cs_warn_h">त्यसो भए यो योजना सही उपकरण होइन।</string>
+    <string name="cs_warn_unsure">पक्का छैन भने पहिले यसबारे कुरा गर।</string>
+    <string name="cs_warn_body">तिमीले वर्णन गरेको हिंसा हो, र फर्कने बारेको स्पष्टतामा एप्पले सहयोग गर्नु हुँदैन। यो राम्ररी बुझ्नेहरूले सक्छन् — निःशुल्क, आजै राति, र तिमीलाई नजाँची।</string>
+    <string name="cs_warn_lines">%1$s: %2$s। अहिले खतरामा छौ? %3$s मा कल गर।</string>
+    <string name="cs_warn_lines_anywhere">findahelpline.com मा आफ्नो नजिकको निःशुल्क, गोप्य लाइन खोज। अहिले खतरामा छौ? स्थानीय आपतकालीन नम्बरमा कल गर।</string>
+    <string name="cs_scope">यो चरण छाड्न मिल्दैन र योजना सुरु हुँदा हरेक पटक हामी यो सोध्छौँ। तिम्रो जवाफ सुरक्षित गरिँदैन।</string>
+    <string name="cs_continue">प्रश्नहरूतिर जानुहोस्</string>
+    <string name="cs_answer_to_continue">जारी राख्न माथि जवाफ देऊ</string>
+    <string name="cq_eyebrow">स्पष्टता · योजनाअघि</string>
+    <string name="cq_free_placeholder">जस्तै: झगडा नगरी कुरा गर्नु, विश्वास पुनर्निर्माण गर्नु, सीमाको सम्मान गर्नु…</string>
+    <string name="cq_free_hint">के फरक हुनुपर्थ्यो सोच — के होस् भन्ने चाहना होइन।</string>
+    <string name="cq_see_result">यसले के भन्छ हेर</string>
+    <string name="cr_what_you_told">तिमीले हामीलाई के भन्यौ</string>
+    <string name="cr_your_focus">तिम्रो ध्यान</string>
+    <string name="cr_possible_h">खोज्न लायक — बिस्तारै।</string>
+    <string name="cr_possible_lede">हेर्ने कारण, हतार गर्ने होइन।</string>
+    <string name="cr_possible_focus">यसको कारणलाई सामना गर्न दुवै तयार छौ कि छैनौ — एकअर्कालाई अझै सम्झन्छौ कि भन्ने होइन।</string>
+    <string name="cr_notyet_h">अझै होइन। पहिले दूरी।</string>
+    <string name="cr_notyet_lede">यहाँबाट फेरि जोडिनुको अर्थ सामान्यतया बढी पीडा हो, बढी स्पष्टता होइन।</string>
+    <string name="cr_notyet_focus">30 दिनको ठाउँ, हरेक रात एउटा सानो काम। अनि अझ स्पष्ट दिमागले निर्णय गर।</string>
+    <string name="cr_notyet_comfort">30 दिनपछि यो फेरि गर्न सक्छौ। जवाफहरू फरक देखिन सक्छन्।</string>
+    <string name="cr_boundary_h">उसले ठाउँ माग्यो। त्यही नै एउटा जवाफ हो।</string>
+    <string name="cr_boundary_lede">उसलाई पत्याउनु नै सबैभन्दा दयालु कदम हो — उसका लागि पनि, तिम्रा लागि पनि। यो योजनाले उसको मन बदल्न सहयोग गर्न सक्दैन, र प्रयास पनि गर्नु हुँदैन।</string>
+    <string name="cr_boundary_focus">तिम्रा लागि ठाउँ, उसका लागि रणनीति होइन। हरेक रात एउटा सानो काम।</string>
+    <string name="cr_boundary_comfort">उसको याद आउनु साँचो हो। त्यो भागमा हामी सहयोग गर्न सक्छौँ, एक-एक रात गरेर।</string>
+    <string name="cr_scope_possible">यो उसले के गर्छ भन्ने भविष्यवाणी होइन। आत्म-सहायता, उपचार होइन।</string>
+    <string name="cr_scope_other">तिमीले अहिल्यै निर्णय गर्नुपर्दैन। आत्म-सहायता, उपचार होइन।</string>
+    <string name="cr_build_plan">मेरो 14 दिने स्पष्टता योजना बनाऊ</string>
+    <string name="cr_sit_with_this">पहिले यो बस्न देऊ</string>
+    <string name="cr_start_nocontact">सम्पर्कविहीन बाट सुरु गर</string>
+    <string name="cr_text_anyway">तैपनि मलाई उसलाई लेख्न मन छ → SOS</string>
+    <string name="cp_h1">तिमीलाई साँच्चै के चाहिन्छ थाहा पाऊ — लेख्नुअघि।</string>
+    <string name="cp_lede">14 दिन, दिनमा एउटा काम। उसलाई फर्काउने योजना होइन। स्पष्ट दिमागले निर्णय गर्ने योजना। दुवै जवाफ राम्रा छन्।</string>
+    <string name="cp_how_it_works">यो कसरी काम गर्छ</string>
+    <string name="cp_day12_rule">दिन 12 = बढीमा एउटा सन्देश</string>
+    <string name="cp_the_14_days">ती 14 दिन</string>
+    <string name="cp_scope">हरेक दिन सम्पर्कविहीन गणकसँगै जान्छ। तिम्रो लक्ष्य „स्पष्टता“ भएकाले देखाइएको छ; दूरीका उपकरण SOS मा एक स्पर्श टाढा छन्। आत्म-सहायता, उपचार होइन।</string>
+    <string name="cp_start_day1">दिन 1 सुरु गर</string>
+    <string name="cd_keep_for_day14">यो दिन 14 का लागि राख</string>
+    <string name="cd_tonight_want">आज राति तिमीलाई सबैभन्दा के चाहिन्छ?</string>
+    <string name="cd_one_line">एउटा लाइनमा। दिन 14 मा फेरि पढ्नेछौ।</string>
+    <string name="cd_done_tonight">आजको रातका लागि सकियो</string>
+    <string name="cd_sort_n">सम्झनाहरू छुट्याऊ (%1$d)</string>
+    <string name="cd_n_left">%1$d बाँकी</string>
+    <string name="cd_i_miss_this">यो मलाई याद आउँछ</string>
+    <string name="cd_this_hurt">यसले दुखायो</string>
+    <string name="cd_what_you_sorted">तिमीले के छुट्यायौ</string>
+    <string name="cd_sorted_note">कसैको याद आउनुको अर्थ स्वतः सम्बन्ध राम्रो थियो भन्ने होइन।</string>
+    <string name="cd_what_i_miss">मलाई के याद आउँछ</string>
+    <string name="cd_what_hurt">केले दुखायो</string>
+    <string name="cd_sort_hint">सुरु गर्न सामान्य कुराहरू। छुट्याइएकोमा थिचेर फिर्ता राख।</string>
+    <string name="cd_keep_unsent">नपठाइएकै राख</string>
+    <string name="cd_release_hint">SOS का तिम्रा नपठाइएका पत्रहरूसँगै सुरक्षित। तिमीले मात्र पढ्न सक्छौ।</string>
+    <string name="cd_never_sent_lead">कहिल्यै पठाइएन, कहिल्यै साझा गरिएन।</string>
+    <string name="cd_never_sent_body">जहिले पनि मेरो डेटा मा हटाऊ।</string>
+    <string name="cd_what_happened">के भयो</string>
+    <string name="cd_instead_of">साटो</string>
+    <string name="cd_next_time">अर्को पटक म</string>
+    <string name="cd_keep_see_choices">राख · मेरा छनौटहरू हेर</string>
+    <string name="cd_on_day1_you_wrote">दिन 1 मा तिमीले लेख्यौ</string>
+    <string name="cd_example_note">उदाहरण — वास्तविक दिन 14 मा यहाँ तिम्रै लाइन हुन्छ।</string>
+    <string name="cd_dear_day1">प्रिय दिन 1 की म,</string>
+    <string name="cd_start_anywhere">जहाँबाट पनि सुरु गर।</string>
+    <string name="cd_next_choose">त्यसपछि तिमी छान्नेछौ: एउटा शान्त सन्देश, बढी ठाउँ, वा अन्त्य — योजनाका टिपोटसहित।</string>
+    <string name="explore_open_clarity">स्पष्टता योजना खोल (नमुना) ›</string>
+    <string name="nocontact_start_h1">सहयोगसहित आफ्नो ठाउँ लिऊ।</string>
+    <string name="nocontact_start_lede">तिमीले आफ्नो ठाउँ जोगाएका दिनहरू हामी गन्छौँ — जोडेर। ठेस टिपिन्छ, सजाय दिइँदैन।</string>
+    <string name="nocontact_start_counter_sub">तिम्रो पहिलो सम्पर्कविहीन दिन आज राति सुरु हुन्छ।</string>
+    <string name="nocontact_from_onboarding">सुरुका प्रश्नहरूबाट</string>
+    <string name="nocontact_profile_hint">बरु तीव्र इच्छाका रूपमा टिपिन्छ</string>
+    <string name="nocontact_start_tonight">आज राति गन्न सुरु गर</string>
+    <string-array name="contact_rule_names">
+        <item>सन्देशहरू</item>
+        <item>कलहरू</item>
+        <item>भेटघाट</item>
+        <item>उसका पोस्टमा प्रतिक्रिया</item>
+        <item>उसको प्रोफाइल हेर्नु</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>पहिलो पाइला</item>
+        <item>एक हप्ता बलियो</item>
+        <item>गति बढ्दै</item>
+        <item>एक महिनाको कोसेढुंगा</item>
+        <item>भावनात्मक सन्तुलन</item>
+        <item>भित्री वृद्धि</item>
+        <item>नयाँ अध्याय</item>
+        <item>पहिलेभन्दा बलियो</item>
+        <item>पूर्ण रूपमा आफूमा फर्किएँ</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">पछिल्ला 30 दिनमध्ये %1$d · सहयोगसहित आफ्नो ठाउँ लिऊ</string>
+    <string name="milestone_recap_counts">रोकिएका तीव्र इच्छा: %1$d, ठेसहरू: %2$d — तैपनि तिमी फर्किरह्यौ। त्यही नै महत्त्वपूर्ण भाग हो।</string>
+    <string name="journal_week_quiet">अहिलेसम्म शान्त हप्ता। पहिलो प्रविष्टि सामान्यतया साँझको सबैभन्दा चर्को विचार हुन्छ।</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">यो हप्ता यो ढाँचा एक पटक आयो — %2$s — र तपाईंले बढी सत्य रूप लेख्नुभयो। सुरुवात यसरी नै हुन्छ।</item>
+        <item quantity="other">यो हप्ता उही ढाँचा %1$d पटक आयो — %2$s। हरेक पटक तपाईंले बढी सत्य रूप लेख्नुभयो। यो तपाईंको हुँदै छ।</item>
+    </plurals>
+    <string name="je_nth_time">यो हप्ता %1$d×</string>
+    <string name="je_distortion_explainer">„%1$s“ भनेको उसको तर्फबाट के भइरहेको छ भन्ने अनुमान हो। तिमीलाई साँच्चै थाहा भएको त्योभन्दा कम छ — बाँकी तिमीले आफैँ भर्‍यौ।</string>
+    <string name="je_reflection_with_past">%2$s यो हप्ता %1$d पटक आयो — र हरेक पटक केही लाइनमै तिमीले आफैँलाई त्यसबाट बाहिर निकाल्यौ। गत पटक तिमीले लेखेकी थियौ:</string>
+    <string name="je_reflection_close">त्यो संयोग होइन। त्यो बन्दै गरेको सीप हो।</string>
+    <string name="je_reflection_first">यहाँ पहिलो पटक तिमीले %1$s को नाम राख्यौ। नाम राख्नु नै कामको ठूलो भाग हो; अर्को पटक नयाँ दृष्टि छिटो आउनेछ।</string>
+    <string name="je_waiting_situation">के भयो छान वा लेख</string>
+    <string name="je_waiting_thought">जारी राख्न विचार लेख</string>
+    <string name="md_export_sub_local">पढ्न मिल्ने पाठ जुन तिमी सुरक्षित गर्न वा जहाँ पनि पठाउन सक्छौ</string>
+    <string name="md_confirm1_title">सबै हटाउने?</string>
+    <string name="md_confirm1_body">डायरी प्रविष्टि: %1$d, नपठाइएका पत्र: %2$d, कारणहरू: %3$d, तिम्रो सम्पर्कविहीन गणना र सेटिङहरू। यो फिर्ता ल्याउन सकिँदैन।</string>
+    <string name="md_confirm1_cta">हो, सबै हटाऊ</string>
+    <string name="md_confirm2_title">अन्तिम जाँच।</string>
+    <string name="md_confirm2_body">सबै जान्छ, तिमीले मात्र पढ्न सक्ने %2$d पत्रसहित। चाहे आजै राति फेरि सुरु गर्न सक्छौ।</string>
+    <string name="md_confirm2_cta">हटाऊ, मलाई पक्का छ</string>
+    <string name="md_keep_my_data">मेरो डेटा राख</string>
+    <string name="profile_patterns_none">यो हप्ता अझै टिपोट छैन। पहिलो गृहमा छ — एउटा स्पर्श।</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">यो हप्ता एउटा टिपोट। ढाँचाहरू प्रशिक्षकले तीन-चार पछि मात्र पढ्छ।</item>
+        <item quantity="other">यो हप्ता %1$d टिपोट। प्रशिक्षकले तीमा पढेको कुरा साप्ताहिक प्रतिवेदनसँगै आउँछ।</item>
+    </plurals>
+    <string name="programs_lede_empty">एउटा कार्यक्रम छान। गृहले त्यसको आजको रातको काम देखाउनेछ; सुरुवात यहीँ हुन्छ।</string>
+    <string name="programs_empty_sub">कुनै कार्यक्रम चलिरहेको छैन। सुरु गर्न एउटै पुग्छ।</string>
+    <string name="programs_for_stage">%1$s चरणका लागि</string>
+    <string name="programs_recommended">सिफारिस गरिएको</string>
+    <string name="programs_day1_tonight">आज राति दिन 1।</string>
+    <string name="programs_start_30">30 दिने योजना सुरु गर</string>
+    <string name="programs_next_step">अर्को चरण</string>
+    <string name="programs_next_prefix">अर्को:</string>
+    <string name="programs_steps_done">%2$d चरणमध्ये %1$d</string>
+    <string name="programs_day_of">%2$d मध्ये दिन %1$d</string>
+    <string name="programs_ends">%1$s मा सकिन्छ</string>
+    <string name="programs_no_rush">रोकिएको · हतार छैन</string>
+    <string name="programs_pause">कार्यक्रम रोक</string>
+    <string name="programs_done_skipped">%1$d सकियो · %2$d छाडियो</string>
+    <string name="pd_start_plain">सुरु</string>
+    <string name="pd_done_tonight">आजको रातका लागि सकियो</string>
+    <string name="pd_do_it_anyway">तैपनि गर</string>
+    <string name="course_n_done">%2$d मध्ये %1$d सकियो</string>
+    <string name="course_finished">सकियो · कार्यक्रमहरूमा फर्क</string>
+    <string name="cl_taken_line">जसको कम्तीमा एउटा चरण तपाईंले खोल्नुभएको छ, त्यस्तो हरेक कोर्स। जहाँ रोकिनुभएको थियो त्यहीँबाट जारी राख्नुहोस्।</string>
+    <string name="cl_saved_line">अझ शान्त साँझका लागि राखिएको। केही पनि समाप्त हुँदैन।</string>
+    <string name="cl_taken_empty_h">अझै कुनै कोर्स सुरु गरिएको छैन।</string>
+    <string name="cl_taken_empty_line">हरेक कोर्स दुई मिनेटका केही छोटा चरण हुन्। सुरु गर्न एउटै पुग्छ।</string>
+    <string name="cl_saved_empty_h">अझै केही सुरक्षित गरिएको छैन।</string>
+    <string name="cl_saved_empty_line">कुनै कोर्सको बुकमार्क थिच्नुहोस् ताकि त्यो पछिका लागि यहाँ रहोस्।</string>
+    <string name="cl_browse">कोर्सहरू हेर्नुहोस्</string>
+    <string name="cl_finished">सम्पन्न</string>
+    <string name="cl_save">पछिका लागि सुरक्षित गर्नुहोस्</string>
+    <string name="cl_unsave">सुरक्षितबाट हटाउनुहोस्</string>
+    <string name="si_nav">साइन इन</string>
+    <string name="si_title">के तपाईंले Lovence वेबबाट किन्नुभएको थियो?</string>
+    <string name="si_note">हामी यो ठेगानामा छ अंकको कोड पठाउँछौं। यो केवल तपाईंको योजना खोज्न प्रयोग हुन्छ।</string>
+    <string name="si_email_hint">इमेल</string>
+    <string name="si_code_title">आफ्नो इमेल हेर्नुहोस्।</string>
+    <string name="si_code_sub">हामीले %1$s मा छ अंकको कोड पठायौं</string>
+    <string name="si_code_hint">इमेल आएन? एक मिनेट लाग्न सक्छ — स्प्याम पनि हेर्नुहोस्।</string>
+    <string name="si_verify">पुष्टि गर्नुहोस्</string>
+    <string name="si_resend">कोड फेरि पठाउनुहोस्</string>
+    <string name="si_resend_in">नयाँ कोड %1$d सेकेन्डमा</string>
+    <string name="si_err_code">कोड मिलेन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="si_err_attempts">धेरै प्रयास भयो। नयाँ कोड माग्नुहोस्।</string>
+    <string name="si_err_network">जडान टुट्यो। जाँचेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="si_found">तपाईंको योजना फर्कियो।</string>
+    <string name="si_found_line">यो यन्त्रमा इमेल जोडियो।</string>
+    <string name="si_no_plan_h">साइन इन भयो।</string>
+    <string name="si_no_plan_line">यो इमेलसँग कुनै योजना जोडिएको छैन। Lovence मा जे भए पनि सबै निःशुल्क छ।</string>
+    <string name="home_no_programs">कुनै कार्यक्रम चलिरहेको छैन। सबै कार्यक्रम बाट एउटा छान — एउटै पुग्छ।</string>
+    <string name="home_paused_task">रोकिएको — चाहेको बेला जारी राख।</string>
+    <string name="home_done_today">आज सकियो</string>
+    <string name="explore_no_programs">अझै केही चलिरहेको छैन। सबै कार्यक्रम बाट एउटा छान।</string>
+    <string name="ntf_channel_name">दैनिक सम्झना</string>
+    <string name="ntf_channel_desc">बढीमा दिनमा एक, मौन घण्टामा कहिल्यै होइन।</string>
+    <string name="ntf_push_checkin_title">आज तिम्रो मन कस्तो छ?</string>
+    <string name="ntf_push_checkin_body">एउटा स्पर्श। गुमाउन शृङ्खला नै छैन।</string>
+    <string name="ntf_push_task_title">आज राति · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d दिन सम्पर्कविहीन</item>
+        <item quantity="other">%1$d दिन सम्पर्कविहीन</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">जोडिएको। केही पनि शून्य भएको छैन।</string>
+    <string name="ntf_push_coach_title">ढाँचाहरूमा तिम्रो हप्ता</string>
+    <string name="ntf_push_coach_body">तीन वा बढी टिपोट — प्रशिक्षकसँग तिम्रा लागि एउटा छोटो टिपोट छ।</string>
+    <string name="legal_privacy">गोपनीयता</string>
+    <string name="legal_terms">सर्तहरू</string>
+    <string name="legal_refund">फिर्ता</string>
+    <string name="md_privacy_short">गोपनीयता नीति</string>
+    <string name="support_mail_subject">Lovence Android · सहयोग</string>
+    <string name="je_coach_reading">तिम्रो विचार पढ्दै…</string>
+    <string name="je_starter_coach">प्रशिक्षकबाट एउटा सुरुवात। स्वतन्त्र रूपमा सम्पादन गर — तिम्रै शब्द मुख्य हुन्।</string>
+    <string name="pd_takeaways">के सम्झने</string>
+    <string name="pd_mission">आजको रातको मिसन</string>
+    <string name="cdf_continue">जारी राख्नुहोस्</string>
+    <string name="cdf_done_tonight">आजको रातका लागि सकियो</string>
+    <string name="cdf_insight">बुझाइका लागि विश्राम</string>
+    <string name="cdf_pick_up_to">बढीमा %1$d छान।</string>
+    <string name="cdf_mood_title">आज सम्बन्ध टुटेबारे कस्तो लाग्छ?</string>
+    <string name="cdf_mood_line">एउटा स्पर्श। यो तिम्रा टिपोटमा जोडिन्छ।</string>
+    <string name="cdf_compare_title">आफैँलाई तुलना गर।</string>
+    <string name="cdf_compare_day1">दिन 1 मा मलाई लागेको थियो</string>
+    <string name="cdf_compare_today">दिन %1$d मा मलाई लाग्छ</string>
+    <string name="cdf_no_mood_yet">अझै कुनै टिपोट छैन।</string>
+    <string name="cdf_seconds_left">%1$d से · यसैसँग रह</string>
+    <string name="cdf_timer_done">तिमी यसैसँग रह्यौ।</string>
+    <string name="cdf_changes_title">तिमीले के फरक गर्थ्यौ?</string>
+    <string name="cdf_changes_line">तिमीमा निर्भर कामहरूले वाक्यहरू पूरा गर। एउटै पुग्छ।</string>
+    <string name="cdf_when">जब…</string>
+    <string name="cdf_when_placeholder">ऊ दिनभर जवाफ दिँदैन</string>
+    <string name="cdf_will">म…</string>
+    <string name="cdf_will_placeholder">पर्खन्छु र दोस्रो सन्देश पठाउँदिनँ</string>
+    <string name="cdf_save_changes">मेरा परिवर्तनहरू सुरक्षित गर</string>
+    <string name="cdf_my_changes">मेरा परिवर्तनहरू</string>
+    <string name="cp_finished">योजनामा फर्क</string>
+    <string name="cp_continue_day">जारी राख · दिन %1$d</string>
+    <string name="ob_continue">जारी राख्नुहोस्</string>
+    <string name="ob_see_result">म कहाँ छु हेर</string>
+    <string name="ob_your_goal">तिम्रो लक्ष्य</string>
+    <string name="ob_eyebrow_feeling">अहिल्यै</string>
+    <string name="ob_eyebrow_loop">चक्र</string>
+    <string name="ob_eyebrow_goal">तिम्रो लक्ष्य</string>
+    <string name="ob_eyebrow_time">समय</string>
+    <string name="ob_eyebrow_nocontact">सम्पर्कविहीन</string>
+    <string name="ob_eyebrow_quiet">मौन घण्टा</string>
+    <string name="ob_feeling_title">अहिले तिमीलाई कस्तो लाग्छ?</string>
+    <string name="ob_feeling_line">कुनै गलत जवाफ छैन। यसले केवल हामी कहाँबाट सुरु गर्ने भन्ने तय गर्छ।</string>
+    <string name="ob_feeling_cant_accept">सकियो भन्ने अझै स्वीकार गर्न सक्दिनँ</string>
+    <string name="ob_feeling_miss_them">मलाई हरेक दिन उसको याद आउँछ</string>
+    <string name="ob_feeling_moving_on">म अगाडि बढ्ने कोसिस गर्दै छु</string>
+    <string name="ob_feeling_better">मलाई अलि राम्रो लाग्छ</string>
+    <string name="ob_feeling_new_chapter">म नयाँ अध्यायका लागि तयार छु</string>
+    <string name="ob_loop_title">कठिन साँझमा सबैभन्दा बढी के हुन्छ?</string>
+    <string name="ob_loop_line">चिनेजस्तो लाग्ने सबै छान।</string>
+    <string name="ob_loop_text">मलाई उसलाई लेख्न मन लाग्छ</string>
+    <string name="ob_loop_profile">म उसको प्रोफाइल हेर्छु</string>
+    <string name="ob_loop_replay">के बिग्रियो भनेर बारम्बार सोच्छु</string>
+    <string name="ob_loop_blame">म आफैँलाई दोष दिन्छु</string>
+    <string name="ob_loop_hurts">बस सबै कुरा दुख्छ</string>
+    <string name="ob_goal_title">आउँदा केही हप्ताबाट तिमीलाई के चाहिन्छ?</string>
+    <string name="ob_goal_line">तिमी यो जहिले पनि तिमी भागमा बदल्न सक्छौ। यसले हामी के देखाउने — र के नदेखाउने भन्ने तय गर्छ।</string>
+    <string name="ob_goal_edit_line">यसले हामी के देखाउने — र के नदेखाउने भन्ने तय गर्छ।</string>
+    <string name="ob_time_title">सम्बन्ध टुटेको कति भयो?</string>
+    <string name="ob_time_line">अनुमानले पनि पुग्छ।</string>
+    <string name="ob_time_days">केही दिन</string>
+    <string name="ob_time_weeks">केही हप्ता</string>
+    <string name="ob_time_months">एकदेखि तीन महिना</string>
+    <string name="ob_time_longer">त्योभन्दा बढी</string>
+    <string name="ob_rule_title">तिम्रा लागि के सम्पर्क हो?</string>
+    <string name="ob_rule_line">यो तिम्रो नियम हो। पछि सम्पादन गर्न सक्छौ।</string>
+    <string name="ob_hardest_title">कहिले सबैभन्दा कठिन हुन्छ?</string>
+    <string name="ob_hardest_line">त्यति बेला हामी बढी नरम हुनेछौँ — र राति हामी कहिल्यै केही पठाउँदैनौँ।</string>
+    <string name="ob_hardest_night">राति अबेर</string>
+    <string name="ob_hardest_mornings">बिहानहरू</string>
+    <string name="ob_hardest_weekends">सातान्तमा</string>
+    <string name="ob_hardest_post">जब ऊ केही पोस्ट गर्छ</string>
+    <string name="ob_result_from_answers">तिम्रा जवाफबाट</string>
+    <string name="ob_result_title">तिमी %1$s चरणमा छौ।</string>
+    <string name="ob_result_stage_of">%1$s, %3$d मध्ये चरण %2$d</string>
+    <string name="ob_result_looks_like">यो कस्तो देखिन्छ</string>
+    <string name="ob_obs_night">तिमीले भन्यौ कि राति अबेर सबैभन्दा कठिन घडी हो।</string>
+    <string name="ob_obs_mornings">तिमीले भन्यौ कि बिहानहरू सबैभन्दा कठिन छन् — ब्यूँझेपछिका पहिला मिनेटहरू।</string>
+    <string name="ob_obs_weekends">तिमीले भन्यौ कि दिनहरूको आकार कम हुने सातान्त सबैभन्दा कठिन हुन्छ।</string>
+    <string name="ob_obs_post">तिमीले भन्यौ कि ऊ केही पोस्ट गर्दा सबैभन्दा कठिन हुन्छ। त्यो एक ट्रिगर हो, संकेत होइन।</string>
+    <string name="ob_obs_text">उसलाई लेख्ने चाहना नै सबैभन्दा बलियो तान हो। चाहनु र गर्नु एउटै होइन।</string>
+    <string name="ob_obs_profile">उसको प्रोफाइल हेर्नु स्वतः जस्तो लाग्छ। त्यो इनामको चक्र हो, कमजोरी होइन।</string>
+    <string name="ob_obs_replay">के बिग्रियो भनेर बारम्बार सोच्नु तिम्रो मनले जवाफ खोजेको हो — तिमी असफल भयौ भन्ने प्रमाण होइन।</string>
+    <string name="ob_obs_blame">तिमी अहिले आफैँलाई धेरै दोष दिइरहेकी छौ। त्यो भागलाई बढी नरम आवाज चाहिन्छ।</string>
+    <string name="ob_obs_hurts">सबै एकैचोटि दुख्नु — यो अवधि यस्तै लाग्छ। यो यति चर्को रहनेछैन।</string>
+    <string name="ob_obs_stage_feel">अहिलेको लक्ष्य सानो छ: आजको रात काट्नु। बुझाइ पछि आउँछ।</string>
+    <string name="ob_obs_stage_understand">तिमी ढाँचा देख्न थालेकी छौ। अर्को — त्यो देखिँदा याद गर्नु।</string>
+    <string name="ob_obs_stage_rebuild">अब तिम्रा साँझहरू पुनर्निर्माण गर्न ठाउँ छ — एक-एक गर्दै।</string>
+    <string name="ob_obs_stage_grow">तिमी अर्को के चाहिन्छ भनेर सोच्न तयार छौ — आफ्नै सर्तमा।</string>
+    <string name="ob_result_tonight">आजको रातका लागि एउटा कुरा</string>
+    <string name="ob_result_tonight_line">बाँकी सबै पर्खन सक्छ।</string>
+    <string name="ob_result_minutes">%1$d मिनेट</string>
+    <string name="ob_task_phone">फोन 30 मिनेट अर्को कोठामा राख।</string>
+    <string name="ob_task_write">सबैभन्दा चर्को विचार एक पटक विचार डायरीमा लेख।</string>
+    <string name="ob_task_breathe">सुत्नुअघि एक मिनेट सास फेर।</string>
+    <string name="ob_result_not_therapy">आत्म-सहायता, उपचार होइन।</string>
+    <string name="ob_result_start">आजको रातबाट सुरु गर</string>
+    <string name="ob_result_skip">अहिलेलाई छाड</string>
+    <string name="portrait_nav">आउँदो प्रेम</string>
+    <string name="portrait_lead">तिमीलाई सुहाउने प्रेमको चित्र।</string>
+    <string name="portrait_body">तिमीसँग कस्तो व्यवहार होस् भन्नेबारे सात प्रश्न — उसबारे होइन।</string>
+    <string name="portrait_duration">करिब 3 मिनेट।</string>
+    <string name="portrait_what_you_get">प्रेम गर्ने चार तरिकामध्ये एउटाको लिखित चित्र, र के खोज्ने। कुनै अनुहार छैन, लिङ्गबारे कुनै अनुमान छैन।</string>
+    <string name="portrait_plus_note_b">निःशुल्क: शीर्षक र पहिलो अनुच्छेद।</string>
+    <string name="portrait_plus_note">पूरा चित्र Plus को भाग हो।</string>
+    <string name="portrait_scope">मननको अभ्यास, भविष्यवाणी होइन। आत्म-सहायता, उपचार होइन।</string>
+    <string name="portrait_start">प्रश्नहरू सुरु गर</string>
+    <string name="portrait_step_of">%2$d मध्ये %1$d</string>
+    <string name="portrait_pick_closest">सबैभन्दा नजिकको छान।</string>
+    <string name="portrait_waiting">जारी राख्न एउटा छान</string>
+    <string name="portrait_write">मेरो चित्र लेख</string>
+    <string name="portrait_loading_title">तिम्रो चित्र लेख्दै</string>
+    <string name="portrait_loading_sub">सात जवाफलाई प्रेमको एउटा तरिकामा बदल्दै…</string>
+    <string name="portrait_stage1">तिमीलाई के चाहिन्छ बुझ्दै</string>
+    <string name="portrait_stage2">तिम्रो सम्बन्ध प्रोफाइल बनाउँदै</string>
+    <string name="portrait_stage3">शब्दहरू खोज्दै</string>
+    <string name="portrait_match_type">प्रेम गर्ने चार तरिकामध्ये एक</string>
+    <string name="portrait_sec_qualities">के खोज्ने</string>
+    <string name="portrait_sec_healthy">स्वस्थ प्रेम कस्तो लाग्नेछ</string>
+    <string name="portrait_sec_red_flags">अब कहिल्यै के चाहिँदैन</string>
+    <string name="portrait_unlock_cap">यो हामीले प्रश्नावलीअघि नै भनेका थियौँ। माथिको चित्र जसरी भए पनि तिम्रै हो।</string>
+    <string name="portrait_result_footer">तिम्रा जवाफबाट बनेको मननको अभ्यास — परीक्षा होइन, भविष्यवाणी होइन। जहिले पनि फेरि गर।</string>
+    <string name="portrait_finish">सम्पन्न गर</string>
+    <string name="portrait_share">चित्र साझा गर</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">प्रतिबिम्ब, भविष्यवाणी होइन।</string>
+    <string name="palm_body">हत्केला हेर्नु पुरानो कथा हो, भविष्यवाणी होइन। हामी यसलाई ऐनाझैँ प्रयोग गर्छौँ: रेखाहरू तिमी कसरी जोडिन्छौ र विश्वास गर्छौ भन्नेबारे सोच्ने सूत्र हुन्।</string>
+    <string name="palm_lines_caption">1 · हृदय रेखा — तिमी कसरी प्रेम गर्छौ।\n2 · मस्तिष्क रेखा — तिमी कसरी निर्णय गर्छौ।\n3 · जीवन रेखा — तिमीलाई केले स्थिर बनाउँछ।\nपढेपछि कुनै पनि रेखामा थिच।</string>
+    <string name="palm_consent_b">फोटो अपलोड गर्नुअघि:</string>
+    <string name="palm_consent">यो रेखाहरू भेट्टाउन एक पटक प्रयोग हुन्छ र तुरुन्तै हटाइन्छ। लिखित मनन मात्र राखिन्छ। कुनै तेस्रो पक्षले यसलाई राख्दैन।</string>
+    <string name="palm_plus_note_b">निःशुल्क: तीन रेखामध्ये हरेकले के प्रतिबिम्बित गर्छ।</string>
+    <string name="palm_plus_note">ती सँगै कसरी पढिन्छन् भन्ने Plus को भाग हो।</string>
+    <string name="palm_start">बुझेँ — फोटो खिच</string>
+    <string name="palm_maybe_later">सायद पछि</string>
+    <string name="palm_capture_lead">एउटा हत्केला फ्रेमभित्र राख।</string>
+    <string name="palm_capture_body">नरम, समान उज्यालो। रेखाहरूमा छायाँ नहोस्।</string>
+    <string name="palm_capture_hint">औँलाहरू खुकुलो, हत्केला सम्म</string>
+    <string name="palm_left">देब्रे हत्केला</string>
+    <string name="palm_right">दाहिने हत्केला</string>
+    <string name="palm_either">जुनसुकै</string>
+    <string name="palm_take_photo">फोटो खिच</string>
+    <string name="palm_choose_photo">ग्यालरीबाट छान</string>
+    <string name="palm_used_once">रेखाहरू कोर्न एक पटक प्रयोग भएर पछि हटाइन्छ। लिखित मनन मात्र राखिन्छ।</string>
+    <string name="palm_review_title">आफ्नो फोटो हेर</string>
+    <string name="palm_review_sub">पूरै हत्केला देखिएको छ कि छैन निश्चित गर।</string>
+    <string name="palm_use_photo">यही फोटो प्रयोग गर</string>
+    <string name="palm_retake">फेरि खिच</string>
+    <string name="palm_loading_title">तिम्रा रेखाहरू पढ्दै…</string>
+    <string name="palm_loading_sub">यसमा केही क्षण लाग्छ। यो प्रतिबिम्ब हो, भविष्यवाणी होइन।</string>
+    <string name="palm_cancel_delete">रद्द — फोटो हटाऊ</string>
+    <string name="palm_stage_heart">हृदय रेखा</string>
+    <string name="palm_stage_heart_done">हृदय रेखा भेटियो</string>
+    <string name="palm_stage_head">मस्तिष्क रेखा</string>
+    <string name="palm_stage_head_sub">तिमी कसरी निर्णय गर्छौ कोर्दै</string>
+    <string name="palm_stage_life">जीवन रेखा</string>
+    <string name="palm_stage_deleted">फोटो हटाइयो</string>
+    <string name="palm_stage_deleted_sub">पढाइ खुल्नुअघि नै हुन्छ</string>
+    <string name="palm_result_lead">तीन रेखा, तिमी कसरी प्रेम गर्छौ भन्नेबारे तीन प्रश्न।</string>
+    <string name="palm_result_sub">फोटो हटाइयो। के प्रतिबिम्बित गर्छ पढ्न रेखामा थिच।</string>
+    <string name="palm_line_heart">हृदय रेखा — तिमी कसरी प्रेम गर्छौ</string>
+    <string name="palm_line_head">मस्तिष्क रेखा — तिमी कसरी निर्णय गर्छौ</string>
+    <string name="palm_line_life">जीवन रेखा — तिमीलाई केले स्थिर बनाउँछ</string>
+    <string name="palm_part_of_plus">Plus को भाग</string>
+    <string name="palm_plus_together">यी तीन रेखा आपसमा कसरी कुरा गर्छन्</string>
+    <string name="palm_plus_question">यो हप्ताका लागि एउटा प्रश्न</string>
+    <string name="palm_unlock">3 दिन निःशुल्कसहित खोल</string>
+    <string name="palm_unlock_cap">यो हामीले फोटोअघि नै भनेका थियौँ। माथिका रेखा पढाइ जसरी भए पनि तिम्रै हुन्।</string>
+    <string name="palm_scope">हस्तरेखा एउटा कथा हो, विज्ञान होइन। हामी यसलाई सोच्ने सूत्रको सँगालोका रूपमा प्रयोग गर्छौँ। आत्म-सहायता, उपचार होइन।</string>
+    <string name="palm_error_refused">हामीले यो फोटो पढ्न सकेनौँ।</string>
+    <string name="palm_error_refused_body">खुला हत्केलाको अझ स्पष्ट फोटो प्रयास गर। केही राखिएको छैन।</string>
+    <string name="palm_error_network">जडान टुट्यो।</string>
+    <string name="palm_error_network_body">केही राखिएको छैन। जडान जाँचेर फेरि प्रयास गर।</string>
+    <string name="common_try_again">फेरि प्रयास गर</string>
+    <string name="fw_title">शब्द खोज</string>
+    <string name="fw_history">इतिहास</string>
+    <string name="fw_start_h1">तिमीलाई केका लागि शब्द चाहिन्छ?</string>
+    <string name="fw_start_lede">एउटा जवाफ र त्यसपछाडिका विकल्प। तिम्रो लक्ष्यअनुसार मिलाइएको — अहिले %1$s।</string>
+    <string name="fw_mode_reply">जवाफ दिन मद्दत गर</string>
+    <string name="fw_mode_reply_sub">उसले लेख्यो। चक्र फेरि सुरु नगर।</string>
+    <string name="fw_mode_sayno">नम्रतापूर्वक नाइँ भन</string>
+    <string name="fw_mode_sayno_sub">एउटा निम्तो वा „कुरा गर्न सकिन्छ“।</string>
+    <string name="fw_mode_close">कुराकानी टुङ्ग्याऊ</string>
+    <string name="fw_mode_close_sub">टुङ्ग्याऊ, झगडाविना, ढोका खुला नछाडी।</string>
+    <string name="fw_mode_start">कुराकानी सुरु गर</string>
+    <string name="fw_mode_start_sub">तपाईं पहिले सम्पर्क गर्नुहुन्छ। एउटा सन्देश, कुनै दबाब छैन।</string>
+    <string name="fw_tone_title">तिमी कस्तो सुनिन चाहन्छौ</string>
+    <string name="fw_tone_warm">न्यानो</string>
+    <string name="fw_tone_plain">सरल</string>
+    <string name="fw_tone_firm">दृढ</string>
+    <string name="fw_tone_note">तिम्रो लक्ष्य दूरी रहेसम्म „रसिलो“ छैन — प्रशिक्षकले चारो लेख्दैन।</string>
+    <string name="fw_add_message">सन्देश थप</string>
+    <string name="fw_input_h1">उसले के भन्यो?</string>
+    <string name="fw_input_lede">कुराकानीको स्क्रिनसट। जवाफ ठिक बस्न मद्दत गर्ने सबै थप।</string>
+    <string name="fw_add_screenshot">स्क्रिनसट थप</string>
+    <string name="fw_screenshot_note">एक पटक पढिन्छ, त्यसपछि हटाइन्छ</string>
+    <string name="fw_screenshots_added">थपिएका स्क्रिनसट: %1$d · एक पटक पढिन्छन्, त्यसपछि हटाइन्छन्</string>
+    <string name="fw_add_another">अर्को थप</string>
+    <string name="fw_their_message">उसको अन्तिम सन्देश, पाठमा (ऐच्छिक)</string>
+    <string name="fw_their_placeholder">कहिलेकाहीँ यसको याद आउँछ</string>
+    <string name="fw_context">सन्दर्भ (ऐच्छिक)</string>
+    <string name="fw_context_placeholder">ऊ को हो, के भइरहेको छ, तिमी के हासिल गर्न चाहन्छौ।</string>
+    <string name="fw_kept_note">तिम्रो अनुरोध र जवाफ मात्र राखिन्छन्, इतिहासमा।</string>
+    <string name="fw_cta_waiting">उसको सन्देश थप</string>
+    <string name="fw_cta">शब्द खोज</string>
+    <string name="fw_loading_title">सन्देश पढ्दै…</string>
+    <string name="fw_loading_sub">सामान्यतया केही सेकेन्ड। तिमीजस्तै सुनिने जवाफ लेख्दै।</string>
+    <string name="fw_error_unreadable">हामीले यो स्क्रिनसट पढ्न सकेनौँ।</string>
+    <string name="fw_error_unreadable_body">अझ स्पष्ट तस्बिर प्रयास गर, वा सन्देश पाठमा वर्णन गर। केही राखिएको छैन।</string>
+    <string name="fw_error_network">जडान टुट्यो।</string>
+    <string name="fw_error_network_body">तिम्रो सन्देश र सन्दर्भ यही फोनमा सुरक्षित छन्। जडान जाँचेर फेरि प्रयास गर।</string>
+    <string name="fw_result_h1">जवाफ दिने एउटा तरिका · पठाइएको छैन</string>
+    <string name="fw_result_sub">यहाँबाट केही पठाइँदैन। तिमीजस्तो लाग्नेलाई छान।</string>
+    <string name="fw_see_more">%1$d थप हेर</string>
+    <string name="fw_copy">जवाफ प्रतिलिपि गर</string>
+    <string name="fw_copied">प्रतिलिपि भयो। आफ्नो च्याटमा टाँस।</string>
+    <string name="fw_dont_reply">जवाफ नदेऊ · रोकिएको तीव्र इच्छाका रूपमा टिप</string>
+    <string name="fw_history_lede">तिमीले के माग्यौ, के पठायौ।</string>
+    <string name="fw_history_sub">अनुरोध र जवाफ मात्र। स्क्रिनसट कहिल्यै राखिएनन्।</string>
+    <string name="fw_history_empty">अझै कुनै अनुरोध छैन।</string>
+    <string name="fw_history_empty_body">तिम्रो पहिलो अनुरोधपछि जवाफ यहाँ देखिन्छ। स्क्रिनसट कहिल्यै होइन।</string>
+    <string name="fw_history_clear">मेटाऊ…</string>
+    <string name="fw_history_clear_title">इतिहास मेटाउने?</string>
+    <string name="fw_history_clear_body">यसले यो फोनबाट हरेक अनुरोध र जवाफ हटाउनेछ।</string>
+    <string name="fw_history_clear_confirm">इतिहास मेटाऊ</string>
+    <string name="fw_history_keep">राख</string>
+    <string name="fw_outcome_copied">प्रतिलिपि भयो</string>
+    <string name="fw_outcome_not_copied">प्रतिलिपि भएन</string>
+    <string name="fw_outcome_no_reply">जवाफ दिइएन · रोकिएको तीव्र इच्छाका रूपमा टिपियो</string>
+    <string name="fw_find_something">कुनै कुराका लागि शब्द खोज</string>
+    <string name="pt_share_line">एक हप्ताका ढाँचा, राखिएका। Lovence — सम्बन्ध टुटेपछिको आत्म-सहायता।</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d दिन सम्पर्कविहीन, कुल गिन्तीमा जोडियो। Lovence.</item>
+        <item quantity="other">%1$d दिन सम्पर्कविहीन, कुल गिन्तीमा जोडियो। Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">प्रशिक्षक कसरी काम गर्छ</string>
+    <string name="md_how_ai_body">तिमीले डायरी प्रविष्टि पूरा गर्दा ढाँचाको नाम राख्ने मोडेललाई परिस्थिति, विचार र भावना मात्र पठाइन्छ। अरू केही फोनबाट बाहिर जाँदैन, र कुनै स्क्रिनसट वा फोटो कहिल्यै राखिँदैन। शब्द खोज र Love Palm ले तस्बिर एक पटक पठाउँछन् र फर्केको पाठ मात्र राख्छन्। सर्भरमा प्रशिक्षकले तिम्रोबारे कुनै स्मृति राख्दैन।</string>
+    <string name="roadmap_lens_sheet_body">यो केवल „कठिन साँझमा सबैभन्दा बढी के हुन्छ?“ मा तिमीले छानेकोबाट आउँछ — उसलाई लेख्ने चाहना, वा उसको प्रोफाइल हेर्नु। दुवैले मौनता आउँदा सम्पर्क खोज्नेतिर इङ्गित गर्छन्।</string>
+    <string name="roadmap_lens_sheet_note">आसक्तिका शैलीहरू नजिकपनका ढाँचा हेर्ने तरिका हुन्, लेबल होइनन्। एक थेरापिस्टले यो तिमीसँग राम्ररी खोज्न सक्छ।</string>
+    <string name="cat_recovery_name">30 दिने कार्ययोजना</string>
+    <string name="cat_recovery_caption">30 दिन · हरेक रात एउटा काम</string>
+    <string name="cat_recovery_about">पूर्वतर्फको तान केबाट बनेको हुन्छ भन्नेबारे तीस छोटा पाठ, हरेकमा साँझका लागि एउटा सानो मिसन।</string>
+    <string name="cat_recovery_tagline">हरेक साँझ 3–10 मिनेटको एउटा काम: फोन परै, एउटा राम्रो कुरा, एउटा यथार्थ जाँच।</string>
+    <string name="cat_ready_name">तिमी तयार हुँदा</string>
+    <string name="cat_ready_caption">30 दिन · दिनमा एउटा छोटो मिसन</string>
+    <string name="cat_ready_about">फेरि भेटघाट सम्भव हुने समयका लागि: तिमीलाई के चाहिन्छ थाहा पाउने र भन्नेबारे तीस साना मिसन।</string>
+    <string name="cat_quest">चुनौती</string>
+    <string name="cat_day_n">दिन %1$d</string>
+    <string name="cat_minutes">%1$d मिनेट</string>
+    <string name="cat_steps_minutes">%1$d चरण · %2$d मिनेट</string>
+    <string name="cat_level_stabilise">स्थिर बन</string>
+    <string name="cat_level_understand">आफैँलाई बुझ</string>
+    <string name="cat_level_rebuild">आफैँलाई पुनर्निर्माण गर</string>
+    <string name="cat_level_forward">अगाडि बढ</string>
+</resources>

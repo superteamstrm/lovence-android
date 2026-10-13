@@ -6,6 +6,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,6 +30,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -104,6 +107,12 @@ fun OnboardingScreen(vm: OnboardingViewModel = koinViewModel()) {
                             Text(stringResource(R.string.ob_result_not_therapy), style = t.caption.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
                         }
                     }
+                    if (s in 0..5) Image(
+                        painterResource(GROW_FRAMES[s]), null,
+                        Modifier.fillMaxWidth().height(96.dp).padding(top = 4.dp),
+                        contentScale = ContentScale.Fit,
+                        alignment = Alignment.CenterStart,
+                    )
                     DockSpacer(if (s == 6) 2 else 1)
                 }
             }
@@ -117,3 +126,6 @@ fun OnboardingScreen(vm: OnboardingViewModel = koinViewModel()) {
         }
     }
 }
+
+/** The branch gains a leaf per question and opens a blossom on the last one (prototype Onboarding.html). */
+private val GROW_FRAMES = intArrayOf(R.drawable.grow_1, R.drawable.grow_2, R.drawable.grow_3, R.drawable.grow_4, R.drawable.grow_5, R.drawable.grow_6)

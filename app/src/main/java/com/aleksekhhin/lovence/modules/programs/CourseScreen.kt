@@ -2,6 +2,7 @@ package com.aleksekhhin.lovence.modules.programs
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -17,11 +18,14 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Pause
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -61,19 +65,29 @@ fun CourseScreen(id: String, vm: ProgramsViewModel = koinViewModel()) {
     val all by vm.progress.collectAsStateWithLifecycle()
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
-    val program = ProgramCatalog.byId(id) ?: ProgramCatalog.courses.first()
+    val program = ProgramCatalog.byId(id) ?: run { androidx.compose.runtime.LaunchedEffect(Unit) { vm.back() }; return }
     val p = all?.firstOrNull { it.program.id == program.id }
     val current = p?.currentUnit ?: 1
     val done = p?.doneCount ?: 0
+    val prefs = org.koin.compose.koinInject<com.aleksekhhin.lovence.data.PreferencesRepository>()
+    var saved by androidx.compose.runtime.remember(program.id) { androidx.compose.runtime.mutableStateOf(program.id in prefs.savedCourses()) }
     Box(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
             NavBar(stringResource(R.string.course_title), NavLeading.Back, vm::back) {
-                if (p != null) Box(Modifier.size(44.dp).clip(CircleShape).clickableWithHaptics { if (p.status == ProgramStatus.Active) vm.pause(program.id) else vm.resume(program.id) }, contentAlignment = Alignment.Center) {
-                    Icon(if (p.status == ProgramStatus.Active) Icons.Default.Pause else Icons.Default.PlayArrow, stringResource(if (p.status == ProgramStatus.Active) R.string.programs_pause else R.string.programs_resume), tint = c.text)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    // Bookmark → the "Saved for later" list (iOS FavoritesStore).
+                    Box(Modifier.size(44.dp).clip(CircleShape).clickableWithHaptics { saved = prefs.toggleSavedCourse(program.id) }, contentAlignment = Alignment.Center) {
+                        Icon(if (saved) Icons.Default.Bookmark else Icons.Default.BookmarkBorder, stringResource(if (saved) R.string.cl_unsave else R.string.cl_save), tint = c.text)
+                    }
+                    if (p != null) Box(Modifier.size(44.dp).clip(CircleShape).clickableWithHaptics { if (p.status == ProgramStatus.Active) vm.pause(program.id) else vm.resume(program.id) }, contentAlignment = Alignment.Center) {
+                        Icon(if (p.status == ProgramStatus.Active) Icons.Default.Pause else Icons.Default.PlayArrow, stringResource(if (p.status == ProgramStatus.Active) R.string.programs_pause else R.string.programs_resume), tint = c.text)
+                    }
                 }
             }
             Column(Modifier.padding(horizontal = AppSpacing.md), verticalArrangement = Arrangement.spacedBy(AppSpacing.section)) {
-                Image(painterResource(program.cover ?: R.drawable.cover_rebuilding), null, Modifier.fillMaxWidth().height(122.sdp).clip(AppShapes.lg), contentScale = ContentScale.Crop)
+                // Figma draws a hairline around the cover; the HTML prototype dropped it (its .hero border is the placeholder
+                // dashed box, switched off inline once a real image is in). Following Figma.
+                Image(painterResource(program.cover ?: R.drawable.cover_rebuilding), null, Modifier.fillMaxWidth().height(122.sdp).clip(AppShapes.lg).border(1.dp, c.divider, AppShapes.lg), contentScale = ContentScale.Crop)
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(program.name, style = t.displayL.copy(fontSize = 21.ssp, lineHeight = 26.ssp), color = c.text)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.Bottom) {

@@ -31,6 +31,8 @@ data class NoContactState(
     val contactsTotal: Int,
     val longestRun: Int,
     val earnedTiers: Map<Int, Long>,   // tier → epoch day it was earned
+    /** Every counted day (start..today) → its kind; Patterns reads a date range out of it. */
+    val countedKinds: Map<Long, DayKind> = emptyMap(),
 ) {
     val nextMilestone: Milestone? get() = MILESTONE_DAYS.indexOfFirst { it > freeTotal }.takeIf { it >= 0 }?.let { Milestone(it + 1, MILESTONE_DAYS[it]) }
     val toNext: Int get() = (nextMilestone?.days ?: freeTotal) - freeTotal
@@ -74,7 +76,7 @@ class NoContactRepositoryImpl(
             isSetUp = start != null, startDay = start, rule = rule, today = today, last30 = last30,
             freeLast30 = last30.count { it == DayKind.Free || it == DayKind.Urge }, freeTotal = freeDays.size,
             urgesHeldTotal = counted.count { it.second == DayKind.Urge }, contactsTotal = counted.count { it.second == DayKind.Contact },
-            longestRun = longest, earnedTiers = earned,
+            longestRun = longest, earnedTiers = earned, countedKinds = counted.toMap(),
         )
     }
 

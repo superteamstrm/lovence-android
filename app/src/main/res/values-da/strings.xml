@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Tilbage</string>
+    <string name="common_clear">Ryd</string>
+    <string name="common_close">Luk</string>
+    <string name="common_edit">Rediger</string>
+    <string name="common_done">Fuldført</string>
+    <string name="common_delete">Slet</string>
+    <string name="common_cancel">Annuller</string>
+    <string name="common_save">Gem</string>
+    <string name="common_leave_quietly">Gå stille herfra</string>
+    <string name="tab_home">Hjem</string>
+    <string name="tab_explore">Udforsk</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — jeg vil skrive til vedkommende</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Velkommen til Lovence.</string>
+    <string name="welcome_lede">Et roligt sted til ugerne efter et brud: kom igennem aftenen, forstå mønstret, bliv dig selv igen.</string>
+    <string name="welcome_scope">Selvhjælp, ikke terapi. Privat som standard. SOS og menneskelig hjælp er altid gratis.</string>
+    <string name="welcome_start">Start</string>
+    <string name="welcome_have_account">Jeg har allerede en konto</string>
+    <string name="safety_title">Tal med et menneske</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pause</string>
+    <string name="sos_pause_h1">Lad os bare trække vejret først.</string>
+    <string name="sos_pause_lede">Du behøver ikke beslutte noget lige nu.</string>
+    <string name="breath_in">Ånd ind</string>
+    <string name="breath_hold">Hold vejret</string>
+    <string name="breath_out">Ånd ud</string>
+    <string name="sos_pause_round_note">Det var én runde. Hvad end du føler lige nu, er det okay.</string>
+    <string name="sos_pause_pause">Pause</string>
+    <string name="sos_pause_resume">Fortsæt</string>
+    <string name="sos_pause_pause_a11y">Sæt vejrtrækningen på pause</string>
+    <string name="sos_pause_resume_a11y">Fortsæt vejrtrækningen</string>
+    <string name="sos_pause_skip">Spring vejrtrækningen over</string>
+    <string name="sos_pause_calmer">Jeg føler mig lidt roligere</string>
+    <string name="sos_talk_human_instead">Tal med et menneske i stedet</string>
+    <string name="human_title">Tal med et menneske</string>
+    <string name="human_lede">Hvis aftenen føles tungere end et brud, så ræk ud. Disse tjenester er gratis og fortrolige.</string>
+    <string name="human_988">Ring eller sms 988</string>
+    <string name="human_988_sub">Suicide &amp; Crisis Lifeline · USA, døgnet rundt</string>
+    <string name="human_text">Sms HOME til 741741</string>
+    <string name="human_text_sub">Crisis Text Line · USA</string>
+    <string name="human_local">Find hjælp, hvor du bor</string>
+    <string name="human_local_sub">Lokale linjer i dit land</string>
+    <string name="human_friend">Skriv til en, du stoler på</string>
+    <string name="human_friend_sub">En ven, en søskende, hvem som helst, der føles tryg</string>
+    <string name="human_footnote">Lovence er selvhjælp, ikke terapi eller akuthjælp. De viste tilbud afhænger af din butik og kan ændre sig.</string>
+    <string name="leave_title">Dit brev er i sikkerhed</string>
+    <string name="leave_body">Det er gemt som kladde. Det er her, næste gang du åbner Usendt.</string>
+    <string name="leave_leave">Gå</string>
+    <string name="leave_keep_writing">Skriv videre</string>
+    <string name="sos_options_h1">Vil du stadig skrive til vedkommende?</string>
+    <string name="sos_options_lede">Vælg det, der hjælper i aften. Intet her bliver sendt.</string>
+    <string name="sos_opt_write">Skriv det her i stedet</string>
+    <string name="sos_opt_write_sub">Det bliver hos dig. Sendes aldrig.</string>
+    <string name="sos_opt_sim">Se, hvordan det ville gå</string>
+    <string name="sos_opt_sim_sub">Den mest sandsynlige version af den samtale.</string>
+    <string name="sos_opt_reasons">Mind mig om, hvorfor det sluttede</string>
+    <string name="sos_opt_reasons_sub">Dine egne ord, fra en klarere dag.</string>
+    <string name="sos_opt_breathe">Træk vejret igen</string>
+    <string name="sos_opt_breathe_sub">Et minut mere, ingen hast.</string>
+    <string name="sos_opt_human">Tal med et menneske</string>
+    <string name="sos_opt_human_sub">Gratis, fortroligt, lige nu.</string>
+    <string name="sos_options_footnote">Selvhjælp, ikke terapi. Intet af det, du skriver her, bliver sendt.</string>
+    <string name="sos_vault_title">Usendt</string>
+    <string name="sos_vault_h1">Sig det hele. Her.</string>
+    <string name="sos_vault_lede">Din besked bliver ikke sendt. Den får bare et trygt sted at være.</string>
+    <string name="sos_vault_restored">Dit brev fra %1$s er her stadig.</string>
+    <string name="sos_vault_start_fresh">Start forfra</string>
+    <string name="sos_vault_field_label">Til vedkommende — sendes aldrig</string>
+    <string name="sos_vault_placeholder">Jeg bliver ved med at starte på det her og slette det…</string>
+    <string name="sos_vault_private">Kun du kan læse det · slet det under Usendte breve</string>
+    <string name="sos_vault_cta_waiting">Skriv en linje for at gemme det</string>
+    <string name="sos_vault_cta">Gem det her</string>
+    <string-array name="sos_vault_starters">
+        <item>Jeg fortalte dig aldrig</item>
+        <item>Jeg savner</item>
+        <item>Det gør stadig ondt, at</item>
+        <item>Jeg ville ønske, du vidste</item>
+    </string-array>
+    <string name="sos_kept_h1">Godt. Send det ikke nu.</string>
+    <string name="sos_kept_body">Du valgte at holde pause i stedet for at reagere. Det kræver styrke — og det tæller, i aften og i morgen.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">trang modstået i denne uge</item>
+        <item quantity="other">trange modstået i denne uge</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">kontaktfri dag</item>
+        <item quantity="other">kontaktfrie dage</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Gemt blandt dine usendte breve (%1$d) ›</string>
+    <string name="sos_kept_done">Jeg er færdig for nu</string>
+    <string name="sos_kept_write_another">Skriv et til</string>
+    <string name="sos_kept_write_instead">Skriv det ned i stedet</string>
+    <string name="sos_letters_title">Usendte breve</string>
+    <string name="sos_letters_h1">Gemt, ikke sendt.</string>
+    <string name="sos_letters_lede">Kun du kan læse dem. Tryk på Rediger for at slette et af dem.</string>
+    <string name="sos_letters_empty">Intet gemt endnu.</string>
+    <string name="sos_sim_title">Sådan ville det gå</string>
+    <string name="sos_sim_lede">Én måde, aftenen kunne gå på.</string>
+    <string name="sos_sim_frame_label">Simulering · intet bliver sendt</string>
+    <string name="sos_sim_frame_a11y">Simuleret samtale, der sendes ikke noget</string>
+    <string name="sos_sim_q_title">Vil du stadig sende den?</string>
+    <string name="sos_sim_q_body">Du ved allerede, hvordan det her ender. Du behøver ikke gennemleve det igen i aften.</string>
+    <string name="sos_sim_keep_unsent">Nej — lad den forblive usendt</string>
+    <string name="sos_sim_talk">Jeg har brug for at tale med nogen</string>
+    <string name="sos_reasons_title">Hvorfor det sluttede</string>
+    <string name="sos_reasons_empty_h1">Skriv det ned, mens det står klart.</string>
+    <string name="sos_reasons_empty_lede">På de sværere aftener er det her, du finder dine egne grunde.</string>
+    <string name="sos_reasons_h1">Du skrev disse på en klarere dag.</string>
+    <string name="sos_reasons_lede">Ikke for at rive op i sår — men for at huske, at du havde dine grunde.</string>
+    <string name="sos_reasons_written">Skrevet %1$s</string>
+    <string name="sos_reasons_add_more">+ Tilføj en til næste gang</string>
+    <string name="sos_reasons_add_first">Tilføj din første grund</string>
+    <string name="sos_reasons_leave">Jeg husker det. Jeg lader det være.</string>
+    <string name="sos_reasons_add_title">Tilføj en grund</string>
+    <string name="sos_reasons_add_hint">Skriv det, mens det står klart. Du finder det her på de sværere aftener.</string>
+    <string name="sos_reasons_add_label">En grund til, at det sluttede</string>
+    <string name="sos_reasons_add_placeholder">Det, jeg ikke vil glemme, er…</string>
+    <string name="common_see_more">Se mere ›</string>
+    <string name="common_see_all">Se alle ›</string>
+    <string name="common_change">skift</string>
+    <string name="stub_line">Denne skærm bliver lavet senere.</string>
+    <string name="goal_distance">afstand</string>
+    <string name="goal_clarity">klarhed</string>
+    <string name="goal_unsure">ikke sikker endnu</string>
+    <string name="goal_distance_title">Jeg vil have afstand til vedkommende</string>
+    <string name="goal_clarity_title">Jeg vil have klarhed over, om vi skal finde sammen igen</string>
+    <string name="goal_unsure_title">Jeg ved ærligt talt ikke endnu</string>
+    <string name="goal_distance_detail">Støtte, ingen kontakt, opgaver med fokus på i aften</string>
+    <string name="goal_clarity_detail">En 14-dages klarhedsplan, med et sikkerhedstjek først</string>
+    <string name="goal_unsure_detail">Vi starter med at komme igennem i aften</string>
+    <string name="nocontact_title">Ingen kontakt</string>
+    <string name="breathe_title">Træk vejret</string>
+    <string name="roadmap_title">Vejkort</string>
+    <string name="milestones_title">Milepæle</string>
+    <string name="programs_title">Programmer</string>
+    <string name="course_title">Kursus</string>
+    <string name="journal_title">Tankejournal</string>
+    <string name="patterns_title">Mønstre</string>
+    <string name="notifications_title">Notifikationer</string>
+    <string name="mydata_title">Mine data</string>
+    <string name="clarity_title">Klarhedsplan</string>
+    <string name="later_portrait">Portræt af din fremtidige kærlighed</string>
+    <string name="later_findwords">Find ordene</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Godaften, %1$s</string>
+    <string name="home_sub">I aften er det nok bare at komme igennem.</string>
+    <string name="home_stage">Fase: %1$s</string>
+    <string name="home_programs_active">%1$d programmer aktive</string>
+    <string name="home_roadmap_link">Vejkort ›</string>
+    <string name="home_mood_question">Hvordan har dit hjerte det i dag?</string>
+    <string name="home_mood_today">Dit hjerte i dag</string>
+    <string name="home_mood_change">skift</string>
+    <string name="mood_hopeful">Håbefuld</string>
+    <string name="mood_calm">Rolig</string>
+    <string name="mood_uncertain">Usikker</string>
+    <string name="mood_tired">Træt</string>
+    <string name="mood_sad">Trist</string>
+    <string name="home_tonight">I aften</string>
+    <string name="home_all_programs">Alle programmer</string>
+    <string name="home_space_for_you">Lidt plads til dig</string>
+    <string name="home_here_when">Her, når du har brug for os</string>
+    <string name="explore_optional">Udforsk · valgfrit</string>
+    <string name="home_tail">Du er nok.</string>
+    <string name="tool_text_your_ex">Skriv til din eks</string>
+    <string name="tool_text_your_ex_sub">Hold en pause, og find de rigtige ord</string>
+    <string name="tool_no_contact">Ingen kontakt</string>
+    <string name="tool_no_contact_sub">Tag afstand, med støtte</string>
+    <string name="tool_journal">Tankejournal</string>
+    <string name="tool_journal_sub">Giv plads til dine tanker · CBT</string>
+    <string name="tool_breathe">Træk vejret</string>
+    <string name="tool_breathe_sub">60 sekunder, én knap</string>
+    <string name="tool_roadmap">Vejkort</string>
+    <string name="tool_roadmap_sub">Fase: Mærke efter · hvad der hjælper nu</string>
+    <string name="tool_portrait">Portræt af din fremtidige kærlighed</string>
+    <string name="tool_portrait_sub">Lidt plads til at drømme</string>
+    <string name="tool_portrait_sub_plus">Lidt plads til at drømme · resultatet er en del af Plus</string>
+    <string name="tool_findwords">Find ordene</string>
+    <string name="tool_findwords_sub">Når du ikke ved, hvad du skal svare</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">En refleksion, ikke en forudsigelse</string>
+    <string name="explore_sub">Alt her, i dit eget tempo.</string>
+    <string name="explore_goal_prefix">Sat op efter dit mål:</string>
+    <string name="explore_your_programs">Dine programmer</string>
+    <string name="explore_tools">Værktøjer</string>
+    <string name="explore_mind_mood">Sind og humør</string>
+    <string name="explore_clarity_hidden">Klarhedsplanen er skjult for dit mål. Skift mål under «Dig» for at se den.</string>
+    <string name="explore_tail">Intet her er lektier.</string>
+    <string name="program_active">Aktiv</string>
+    <string name="program_done_today">Klaret i dag</string>
+    <string name="program_tonight">I aften</string>
+    <string name="profile_title">Dig</string>
+    <string name="profile_since">%1$s · hos os siden %2$s</string>
+    <string name="profile_stage_line">Følelserne fører an lige nu. Det er den sværeste periode, og den går over.</string>
+    <string name="profile_goal">Mål: %1$s</string>
+    <string name="profile_change_goal">skift mål</string>
+    <string name="profile_patterns">Dine mønstre</string>
+    <string name="profile_full_report">Hele rapporten ›</string>
+    <string name="profile_days_of_30">%1$d kontaktfri dage ud af de sidste 30</string>
+    <string name="profile_to_next">%1$d til den næste</string>
+    <string name="profile_courses">Kurser</string>
+    <string name="profile_courses_taken">Kurser taget</string>
+    <string name="profile_saved">Gemt til senere</string>
+    <string name="profile_account">Konto</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktiv · administrer i Google Play</string>
+    <string name="profile_plus_inactive">Ikke aktiv · se abonnementer</string>
+    <string name="profile_notifications_sub">Stille timer 22:00–08:00 · én om dagen</string>
+    <string name="profile_mydata_sub">Eksportér, slet, hvor længe hvert værktøj gemmer ting</string>
+    <string name="profile_safety">Hjælperessourcer</string>
+    <string name="profile_safety_sub">Tal med et menneske · lokale linjer</string>
+    <string name="profile_support">Support</string>
+    <string name="profile_tail">Selvhjælp, ikke terapi.</string>
+    <string name="common_continue">Fortsæt</string>
+    <string name="common_n_of_m">%1$d af %2$d</string>
+    <string name="nocontact_h1">Du beskytter din ro.</string>
+    <string name="nocontact_lede">Dagene tælles samlet. Et enkelt øjeblik sletter ikke dine fremskridt.</string>
+    <string name="nocontact_of_last_30">af de sidste 30 dage</string>
+    <string name="nocontact_counter_sub">kontaktfri · længste stime %1$d dage · siden %2$s</string>
+    <string name="nocontact_legend_free">kontaktfri</string>
+    <string name="nocontact_legend_urge">trang, modstået</string>
+    <string name="nocontact_legend_contact">kontakt</string>
+    <string name="nocontact_next">Næste: %1$d dage</string>
+    <string name="nocontact_to_go">%1$d tilbage</string>
+    <string name="nocontact_next_body">«%1$s» — tælles på totalen, ikke på en stime.</string>
+    <string name="nocontact_something_happened">Er der sket noget?</string>
+    <string name="nocontact_had_urge">Jeg fik en trang</string>
+    <string name="nocontact_had_contact">Jeg havde kontakt</string>
+    <string name="nocontact_log_note">Uanset hvad: det er okay. Når du registrerer det, åbner SOS-værktøjerne, hvis du vil bruge dem. Trange, du har modstået, tæller for dig, aldrig imod dig.</string>
+    <string name="nocontact_what_counts">Hvad tæller som kontakt</string>
+    <string name="nocontact_rule_profile">Tjekke vedkommendes profil</string>
+    <string name="nocontact_rule_note">At kigge på deres profil noteres som en trang, ikke som kontakt — det valgte du på dag 1.</string>
+    <string name="ncs_when_h1">Hvornår begyndte din afstand?</string>
+    <string name="ncs_when_lede">Sidste gang I var i kontakt. Cirka er fint — tællingen er samlet, ikke et stopur.</string>
+    <string name="ncs_prev_month">Forrige måned</string>
+    <string name="ncs_next_month">Næste måned</string>
+    <string name="ncs_today">I dag</string>
+    <string name="ncs_yesterday">I går</string>
+    <string name="ncs_week_ago">For en uge siden</string>
+    <string name="ncs_month_ago">Cirka en måned</string>
+    <string name="ncs_dont_remember">Kan ikke huske det</string>
+    <string name="ncs_rule_h1">Hvad tæller som kontakt for dig?</string>
+    <string name="ncs_rule_lede">Din regel. Alt, der ikke er markeret, registreres som en trang — tæller for dig, aldrig imod dig.</string>
+    <string name="rule_messages">Beskeder</string>
+    <string name="rule_calls">Opkald</string>
+    <string name="rule_meeting">At mødes</string>
+    <string name="rule_reacting">At reagere på vedkommendes opslag</string>
+    <string name="rule_profile">Tjekke vedkommendes profil</string>
+    <string name="rule_profile_hint">De fleste lader dette tælle som en trang</string>
+    <string name="ncs_rule_note">Hentet fra opstarten. Kan altid ændres på skærmen Ingen kontakt.</string>
+    <string name="ncs_start_counting">Begynd at tælle</string>
+    <string name="breathe_h1">Tres sekunder. Én knap.</string>
+    <string name="breathe_ready">Klar</string>
+    <string name="breathe_well_done">Godt gået.</string>
+    <string name="breathe_how_now">Hvordan føles det nu?</string>
+    <string name="breathe_left">%1$d sek. tilbage</string>
+    <string name="breathe_start">Start</string>
+    <string name="breathe_again">Igen</string>
+    <string name="breathe_skip">Spring over</string>
+    <string name="breathe_static_version">Statisk version</string>
+    <string name="breathe_animated_version">Animeret version</string>
+    <string name="roadmap_retake">Tag igen</string>
+    <string name="roadmap_h1">Hvor du er, i udsagnsord.</string>
+    <string name="roadmap_lede">Fem tilstande, ikke et kapløb. At gå en dag tilbage er normalt.</string>
+    <string name="roadmap_here_since">her siden %1$s</string>
+    <string name="roadmap_feel_body">Lige nu er det følelserne, der fører an. Notifikationer, minder og stilhed lyder højere, end de er. Der er ikke noget galt med dig — det her er det hårdeste stykke, og det går over.</string>
+    <string name="roadmap_what_helps">Det, der hjælper nu</string>
+    <string name="roadmap_tonight_task">Aftenens opgave · 30-dages plan ›</string>
+    <string name="roadmap_the_path">Vejen</string>
+    <string name="roadmap_now">Nu</string>
+    <string name="roadmap_next">Næste</string>
+    <string name="stage_feel">Føle</string>
+    <string name="stage_feel_sub">Kom igennem trangen. I aften er tidsenheden.</string>
+    <string name="stage_understand">Forstå</string>
+    <string name="stage_understand_sub">Se mønstret: hvornår det rammer, hvad du siger til dig selv.</string>
+    <string name="stage_rebuild">Genopbygge</string>
+    <string name="stage_rebuild_sub">Dine aftener, dine steder, dine mennesker — tilbage ét for ét.</string>
+    <string name="stage_grow">Vokse</string>
+    <string name="stage_grow_sub">Vid, hvad du vil næste gang, og hvad du ikke vil acceptere.</string>
+    <string name="stage_open">Åbne</string>
+    <string name="stage_open_sub">Plads til en ny — på dine præmisser.</string>
+    <string name="stage_feel_line">Følelserne fører an lige nu. Det er den sværeste periode, og den går over.</string>
+    <string name="stage_understand_line">Du begynder at se mønstret — hvornår det rammer, hvad du siger til dig selv.</string>
+    <string name="stage_rebuild_line">Dine aftener, dine steder, dine mennesker kommer tilbage ét for ét.</string>
+    <string name="stage_grow_line">Du ved mere om, hvad du vil næste gang — og hvad du ikke vil acceptere.</string>
+    <string name="stage_open_line">Der er plads til en ny, på dine præmisser og i dit tempo.</string>
+    <string name="roadmap_attachment">Tilknytningsperspektiv</string>
+    <string name="roadmap_hypothesis">Hypotese</string>
+    <string name="roadmap_attachment_body">Dine svar hælder mod det ængstelige: du søger bekræftelse, når der bliver stille. Det er en stil, ikke en fejl — og den afgør, hvilke opgaver vi foreslår først.</string>
+    <string name="roadmap_how_we_read">Sådan læser vi det ›</string>
+    <string name="roadmap_talk_human">Tal med et menneske ›</string>
+    <string name="milestones_h1">Tælles samlet.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d kontaktfri dag indtil nu. Et snublestep sætter tællingen på pause én dag — det sender dig aldrig tilbage til nul.</item>
+        <item quantity="other">%1$d kontaktfrie dage indtil nu. Et snublestep sætter tællingen på pause én dag — det sender dig aldrig tilbage til nul.</item>
+    </plurals>
+    <string name="milestones_next">Næste: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d af %2$d · cirka %3$d dag i dit tempo</item>
+        <item quantity="other">%1$d af %2$d · cirka %3$d dage i dit tempo</item>
+    </plurals>
+    <string name="milestones_tail">Intet mærke bliver nogensinde taget fra dig.</string>
+    <string-array name="milestone_copy">
+        <item>Enhver vej begynder med ét valg.</item>
+        <item>En hel uge hvor du valgte dig selv.</item>
+        <item>Du beviser over for dig selv, at du kan.</item>
+        <item>En hel måned viet til din heling.</item>
+        <item>Du lærer at svare med et klart hoved i stedet for en impuls.</item>
+        <item>Heling bliver en del af din almindelige dag.</item>
+        <item>Du har bygget et stærkere fundament for din fremtid.</item>
+        <item>Din vedholdenhed er blevet til en styrke, der bliver.</item>
+        <item>Et år hvor du valgte dig selv. Se, hvor langt du er nået.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dage</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Tælles samlet, så denne er din for altid.</string>
+    <string name="milestone_since_day1">Siden dag 1</string>
+    <string name="milestone_next_line">Næste: %1$s · %2$d dage i dit tempo.</string>
+    <string name="milestone_keep_going">Bliv ved</string>
+    <string name="milestone_share">Del (ingen tal om vedkommende)</string>
+    <string name="programs_h1">Én lille opgave om dagen.</string>
+    <string name="programs_lede">Hvert program giver Hjem én opgave. Du starter opgaverne her, inde i programmet.</string>
+    <string name="programs_active">Aktiv</string>
+    <string name="programs_slots">%1$d ud af %2$d pladser</string>
+    <string name="programs_tonight_prefix">I aften:</string>
+    <string name="programs_paused">På pause</string>
+    <string name="programs_resume">Fortsæt</string>
+    <string name="programs_start">Start et program</string>
+    <string name="programs_tail">Højst tre aktive. Færre er fint.</string>
+    <string name="pd_why">Derfor hjælper det</string>
+    <string name="pd_how">Hvordan</string>
+    <string name="pd_start">Start · %1$d min</string>
+    <string name="pd_not_tonight">Ikke i aften</string>
+    <string name="course_about">Om</string>
+    <string name="course_steps">Trin</string>
+    <string name="course_continue_step">Fortsæt · Trin %1$d</string>
+    <string name="lesson_done_next">Klaret · næste trin</string>
+    <string name="ntf_h1">Én om dagen, aldrig om natten.</string>
+    <string name="ntf_lede">Det er standarden. Du kan få færre. Vi sender aldrig »du er ved at miste din stime« — der er ingen stime at miste.</string>
+    <string name="ntf_quiet_hours">Stille timer</string>
+    <string name="ntf_quiet_sub">Intet kommer i dette tidsrum — heller ikke den daglige opgave</string>
+    <string name="ntf_from">Fra</string>
+    <string name="ntf_until">Til</string>
+    <string name="ntf_quiet_note">Din hårdeste time er 22:00–23:59 — vinduet dækker den. Top fra din mønsterrapport.</string>
+    <string name="ntf_what_you_get">Det får du</string>
+    <string name="ntf_task">Aftenens opgave</string>
+    <string name="ntf_task_sub">Én linje, kl. 21:30 · fra dine aktive programmer</string>
+    <string name="ntf_checkin">Påmindelse om check-in</string>
+    <string name="ntf_checkin_sub">Kun hvis du ikke har åbnet appen inden kl. 20:00</string>
+    <string name="ntf_milestones">Milepæle</string>
+    <string name="ntf_milestones_sub">Når en samlet milepæl er nået</string>
+    <string name="ntf_coach">Noter fra coachen</string>
+    <string name="ntf_coach_sub">En ugentlig note om dine mønstre, søndag morgen</string>
+    <string name="ntf_offers">Tilbud</string>
+    <string name="ntf_offers_sub">Rabatter på Plus. Slået fra som standard.</string>
+    <string name="ntf_cap_note">Loft: én notifikation om dagen, det der kommer først. Milepæle tæller ikke med i loftet.</string>
+    <string name="ntf_tail">Du kan slå det hele fra, og Lovence virker stadig.</string>
+    <string name="md_h1">Hvad vi gemmer, og hvor længe.</string>
+    <string name="md_lede">Alt herunder er dit. Eksportér det, kort det ned eller slet det — per værktøj eller det hele på én gang.</string>
+    <string name="md_per_tool">For hvert værktøj</string>
+    <string name="md_tool_note">Tryk på et værktøj for at korte ned på, hvor længe det gemmer ting, eller for at tømme det.</string>
+    <string name="md_tool_journal">Tankedagbog</string>
+    <string name="md_tool_journal_sub">%1$d noter · bliver, til du sletter dem</string>
+    <string name="md_tool_letters">Usendte breve (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d breve · aldrig sendt til nogen</string>
+    <string name="md_tool_letters_sub_draft">%1$d breve, 1 kladde · aldrig sendt til nogen</string>
+    <string name="md_tool_reasons">Grunde (hvorfor det sluttede)</string>
+    <string name="md_tool_reasons_sub">%1$d grunde · vises på de hårdere aftener</string>
+    <string name="md_tool_screenshots">Skærmbilleder af chatten (Find ordene)</string>
+    <string name="md_tool_screenshots_sub">Behandles og slettes derefter</string>
+    <string name="md_tool_palm">Håndfladebilleder</string>
+    <string name="md_tool_palm_sub">Slettes efter tydningen; kun teksten bliver</string>
+    <string name="md_tool_mood">Humør og tjek-ind</string>
+    <string name="md_tool_mood_sub">Danner grundlag for din mønsterrapport</string>
+    <string name="md_tool_nocontact">Logbog for Ingen kontakt</string>
+    <string name="md_tool_nocontact_sub">Dage, trang, kontakt — kun tal</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d dage, %2$d gange trang, %3$d kontakter — kun tal</string>
+    <string name="md_kept_forever">Altid</string>
+    <string name="md_kept_not">Gemmes ikke</string>
+    <string name="md_kept_text_only">Kun tekst</string>
+    <string name="md_kept_12_months">12 måneder</string>
+    <string name="md_export_subject">Eksport fra Lovence</string>
+    <string name="cd_d1_title">Hvorfor trangen til at skrive føles så stærk.</string>
+    <string name="cd_d1_sub">Et øjeblik til at forstå · 2 min</string>
+    <string name="cd_d1_p1">Efter et brud — eller efter at et uafklaret forhold er slut — bliver hjernen ved med at vente på den opmærksomhed, de beskeder og de små belønninger, den var vant til. Når det forsvinder, føles forskellen som et fald.</string>
+    <string name="cd_d1_p2">Det er en af grundene til, at det føles næsten automatisk at kigge på profilen eller få lyst til at skrive.</string>
+    <string name="cd_d1_p3">Du behøver ikke handle på følelsen, for at den går over.</string>
+    <string-array name="cd_d1_tags">
+        <item>Vide om han savner mig</item>
+        <item>Holde op med at tjekke</item>
+        <item>Få det okay</item>
+    </string-array>
+    <string name="cd_d2_title">Læg minderne på plads.</string>
+    <string name="cd_d2_sub">Virkelighedstjek · ét minde ad gangen</string>
+    <string name="cd_d2_lede">Hovedet spiller de gode dele igen og klipper det væk, der gjorde ondt. Læg hvert minde der, hvor det faktisk hører til.</string>
+    <string-array name="cd_memories">
+        <item>Søndag morgen</item>
+        <item>Hvordan han lo af mine jokes</item>
+        <item>At være en persons menneske</item>
+        <item>At vente timevis på svar</item>
+        <item>At få at vide, at jeg var „for meget”</item>
+    </string-array>
+    <string name="cd_d3_title">Skriv alt det, du gerne ville sige.</string>
+    <string name="cd_d3_sub">Slipbrev · det bliver ikke sendt. Det giver følelsen et trygt sted.</string>
+    <string name="cd_d4_title">Et øjeblik, du gerne ville gøre om.</string>
+    <string name="cd_d4_sub">Ikke for at bebrejde dig selv. For at se, hvad du ville gøre anderledes.</string>
+    <string name="cd_d4_ph1">Natten hvor jeg sendte seks beskeder i træk…</string>
+    <string name="cd_d4_ph2">At kræve svar inden midnat</string>
+    <string name="cd_d4_ph3">At sige én gang, at jeg blev såret — og lægge telefonen væk</string>
+    <string name="cd_d14_title">Et brev til dig fra dag 1.</string>
+    <string name="cd_d14_sub">Hvad skal dig fra dag 1 vide?</string>
+    <string name="cd_d14_example">Vide om han stadig tænker på mig</string>
+    <string name="common_tonight">I aften</string>
+    <string name="common_today">I dag</string>
+    <string name="cr_line_respond">Sådan svarer han nu</string>
+    <string name="cr_line_accept_no">Hvis han sagde nej</string>
+    <string name="cr_line_reason">Den vigtigste grund</string>
+    <string name="cr_note_respect">At respektere det hører med til at slippe.</string>
+    <string name="cr_note_reaching_out">Det er dig, der tager skridtet.</string>
+    <string name="cr_note_loop">Det er den sløjfe, man træder ud af først.</string>
+    <string name="cr_note_four_days">Fire dage af planen går først til det her.</string>
+    <string name="cq_q1">Hvor længe siden slog I op?</string>
+    <string-array name="cq_q1_options">
+        <item>Mindre end en uge siden</item>
+        <item>1–4 uger siden</item>
+        <item>1–3 måneder siden</item>
+        <item>Mere end 3 måneder siden</item>
+    </string-array>
+    <string name="cq_q2">Hvem sluttede det?</string>
+    <string-array name="cq_q2_options">
+        <item>Ham</item>
+        <item>Mig</item>
+        <item>Vi besluttede det sammen</item>
+        <item>Det er kompliceret</item>
+    </string-array>
+    <string name="cq_q3">Hvad var hovedgrunden?</string>
+    <string name="cq_q3_sub">Den, der kommer først.</string>
+    <string-array name="cq_q3_options">
+        <item>Problemerne voksede os over hovedet</item>
+        <item>En af os holdt op med at føle nærhed</item>
+        <item>Tilliden brast</item>
+        <item>Vi ville forskellige ting</item>
+        <item>Det sluttede i kampens hede</item>
+        <item>Jeg er ikke sikker længere</item>
+        <item>Noget andet</item>
+    </string-array>
+    <string name="cq_q4">Hvad har ændret sig for dig siden?</string>
+    <string name="cq_q4_sub">Vælg alt, der passer.</string>
+    <string-array name="cq_q4_options">
+        <item>Jeg indså, at jeg stadig vil have forholdet</item>
+        <item>Jeg savner ham, men er i tvivl om at gå tilbage</item>
+        <item>Jeg ser vores problemer anderledes nu</item>
+        <item>Jeg har skyldfølelse</item>
+        <item>Jeg føler mest ensomhed</item>
+        <item>Jeg spørger mig selv, om det var det rigtige valg</item>
+    </string-array>
+    <string name="cq_q5">Hvad er der sket siden bruddet?</string>
+    <string-array name="cq_q5_options">
+        <item>Jeg skrev eller ringede igen og igen</item>
+        <item>Jeg bad om en chance til</item>
+        <item>Vi fandt sammen og slog op igen</item>
+        <item>Vi sås eller var sammen</item>
+        <item>Han tog kontakt først</item>
+        <item>Vi har haft rolige samtaler</item>
+        <item>Vi har begge holdt afstand</item>
+        <item>Ingenting — vi har ikke haft kontakt</item>
+    </string-array>
+    <string name="cq_q6">Hvordan svarer han dig nu?</string>
+    <string-array name="cq_q6_options">
+        <item>Varmt og oprigtigt interesseret</item>
+        <item>Normalt — nogle gange skriver han først</item>
+        <item>Han svarer, men det er mig, der skriver</item>
+        <item>Køligt eller distanceret</item>
+        <item>Han ignorerer mig</item>
+        <item>Han bad mig lade ham være</item>
+        <item>Han er holdt op med at svare</item>
+        <item>Jeg har selv valgt ikke at have kontakt</item>
+    </string-array>
+    <string name="cq_q7">Hvad håber du på lige nu?</string>
+    <string-array name="cq_q7_options">
+        <item>At få forholdet tilbage</item>
+        <item>Én rolig samtale</item>
+        <item>At sige undskyld</item>
+        <item>At vide om der stadig er en chance</item>
+        <item>En afslutning</item>
+        <item>At holde op med at tænke på ham</item>
+    </string-array>
+    <string name="cq_q8">Hvis han sagde, at han ikke vil tilbage — kunne du tage imod det?</string>
+    <string name="cq_q8_sub">Ærligt svar. Det ændrer, hvad vi foreslår.</string>
+    <string-array name="cq_q8_options">
+        <item>Ja, også selvom det gjorde ondt</item>
+        <item>Det tror jeg, men det ville være hårdt</item>
+        <item>Jeg er ikke sikker</item>
+        <item>Nej, jeg ville blive ved med at prøve</item>
+    </string-array>
+    <string name="cq_q9">Hvad skulle ændre sig, for at det blev sundt?</string>
+    <string name="cq_q9_sub">Med dine egne ord.</string>
+    <string name="cdf_day_eyebrow">Dag %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Når %1$s, så %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Dag 1–4 · Bryd sløjfen.</item>
+        <item>Dag 5–9 · Se klart.</item>
+        <item>Dag 10–14 · Vælg.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Ingen kontakt mens du kigger. Møde det rigtige brud og anerkende din egen del.</item>
+        <item>Virkelighedstjek, gensidighed, dine hensigter.</item>
+        <item>Holde stilheden ud, én besked hvis du stadig vil, og ikke løbe efter svaret.</item>
+    </string-array>
+    <string name="cl_phase_break">Bryd sløjfen.</string>
+    <string name="cl_phase_see">Se klart.</string>
+    <string name="cl_phase_choose">Vælg.</string>
+    <string-array name="cl_yes_no">
+        <item>Ja</item>
+        <item>Nej</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Ja</item>
+        <item>Jeg er ikke sikker</item>
+        <item>Nej</item>
+    </string-array>
+    <string name="cl_d1_title">Bryd kontaktsløjfen</string>
+    <string name="cl_d1_sub">Hvorfor trangen til at skrive føles så stærk</string>
+    <string name="cl_d2_title">Mød det rigtige brud</string>
+    <string name="cl_d3_title">Kærlighed eller frygt?</string>
+    <string name="cl_d4_title">Anerkend din egen del</string>
+    <string name="cl_d5_title">Respektér grænsen</string>
+    <string name="cl_d5_q1">Har han bedt om plads eller om, at du holder op med at skrive?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Ja</item>
+        <item>Nej</item>
+        <item>Jeg er ikke sikker</item>
+    </string-array>
+    <string name="cl_d5_q2">Er du blokeret lige nu?</string>
+    <string name="cl_d5_q3">Har han tydeligt sagt, at forholdet er slut?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Ja</item>
+        <item>Nej</item>
+        <item>Det var uklart</item>
+    </string-array>
+    <string name="cl_d5_insight">Angsten vil have vished.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Afvisning og uvished kan skærpe følsomheden over for afvisning, så et svar føles akut nødvendigt.</item>
+        <item>Hovedet siger måske: „Hvis jeg bare kunne forklare én ting til…”</item>
+        <item>Men endnu en besked skaber ikke gensidig interesse. En grænse er ikke en opgave, du skal løse.</item>
+    </string-array>
+    <string name="cl_d5_done">Dag 5 klaret</string>
+    <string name="cl_d5_done_body">At vide hvor grænsen går er første skridt til at respektere den.</string>
+    <string name="cl_d6_title">Gør forandringen virkelig</string>
+    <string name="cl_d6_insight">„Jeg skal nok ændre mig” er ikke en plan.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Ægte forandring er konkret.</item>
+        <item>I stedet for at love at blive et helt andet menneske, beslut hvad du faktisk gør, når de samme situationer kommer igen.</item>
+    </string-array>
+    <string name="cl_d6_done">Dag 6 klaret</string>
+    <string name="cl_d6_done_body">Du gjorde „jeg skal nok ændre mig” til noget, du virkelig kan gøre anderledes.</string>
+    <string name="cl_d7_title">Dit første virkelighedstjek</string>
+    <string name="cl_d7_q1">Vil du stadig have netop dette forhold tilbage?</string>
+    <string name="cl_d7_q2">Kunne du tage imod et „nej” uden at prøve at overtale ham?</string>
+    <string name="cl_d7_insight">Afstand er ikke et trick for at blive savnet.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Ingen kontakt giver dit følelsesliv tid til at falde til ro, så du ser forholdet tydeligere.</item>
+        <item>Målet er ikke: „Hvordan får jeg ham tilbage?”</item>
+        <item>Men: „Kan jeg træffe den næste beslutning uden panik?”</item>
+    </string-array>
+    <string name="cl_d7_done">Dag 7 klaret</string>
+    <string name="cl_d7_done_body">En uge inde — du ser, hvad der faktisk har ændret sig, ikke kun hvad du håber.</string>
+    <string name="cl_d8_title">Kig efter gensidighed</string>
+    <string name="cl_d8_q1">Har han siden bruddet…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Taget kontakt først</item>
+        <item>Spurgt til mit liv</item>
+        <item>Holdt samtaler i gang</item>
+        <item>Foreslået at ses</item>
+        <item>Svaret varmt</item>
+        <item>Svaret kort</item>
+        <item>Ignoreret mig</item>
+        <item>Bedt mig lade være med at skrive</item>
+    </string-array>
+    <string name="cl_d8_insight">Håb er en følelse. Gensidighed er adfærd.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Det gælder især efter et uafklaret forhold, hvor selve uvisheden får båndet til at føles usædvanlig stærkt.</item>
+        <item>I stedet for at spørge: „Elsker han mig stadig i hemmelighed?”\nse efter: hvem tager første skridt? Hvem spørger? Hvem foreslår? Hvem holder forbindelsen i live?</item>
+        <item>Gensidig interesse viser sig før eller siden i adfærd.</item>
+    </string-array>
+    <string name="cl_d8_done">Dag 8 klaret</string>
+    <string name="cl_d8_done_body">Du lærer at læse adfærd i stedet for at håbe dig frem til et svar.</string>
+    <string name="cl_d9_title">Tjek dine hensigter</string>
+    <string name="cl_d9_q1">Hvorfor vil du skrive?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Jeg vil genoptage kontakten</item>
+        <item>Jeg vil sige undskyld</item>
+        <item>Jeg har brug for en afslutning</item>
+        <item>Jeg vil vide, om han savner mig</item>
+        <item>Jeg vil have en chance til</item>
+        <item>Han tog kontakt først</item>
+    </string-array>
+    <string name="cl_d9_q2">Hvad skal han føle, når han har læst din besked?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>At det er trygt at svare</item>
+        <item>Nysgerrighed</item>
+        <item>Kærlighed</item>
+        <item>Skyld</item>
+        <item>Frygt for at miste mig</item>
+        <item>At han blev forstået</item>
+    </string-array>
+    <string name="cl_d9_q3">Ville du have det godt, hvis han læste den og aldrig svarede?</string>
+    <string name="cl_d9_insight">En besked kan se rolig ud og alligevel presse.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Presset kan komme gennem skyld, følelsesmæssig købslåen eller ved at gøre nogen ansvarlig for, hvordan du har det.</item>
+        <item>Et trygt forsøg lader der være plads til én mulighed: han kan vælge ikke at vende tilbage.</item>
+    </string-array>
+    <string name="cl_d9_done">Dag 9 klaret</string>
+    <string name="cl_d9_done_body">At tjekke hensigterne nu betyder mindre fortrydelse over det, du sender senere.</string>
+    <string name="cl_d10_title">Hold stilheden ud</string>
+    <string name="cl_d10_timer">Lav ingenting i 90 sekunder.</string>
+    <string name="cl_d10_timer_sub">Lad ubehaget være der uden at prøve at ordne det.</string>
+    <string name="cl_d10_q1">Hvor mærker du ubehaget stærkest?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Brystet</item>
+        <item>Maven</item>
+        <item>Halsen</item>
+        <item>Overalt</item>
+        <item>Jeg er ikke sikker</item>
+    </string-array>
+    <string name="cl_d10_q2">Hvad hjælper dig gennem trangen uden at skrive?</string>
+    <string name="cl_d10_q2_sub">Vælg det, du faktisk ville gøre.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Lægge telefonen væk</item>
+        <item>Gå en tur</item>
+        <item>Sætte musik på</item>
+        <item>Skrive til en veninde i stedet</item>
+        <item>Skrive i „Usendte”</item>
+        <item>Åbne SOS</item>
+        <item>Tage et bad</item>
+        <item>Gå i seng uden at tjekke igen</item>
+    </string-array>
+    <string name="cl_d10_insight">Stilhed skaber et informationshul. Og hjernen hader huller.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Når en følelsesmæssigt vigtig person ikke svarer, kan uvished udløse grublerier — tjekke igen og igen, analysere og digte forklaringer.</item>
+        <item>Endnu et svar dæmper kun den uro et øjeblik.</item>
+        <item>At lære at holde ud ikke at vide giver dig kontrollen tilbage.</item>
+    </string-array>
+    <string name="cl_d10_done">Dag 10 klaret</string>
+    <string name="cl_d10_done_body">Du kom gennem stilheden uden at skulle bruge endnu et svar for at have det okay.</string>
+    <string name="cl_d11_title">Er du klar?</string>
+    <string name="cl_d11_q1">Har han bedt dig lade være med at skrive?</string>
+    <string name="cl_d11_q2">Er du blokeret?</string>
+    <string name="cl_d11_q3">Kunne du tage imod, at der ikke kommer svar?</string>
+    <string name="cl_d11_q4">Kunne du tage imod et direkte „nej”?</string>
+    <string name="cl_d11_q5">Kunne du stoppe efter én besked?</string>
+    <string name="cl_d11_q6">Skriver du for at få kontakt — eller for at dæmpe uroen?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>For at få kontakt</item>
+        <item>Mest for at få det bedre</item>
+        <item>Jeg er ikke sikker</item>
+    </string-array>
+    <string name="cl_d11_insight">At være klar betyder ikke at være uden frygt.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Det betyder, at du kan skrive uden at have brug for et bestemt svar for at have det okay.</item>
+        <item>At genoptage kontakten kræver to mennesker, der begge frit kan vælge det.</item>
+    </string-array>
+    <string name="cl_d11_done">Dag 11 klaret</string>
+    <string name="cl_d11_done_body">Nu ved du ærligt, om du er klar til at skrive.</string>
+    <string name="cl_d12_title">Én besked. Det er det.</string>
+    <string name="cl_d12_sub">Kun hvis dag 1–11 stadig siger ja</string>
+    <string name="cl_d12_done">Dag 12 klaret</string>
+    <string name="cl_d12_done_body">Uanset hvor denne dag førte hen, er din del gjort.</string>
+    <string name="cl_d13_title">Løb ikke efter svaret</string>
+    <string name="cl_d13_q1">Hvad skete der?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Han svarede varmt</item>
+        <item>Han svarede neutralt</item>
+        <item>Han svarede køligt</item>
+        <item>Han sagde, at han ikke vil have kontakt</item>
+        <item>Han har ikke svaret</item>
+    </string-array>
+    <string name="cl_d13_insight">Hovedet vil gerne lave spor om til svar.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Efter et brud — især efter et uklart forhold — virker små signaler meget større, end de er.</item>
+        <item>Hvorfor tog det så lang tid? Hvorfor den emoji? Hvorfor spurgte han ikke til mig?</item>
+        <item>Det er hjernen, der prøver at fjerne uvished. Led efter mønstre, ikke spor.</item>
+    </string-array>
+    <string name="cl_d13_done">Dag 13 klaret</string>
+    <string name="cl_d13_done_body">Du læste situationen i stedet for at jagte et tydeligere svar.</string>
+    <string name="cl_d14_title">Vælg hvad der sker nu</string>
+    <string name="clr_d3_fear_title">Frygt for at miste</string>
+    <string name="clr_d3_fear_p1">Det, der trækker dig tilbage, ligner mindre kærlighed til ham og mere frygt for, hvad det ville betyde at slippe — at være alene, begynde forfra eller miste den fremtid, du forestillede dig.</string>
+    <string name="clr_d3_love_title">Følelsesmæssig tilknytning</string>
+    <string name="clr_d3_love_p1">Der er ægte kærlighed og forbindelse i, hvorfor du vil have det tilbage — men tilknytning bliver ofte stærkest netop når den er truet, så det er værd at tjekke, om selve forholdet fungerede, ikke kun båndet.</string>
+    <string name="clr_d3_mixed_title">Kærlighed og frygt blander sig</string>
+    <string name="clr_d3_mixed_p1">Lige nu trækker begge omtrent lige meget — ægte kærlighed og frygt for, hvad et tab ville betyde. De næste dage er til at rede det ud.</string>
+    <string name="clr_d5_clear_title">Hans grænse er tydelig.</string>
+    <string name="clr_d5_clear_p1">At skrive igen ville ikke skabe tilnærmelse. Lige nu er det respektfulde skridt at give ham plads.</string>
+    <string name="clr_d5_open_title">Der er ikke noget udtalt kontaktforbud.</string>
+    <string name="clr_d5_open_p1">Det betyder ikke, at du skal skrive nu. Du har stadig tid til at afgøre, om kontakt ville være sundt for jer begge.</string>
+    <string name="clr_d8_strong_title">Tydelige tegn på gensidighed</string>
+    <string name="clr_d8_strong_p1">Det ses i adfærden, ikke kun i ordene — han tager initiativ, spørger, deltager.</string>
+    <string name="clr_d8_low_title">Der er lidt gensidighed lige nu</string>
+    <string name="clr_d8_low_p1">Det, du ser nu, ligner ikke gensidig interesse — det er information, ikke en dom over dig.</string>
+    <string name="clr_d8_mixed_title">Blandede signaler</string>
+    <string name="clr_d8_mixed_p1">Der er noget engagement, men endnu ikke jævnt nok til at læses som tydelig gensidighed.</string>
+    <string name="clr_d9_pressure_title">Måske håber du, at beskeden ændrer hans beslutning.</string>
+    <string name="clr_d9_pressure_p1">Det er værd at lægge mærke til, før du skriver noget — en besked, der skal overtale, føles sjældent tryg.</string>
+    <string name="clr_d9_connection_title">Du søger forbindelse.</string>
+    <string name="clr_d9_connection_p1">Det er et sundere udgangspunkt end hos de fleste.</string>
+    <string name="clr_d9_reassurance_title">Måske søger du stadig beroligelse.</string>
+    <string name="clr_d9_reassurance_p1">Det er normalt efter et brud — vær bare ærlig over for dig selv om, hvad du faktisk har brug for nu.</string>
+    <string name="clr_d11_ready_title">Måske er du klar til ét respektfuldt forsøg.</string>
+    <string name="clr_d11_ready_p1">At være klar er ikke at være uden frygt — det er at kunne skrive uden at have brug for et bestemt svar for at have det okay.</string>
+    <string name="clr_d11_notready_title">Du er ikke klar til at skrive endnu.</string>
+    <string name="clr_d11_notready_boundary">Han har bedt om plads, eller du er blokeret — det er et tydeligt signal, ikke en forhindring at gå udenom.</string>
+    <string name="clr_d11_notready_silence">Stilheden føles stadig som noget, du burde ordne.</string>
+    <string name="clr_d12_hold_title">Ikke at sende er også et valg</string>
+    <string name="clr_d12_hold_boundary">Lige nu er der et tydeligt signal om, at kontakt ikke er velkommen. En besked ville ikke være tilnærmelse — den ville gå hen over en grænse, der allerede er sat.</string>
+    <string name="clr_d12_hold_notready">Du er ikke helt klar til hvilket som helst svar. At sende før den parathed giver som regel mere uro, ikke mere klarhed.</string>
+    <string name="clr_d12_hold_p2">At vente på det rigtige øjeblik er ikke undgåelse. En besked sendt for at dæmpe din egen uro virker sjældent rolig i den anden ende.</string>
+    <string name="clr_d12_send_title">Én besked. Det er det.</string>
+    <string name="clr_d12_send_p1">Send én besked. Ring ikke lige efter. Send ikke endnu en forklaring. Spørg ikke, hvorfor han ikke har svaret. Lad der være plads til at vælge.</string>
+    <string name="clr_d12_msg_apology">Hej [navn]. Jeg har tænkt over det, der skete, og jeg forstår, at jeg sårede dig. Jeg forventer ikke svar og vil ikke presse dig. Jeg ville bare sige oprigtigt undskyld og tage min del.</string>
+    <string name="clr_d12_msg_they_first">Hej. Tak fordi du skrev. Dejligt at høre fra dig. Jeg har også haft tid til at tænke, og jeg er åben for at tale roligt, uden pres og uden hastværk.</string>
+    <string name="clr_d12_msg_default">Hej [navn]. Jeg har taget mig tid til at tænke over det, der skete, og min egen del i det. Jeg vil hverken presse dig eller overtale dig. Hvis du en dag har lyst til at tale, er jeg åben for det. Hvis ikke, forstår jeg det og respekterer det.</string>
+    <string name="clr_d12_send_p3">At sende beskeden er at give slip på kontrollen over, hvad der sker bagefter. Din del slutter, når den er afsted.</string>
+    <string name="clr_d13_warm_title">Han møder forbindelsen.</string>
+    <string name="clr_d13_warm_p1">Kast dig ikke straks ud i snakken om forholdet.</string>
+    <string name="clr_d13_neutral_title">Han svarede, men hensigten er stadig uklar.</string>
+    <string name="clr_d13_neutral_p1">Følg hans tempo i stedet for at skabe mere nærhed.</string>
+    <string name="clr_d13_cold_title">Svaret tyder på, at han har brug for mere afstand.</string>
+    <string name="clr_d13_cold_p1">Prøv ikke at lave et køligt svar om til et varmt.</string>
+    <string name="clr_d13_no_title">Han gav dig et tydeligt svar.</string>
+    <string name="clr_d13_no_p1">At respektere det er næste skridt.</string>
+    <string name="clr_d13_silence_title">Stilhed er også information.</string>
+    <string name="clr_d13_silence_p1">Send ikke endnu en besked for at tvinge klarhed frem.</string>
+    <string name="clr_d14_warm_title">Tag det langsomt</string>
+    <string name="clr_d14_warm_p1">Der er tegn på gensidig interesse. Løb ikke tilbage i det gamle forhold. Lad handlinger vise, om noget sundere kan vokse.</string>
+    <string name="clr_d14_warm_cta">Fortsæt forsigtigt</string>
+    <string name="clr_d14_neutral_title">Lad handlinger skabe klarheden</string>
+    <string name="clr_d14_neutral_p1">Forbindelsen er stadig usikker. Følg hans tempo og pres ikke på for en samtale om forholdet.</string>
+    <string name="clr_d14_neutral_cta">Giv det tid</string>
+    <string name="clr_d14_cold_title">Skab plads</string>
+    <string name="clr_d14_cold_p1">Hans svar fortæller dig, at der ikke er nogen tilnærmelse nu. Du behøver ikke overbevise nogen.</string>
+    <string name="clr_d14_cold_cta">Træd et skridt tilbage</string>
+    <string name="clr_d14_no_title">Respektér svaret</string>
+    <string name="clr_d14_no_p1">Du fik klarhed, selvom det ikke var det svar, du håbede på. Tag ikke kontakt igen.</string>
+    <string name="clr_d14_no_cta">Gå videre</string>
+    <string name="clr_d14_silence_title">Send ikke besked nr. 2</string>
+    <string name="clr_d14_silence_p1">Intet svar er også information. Gå tilbage til planen, du lavede på dag 10, i stedet for at lede efter endnu et svar.</string>
+    <string name="clr_d14_silence_cta">Åbn min plan</string>
+    <string-array name="je_triggers">
+        <item>Jeg så ham</item>
+        <item>Han skrev til mig</item>
+        <item>Jeg følte mig alene</item>
+        <item>Jeg kiggede på hans profil</item>
+        <item>Noget andet</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Alene</item>
+        <item>Urolig</item>
+        <item>Trist</item>
+        <item>Vred</item>
+        <item>Håbefuld</item>
+        <item>Knust</item>
+    </string-array>
+    <string name="je_situation_placeholder">Så ham online ved midnat…</string>
+    <string name="je_thought_placeholder">Han skriver med en ny.</string>
+    <string name="safety_detail_us_988">Ring eller sms 988 · døgnet rundt · engelsk og spansk</string>
+    <string name="safety_detail_us_ctl">Send HOME til 741741 · en uddannet rådgiver svarer</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · send START til 88788 · hvis du ikke føler dig tryg ved ham</string>
+    <string name="safety_detail_ca_988">Ring eller sms 988 · døgnet rundt · engelsk og fransk</string>
+    <string name="safety_detail_gb_samaritans">Ring 116 123 · gratis, døgnet rundt</string>
+    <string name="safety_detail_gb_shout">Send SHOUT til 85258 · gratis, døgnet rundt</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · gratis, døgnet rundt</string>
+    <string name="safety_detail_ie_samaritans">Ring 116 123 · gratis, døgnet rundt</string>
+    <string name="safety_detail_ie_text">Send HELLO til 50808 · gratis, døgnet rundt</string>
+    <string name="safety_detail_au_lifeline">Ring 13 11 14 · døgnet rundt</string>
+    <string name="safety_detail_au_respect">1800 737 732 · vold i hjemmet, i familien og seksuel vold</string>
+    <string name="safety_detail_nz_1737">Ring eller sms 1737 · gratis, døgnet rundt</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, døgnet rundt</string>
+    <string name="md_coach">Coachen</string>
+    <string name="md_coach_body">Coachens hukommelse kommer kun fra det, der står ovenfor. Intet bliver solgt. Svarene skrives af vores AI-leverandører, som ikke bruger dine ord til at træne deres modeller.</string>
+    <string name="md_how_ai_works">Sådan virker AI’en ›</string>
+    <string name="md_actions">Handlinger</string>
+    <string name="md_export">Eksporter alt</string>
+    <string name="md_export_sub">En læsbar fil, sendt til din mail om få minutter</string>
+    <string name="md_delete_all">Slet alle mine data</string>
+    <string name="md_delete_all_sub">Også kontoen. Spørger to gange. Kan ikke fortrydes.</string>
+    <string name="md_privacy">Privatlivspolitik · opdateret %1$s</string>
+    <string name="md_read">Læs ›</string>
+    <string name="safety_quick_exit">Hurtig udgang</string>
+    <string name="safety_h1">Du behøver ikke bære det her alene i aften.</string>
+    <string name="safety_lede">Lovence er selvhjælp, ikke terapi. Disse mennesker er virkelige, gratis og vågne.</string>
+    <string name="safety_right_now">Lige nu · %1$s</string>
+    <string name="safety_text">Sms</string>
+    <string name="safety_call">Ring</string>
+    <string name="safety_danger">Hvis du er i akut fare, så ring %1$s.</string>
+    <string name="safety_danger_local">Hvis du er i akut fare, så ring til dit lokale alarmnummer.</string>
+    <string name="safety_right_now_anywhere">Lige nu</string>
+    <string name="safety_directory">Find en hjælpelinje</string>
+    <string name="safety_directory_sub">En verdensomspændende oversigt over gratis, fortrolige linjer · findahelpline.com</string>
+    <string name="safety_open">Åbne</string>
+    <string name="safety_choose_country">Vælg et land</string>
+    <string name="safety_other_country">Et andet sted</string>
+    <string name="safety_friend_draft">Hej — i aften har været hård. Vil du ringe eller skrive til mig, når du kan?</string>
+    <string name="safety_change_country">Ikke her? Skift land ›</string>
+    <string name="safety_someone">En, der kender dig</string>
+    <string name="safety_text_friend">Skriv til en ven</string>
+    <string name="safety_text_friend_sub">Vi skriver én ærlig linje — du sender den, eller lader være</string>
+    <string name="safety_therapist">Find en terapeut</string>
+    <string name="safety_therapist_sub">Oversigter, muligheder med indkomstafhængig pris</string>
+    <string name="safety_breathe">Træk vejret med mig et minut</string>
+    <string name="journal_h1">Giv plads til dine tanker.</string>
+    <string name="journal_lede">Situation → tanke → følelse → omformulering. Cirka tre minutter, og den husker.</string>
+    <string name="journal_lede_empty">Situation → tanke → følelse → omformulering. Cirka tre minutter.</string>
+    <string name="journal_whats_on_mind">Hvad har du på hjerte lige nu?</string>
+    <string name="journal_new_entry">Ny post</string>
+    <string name="journal_coach_note">Coachen kobler det til det, du skrev før — intet forlader din konto.</string>
+    <string name="journal_this_week">Denne uge</string>
+    <string name="journal_n_entries">%1$d registreringer</string>
+    <string name="journal_entries">Registreringer</string>
+    <string name="journal_all_n">Alle %1$d ›</string>
+    <string name="journal_thought_label">Tanke:</string>
+    <string name="journal_reframe_label">Omformulering:</string>
+    <string name="journal_empty_h">Intet her endnu — det er meningen.</string>
+    <string name="journal_empty_sub">Den første registrering er som regel aftenens mest højlydte tanke. Mønstre viser sig efter tre eller fire.</string>
+    <string name="journal_private_lead">Privat som standard.</string>
+    <string name="journal_private_body">Noterne bliver på din konto; coachen læser dem kun for at spejle dem tilbage. Slet hvad du vil, når du vil, under Mine data.</string>
+    <string name="journal_write_first">Skriv den første</string>
+    <string name="journal_not_now_breathe">Ikke nu — bare træk vejret</string>
+    <string name="je_step1">1 · Situation</string>
+    <string name="je_step2">2 · Tanke</string>
+    <string name="je_step3">3 · Følelse</string>
+    <string name="je_step4">4 · Omformulering</string>
+    <string name="je_step5">5 · Refleksion</string>
+    <string name="je_saved">Gemt</string>
+    <string name="je_t1">Hvad skete der?</string>
+    <string name="je_t2">Hvad gik der gennem dit hoved?</string>
+    <string name="je_t3">Hvordan føltes det?</string>
+    <string name="je_t4">Lad os se på tanken igen.</string>
+    <string name="je_t5">Noget, du måske ikke har lagt mærke til.</string>
+    <string name="je_t6">Gemt.</string>
+    <string name="je_s1">Én linje er nok.</string>
+    <string name="je_s2">Den første tanke, uredigeret. Den behøver ikke være fair.</string>
+    <string name="je_s3">Vælg det, der passer. Styrke: træk i skyderen.</string>
+    <string name="je_s4">Coachen navngiver mønstret. Du skriver den mere sande version.</string>
+    <string name="je_s6">Note 24. Du finder den under Noter, når du vil.</string>
+    <string name="je_or_your_words">Eller med dine egne ord</string>
+    <string name="je_consent_lead">Bliver på din konto.</string>
+    <string name="je_consent_body">Coachen læser den for at spejle den tilbage — den deles ikke med nogen, og du kan slette enhver note under Mine data.</string>
+    <string name="je_raw_hint">Den rå version hjælper mere end den pæne.</string>
+    <string name="je_how_strong">Hvor stærkt, lige nu</string>
+    <string name="je_barely">knap nok</string>
+    <string name="je_n_of_10">%1$d af 10</string>
+    <string name="je_all_of_me">hele mig</string>
+    <string name="je_truer_version">En mere sand og venlig version</string>
+    <string name="je_starter_hint">Forslag ud fra din egen omformulering den %1$s. Rediger frit.</string>
+    <string name="je_feeling_now">Følelse nu: %1$s · %2$d af 10 (var %3$d)</string>
+    <string name="je_scope">Selvhjælp, ikke terapi. Hvis aftenen er tungere end det — tal med et menneske.</string>
+    <string name="je_breathe_minute">Træk vejret et minut</string>
+    <string name="je_breathe_minute_sub">Før du lægger telefonen fra dig</string>
+    <string name="je_log_urge">Registrer det som en trang, du modstod</string>
+    <string name="je_log_urge_sub">Tæller for dig, aldrig imod dig</string>
+    <string name="je_save_reframe">Gem omformulering</string>
+    <string name="je_keep_entry">Behold denne registrering</string>
+    <string name="je_back_to_journal">Tilbage til journalen</string>
+    <string name="je_skip_step">Spring dette trin over</string>
+    <string name="pt_seg_week">Denne uge</string>
+    <string name="pt_seg_month">Måned</string>
+    <string name="pt_seg_since">Siden %1$s</string>
+    <string name="pt_h1">%1$s, med enkle ord.</string>
+    <string name="pt_lede">Samlet på denne enhed ud fra dine check-ins, din journal, SOS og din log for Ingen kontakt. Intet her er en karakter.</string>
+    <string name="pt_lead_up">En mere stabil periode, end det føltes.</string>
+    <string name="pt_lead_down">En tungere periode — og du blev ved med at møde op.</string>
+    <string name="pt_lead_even">Ret stabilt.</string>
+    <string name="pt_lead_unknown">Et første blik på dine mønstre.</string>
+    <string name="pt_lead_empty">Ikke meget at læse endnu.</string>
+    <string name="pt_story_sos_one">Ét SOS-øjeblik, og du holdt stand.</string>
+    <string name="pt_story_sos">%1$d SOS-øjeblikke, og du holdt stand hver gang.</string>
+    <string name="pt_story_sos_late">%1$d SOS-øjeblikke, de fleste efter kl. 22 — og du holdt stand hver gang.</string>
+    <string name="pt_story_letter_one">Ét brev skrevet og gemt, ikke sendt.</string>
+    <string name="pt_story_letters">%1$d breve skrevet og gemt, ikke sendt.</string>
+    <string name="pt_story_mood_up">Humøret steg mod slutningen.</string>
+    <string name="pt_story_mood_down">Humøret faldt mod slutningen.</string>
+    <string name="pt_story_mood_even">Humøret holdt sig ret jævnt.</string>
+    <string name="pt_story_thought">%1$s kom tilbage %2$d gange.</string>
+    <string name="pt_story_eased">Hver gang lettede det efter omformuleringen.</string>
+    <string name="pt_story_empty">Tjek ind på Hjem, eller skriv i journalen, så bliver det her fyldt ud med dine egne ord og tal.</string>
+    <string name="pt_when_it_hits">Når det rammer</string>
+    <string name="pt_sos_journal_by_hour">SOS + journal, pr. time</string>
+    <string name="pt_quiet_legend">Stille timer %1$s–%2$s</string>
+    <string name="pt_peak">De fleste øjeblikke falder mellem %1$s.</string>
+    <string name="pt_when_few">Kun få øjeblikke indtil videre — billedet bliver tydeligere med flere.</string>
+    <string name="pt_how_heart_felt">Hvordan dit hjerte havde det</string>
+    <string name="pt_checkins">%1$d af %2$d dage</string>
+    <string name="pt_mood_empty">Ingen check-ins i denne periode endnu.</string>
+    <string name="pt_thoughts_back">Tanker, der kom tilbage</string>
+    <string name="pt_journal_link">Dagbog ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">lettede hver gang</string>
+    <string name="pt_space_kept">Afstand, du holdt</string>
+    <string name="pt_nocontact_link">Ingen kontakt ›</string>
+    <string name="pt_contact_free">kontaktfri</string>
+    <string name="pt_urges_held">trange modstået</string>
+    <string name="pt_letters_kept">breve gemt, ikke sendt</string>
+    <string name="pt_one_thing">Én ting at prøve næste gang</string>
+    <string name="pt_try_breathe">De fleste øjeblikke falder omkring %1$s. Prøv et minuts vejrtrækning kl. %2$s — før toppen, ikke under den.</string>
+    <string name="pt_try_journal">Næste gang %1$s dukker op, så skriv det ned, før du svarer på det.</string>
+    <string name="pt_try_checkin">Tjek ind på Hjem én gang om dagen. Rapporten bliver skarpere for hver dag, du registrerer.</string>
+    <string name="pt_breathe_now">Træk vejret nu</string>
+    <string name="pt_new_entry">Ny post</string>
+    <string name="pt_check_in">Tjek ind</string>
+    <string name="pt_not_now">Ikke nu</string>
+    <string name="pt_keep_week">Okay, det kan vente til en anden gang.</string>
+    <string name="pt_undo">Fortryd</string>
+    <string name="pt_closing">Du tjekkede ind %1$d af %2$d dage. Det tæller mere end noget tal her.</string>
+    <string name="pt_closing_hard">Du tjekkede ind %1$d af %2$d dage, også de svære. Det tæller mere end noget tal her.</string>
+    <string name="pt_closing_none">At komme tilbage og se på det her tæller også.</string>
+    <string name="pt_signature">— din coach</string>
+    <string name="pt_scope">En del af Plus · selvhjælp, ikke terapi.</string>
+    <string name="cs_title">Før vi starter</string>
+    <string name="cs_eyebrow">Klarhedsplan · 14 dage</string>
+    <string name="cs_h1">Først ét ærligt minut.</string>
+    <string name="cs_lede">Det er i orden at tænke på at finde sammen igen. Men nogle forhold bør ikke genovervejes, og vi vil hellere spørge nu end bygge en plan op om et af dem.</string>
+    <string name="cs_question">Skete noget af følgende i det forhold — bare én gang?</string>
+    <string name="cs_i1">Vedkommende slog, sparkede, skubbede eller skadede mig fysisk</string>
+    <string name="cs_i2">Vedkommende pressede eller tvang mig til sex</string>
+    <string name="cs_i3">Vedkommende fornærmede, ydmygede eller nedgjorde mig ofte</string>
+    <string name="cs_i4">Jeg var bange for vedkommende, eller for hvad vedkommende kunne finde på</string>
+    <string name="cs_i5">Vedkommende kontrollerede mine penge, min telefon eller hvem jeg så</string>
+    <string name="cs_i6">Vedkommende truede med at skade mig, sig selv eller en, jeg holder af</string>
+    <string name="cs_unsure">Jeg er ikke sikker</string>
+    <string name="cs_none">Ingen af disse</string>
+    <string name="cs_warn_h">Så er denne plan ikke det rette værktøj.</string>
+    <string name="cs_warn_unsure">Hvis du ikke er sikker, så tal det igennem først.</string>
+    <string name="cs_warn_body">Det, du beskriver, er vold og overgreb, og klarhed om at gå tilbage er ikke noget, en app bør hjælpe med. Mennesker, der kender det her godt, kan — gratis, i aften og uden at dømme dig.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Er du i fare lige nu? Ring %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Find en gratis, fortrolig linje i nærheden på findahelpline.com. Er du i fare lige nu? Ring til dit lokale alarmnummer.</string>
+    <string name="cs_scope">Dette trin kan ikke springes over, og vi spørger hver gang, planen startes. Dit svar gemmes ikke.</string>
+    <string name="cs_continue">Fortsæt til spørgsmålene</string>
+    <string name="cs_answer_to_continue">Svar ovenfor for at fortsætte</string>
+    <string name="cq_eyebrow">Klarhed · før planen</string>
+    <string name="cq_free_placeholder">For eksempel: tale sammen uden at skændes, genopbygge tilliden, respektere grænser…</string>
+    <string name="cq_free_hint">Tænk på, hvad der skulle være anderledes — ikke på hvad du ønsker ville ske.</string>
+    <string name="cq_see_result">Se, hvad det siger</string>
+    <string name="cr_what_you_told">Det, du fortalte os</string>
+    <string name="cr_your_focus">Dit fokus</string>
+    <string name="cr_possible_h">Værd at udforske — langsomt.</string>
+    <string name="cr_possible_lede">En grund til at se nærmere, ikke en grund til at skynde sig.</string>
+    <string name="cr_possible_focus">Om I begge er villige til at tage fat på det, der forårsagede det — ikke om I stadig savner hinanden.</string>
+    <string name="cr_notyet_h">Ikke endnu. Afstand først.</string>
+    <string name="cr_notyet_lede">At finde sammen igen herfra betyder som regel mere smerte, ikke mere klarhed.</string>
+    <string name="cr_notyet_focus">30 dages afstand, én lille opgave om aftenen. Beslut dig derefter med et klarere hoved.</string>
+    <string name="cr_notyet_comfort">Du kan tage den igen om 30 dage. Svarene kan se anderledes ud.</string>
+    <string name="cr_boundary_h">Vedkommende bad om plads. Det er et svar.</string>
+    <string name="cr_boundary_lede">At tro på vedkommende er det mest kærlige, du kan gøre — for vedkommende og for dig. Denne plan kan ikke hjælpe dig med at få vedkommende til at skifte mening, og det bør den heller ikke prøve.</string>
+    <string name="cr_boundary_focus">Plads til dig, ikke en strategi over for vedkommende. Én lille opgave om aftenen.</string>
+    <string name="cr_boundary_comfort">Savnet er ægte. Vi kan hjælpe med den del, én aften ad gangen.</string>
+    <string name="cr_scope_possible">Ikke en forudsigelse af, hvad vedkommende vil gøre. Selvhjælp, ikke terapi.</string>
+    <string name="cr_scope_other">Du behøver ikke træffe en beslutning lige nu. Selvhjælp, ikke terapi.</string>
+    <string name="cr_build_plan">Lav min 14-dages klarhedsplan</string>
+    <string name="cr_sit_with_this">Lad det synke ind først</string>
+    <string name="cr_start_nocontact">Start med Ingen kontakt</string>
+    <string name="cr_text_anyway">Jeg vil skrive til vedkommende alligevel → SOS</string>
+    <string name="cp_h1">Find ud af, hvad du egentlig vil — før du skriver.</string>
+    <string name="cp_lede">14 dage, én opgave om dagen. Ikke en plan for at få vedkommende tilbage. En plan for at beslutte dig med et klart hoved. Begge svar er gode svar.</string>
+    <string name="cp_how_it_works">Sådan fungerer det</string>
+    <string name="cp_day12_rule">Dag 12 = højst én besked</string>
+    <string name="cp_the_14_days">De 14 dage</string>
+    <string name="cp_scope">Hver dag hænger sammen med tælleren Ingen kontakt. Vises, fordi dit mål er «klarhed»; værktøjerne til afstand er stadig ét tryk væk i SOS. Selvhjælp, ikke terapi.</string>
+    <string name="cp_start_day1">Start dag 1</string>
+    <string name="cd_keep_for_day14">Gem den til dag 14</string>
+    <string name="cd_tonight_want">Hvad vil du helst i aften?</string>
+    <string name="cd_one_line">På én linje. Du læser den igen på dag 14.</string>
+    <string name="cd_done_tonight">Færdig for i aften</string>
+    <string name="cd_sort_n">Sortér %1$d minder</string>
+    <string name="cd_n_left">%1$d tilbage</string>
+    <string name="cd_i_miss_this">Det her savner jeg</string>
+    <string name="cd_this_hurt">Det her gjorde ondt</string>
+    <string name="cd_what_you_sorted">Det, du sorterede</string>
+    <string name="cd_sorted_note">At savne nogen betyder ikke automatisk, at det fungerede.</string>
+    <string name="cd_what_i_miss">Det, jeg savner</string>
+    <string name="cd_what_hurt">Det, der gjorde ondt</string>
+    <string name="cd_sort_hint">Et par almindelige at starte med. Tryk på et sorteret for at lægge det tilbage.</string>
+    <string name="cd_keep_unsent">Lad det forblive usendt</string>
+    <string name="cd_release_hint">Gemt sammen med dine usendte breve fra SOS. Kun du kan læse det.</string>
+    <string name="cd_never_sent_lead">Aldrig sendt, aldrig delt.</string>
+    <string name="cd_never_sent_body">Slet det, når du vil, under Mine data.</string>
+    <string name="cd_what_happened">Hvad der skete</string>
+    <string name="cd_instead_of">I stedet for</string>
+    <string name="cd_next_time">Næste gang vil jeg</string>
+    <string name="cd_keep_see_choices">Gem det · se mine valg</string>
+    <string name="cd_on_day1_you_wrote">På dag 1 skrev du</string>
+    <string name="cd_example_note">Eksempel — på en rigtig dag 14 står din egen linje her.</string>
+    <string name="cd_dear_day1">Kære mig fra dag 1,</string>
+    <string name="cd_start_anywhere">Start hvor som helst.</string>
+    <string name="cd_next_choose">Bagefter vælger du: én rolig besked, mere plads, eller en afslutning — med planens noter ved siden af dig.</string>
+    <string name="explore_open_clarity">Åbn Klarhedsplanen (prototype) ›</string>
+    <string name="nocontact_start_h1">Tag plads, med støtte.</string>
+    <string name="nocontact_start_lede">Vi tæller de dage, hvor du holdt din plads — samlet. Et skridt tilbage noteres, det straffes ikke.</string>
+    <string name="nocontact_start_counter_sub">Din første kontaktfri dag starter i aften.</string>
+    <string name="nocontact_from_onboarding">fra opstarten</string>
+    <string name="nocontact_profile_hint">Noteres som en trang i stedet</string>
+    <string name="nocontact_start_tonight">Begynd at tælle i aften</string>
+    <string-array name="contact_rule_names">
+        <item>Beskeder</item>
+        <item>Opkald</item>
+        <item>At mødes</item>
+        <item>At reagere på vedkommendes opslag</item>
+        <item>At tjekke vedkommendes profil</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Første skridt</item>
+        <item>En uge stærk</item>
+        <item>Skaber fremdrift</item>
+        <item>Milepæl på én måned</item>
+        <item>Følelsesmæssig balance</item>
+        <item>Indre vækst</item>
+        <item>Nyt kapitel</item>
+        <item>Stærkere end før</item>
+        <item>Helt genvundet</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d af de sidste 30 dage · tag plads, med støtte</string>
+    <string name="milestone_recap_counts">%1$d trang holdt ud, %2$d skridt tilbage — og du blev ved med at komme tilbage. Det er den del, der tæller.</string>
+    <string name="journal_week_quiet">En stille uge indtil nu. Den første note er som regel aftenens højeste tanke.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Én gang i denne uge dukkede mønsteret op — %2$s — og du skrev en mere sand version. Sådan begynder det.</item>
+        <item quantity="other">%1$d gange i denne uge dukkede det samme mønster op — %2$s. Hver gang skrev du en mere sand version. Det bliver dit.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× denne uge</string>
+    <string name="je_distortion_explainer">«%1$s» er et gæt om, hvad der sker på deres side. Det, du faktisk ved, er mindre end det — resten har du selv fyldt ud.</string>
+    <string name="je_reflection_with_past">%2$s er kommet igen %1$d gange denne uge — og hver gang talte du dig fra det på få linjer. Sidste gang skrev du:</string>
+    <string name="je_reflection_close">Det er ikke et tilfælde. Det er en færdighed, der tager form.</string>
+    <string name="je_reflection_first">Det er første gang, du sætter navn på %1$s her. At sætte navn på er det meste af arbejdet; næste gang kommer den nye version hurtigere.</string>
+    <string name="je_waiting_situation">Vælg eller skriv, hvad der skete</string>
+    <string name="je_waiting_thought">Skriv tanken for at fortsætte</string>
+    <string name="md_export_sub_local">En læsbar tekst, du kan gemme eller sende hvorhen du vil</string>
+    <string name="md_confirm1_title">Slet det hele?</string>
+    <string name="md_confirm1_body">%1$d dagbogsnoter, %2$d usendte breve, %3$d grunde, din Ingen kontakt-tælling og dine indstillinger. Det kan ikke fortrydes.</string>
+    <string name="md_confirm1_cta">Ja, slet det hele</string>
+    <string name="md_confirm2_title">Sidste tjek.</string>
+    <string name="md_confirm2_body">Alt forsvinder, også %2$d breve, som kun du kunne læse. Du kan starte forfra i aften, hvis du vil.</string>
+    <string name="md_confirm2_cta">Slet, jeg er sikker</string>
+    <string name="md_keep_my_data">Behold mine data</string>
+    <string name="profile_patterns_none">Ingen check-ins denne uge endnu. Den første ligger på Hjem — ét tryk.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Ét check-in denne uge. Mønstre læser coachen efter tre eller fire.</item>
+        <item quantity="other">%1$d check-ins denne uge. Coachens læsning af dem kommer med ugeoversigten.</item>
+    </plurals>
+    <string name="programs_lede_empty">Vælg ét program. Hjem viser så dets opgave i aften; man starter her.</string>
+    <string name="programs_empty_sub">Ingen programmer i gang. Ét er rigeligt at begynde med.</string>
+    <string name="programs_for_stage">Til fasen %1$s</string>
+    <string name="programs_recommended">Anbefalet</string>
+    <string name="programs_day1_tonight">Dag 1 i aften.</string>
+    <string name="programs_start_30">Start 30-dages planen</string>
+    <string name="programs_next_step">Næste trin</string>
+    <string name="programs_next_prefix">Næste:</string>
+    <string name="programs_steps_done">%1$d af %2$d trin</string>
+    <string name="programs_day_of">Dag %1$d af %2$d</string>
+    <string name="programs_ends">Slutter %1$s</string>
+    <string name="programs_no_rush">På pause · ingen hast</string>
+    <string name="programs_pause">Sæt programmet på pause</string>
+    <string name="programs_done_skipped">%1$d klaret · %2$d sprunget over</string>
+    <string name="pd_start_plain">Start</string>
+    <string name="pd_done_tonight">Færdig for i aften</string>
+    <string name="pd_do_it_anyway">Gør det alligevel</string>
+    <string name="course_n_done">%1$d af %2$d fuldført</string>
+    <string name="course_finished">Færdig · tilbage til programmerne</string>
+    <string name="cl_taken_line">Hvert kursus, hvor du har åbnet et trin. Fortsæt der, hvor du slap.</string>
+    <string name="cl_saved_line">Gemt til en roligere aften. Intet udløber.</string>
+    <string name="cl_taken_empty_h">Intet kursus begyndt endnu.</string>
+    <string name="cl_taken_empty_line">Hvert kursus er et par korte trin på nogle få minutter. Ét er rigeligt til at starte med.</string>
+    <string name="cl_saved_empty_h">Intet gemt endnu.</string>
+    <string name="cl_saved_empty_line">Tryk på bogmærket på et kursus, så bliver det her til senere.</string>
+    <string name="cl_browse">Se kurserne</string>
+    <string name="cl_finished">Fuldført</string>
+    <string name="cl_save">Gem til senere</string>
+    <string name="cl_unsave">Fjern fra gemte</string>
+    <string name="si_nav">Log ind</string>
+    <string name="si_title">Købte du Lovence på nettet?</string>
+    <string name="si_note">Vi sender en sekscifret kode til denne adresse. Den bruges kun til at finde din plan.</string>
+    <string name="si_email_hint">E-mail</string>
+    <string name="si_code_title">Tjek din mail.</string>
+    <string name="si_code_sub">Vi sendte en sekscifret kode til %1$s</string>
+    <string name="si_code_hint">Ingen mail? Det kan tage et minut — tjek også spam.</string>
+    <string name="si_verify">Bekræft</string>
+    <string name="si_resend">Send koden igen</string>
+    <string name="si_resend_in">Ny kode om %1$d s</string>
+    <string name="si_err_code">Koden passer ikke. Prøv igen.</string>
+    <string name="si_err_attempts">For mange forsøg. Bed om en ny kode.</string>
+    <string name="si_err_network">Forbindelsen blev afbrudt. Tjek den og prøv igen.</string>
+    <string name="si_found">Din plan er tilbage.</string>
+    <string name="si_found_line">Mailadressen er koblet til på denne enhed.</string>
+    <string name="si_no_plan_h">Logget ind.</string>
+    <string name="si_no_plan_line">Der hører ingen plan til denne mail. I Lovence er alt gratis alligevel.</string>
+    <string name="home_no_programs">Der kører ingen programmer. Vælg et under Alle programmer — ét er rigeligt.</string>
+    <string name="home_paused_task">På pause — tag fat igen, når du har lyst.</string>
+    <string name="home_done_today">Klaret i dag</string>
+    <string name="explore_no_programs">Der kører ikke noget endnu. Vælg et under Alle programmer.</string>
+    <string name="ntf_channel_name">Dagligt puf</string>
+    <string name="ntf_channel_desc">Højst ét om dagen, aldrig i de stille timer.</string>
+    <string name="ntf_push_checkin_title">Hvordan har dit hjerte det i dag?</string>
+    <string name="ntf_push_checkin_body">Ét tryk. Der er ingen stime at miste.</string>
+    <string name="ntf_push_task_title">I aften · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d kontaktfri dag</item>
+        <item quantity="other">%1$d kontaktfrie dage</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Samlet. Intet blev nulstillet.</string>
+    <string name="ntf_push_coach_title">Din uge i mønstre</string>
+    <string name="ntf_push_coach_body">Tre check-ins eller flere — coachen har en kort note til dig.</string>
+    <string name="legal_privacy">Privatliv</string>
+    <string name="legal_terms">Vilkår</string>
+    <string name="legal_refund">Refusioner</string>
+    <string name="md_privacy_short">Privatlivspolitik</string>
+    <string name="support_mail_subject">Lovence Android · support</string>
+    <string name="je_coach_reading">Læser din tanke…</string>
+    <string name="je_starter_coach">En start fra coachen. Ret frit — dine ord vinder.</string>
+    <string name="pd_takeaways">Til at tage med</string>
+    <string name="pd_mission">Aftenens mission</string>
+    <string name="cdf_continue">Fortsæt</string>
+    <string name="cdf_done_tonight">Færdig for i aften</string>
+    <string name="cdf_insight">Indsigtspause</string>
+    <string name="cdf_pick_up_to">Vælg op til %1$d.</string>
+    <string name="cdf_mood_title">Hvordan har du det med bruddet i dag?</string>
+    <string name="cdf_mood_line">Ét tryk. Det bliver en del af dine check-ins.</string>
+    <string name="cdf_compare_title">Sammenlign dig selv.</string>
+    <string name="cdf_compare_day1">På dag 1 følte jeg mig</string>
+    <string name="cdf_compare_today">På dag %1$d føler jeg mig</string>
+    <string name="cdf_no_mood_yet">Der er ikke registreret noget check-in endnu.</string>
+    <string name="cdf_seconds_left">%1$d s · bliv ved det</string>
+    <string name="cdf_timer_done">Du blev i det.</string>
+    <string name="cdf_changes_title">Hvad ville du gøre anderledes?</string>
+    <string name="cdf_changes_line">Afslut sætningerne med handlinger, der afhænger af dig. Én er nok.</string>
+    <string name="cdf_when">Når…</string>
+    <string name="cdf_when_placeholder">de ikke svarer en hel dag</string>
+    <string name="cdf_will">Vil jeg…</string>
+    <string name="cdf_will_placeholder">vente og ikke sende en besked nummer to</string>
+    <string name="cdf_save_changes">Gem mine ændringer</string>
+    <string name="cdf_my_changes">Mine ændringer</string>
+    <string name="cp_finished">Tilbage til planen</string>
+    <string name="cp_continue_day">Fortsæt · Dag %1$d</string>
+    <string name="ob_continue">Fortsæt</string>
+    <string name="ob_see_result">Se, hvor jeg er</string>
+    <string name="ob_your_goal">Dit mål</string>
+    <string name="ob_eyebrow_feeling">Lige nu</string>
+    <string name="ob_eyebrow_loop">Mønstret</string>
+    <string name="ob_eyebrow_goal">Dit mål</string>
+    <string name="ob_eyebrow_time">Tid</string>
+    <string name="ob_eyebrow_nocontact">Ingen kontakt</string>
+    <string name="ob_eyebrow_quiet">Stille timer</string>
+    <string name="ob_feeling_title">Hvordan har du det lige nu?</string>
+    <string name="ob_feeling_line">Der er ingen forkerte svar. Det her afgør kun, hvor vi starter.</string>
+    <string name="ob_feeling_cant_accept">Jeg kan stadig ikke acceptere, at det er slut</string>
+    <string name="ob_feeling_miss_them">Jeg savner vedkommende hver dag</string>
+    <string name="ob_feeling_moving_on">Jeg prøver at komme videre</string>
+    <string name="ob_feeling_better">Jeg har det lidt bedre</string>
+    <string name="ob_feeling_new_chapter">Jeg er klar til et nyt kapitel</string>
+    <string name="ob_loop_title">Hvad sker der oftest på en hård aften?</string>
+    <string name="ob_loop_line">Vælg alt, der lyder bekendt.</string>
+    <string name="ob_loop_text">Jeg vil skrive til vedkommende</string>
+    <string name="ob_loop_profile">Jeg tjekker vedkommendes profil</string>
+    <string name="ob_loop_replay">Jeg genoplever det, der gik galt</string>
+    <string name="ob_loop_blame">Jeg bebrejder mig selv</string>
+    <string name="ob_loop_hurts">Alt gør bare ondt</string>
+    <string name="ob_goal_title">Hvad vil du have ud af de næste par uger?</string>
+    <string name="ob_goal_line">Du kan altid ændre dette under Dig. Det afgør, hvad vi viser — og hvad vi ikke viser.</string>
+    <string name="ob_goal_edit_line">Det her afgør, hvad vi viser — og hvad vi ikke viser.</string>
+    <string name="ob_time_title">Hvor længe siden er bruddet?</string>
+    <string name="ob_time_line">Cirka er fint.</string>
+    <string name="ob_time_days">Dage</string>
+    <string name="ob_time_weeks">Et par uger</string>
+    <string name="ob_time_months">En til tre måneder</string>
+    <string name="ob_time_longer">Længere</string>
+    <string name="ob_rule_title">Hvad tæller som kontakt for dig?</string>
+    <string name="ob_rule_line">Det her er din regel. Du kan ændre den senere.</string>
+    <string name="ob_hardest_title">Hvornår er det sværest?</string>
+    <string name="ob_hardest_line">Så er vi ekstra blide — og vi sender aldrig noget om natten.</string>
+    <string name="ob_hardest_night">Sent om aftenen</string>
+    <string name="ob_hardest_mornings">Morgener</string>
+    <string name="ob_hardest_weekends">Weekender</string>
+    <string name="ob_hardest_post">Når vedkommende slår noget op</string>
+    <string name="ob_result_from_answers">Ud fra dine svar</string>
+    <string name="ob_result_title">Du er i fasen %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, fase %2$d af %3$d</string>
+    <string name="ob_result_looks_like">Sådan ser det ud</string>
+    <string name="ob_obs_night">Du sagde, at de sene aftener er det sværeste tidspunkt.</string>
+    <string name="ob_obs_mornings">Du sagde, at morgenerne er sværest — de første minutter efter du vågner.</string>
+    <string name="ob_obs_weekends">Du sagde, at weekenderne er sværest, når dagene har mindre struktur.</string>
+    <string name="ob_obs_post">Du sagde, at det er sværest, når vedkommende slår noget op. Det er en trigger, ikke et tegn.</string>
+    <string name="ob_obs_text">Lysten til at skrive til vedkommende er det stærkeste træk. At ville er ikke det samme som at gøre.</string>
+    <string name="ob_obs_profile">At tjekke vedkommendes profil føles automatisk. Det er belønningssløjfen, ikke svaghed.</string>
+    <string name="ob_obs_replay">At genopleve det, der gik galt, er dit sind, der leder efter et svar — ikke et bevis på, at du fejlede.</string>
+    <string name="ob_obs_blame">Du giver dig selv meget skyld lige nu. Den del fortjener en blidere stemme.</string>
+    <string name="ob_obs_hurts">At alt gør ondt på én gang er præcis sådan, denne periode føles. Det forbliver ikke så voldsomt.</string>
+    <string name="ob_obs_stage_feel">Målet lige nu er lille: kom igennem aftenen. Forståelsen kommer bagefter.</string>
+    <string name="ob_obs_stage_understand">Du begynder at se mønstret. Næste skridt er at lægge mærke til det, når det dukker op.</string>
+    <string name="ob_obs_stage_rebuild">Der er plads til at genopbygge dine aftener nu — én ad gangen.</string>
+    <string name="ob_obs_stage_grow">Du er klar til at tænke over, hvad du vil næste gang — på dine præmisser.</string>
+    <string name="ob_result_tonight">Én ting til i aften</string>
+    <string name="ob_result_tonight_line">Alt andet kan vente.</string>
+    <string name="ob_result_minutes">%1$d min.</string>
+    <string name="ob_task_phone">Læg telefonen i et andet rum i 30 minutter.</string>
+    <string name="ob_task_write">Skriv den mest højlydte tanke ned én gang, i Tankejournalen.</string>
+    <string name="ob_task_breathe">Træk vejret i ét minut, før du går i seng.</string>
+    <string name="ob_result_not_therapy">Selvhjælp, ikke terapi.</string>
+    <string name="ob_result_start">Start med i aften</string>
+    <string name="ob_result_skip">Spring over for nu</string>
+    <string name="portrait_nav">Fremtidig kærlighed</string>
+    <string name="portrait_lead">Et portræt af den kærlighed, der passer til dig.</string>
+    <string name="portrait_body">Syv spørgsmål om, hvordan du vil behandles — ikke om dem.</string>
+    <string name="portrait_duration">Cirka 3 minutter.</string>
+    <string name="portrait_what_you_get">Et skrevet portræt af én af fire måder at elske på, og hvad du kan se efter. Ingen ansigter, intet antaget køn.</string>
+    <string name="portrait_plus_note_b">Gratis: overskriften og første afsnit.</string>
+    <string name="portrait_plus_note">Hele portrættet er en del af Plus.</string>
+    <string name="portrait_scope">En refleksionsøvelse, ikke en forudsigelse. Selvhjælp, ikke terapi.</string>
+    <string name="portrait_start">Start spørgsmålene</string>
+    <string name="portrait_step_of">%1$d af %2$d</string>
+    <string name="portrait_pick_closest">Vælg det, der passer bedst.</string>
+    <string name="portrait_waiting">Vælg én for at fortsætte</string>
+    <string name="portrait_write">Skriv mit portræt</string>
+    <string name="portrait_loading_title">Skriver dit portræt</string>
+    <string name="portrait_loading_sub">Laver syv svar om til én måde at elske på…</string>
+    <string name="portrait_stage1">Forstår, hvad du har brug for</string>
+    <string name="portrait_stage2">Former din relationsprofil</string>
+    <string name="portrait_stage3">Finder ordene</string>
+    <string name="portrait_match_type">EN AF FIRE MÅDER AT ELSKE PÅ</string>
+    <string name="portrait_sec_qualities">Hvad du skal kigge efter</string>
+    <string name="portrait_sec_healthy">Sådan vil sund kærlighed føles</string>
+    <string name="portrait_sec_red_flags">Det du aldrig vil have igen</string>
+    <string name="portrait_unlock_cap">Vi sagde det før quizzen. Portrættet ovenfor er dit uanset hvad.</string>
+    <string name="portrait_result_footer">En refleksionsøvelse bygget på dine svar — ikke en test, ikke en forudsigelse. Tag den igen når som helst.</string>
+    <string name="portrait_finish">Afslut</string>
+    <string name="portrait_share">Del portræt</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">En refleksion, ikke en forudsigelse.</string>
+    <string name="palm_body">Håndlæsning er en gammel fortælling, ikke en forudsigelse. Vi bruger den som spejl: linjerne er anledninger til at tænke over, hvordan du knytter dig og stoler på andre.</string>
+    <string name="palm_lines_caption">1 · Hjertelinjen — hvordan du elsker.\n2 · Hovedlinjen — hvordan du beslutter.\n3 · Livslinjen — hvad der giver dig fodfæste.\nTryk på en linje efter læsningen.</string>
+    <string name="palm_consent_b">Før du uploader:</string>
+    <string name="palm_consent">billedet bruges én gang til at finde linjerne og slettes lige efter. Kun den skrevne læsning gemmes. Ingen tredjepart opbevarer det.</string>
+    <string name="palm_plus_note_b">Gratis: hvad hver af de tre linjer spejler.</string>
+    <string name="palm_plus_note">Hvordan de læses sammen, er en del af Plus.</string>
+    <string name="palm_start">Jeg forstår — tag billedet</string>
+    <string name="palm_maybe_later">Måske senere</string>
+    <string name="palm_capture_lead">Placer én håndflade inden for rammen.</string>
+    <string name="palm_capture_body">Blødt, jævnt lys. Ingen skygger hen over linjerne.</string>
+    <string name="palm_capture_hint">Afslappede fingre, flad håndflade</string>
+    <string name="palm_left">Venstre håndflade</string>
+    <string name="palm_right">Højre håndflade</string>
+    <string name="palm_either">Lige meget</string>
+    <string name="palm_take_photo">Tag billedet</string>
+    <string name="palm_choose_photo">Vælg fra biblioteket</string>
+    <string name="palm_used_once">Brugt én gang til at tegne linjerne op, derefter slettet. Kun den skrevne læsning gemmes.</string>
+    <string name="palm_review_title">Tjek dit billede</string>
+    <string name="palm_review_sub">Sørg for, at hele håndfladen er synlig.</string>
+    <string name="palm_use_photo">Brug dette billede</string>
+    <string name="palm_retake">Tag igen</string>
+    <string name="palm_loading_title">Læser dine linjer…</string>
+    <string name="palm_loading_sub">Det tager et øjeblik. Det er et spejl, ikke en forudsigelse.</string>
+    <string name="palm_cancel_delete">Annullér — slet billedet</string>
+    <string name="palm_stage_heart">Hjertelinjen</string>
+    <string name="palm_stage_heart_done">Hjertelinjen fundet</string>
+    <string name="palm_stage_head">Hovedlinjen</string>
+    <string name="palm_stage_head_sub">Kortlægger, hvordan du beslutter</string>
+    <string name="palm_stage_life">Livslinjen</string>
+    <string name="palm_stage_deleted">Billedet slettet</string>
+    <string name="palm_stage_deleted_sub">Sker, før læsningen åbner</string>
+    <string name="palm_result_lead">Tre linjer, tre spørgsmål om, hvordan du elsker.</string>
+    <string name="palm_result_sub">Billedet slettet. Tryk på en linje for at læse, hvad den spejler.</string>
+    <string name="palm_line_heart">Hjertelinjen — hvordan du elsker</string>
+    <string name="palm_line_head">Hovedlinjen — hvordan du beslutter</string>
+    <string name="palm_line_life">Livslinjen — hvad der giver dig fodfæste</string>
+    <string name="palm_part_of_plus">En del af Plus</string>
+    <string name="palm_plus_together">Hvordan de tre linjer taler sammen</string>
+    <string name="palm_plus_question">Ét spørgsmål at blive hos i denne uge</string>
+    <string name="palm_unlock">Lås op med 3 dage gratis</string>
+    <string name="palm_unlock_cap">Vi sagde det før billedet. Læsningerne af linjerne ovenfor er dine uanset hvad.</string>
+    <string name="palm_scope">Håndlæsning er en fortælling, ikke en videnskab. Vi bruger den som en række anledninger. Selvhjælp, ikke terapi.</string>
+    <string name="palm_error_refused">Vi kunne ikke læse dette billede.</string>
+    <string name="palm_error_refused_body">Prøv et skarpere billede af en åben håndflade. Intet blev gemt.</string>
+    <string name="palm_error_network">Forbindelsen blev afbrudt.</string>
+    <string name="palm_error_network_body">Intet blev gemt. Tjek forbindelsen og prøv igen.</string>
+    <string name="common_try_again">Prøv igen</string>
+    <string name="fw_title">Find ordene</string>
+    <string name="fw_history">Historik</string>
+    <string name="fw_start_h1">Hvad skal du bruge ord til?</string>
+    <string name="fw_start_lede">Ét svar og mulighederne bag det. Tilpasset dit mål — lige nu %1$s.</string>
+    <string name="fw_mode_reply">Hjælp mig med at svare</string>
+    <string name="fw_mode_reply_sub">De har skrevet. Start ikke løkken forfra.</string>
+    <string name="fw_mode_sayno">Sige nej, venligt</string>
+    <string name="fw_mode_sayno_sub">En invitation eller et «kan vi tale sammen».</string>
+    <string name="fw_mode_close">Lukke en samtale</string>
+    <string name="fw_mode_close_sub">Afslutte den, uden skænderi og uden åben dør.</string>
+    <string name="fw_mode_start">Starte en samtale</string>
+    <string name="fw_mode_start_sub">Du rækker ud først. Én besked, intet pres.</string>
+    <string name="fw_tone_title">Hvordan du vil lyde</string>
+    <string name="fw_tone_warm">Varm</string>
+    <string name="fw_tone_plain">Ligefrem</string>
+    <string name="fw_tone_firm">Fast</string>
+    <string name="fw_tone_note">Ingen «flirtende» tone, så længe dit mål er afstand — coachen skriver ikke lokkemad.</string>
+    <string name="fw_add_message">Tilføj beskeden</string>
+    <string name="fw_input_h1">Hvad sagde de?</string>
+    <string name="fw_input_lede">Et skærmbillede af samtalen. Tilføj alt, der hjælper svaret med at ramme rigtigt.</string>
+    <string name="fw_add_screenshot">Tilføj et skærmbillede</string>
+    <string name="fw_screenshot_note">Læst én gang, derefter slettet</string>
+    <string name="fw_screenshots_added">%1$d skærmbilleder tilføjet · læst én gang, derefter slettet</string>
+    <string name="fw_add_another">Tilføj et til</string>
+    <string name="fw_their_message">Deres seneste besked, som tekst (valgfrit)</string>
+    <string name="fw_their_placeholder">savner det her nogle gange</string>
+    <string name="fw_context">Kontekst (valgfrit)</string>
+    <string name="fw_context_placeholder">Hvem de er, hvad der sker, hvad du vil opnå.</string>
+    <string name="fw_kept_note">Kun din forespørgsel og svaret gemmes, i Historik.</string>
+    <string name="fw_cta_waiting">Tilføj vedkommendes besked</string>
+    <string name="fw_cta">Find ordene</string>
+    <string name="fw_loading_title">Læser beskeden…</string>
+    <string name="fw_loading_sub">Som regel få sekunder. Skriver svar, der lyder som dig.</string>
+    <string name="fw_error_unreadable">Vi kunne ikke læse dette skærmbillede.</string>
+    <string name="fw_error_unreadable_body">Prøv et skarpere billede, eller beskriv beskeden som tekst. Intet blev gemt.</string>
+    <string name="fw_error_network">Forbindelsen blev afbrudt.</string>
+    <string name="fw_error_network_body">Din besked og kontekst er i sikkerhed på denne telefon. Tjek forbindelsen og prøv igen.</string>
+    <string name="fw_result_h1">Én måde at svare på · ikke sendt</string>
+    <string name="fw_result_sub">Der sendes ikke noget herfra. Vælg det, der føles som dig.</string>
+    <string name="fw_see_more">Se %1$d mere</string>
+    <string name="fw_copy">Kopiér svaret</string>
+    <string name="fw_copied">Kopieret. Indsæt det i din chat.</string>
+    <string name="fw_dont_reply">Svar ikke · notér det som en trang holdt ud</string>
+    <string name="fw_history_lede">Hvad du spurgte om, hvad du sendte.</string>
+    <string name="fw_history_sub">Kun forespørgsler og svar. Skærmbilleder blev aldrig gemt.</string>
+    <string name="fw_history_empty">Ingen forespørgsler endnu.</string>
+    <string name="fw_history_empty_body">Svaret dukker op her efter din første forespørgsel. Skærmbilleder gør aldrig.</string>
+    <string name="fw_history_clear">Ryd…</string>
+    <string name="fw_history_clear_title">Ryd historikken?</string>
+    <string name="fw_history_clear_body">Dette sletter alle forespørgsler og svar fra denne telefon.</string>
+    <string name="fw_history_clear_confirm">Ryd historikken</string>
+    <string name="fw_history_keep">Behold den</string>
+    <string name="fw_outcome_copied">Kopieret</string>
+    <string name="fw_outcome_not_copied">Ikke kopieret</string>
+    <string name="fw_outcome_no_reply">Svarede ikke · noteret som en trang holdt ud</string>
+    <string name="fw_find_something">Find ordene til noget</string>
+    <string name="pt_share_line">En uge med mønstre, gemt. Lovence — selvhjælp efter et brud.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d kontaktfri dag, talt med i alt. Lovence.</item>
+        <item quantity="other">%1$d kontaktfrie dage, talt med i alt. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Sådan arbejder coachen</string>
+    <string name="md_how_ai_body">Når du afslutter en dagbogsnote, sendes kun situationen, tanken og følelserne til den model, der sætter navn på mønsteret. Intet andet forlader telefonen, og der gemmes aldrig et skærmbillede eller et foto. Find ordene og Love Palm sender billedet én gang og beholder kun den tekst, der kommer tilbage. Coachen gemmer ingen hukommelse om dig på serveren.</string>
+    <string name="roadmap_lens_sheet_body">Det kommer kun fra det, du valgte ved «Hvad sker der oftest på en hård aften?» — at ville skrive til dem, eller at kigge på deres profil. Begge peger på at række ud efter kontakt, når der bliver stille.</string>
+    <string name="roadmap_lens_sheet_note">Tilknytningsstile er en måde at se på mønstre i nærhed, ikke en etiket. En terapeut kan udforske det ordentligt sammen med dig.</string>
+    <string name="cat_recovery_name">30-dages handlingsplan</string>
+    <string name="cat_recovery_caption">30 dage · én opgave hver aften</string>
+    <string name="cat_recovery_about">Tredive korte lektioner om, hvad trækket mod din eks består af, hver med én lille opgave til aftenen.</string>
+    <string name="cat_recovery_tagline">Hver aften en opgave på 3-10 minutter: telefonen væk, én god ting, ét virkelighedstjek.</string>
+    <string name="cat_ready_name">Klar når du er</string>
+    <string name="cat_ready_caption">30 dage · en kort mission om dagen</string>
+    <string name="cat_ready_about">Til når dating er på bordet igen: tredive små missioner om at vide, hvad du vil, og sige det.</string>
+    <string name="cat_quest">Mission</string>
+    <string name="cat_day_n">Dag %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d trin · %2$d min</string>
+    <string name="cat_level_stabilise">Find fodfæste</string>
+    <string name="cat_level_understand">Forstå dig selv</string>
+    <string name="cat_level_rebuild">Byg dig selv op</string>
+    <string name="cat_level_forward">Gå videre</string>
+</resources>

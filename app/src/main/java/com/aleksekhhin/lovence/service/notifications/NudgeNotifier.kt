@@ -31,7 +31,7 @@ class NudgeNotifier(private val context: Context) {
         val (title, body) = when (nudge) {
             Nudge.CheckIn -> context.getString(R.string.ntf_push_checkin_title) to context.getString(R.string.ntf_push_checkin_body)
             is Nudge.Task -> context.getString(R.string.ntf_push_task_title, nudge.programName) to nudge.unitTitle
-            is Nudge.Milestone -> context.resources.getQuantityString(R.plurals.ntf_push_milestone_title, nudge.days, nudge.days) to context.getString(R.string.ntf_push_milestone_body)
+            is Nudge.Milestone -> context.resources.getQuantityString(R.plurals.milestone_contact_free_days, nudge.days, nudge.days) to context.getString(R.string.ntf_push_milestone_body)
             Nudge.Coach -> context.getString(R.string.ntf_push_coach_title) to context.getString(R.string.ntf_push_coach_body)
         }
         val open = context.packageManager.getLaunchIntentForPackage(context.packageName)

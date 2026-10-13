@@ -21,6 +21,9 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -75,10 +78,11 @@ fun ConsentNote(lead: String, body: String, modifier: Modifier = Modifier) {
 fun ThoughtJournalScreen(nav: NavigationManager = koinInject(), vm: JournalViewModel = org.koin.androidx.compose.koinViewModel()) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
+    var open by androidx.compose.runtime.remember { mutableStateOf<com.aleksekhhin.lovence.domain.journal.JournalEntry?>(null) }
     val entries by vm.entries.collectAsStateWithLifecycle()
     if (entries == null) return Box(Modifier.fillMaxSize().background(c.bg))
     val empty = entries!!.isEmpty()
-    val fmt = remember { java.text.SimpleDateFormat("EEE d MMM · HH:mm", java.util.Locale.ENGLISH) }
+    val fmt = remember { java.text.SimpleDateFormat("EEE d MMM · HH:mm", java.util.Locale.getDefault()) }
     Box(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
             NavBar(stringResource(R.string.journal_title), NavLeading.Back, nav::goBack) { if (!empty) TextLink(stringResource(R.string.patterns_title), { nav.navigate(Route.Patterns) }, small = true) }
@@ -122,7 +126,7 @@ fun ThoughtJournalScreen(nav: NavigationManager = koinInject(), vm: JournalViewM
                     Column {
                         SectionHeader(stringResource(R.string.journal_entries), stringResource(R.string.journal_all_n, entries!!.size), { })
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            entries!!.take(10).forEach { e -> EntryCard(fmt.format(java.util.Date(e.createdAt)), e.feelings.firstOrNull() ?: "", e.situation, "“${e.thought}”", e.reframe) }
+                            entries!!.take(10).forEach { e -> EntryCard(fmt.format(java.util.Date(e.createdAt)), e.feelings.firstOrNull() ?: "", e.situation, "“${e.thought}”", e.reframe, { open = e }) }
                         }
                     }
                     Tail(stringResource(R.string.profile_tail)) { TextLink(stringResource(R.string.roadmap_talk_human), { nav.navigate(Route.Safety) }, small = true) }
@@ -134,15 +138,31 @@ fun ThoughtJournalScreen(nav: NavigationManager = koinInject(), vm: JournalViewM
             AppButton(stringResource(R.string.journal_write_first), { nav.navigate(Route.JournalEntry) })
             AppButton(stringResource(R.string.journal_not_now_breathe), { nav.navigate(Route.Breathe) }, variant = ButtonVariant.Quiet)
         }
+        open?.let { e -> EntrySheet(e) { open = null } }
     }
 }
 
 @Composable
-private fun EntryCard(when_: String, feeling: String, situation: String, thought: String, reframe: String) {
+private fun EntrySheet(e: com.aleksekhhin.lovence.domain.journal.JournalEntry, onDismiss: () -> Unit) {
+    val c = LovenceTheme.colors
+    val t = LovenceTheme.type
+    com.aleksekhhin.lovence.ui.components.AppSheet(java.text.SimpleDateFormat("EEE d MMM · HH:mm", java.util.Locale.getDefault()).format(java.util.Date(e.createdAt)), onDismiss) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            if (e.situation.isNotBlank()) Text(e.situation, style = t.subhead.copy(fontWeight = FontWeight.SemiBold), color = c.text)
+            Text("“${e.thought}”", style = t.yourWords, color = c.text)
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { e.feelings.forEach { Tag(it) }; Tag(e.distortion, com.aleksekhhin.lovence.ui.components.TagTone.Blush) }
+            if (e.reframe.isNotBlank()) { Text(stringResource(R.string.je_truer_version), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.textMuted); Text(e.reframe, style = t.callout, color = c.text2) }
+            Text(stringResource(R.string.je_feeling_now, e.feelings.firstOrNull() ?: "—", e.strengthAfter, e.strengthBefore), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
+        }
+    }
+}
+
+@Composable
+private fun EntryCard(when_: String, feeling: String, situation: String, thought: String, reframe: String, onClick: () -> Unit) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     SurfaceCard {
-        Column(Modifier.clickableWithHaptics(useDefaultIndication = false) { }, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Column(Modifier.clickableWithHaptics(useDefaultIndication = false, onClick = onClick), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                 Text(when_, style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                 Tag(feeling)

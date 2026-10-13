@@ -4,6 +4,7 @@ import kotlinx.serialization.Serializable
 
 sealed interface Route {
     @Serializable data object Welcome : Route
+    @Serializable data object SignIn : Route
     @Serializable data object Shell : Route
     /** An Adapty Flow Builder flow; `placement` is a [com.aleksekhhin.lovence.domain.adapty.Placement] name. */
     @Serializable data class Flow(val placement: String, val afterOnboarding: Boolean = false) : Route
@@ -23,6 +24,7 @@ sealed interface Route {
     @Serializable data object Programs : Route
     @Serializable data class ProgramDay(val id: String) : Route
     @Serializable data class Course(val id: String) : Route
+    @Serializable data class CoursesList(val kind: String) : Route
     @Serializable data class Lesson(val id: String) : Route
     @Serializable data object ThoughtJournal : Route
     @Serializable data object JournalEntry : Route
@@ -36,6 +38,10 @@ sealed interface Route {
     @Serializable data class ClarityDay(val day: Int) : Route
     /** Second-wave features (Find the words, Portrait, Love Palm) — one "coming later" screen for now. */
     @Serializable data class ComingLater(val titleKey: String) : Route
+    @Serializable data object LovePalm : Route
+    @Serializable data object Portrait : Route
+    @Serializable data object FindWords : Route
+    @Serializable data object FindWordsHistory : Route
 }
 
 sealed interface SosRoute {

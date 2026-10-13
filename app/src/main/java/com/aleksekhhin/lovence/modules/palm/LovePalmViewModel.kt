@@ -1,0 +1,63 @@
+package com.aleksekhhin.lovence.modules.palm
+
+import android.graphics.Bitmap
+import android.net.Uri
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.aleksekhhin.lovence.data.network.BackendException
+import com.aleksekhhin.lovence.data.network.ImageEncoder
+import com.aleksekhhin.lovence.domain.adapty.Placement
+import com.aleksekhhin.lovence.domain.adapty.SubscriptionStateRepository
+import com.aleksekhhin.lovence.domain.palm.PalmReading
+import com.aleksekhhin.lovence.domain.palm.PalmService
+import com.aleksekhhin.lovence.domain.palm.PalmSide
+import com.aleksekhhin.lovence.navigation.NavigationManager
+import com.aleksekhhin.lovence.navigation.Route
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+sealed interface PalmStep {
+    data object Intro : PalmStep
+    data object Capture : PalmStep
+    data class Review(val photo: Bitmap) : PalmStep
+    data class Loading(val photo: Bitmap) : PalmStep
+    data class Result(val reading: PalmReading) : PalmStep
+    data class Error(val refused: Boolean, val photo: Bitmap) : PalmStep
+}
+
+/** Love Palm: consent → photo → reading. The photo lives only in memory and is dropped as soon as the reading (or the error) is back.
+ *  Every block is free: the app has no paid tier, so nothing on the reading is gated. */
+class LovePalmViewModel(private val palm: PalmService, private val encoder: ImageEncoder, private val nav: NavigationManager, subscription: SubscriptionStateRepository) : ViewModel() {
+    val step = MutableStateFlow<PalmStep>(PalmStep.Intro)
+    val side = MutableStateFlow(PalmSide.Either)
+    val stage = MutableStateFlow(0)   // loading steps done so far
+    val subscribed = subscription.state.map { it.isSubscribed }.stateIn(viewModelScope, SharingStarted.Eagerly, subscription.state.value.isSubscribed)
+    private var job: Job? = null
+
+    fun start() = step.update { PalmStep.Capture }
+    fun pickSide(s: PalmSide) = side.update { s }
+    fun photoTaken(bitmap: Bitmap?) { if (bitmap != null) step.update { PalmStep.Review(bitmap) } }
+    fun photoPicked(uri: Uri?) { uri?.let { encoder.load(it) }?.let { b -> step.update { PalmStep.Review(b) } } }
+    fun retake() = step.update { PalmStep.Capture }
+    fun cancel() { job?.cancel(); job = null; step.update { PalmStep.Capture } }
+    fun openPaywall() = nav.navigate(Route.Flow(Placement.Main.name))
+
+    fun read(photo: Bitmap) {
+        step.update { PalmStep.Loading(photo) }; stage.value = 0
+        job = viewModelScope.launch {
+            val ticker = launch { repeat(3) { kotlinx.coroutines.delay(900); stage.update { it + 1 } } }
+            val result = runCatching { palm.read(photo, side.value) }
+            ticker.join()
+            result.onSuccess { r -> step.update { PalmStep.Result(r) } }
+                .onFailure { e -> if (e !is kotlinx.coroutines.CancellationException) step.update { PalmStep.Error(refused = (e as? BackendException)?.isContentRefused == true, photo = photo) } }
+        }
+    }
+
+    fun back() { when (step.value) { is PalmStep.Capture -> step.update { PalmStep.Intro }; is PalmStep.Review, is PalmStep.Error -> step.update { PalmStep.Capture }; else -> nav.goBack() } }
+    fun finish() = nav.goBack()
+}

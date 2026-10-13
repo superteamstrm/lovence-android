@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bumalik</string>
+    <string name="common_clear">I-clear</string>
+    <string name="common_close">Isara</string>
+    <string name="common_edit">I-edit</string>
+    <string name="common_done">Tapos</string>
+    <string name="common_delete">Burahin</string>
+    <string name="common_cancel">Kanselahin</string>
+    <string name="common_save">I-save</string>
+    <string name="common_leave_quietly">Umalis nang tahimik</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_explore">Tuklasin</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — gusto ko siyang i-text</string>
+    <string name="tab_profile">Profile</string>
+    <string name="welcome_title">Maligayang pagdating sa Lovence.</string>
+    <string name="welcome_lede">Isang tahimik na lugar para sa mga linggo pagkatapos ng hiwalayan: malampasan ang gabing ito, maintindihan ang pattern, maging ikaw muli.</string>
+    <string name="welcome_scope">Self-help, hindi therapy. Pribado bilang default. Libre palagi ang SOS at tulong mula sa tao.</string>
+    <string name="welcome_start">Magsimula</string>
+    <string name="welcome_have_account">May account na ako</string>
+    <string name="safety_title">Kausapin ang isang tao</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Pause</string>
+    <string name="sos_pause_h1">Huminga muna tayo.</string>
+    <string name="sos_pause_lede">Wala kang kailangang desisyunan ngayon.</string>
+    <string name="breath_in">Langhap</string>
+    <string name="breath_hold">Hawak</string>
+    <string name="breath_out">Buga</string>
+    <string name="sos_pause_round_note">Isa iyong round. Anuman ang nararamdaman mo ngayon, ayos lang.</string>
+    <string name="sos_pause_pause">Pause</string>
+    <string name="sos_pause_resume">Ituloy</string>
+    <string name="sos_pause_pause_a11y">Ihinto ang paghinga</string>
+    <string name="sos_pause_resume_a11y">Ituloy ang paghinga</string>
+    <string name="sos_pause_skip">Laktawan ang paghinga</string>
+    <string name="sos_pause_calmer">Medyo kalmado na ako</string>
+    <string name="sos_talk_human_instead">Mas mabuting kausapin ang isang tao</string>
+    <string name="human_title">Kausapin ang isang tao</string>
+    <string name="human_lede">Kung mas mabigat ang gabing ito kaysa sa hiwalayan, lumapit sa isang tao. Libre ito at kumpidensyal.</string>
+    <string name="human_988">Tumawag o mag-text sa 988</string>
+    <string name="human_988_sub">Crisis line · US, 24 oras</string>
+    <string name="human_text">I-text ang HOME sa 741741</string>
+    <string name="human_text_sub">Crisis Text Line · US</string>
+    <string name="human_local">Maghanap ng tulong kung saan ka nakatira</string>
+    <string name="human_local_sub">Mga lokal na linya sa iyong bansa</string>
+    <string name="human_friend">Mag-text sa isang pinagkakatiwalaan mo</string>
+    <string name="human_friend_sub">Isang kaibigan, kapatid, sinuman na ligtas kang kasama</string>
+    <string name="human_footnote">Ang Lovence ay self-help, hindi therapy o emergency service. Nakadepende sa bansa ng iyong store ang mga ipinapakitang tulong at maaaring magbago.</string>
+    <string name="leave_title">Ligtas ang sulat mo</string>
+    <string name="leave_body">Naka-save ito bilang draft at naghihintay sa iyo sa Hindi Naipadala.</string>
+    <string name="leave_leave">Umalis</string>
+    <string name="leave_keep_writing">Magpatuloy sa pagsusulat</string>
+    <string name="sos_options_h1">Gusto mo pa rin siyang i-text?</string>
+    <string name="sos_options_lede">Piliin kung ano ang makakatulong ngayon. Walang ipinapadala mula rito.</string>
+    <string name="sos_opt_write">Mas mabuting isulat mo rito</string>
+    <string name="sos_opt_write_sub">Mananatili sa iyo. Hindi kailanman ipapadala.</string>
+    <string name="sos_opt_sim">Tingnan kung paano ito magtatapos</string>
+    <string name="sos_opt_sim_sub">Ang pinakamalamang na bersyon ng usapang iyon.</string>
+    <string name="sos_opt_reasons">Ipaalala kung bakit ito natapos</string>
+    <string name="sos_opt_reasons_sub">Ang sarili mong mga salita, mula sa mas malinaw na araw.</string>
+    <string name="sos_opt_breathe">Huminga ulit</string>
+    <string name="sos_opt_breathe_sub">Isa pang minuto, walang pagmamadali.</string>
+    <string name="sos_opt_human">Kausapin ang isang tao</string>
+    <string name="sos_opt_human_sub">Libre, kumpidensyal, ngayon din.</string>
+    <string name="sos_options_footnote">Self-help, hindi therapy. Walang isinulat mo rito ang ipapadala.</string>
+    <string name="sos_vault_title">Hindi Naipadala</string>
+    <string name="sos_vault_h1">Sabihin mo lahat. Dito.</string>
+    <string name="sos_vault_lede">Hindi ipapadala ang mensahe mo. Bibigyan lang ito ng ligtas na lugar na puwedeng tirahan.</string>
+    <string name="sos_vault_restored">Nandito pa rin ang sulat mo noong %1$s.</string>
+    <string name="sos_vault_start_fresh">Magsimula muli</string>
+    <string name="sos_vault_field_label">Para sa kanya — hindi kailanman ipapadala</string>
+    <string name="sos_vault_placeholder">Lagi akong nagsisimula tapos binubura…</string>
+    <string name="sos_vault_private">Ikaw lang ang makakabasa · burahin sa Hindi naipadalang sulat</string>
+    <string name="sos_vault_cta_waiting">Sumulat ng isang linya para ma-save</string>
+    <string name="sos_vault_cta">Iwan mo rito</string>
+    <string-array name="sos_vault_starters">
+        <item>Hindi ko kailanman sinabi sa iyo</item>
+        <item>Na-miss ko</item>
+        <item>Masakit pa rin na</item>
+        <item>Sana alam mo</item>
+    </string-array>
+    <string name="sos_kept_h1">Mabuti. Huwag mo nang ipadala ngayon.</string>
+    <string name="sos_kept_body">Pinili mo ang pause imbes na reaksyon. Kailangan iyon ng lakas — at mahalaga iyon, ngayon at bukas.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">pagnanasang napigilan ngayong linggo</item>
+        <item quantity="other">pagnanasang napigilan ngayong linggo</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">araw na walang kontak</item>
+        <item quantity="other">araw na walang kontak</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Na-save sa iyong hindi naipadalang mga sulat (%1$d) ›</string>
+    <string name="sos_kept_done">Sapat na para ngayon</string>
+    <string name="sos_kept_write_another">Sumulat pa ng isa</string>
+    <string name="sos_kept_write_instead">Mas mabuting isulat na lang</string>
+    <string name="sos_letters_title">Hindi naipadalang sulat</string>
+    <string name="sos_letters_h1">Itinago, hindi ipinadala.</string>
+    <string name="sos_letters_lede">Ikaw lang ang makakabasa ng mga ito. I-tap ang I-edit para burahin ang alinman.</string>
+    <string name="sos_letters_empty">Wala pang itinatago.</string>
+    <string name="sos_sim_title">Kung paano ito magtatapos</string>
+    <string name="sos_sim_lede">Isang paraan kung paano maaaring maganap ang gabing ito.</string>
+    <string name="sos_sim_frame_label">Simulation · walang ipinapadala</string>
+    <string name="sos_sim_frame_a11y">Simulated na usapan, walang ipinapadala</string>
+    <string name="sos_sim_q_title">Gusto mo pa rin itong ipadala?</string>
+    <string name="sos_sim_q_body">Alam mo na kung paano ito nagtatapos. Hindi mo na kailangang danasin ulit ito ngayong gabi.</string>
+    <string name="sos_sim_keep_unsent">Hindi — hayaan itong hindi maipadala</string>
+    <string name="sos_sim_talk">Kailangan kong may makausap</string>
+    <string name="sos_reasons_title">Bakit ito natapos</string>
+    <string name="sos_reasons_empty_h1">Isulat habang malinaw pa.</string>
+    <string name="sos_reasons_empty_lede">Sa mas mabibigat na gabi, makikita mo rito ang sarili mong mga dahilan.</string>
+    <string name="sos_reasons_h1">Isinulat mo ito noong mas malinaw ang araw.</string>
+    <string name="sos_reasons_lede">Hindi para magbukas ng sugat — para matandaan mong may mga dahilan ka.</string>
+    <string name="sos_reasons_written">Isinulat noong %1$s</string>
+    <string name="sos_reasons_add_more">+ Magdagdag pa ng isa para sa susunod</string>
+    <string name="sos_reasons_add_first">Idagdag ang unang dahilan mo</string>
+    <string name="sos_reasons_leave">Naaalala ko. Hahayaan ko na lang.</string>
+    <string name="sos_reasons_add_title">Magdagdag ng dahilan</string>
+    <string name="sos_reasons_add_hint">Isulat habang malinaw pa. Makikita mo ito rito sa mas mabibigat na gabi.</string>
+    <string name="sos_reasons_add_label">Dahilan kung bakit ito natapos</string>
+    <string name="sos_reasons_add_placeholder">Ang ayaw kong makalimutan ay…</string>
+    <string name="common_see_more">Tingnan pa ›</string>
+    <string name="common_see_all">Tingnan lahat ›</string>
+    <string name="common_change">palitan</string>
+    <string name="stub_line">Gagawin ang screen na ito mamaya.</string>
+    <string name="goal_distance">distansya</string>
+    <string name="goal_clarity">linaw</string>
+    <string name="goal_unsure">hindi ko pa alam</string>
+    <string name="goal_distance_title">Gusto ko ng distansya sa kanya</string>
+    <string name="goal_clarity_title">Gusto ko ng linaw kung babalik ba ako</string>
+    <string name="goal_unsure_title">Sa totoo lang, hindi ko pa alam</string>
+    <string name="goal_distance_detail">Suporta, walang kontak, mga gawain para ngayong gabi</string>
+    <string name="goal_clarity_detail">Labing-apat na araw na plano ng linaw, safety check muna</string>
+    <string name="goal_unsure_detail">Magsisimula tayo sa paglampas sa gabing ito</string>
+    <string name="nocontact_title">Walang Kontak</string>
+    <string name="breathe_title">Huminga</string>
+    <string name="roadmap_title">Ang daan</string>
+    <string name="milestones_title">Mga milestone</string>
+    <string name="programs_title">Mga programa</string>
+    <string name="course_title">Kurso</string>
+    <string name="journal_title">Journal ng isip</string>
+    <string name="patterns_title">Mga pattern</string>
+    <string name="notifications_title">Mga notification</string>
+    <string name="mydata_title">Aking data</string>
+    <string name="clarity_title">Plano ng linaw</string>
+    <string name="later_portrait">Larawan ng iyong susunod na pag-ibig</string>
+    <string name="later_findwords">Hanapin ang mga salita</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Magandang gabi, %1$s</string>
+    <string name="home_sub">Ngayon, sapat nang malampasan mo lang ito.</string>
+    <string name="home_stage">Yugto: %1$s</string>
+    <string name="home_programs_active">Mga aktibong programa: %1$d</string>
+    <string name="home_roadmap_link">Ang daan ›</string>
+    <string name="home_mood_question">Kumusta ang puso mo ngayon?</string>
+    <string name="home_mood_today">Ang puso mo ngayon</string>
+    <string name="home_mood_change">palitan</string>
+    <string name="mood_hopeful">Pag-asa</string>
+    <string name="mood_calm">Kalmado</string>
+    <string name="mood_uncertain">Alanganin</string>
+    <string name="mood_tired">Pagod</string>
+    <string name="mood_sad">Malungkot</string>
+    <string name="home_tonight">Ngayong gabi</string>
+    <string name="home_all_programs">Lahat ng programa</string>
+    <string name="home_space_for_you">Kaunting espasyo para sa iyo</string>
+    <string name="home_here_when">Nandito kami kapag kailangan mo</string>
+    <string name="explore_optional">TUKLASIN · OPSYONAL</string>
+    <string name="home_tail">Sapat ka na.</string>
+    <string name="tool_text_your_ex">I-text ang ex mo</string>
+    <string name="tool_text_your_ex_sub">Huminto at hanapin ang tamang salita</string>
+    <string name="tool_no_contact">Walang Kontak</string>
+    <string name="tool_no_contact_sub">Kumuha ng espasyo, may suporta</string>
+    <string name="tool_journal">Journal ng isip</string>
+    <string name="tool_journal_sub">Bigyan ng espasyo ang iyong mga iniisip · CBT</string>
+    <string name="tool_breathe">Huminga</string>
+    <string name="tool_breathe_sub">60 segundo, isang button</string>
+    <string name="tool_roadmap">Ang daan</string>
+    <string name="tool_roadmap_sub">Yugto: Makaramdam · ano ang nakakatulong ngayon</string>
+    <string name="tool_portrait">Larawan ng iyong susunod na pag-ibig</string>
+    <string name="tool_portrait_sub">Kaunting espasyo para mangarap</string>
+    <string name="tool_portrait_sub_plus">Kaunting espasyo para mangarap · bahagi ng Plus ang resulta</string>
+    <string name="tool_findwords">Hanapin ang mga salita</string>
+    <string name="tool_findwords_sub">Kapag hindi mo alam ang isasagot</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Salamin, hindi hula</string>
+    <string name="explore_sub">Lahat nandito, sa sarili mong bilis.</string>
+    <string name="explore_goal_prefix">Nakaayos ayon sa iyong layunin:</string>
+    <string name="explore_your_programs">Mga programa mo</string>
+    <string name="explore_tools">Mga kagamitan</string>
+    <string name="explore_mind_mood">Isip at damdamin</string>
+    <string name="explore_clarity_hidden">Nakatago ang plano ng linaw sa layunin mo. Palitan ang layunin sa Ikaw para makita ito.</string>
+    <string name="explore_tail">Walang homework dito.</string>
+    <string name="program_active">Aktibo</string>
+    <string name="program_done_today">Tapos ngayon</string>
+    <string name="program_tonight">Ngayong gabi</string>
+    <string name="profile_title">Ikaw</string>
+    <string name="profile_since">%1$s · kasama namin mula %2$s</string>
+    <string name="profile_stage_line">Damdamin ang nangunguna ngayon. Ito ang pinakamahirap na bahagi at lilipas din ito.</string>
+    <string name="profile_goal">Layunin: %1$s</string>
+    <string name="profile_change_goal">palitan ang layunin</string>
+    <string name="profile_patterns">Mga pattern mo</string>
+    <string name="profile_full_report">Buong ulat ›</string>
+    <string name="profile_days_of_30">Araw na walang kontak sa huling 30: %1$d</string>
+    <string name="profile_to_next">Hanggang sa susunod: %1$d</string>
+    <string name="profile_courses">Mga kurso</string>
+    <string name="profile_courses_taken">Mga natapos na kurso</string>
+    <string name="profile_saved">Na-save para mamaya</string>
+    <string name="profile_account">Account</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktibo · pamahalaan sa Google Play</string>
+    <string name="profile_plus_inactive">Hindi aktibo · tingnan ang mga pakete</string>
+    <string name="profile_notifications_sub">Tahimik na oras 22:00–08:00 · isa bawat araw</string>
+    <string name="profile_mydata_sub">Export, pagbura at gaano katagal nag-iimbak ang bawat kagamitan</string>
+    <string name="profile_safety">Mga mapagkukunan ng tulong</string>
+    <string name="profile_safety_sub">Kausapin ang isang tao · mga lokal na linya</string>
+    <string name="profile_support">Suporta</string>
+    <string name="profile_tail">Self-help, hindi therapy.</string>
+    <string name="common_continue">Magpatuloy</string>
+    <string name="common_n_of_m">%1$d sa %2$d</string>
+    <string name="nocontact_h1">Pinoprotektahan mo ang sarili mong kapayapaan.</string>
+    <string name="nocontact_lede">Patuloy na idinadagdag ang mga araw. Hindi binubura ng isang sandali ang pag-usad mo.</string>
+    <string name="nocontact_of_last_30">sa huling 30 araw</string>
+    <string name="nocontact_counter_sub">walang kontak · pinakamahabang sunod-sunod %1$d araw · mula %2$s</string>
+    <string name="nocontact_legend_free">walang kontak</string>
+    <string name="nocontact_legend_urge">pagnanasa, napigilan</string>
+    <string name="nocontact_legend_contact">kontak</string>
+    <string name="nocontact_next">Susunod: %1$d araw</string>
+    <string name="nocontact_to_go">%1$d pa</string>
+    <string name="nocontact_next_body">„%1$s“ — binibilang mula sa kabuuan, hindi mula sa sunod-sunod.</string>
+    <string name="nocontact_something_happened">May nangyari ba?</string>
+    <string name="nocontact_had_urge">May pagnanasa ako</string>
+    <string name="nocontact_had_contact">May kontak ako</string>
+    <string name="nocontact_log_note">Alinman doon, ayos lang. Binubuksan ng pagtatala ang mga SOS tool kung gusto mo. Ang mga napigilang pagnanasa ay para sa iyo, hindi laban sa iyo.</string>
+    <string name="nocontact_what_counts">Ano ang itinuturing na kontak</string>
+    <string name="nocontact_rule_profile">Pagtingin sa profile niya</string>
+    <string name="nocontact_rule_note">Itinatala bilang pagnanasa ang pagtingin sa profile niya, hindi bilang kontak — iyon ang pinili mo noong unang araw.</string>
+    <string name="ncs_when_h1">Kailan nagsimula ang distansya mo?</string>
+    <string name="ncs_when_lede">Ang huling beses na nagkaroon kayo ng kontak. Sapat na ang tantiya — patuloy na pagdaragdag ito, hindi stopwatch.</string>
+    <string name="ncs_prev_month">Nakaraang buwan</string>
+    <string name="ncs_next_month">Susunod na buwan</string>
+    <string name="ncs_today">Ngayon</string>
+    <string name="ncs_yesterday">Kahapon</string>
+    <string name="ncs_week_ago">Isang linggo na ang nakakaraan</string>
+    <string name="ncs_month_ago">Mga isang buwan</string>
+    <string name="ncs_dont_remember">Hindi ko maalala</string>
+    <string name="ncs_rule_h1">Ano ang itinuturing mong kontak?</string>
+    <string name="ncs_rule_lede">Patakaran mo ito. Anumang hindi namarkahan ay itatala bilang pagnanasa — para sa iyo, hindi laban sa iyo.</string>
+    <string name="rule_messages">Mga mensahe</string>
+    <string name="rule_calls">Mga tawag</string>
+    <string name="rule_meeting">Pagkikita</string>
+    <string name="rule_reacting">Pagre-react sa mga post niya</string>
+    <string name="rule_profile">Pagtingin sa profile niya</string>
+    <string name="rule_profile_hint">Karamihan ay iniiwan ito bilang pagnanasa</string>
+    <string name="ncs_rule_note">Kinuha mula sa mga panimulang tanong. Puwede mo itong palitan anumang oras sa screen na Walang Kontak.</string>
+    <string name="ncs_start_counting">Simulan ang pagbibilang</string>
+    <string name="breathe_h1">Animnapung segundo. Isang button.</string>
+    <string name="breathe_ready">Handa na</string>
+    <string name="breathe_well_done">Magaling.</string>
+    <string name="breathe_how_now">Kumusta ngayon?</string>
+    <string name="breathe_left">%1$d s na lang</string>
+    <string name="breathe_start">Magsimula</string>
+    <string name="breathe_again">Ulitin</string>
+    <string name="breathe_skip">Laktawan</string>
+    <string name="breathe_static_version">Static na bersyon</string>
+    <string name="breathe_animated_version">Animated na bersyon</string>
+    <string name="roadmap_retake">Ulitin</string>
+    <string name="roadmap_h1">Nasaan ka, sa mga pandiwa.</string>
+    <string name="roadmap_lede">Limang kalagayan, hindi karera. Normal na normal ang isang araw na pag-atras.</string>
+    <string name="roadmap_here_since">nandito mula %1$s</string>
+    <string name="roadmap_feel_body">Damdamin ang nangunguna ngayon. Mas malakas ang tunog ng mga notification, alaala at katahimikan kaysa sa totoo. Walang mali sa iyo — ito ang pinakamahirap na bahagi at lilipas din ito.</string>
+    <string name="roadmap_what_helps">Ano ang nakakatulong ngayon</string>
+    <string name="roadmap_tonight_task">Gawain ngayong gabi · 30-araw na plano ›</string>
+    <string name="roadmap_the_path">Ang daan</string>
+    <string name="roadmap_now">Ngayon</string>
+    <string name="roadmap_next">Susunod</string>
+    <string name="stage_feel">Makaramdam</string>
+    <string name="stage_feel_sub">Malampasan ang pagnanasa. Ang yunit ng oras ay ang gabing ito.</string>
+    <string name="stage_understand">Maintindihan</string>
+    <string name="stage_understand_sub">Makita ang pattern: kailan ito dumarating at ano ang sinasabi mo sa sarili mo.</string>
+    <string name="stage_rebuild">Muling itayo</string>
+    <string name="stage_rebuild_sub">Ang mga gabi mo, mga lugar mo, mga tao mo — isa-isang babalik.</string>
+    <string name="stage_grow">Lumago</string>
+    <string name="stage_grow_sub">Alamin kung ano ang gusto mo sa susunod at ano ang hindi mo na tatanggapin.</string>
+    <string name="stage_open">Magbukas</string>
+    <string name="stage_open_sub">Espasyo para sa bago — sa mga termino mo.</string>
+    <string name="stage_feel_line">Damdamin ang nangunguna ngayon. Ito ang pinakamahirap na bahagi at lilipas din ito.</string>
+    <string name="stage_understand_line">Nagsisimula mo nang makita ang pattern — kailan ito dumarating at ano ang sinasabi mo sa sarili mo.</string>
+    <string name="stage_rebuild_line">Isa-isang bumabalik ang mga gabi mo, mga lugar mo at mga tao mo.</string>
+    <string name="stage_grow_line">Mas alam mo na kung ano ang gusto mo sa susunod — at kung ano ang hindi mo tatanggapin.</string>
+    <string name="stage_open_line">May espasyo para sa bagong tao, sa mga termino mo at sa bilis mo.</string>
+    <string name="roadmap_attachment">Isang tingin sa pamamagitan ng attachment</string>
+    <string name="roadmap_hypothesis">Hypothesis</string>
+    <string name="roadmap_attachment_body">Kumikiling sa anxious ang mga sagot mo: kapag tumahimik, naghahanap ka ng katiyakan. Isang estilo iyon, hindi mali — at tinutukoy nito kung aling mga gawain ang una naming imumungkahi.</string>
+    <string name="roadmap_how_we_read">Paano namin ito binabasa ›</string>
+    <string name="roadmap_talk_human">Kausapin ang isang tao ›</string>
+    <string name="milestones_h1">Binibilang mula sa kabuuan.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">%1$d araw na walang kontak hanggang ngayon. Ang isang pagkadulas ay humihinto sa bilang nang isang araw — hindi ka nito ibinabalik sa zero.</item>
+        <item quantity="other">%1$d na araw na walang kontak hanggang ngayon. Ang isang pagkadulas ay humihinto sa bilang nang isang araw — hindi ka nito ibinabalik sa zero.</item>
+    </plurals>
+    <string name="milestones_next">Susunod: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d sa %2$d · mga %3$d araw sa bilis mo</item>
+        <item quantity="other">%1$d sa %2$d · mga %3$d na araw sa bilis mo</item>
+    </plurals>
+    <string name="milestones_tail">Walang milestone ang kinukuha pabalik.</string>
+    <string-array name="milestone_copy">
+        <item>Bawat paglalakbay ay nagsisimula sa isang pagpili.</item>
+        <item>Isang buong linggo ng pagpili sa sarili mo.</item>
+        <item>Pinapatunayan mo sa sarili mong kaya mo ito.</item>
+        <item>Isang buong buwan na inilaan sa paggaling mo.</item>
+        <item>Natututo kang tumugon nang malinaw, hindi mula sa reaksyon.</item>
+        <item>Ang paggaling ay nagiging bahagi na ng araw-araw.</item>
+        <item>Nakapagtayo ka ng mas matibay na pundasyon para sa susunod.</item>
+        <item>Ang pagiging tuloy-tuloy mo ay naging lakas na mananatili.</item>
+        <item>Isang taon ng pagpili sa sarili mo. Tingnan mo kung gaano ka na kalayo.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d araw</item>
+        <item quantity="other">%1$d na araw</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Binibilang mula sa kabuuan, kaya sa iyo ito habambuhay.</string>
+    <string name="milestone_since_day1">Mula sa unang araw</string>
+    <string name="milestone_next_line">Susunod: %1$s · %2$d araw sa bilis mo.</string>
+    <string name="milestone_keep_going">Magpatuloy</string>
+    <string name="milestone_share">Ibahagi (walang numero tungkol sa kanya)</string>
+    <string name="programs_h1">Isang maliit na gawain bawat araw.</string>
+    <string name="programs_lede">Bawat programa ay nagbibigay sa Home ng isang gawain. Dito sinisimulan ang gawain, sa loob ng programa.</string>
+    <string name="programs_active">Aktibo</string>
+    <string name="programs_slots">%1$d sa %2$d slot</string>
+    <string name="programs_tonight_prefix">Ngayong gabi:</string>
+    <string name="programs_paused">Naka-pause</string>
+    <string name="programs_resume">Ituloy</string>
+    <string name="programs_start">Magsimula ng programa</string>
+    <string name="programs_tail">Tatlo lang ang pinakamarami. Ayos lang kung mas kaunti.</string>
+    <string name="pd_why">Bakit ito nakakatulong</string>
+    <string name="pd_how">Paano</string>
+    <string name="pd_start">Simulan · %1$d min</string>
+    <string name="pd_not_tonight">Hindi ngayong gabi</string>
+    <string name="course_about">Tungkol sa kurso</string>
+    <string name="course_steps">Mga hakbang</string>
+    <string name="course_continue_step">Ituloy · hakbang %1$d</string>
+    <string name="lesson_done_next">Tapos · susunod na hakbang</string>
+    <string name="ntf_h1">Isa bawat araw, hindi kailanman sa gabi.</string>
+    <string name="ntf_lede">Iyon ang default. Puwedeng mas kaunti. Hindi kami nagpapadala ng „mawawala ang streak mo“ — walang streak na mawawala.</string>
+    <string name="ntf_quiet_hours">Tahimik na oras</string>
+    <string name="ntf_quiet_sub">Walang dumarating sa panahong ito — kasama ang pang-araw-araw na gawain</string>
+    <string name="ntf_from">Mula</string>
+    <string name="ntf_until">Hanggang</string>
+    <string name="ntf_quiet_note">Ang pinakamahirap mong oras ay 22:00–23:59 — sakop ito ng panahong iyon. Ang peak ay mula sa ulat ng mga pattern mo.</string>
+    <string name="ntf_what_you_get">Ano ang matatanggap mo</string>
+    <string name="ntf_task">Gawain ngayong gabi</string>
+    <string name="ntf_task_sub">Isang linya sa 21:30 · mula sa mga aktibo mong programa</string>
+    <string name="ntf_checkin">Paalala sa pag-check in</string>
+    <string name="ntf_checkin_sub">Kung hindi mo lang nabuksan ang app bago mag-20:00</string>
+    <string name="ntf_milestones">Mga milestone</string>
+    <string name="ntf_milestones_sub">Kapag naabot ang isang pinagsamang milestone</string>
+    <string name="ntf_coach">Mga paggunita ng coach</string>
+    <string name="ntf_coach_sub">Lingguhang tala tungkol sa mga pattern, tuwing Linggo ng umaga</string>
+    <string name="ntf_offers">Mga alok</string>
+    <string name="ntf_offers_sub">Mga diskuwento sa Plus. Naka-off bilang default.</string>
+    <string name="ntf_cap_note">Limitasyon: isang push bawat araw, alinman ang mauna. Hindi kasama sa limitasyon ang mga milestone.</string>
+    <string name="ntf_tail">Puwede mong i-off ang lahat at gagana pa rin ang Lovence.</string>
+    <string name="md_h1">Ano ang iniingatan namin, at gaano katagal.</string>
+    <string name="md_lede">Sa iyo ang lahat ng nasa ibaba. I-export, paikliin o burahin — bawat kagamitan o lahat nang sabay.</string>
+    <string name="md_per_tool">Bawat kagamitan</string>
+    <string name="md_tool_note">I-tap ang isang kagamitan para paikliin kung gaano katagal ito nag-iimbak, o para linisin ito.</string>
+    <string name="md_tool_journal">Talaarawan ng isip</string>
+    <string name="md_tool_journal_sub">%1$d entry · nananatili hangga\'t hindi mo binubura</string>
+    <string name="md_tool_letters">Hindi naipadalang mga sulat (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d sulat · hindi naipadala kaninuman</string>
+    <string name="md_tool_letters_sub_draft">%1$d sulat, 1 draft · hindi naipadala kaninuman</string>
+    <string name="md_tool_reasons">Mga dahilan (bakit ito natapos)</string>
+    <string name="md_tool_reasons_sub">%1$d dahilan · lumalabas sa mas mabibigat na gabi</string>
+    <string name="md_tool_screenshots">Mga screenshot ng usapan (Hanapin ang mga salita)</string>
+    <string name="md_tool_screenshots_sub">Binubura pagkatapos iproseso</string>
+    <string name="md_tool_palm">Mga litrato ng palad</string>
+    <string name="md_tool_palm_sub">Binubura pagkatapos suriin; teksto lang ang natitira</string>
+    <string name="md_tool_mood">Damdamin at mga check-in</string>
+    <string name="md_tool_mood_sub">Dito nanggagaling ang ulat mo ng mga pattern</string>
+    <string name="md_tool_nocontact">Talaan ng walang kontak</string>
+    <string name="md_tool_nocontact_sub">Mga araw, udyok, kontak — numero lang</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d araw, %2$d udyok, %3$d kontak — numero lang</string>
+    <string name="md_kept_forever">Habambuhay</string>
+    <string name="md_kept_not">Hindi itinatago</string>
+    <string name="md_kept_text_only">Teksto lang</string>
+    <string name="md_kept_12_months">12 buwan</string>
+    <string name="md_export_subject">Pag-export ng Lovence</string>
+    <string name="cd_d1_title">Bakit ganoon kalakas ang udyok na mag-text.</string>
+    <string name="cd_d1_sub">Isang minuto ng pag-unawa · 2 min</string>
+    <string name="cd_d1_p1">Pagkatapos ng hiwalayan — o kapag natapos ang isang relasyong walang malinaw na pangalan — patuloy pa ring naghihintay ang utak mo sa atensyon, mensahe at maliliit na gantimpala na nakasanayan nito. Kapag nawala ang mga ito, parang pagbagsak ang pagkakaiba.</string>
+    <string name="cd_d1_p2">Kaya parang awtomatiko na lang ang pagtingin sa profile niya o ang gustong mag-text.</string>
+    <string name="cd_d1_p3">Hindi mo kailangang sundin ang damdaming ito para ito mawala.</string>
+    <string-array name="cd_d1_tags">
+        <item>Malaman kung na-miss niya ako</item>
+        <item>Tumigil sa pagtingin</item>
+        <item>Maging maayos</item>
+    </string-array>
+    <string name="cd_d2_title">Ilagay ang mga alaala sa tamang lugar.</string>
+    <string name="cd_d2_sub">Pagsusuri sa katotohanan · isang alaala sa bawat pagkakataon</string>
+    <string name="cd_d2_lede">Inuulit ng isip mo ang magagandang bahagi at tinatanggal ang masakit. Ilagay ang bawat alaala kung saan talaga ito nabibilang.</string>
+    <string-array name="cd_memories">
+        <item>Mga umaga ng Linggo</item>
+        <item>Paano siya tumawa sa biro ko</item>
+        <item>Ang maging tao ng isang tao</item>
+        <item>Oras ng paghihintay sa sagot</item>
+        <item>Marinig na \"masyado akong marami\"</item>
+    </string-array>
+    <string name="cd_d3_title">Isulat ang lahat ng gusto mong sabihin.</string>
+    <string name="cd_d3_sub">Sulat ng pagbitaw · hindi ipapadala. Binibigyan nito ng ligtas na lugar ang damdamin.</string>
+    <string name="cd_d4_title">Isang sandaling uulitin mo sana.</string>
+    <string name="cd_d4_sub">Hindi para sisihin ang sarili. Para makita kung ano ang gagawin mo nang iba.</string>
+    <string name="cd_d4_ph1">Ang gabing nagpadala ako ng anim na mensahe nang sunod-sunod…</string>
+    <string name="cd_d4_ph2">Ang humingi ng sagot bago mag-hatinggabi</string>
+    <string name="cd_d4_ph3">Ang sabihin nang isang beses na nasaktan ako — at ibaba ang telepono</string>
+    <string name="cd_d14_title">Isang sulat sa sarili mo noong Araw 1.</string>
+    <string name="cd_d14_sub">Ano ang gusto mong malaman ng sarili mo noong Araw 1?</string>
+    <string name="cd_d14_example">Malaman kung iniisip pa niya ako</string>
+    <string name="common_tonight">Ngayong gabi</string>
+    <string name="common_today">Ngayon</string>
+    <string name="cr_line_respond">Paano siya tumutugon ngayon</string>
+    <string name="cr_line_accept_no">Kung tatanggi siya</string>
+    <string name="cr_line_reason">Ang pangunahing dahilan</string>
+    <string name="cr_note_respect">Bahagi ng pagbitaw ang paggalang dito.</string>
+    <string name="cr_note_reaching_out">Ikaw ang lumalapit.</string>
+    <string name="cr_note_loop">Dito muna tayo lalabas.</string>
+    <string name="cr_note_four_days">Ang unang apat na araw ng plano ay tungkol mismo dito.</string>
+    <string name="cq_q1">Gaano na katagal kayong hiwalay?</string>
+    <string-array name="cq_q1_options">
+        <item>Wala pang isang linggo</item>
+        <item>1–4 na linggo</item>
+        <item>1–3 buwan</item>
+        <item>Mahigit 3 buwan</item>
+    </string-array>
+    <string name="cq_q2">Sino ang nagtapos?</string>
+    <string-array name="cq_q2_options">
+        <item>Siya</item>
+        <item>Ako</item>
+        <item>Magkasama kaming nagpasya</item>
+        <item>Komplikado</item>
+    </string-array>
+    <string name="cq_q3">Ano ang pangunahing dahilan?</string>
+    <string name="cq_q3_sub">Kung ano ang unang pumasok sa isip mo.</string>
+    <string-array name="cq_q3_options">
+        <item>Nadaig kami ng mga problema</item>
+        <item>Isa sa amin ay hindi na nakaramdam ng lapit</item>
+        <item>Nasira ang tiwala</item>
+        <item>Magkaiba ang gusto namin</item>
+        <item>Natapos ito sa galit</item>
+        <item>Hindi na ako sigurado</item>
+        <item>Iba pa</item>
+    </string-array>
+    <string name="cq_q4">Ano ang nagbago sa iyo mula noon?</string>
+    <string name="cq_q4_sub">Piliin lahat ng tumutugma.</string>
+    <string-array name="cq_q4_options">
+        <item>Napagtanto kong gusto ko pa rin ang relasyong ito</item>
+        <item>Na-mi-miss ko siya, pero hindi ako sigurado sa pagbabalik</item>
+        <item>Iba na ang tingin ko sa mga problema namin ngayon</item>
+        <item>Nakokonsensya ako</item>
+        <item>Kalungkutan ang mas nararamdaman ko</item>
+        <item>Iniisip ko kung tama ba ang desisyon</item>
+    </string-array>
+    <string name="cq_q5">Ano ang nangyari mula nang maghiwalay kayo?</string>
+    <string-array name="cq_q5_options">
+        <item>Nag-text o tumawag ako nang ilang beses</item>
+        <item>Humingi ako ng isa pang pagkakataon</item>
+        <item>Nagbalikan kami tapos naghiwalay ulit</item>
+        <item>Nagkita kami o nagsama</item>
+        <item>Siya ang unang lumapit</item>
+        <item>Nagkaroon kami ng mga kalmadong usapan</item>
+        <item>Pareho kaming nagpanatili ng distansya</item>
+        <item>Wala — walang kontak</item>
+    </string-array>
+    <string name="cq_q6">Paano siya tumutugon sa iyo ngayon?</string>
+    <string-array name="cq_q6_options">
+        <item>Mainit, may totoong interes</item>
+        <item>Normal lang — minsan siya ang unang nag-te-text</item>
+        <item>Sumasagot, pero ako ang nagsisimula</item>
+        <item>Malamig o malayo</item>
+        <item>Binabalewala ako</item>
+        <item>Hiniling niyang tigilan ko na siya</item>
+        <item>Hindi na sumasagot</item>
+        <item>Ako ang pumiling huwag nang makipag-ugnayan</item>
+    </string-array>
+    <string name="cq_q7">Ano ang inaasahan mo ngayon?</string>
+    <string-array name="cq_q7_options">
+        <item>Mabawi ang relasyon</item>
+        <item>Isang kalmadong usapan</item>
+        <item>Makapaghingi ng tawad</item>
+        <item>Malaman kung may pagkakataon pa</item>
+        <item>Pagtatapos</item>
+        <item>Tumigil sa pag-iisip dito</item>
+    </string-array>
+    <string name="cq_q8">Kung sasabihin niyang ayaw na niyang bumalik — matatanggap mo ba?</string>
+    <string name="cq_q8_sub">Sagutin nang tapat. Nagbabago nito ang irerekomenda namin.</string>
+    <string-array name="cq_q8_options">
+        <item>Oo, kahit masakit</item>
+        <item>Sa tingin ko oo, pero mahirap</item>
+        <item>Hindi ako sigurado</item>
+        <item>Hindi, patuloy akong susubok</item>
+    </string-array>
+    <string name="cq_q9">Ano ang kailangang magbago para maging malusog ito?</string>
+    <string name="cq_q9_sub">Sa sarili mong mga salita.</string>
+    <string name="cdf_day_eyebrow">Araw %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Kapag %1$s, gagawin kong %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Araw 1–4 · Putulin ang paulit-ulit.</item>
+        <item>Araw 5–9 · Tumingin nang malinaw.</item>
+        <item>Araw 10–14 · Pumili.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Walang kontak habang tumitingin ka. Harapin ang totoong hiwalayan, aminin ang bahagi mo.</item>
+        <item>Mga pagsusuri sa katotohanan, pagtutumbasan, ang mga layunin mo.</item>
+        <item>Tiisin ang katahimikan, isang mensahe kung gusto mo pa, at huwag habulin ang sagot.</item>
+    </string-array>
+    <string name="cl_phase_break">Putulin ang paulit-ulit.</string>
+    <string name="cl_phase_see">Tumingin nang malinaw.</string>
+    <string name="cl_phase_choose">Pumili.</string>
+    <string-array name="cl_yes_no">
+        <item>Oo</item>
+        <item>Hindi</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Oo</item>
+        <item>Hindi ako sigurado</item>
+        <item>Hindi</item>
+    </string-array>
+    <string name="cl_d1_title">Putulin ang paulit-ulit na pakikipag-ugnayan</string>
+    <string name="cl_d1_sub">Bakit ganoon kalakas ang udyok na mag-text</string>
+    <string name="cl_d2_title">Harapin ang totoong hiwalayan</string>
+    <string name="cl_d3_title">Pag-ibig ba o takot?</string>
+    <string name="cl_d4_title">Aminin ang bahagi mo</string>
+    <string name="cl_d5_title">Igalang ang hangganan</string>
+    <string name="cl_d5_q1">Humingi ba siya ng espasyo o na huwag mo siyang i-text?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Oo</item>
+        <item>Hindi</item>
+        <item>Hindi ako sigurado</item>
+    </string-array>
+    <string name="cl_d5_q2">Naka-block ka ba ngayon?</string>
+    <string name="cl_d5_q3">Malinaw ba niyang sinabing tapos na ang relasyon?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Oo</item>
+        <item>Hindi</item>
+        <item>Hindi malinaw</item>
+    </string-array>
+    <string name="cl_d5_insight">Gusto ng pagkabalisa ang katiyakan.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Ang pagtanggi at kawalan ng katiyakan ay maaaring magpalakas sa pagiging sensitibo sa pagtanggi, at parang kagyat na kailangan ang isang sagot.</item>
+        <item>Maaaring sabihin ng isip mo: \"Kung maipapaliwanag ko lang ang isang bagay pa…\"</item>
+        <item>Pero ang isa pang mensahe ay hindi lumilikha ng magkabilaang interes. Ang hangganan ay hindi problemang dapat lutasin.</item>
+    </string-array>
+    <string name="cl_d5_done">Tapos na ang Araw 5</string>
+    <string name="cl_d5_done_body">Ang malaman kung nasaan ang hangganan ang unang hakbang sa paggalang dito.</string>
+    <string name="cl_d6_title">Gawing totoo ang pagbabago</string>
+    <string name="cl_d6_insight">Ang \"magbabago ako\" ay hindi plano.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Ang totoong pagbabago ay tiyak.</item>
+        <item>Sa halip na mangakong magiging ibang tao ka, pagpasyahan kung ano talaga ang gagawin mo kapag bumalik ang parehong sitwasyon.</item>
+    </string-array>
+    <string name="cl_d6_done">Tapos na ang Araw 6</string>
+    <string name="cl_d6_done_body">Ginawa mong isang bagay na talagang kaya mong baguhin ang \"magbabago ako\".</string>
+    <string name="cl_d7_title">Ang unang pagsusuri mo sa katotohanan</string>
+    <string name="cl_d7_q1">Gusto mo pa ba talagang mabawi ang parehong relasyon?</string>
+    <string name="cl_d7_q2">Matatanggap mo ba ang \"hindi\" nang hindi sinusubukang kumumbinsi?</string>
+    <string name="cl_d7_insight">Ang distansya ay hindi panlinlang para ma-miss ka.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Ang pagtigil sa kontak ay nagbibigay sa damdamin mo ng panahong huminahon, para mas malinaw mong makita ang relasyon.</item>
+        <item>Ang layunin ay hindi: \"Paano ko siya maibabalik?\"</item>
+        <item>Kundi: \"Kaya ko bang gawin ang susunod na desisyon nang walang pangamba?\"</item>
+    </string-array>
+    <string name="cl_d7_done">Tapos na ang Araw 7</string>
+    <string name="cl_d7_done_body">Isang linggo na — nakikita mo na kung ano talaga ang nagbago, hindi lang kung ano ang inaasahan mo.</string>
+    <string name="cl_d8_title">Hanapin ang pagtutumbasan</string>
+    <string name="cl_d8_q1">Mula nang maghiwalay kayo, siya ba ay…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Unang lumapit sa akin</item>
+        <item>Nagtanong tungkol sa buhay ko</item>
+        <item>Nagpatuloy sa usapan</item>
+        <item>Nag-alok na magkita</item>
+        <item>Mainit na tumugon</item>
+        <item>Maikli ang sagot</item>
+        <item>Binalewala ako</item>
+        <item>Hiniling na huwag ko siyang kontakin</item>
+    </string-array>
+    <string name="cl_d8_insight">Ang pag-asa ay damdamin. Ang pagtutumbasan ay gawa.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Lalo itong totoo pagkatapos ng relasyong walang malinaw na pangalan, kung saan ang kawalan mismo ng katiyakan ang gumagawa sa ugnayan na hindi pangkaraniwang matindi.</item>
+        <item>Sa halip na itanong: \"Mahal pa kaya niya ako sa lihim?\"\ntingnan mo: sino ang unang lumalapit? Sino ang nagtatanong? Sino ang nag-aalok ng plano? Sino ang nagpapanatili ng ugnayan?</item>
+        <item>Lumalabas sa gawa ang magkabilaang interes, maaga man o huli.</item>
+    </string-array>
+    <string name="cl_d8_done">Tapos na ang Araw 8</string>
+    <string name="cl_d8_done_body">Natututo kang basahin ang gawa sa halip na bumuo ng sagot mula sa pag-asa.</string>
+    <string name="cl_d9_title">Suriin ang mga layunin mo</string>
+    <string name="cl_d9_q1">Bakit mo gustong mag-text?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Gusto kong makipag-ayos</item>
+        <item>Gusto kong humingi ng tawad</item>
+        <item>Kailangan ko ng pagtatapos</item>
+        <item>Gusto kong malaman kung na-miss niya ako</item>
+        <item>Gusto ko ng isa pang pagkakataon</item>
+        <item>Siya ang unang lumapit</item>
+    </string-array>
+    <string name="cl_d9_q2">Ano ang gusto mong maramdaman niya pagkatapos niyang mabasa?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Ligtas na sumagot</item>
+        <item>Interesado</item>
+        <item>Minamahal</item>
+        <item>Nakokonsensya</item>
+        <item>Natatakot na mawala ako</item>
+        <item>Naiintindihan</item>
+    </string-array>
+    <string name="cl_d9_q3">Ayos lang ba sa iyo kung mababasa niya ito at hindi na sasagot?</string>
+    <string name="cl_d9_insight">Maaaring tila kalmado ang mensahe at may presyon pa rin.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Maaaring dumating ang presyon sa pamamagitan ng konsensya, emosyonal na pakikipagtawaran, o paggawa sa iba na responsable sa damdamin mo.</item>
+        <item>Ang ligtas na paglapit ay nag-iiwan ng puwang sa isang posibilidad: puwede siyang pumiling huwag nang bumalik.</item>
+    </string-array>
+    <string name="cl_d9_done">Tapos na ang Araw 9</string>
+    <string name="cl_d9_done_body">Ang pagsuri sa mga layunin mo ngayon ay nangangahulugang mas kaunting pagsisisi sa ipinadala mo.</string>
+    <string name="cl_d10_title">Tiisin ang katahimikan</string>
+    <string name="cl_d10_timer">Huwag gumawa ng kahit ano sa loob ng 90 segundo.</string>
+    <string name="cl_d10_timer_sub">Hayaang naroon ang hirap nang hindi ito inaayos.</string>
+    <string name="cl_d10_q1">Saan mo pinakanararamdaman ang hirap?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Dibdib</item>
+        <item>Sikmura</item>
+        <item>Lalamunan</item>
+        <item>Sa lahat ng dako</item>
+        <item>Hindi ako sigurado</item>
+    </string-array>
+    <string name="cl_d10_q2">Ano ang tumutulong sa iyong malampasan ang udyok nang hindi nagte-text?</string>
+    <string name="cl_d10_q2_sub">Piliin ang talagang gagawin mo.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Ilayo ang telepono</item>
+        <item>Maglakad-lakad</item>
+        <item>Magpatugtog ng musika</item>
+        <item>Mag-text na lang sa kaibigan</item>
+        <item>Sumulat sa \"Hindi naipadala\"</item>
+        <item>Buksan ang SOS</item>
+        <item>Maligo</item>
+        <item>Matulog nang hindi na tumitingin ulit</item>
+    </string-array>
+    <string name="cl_d10_insight">Nag-iiwan ng puwang ng impormasyon ang katahimikan. At ayaw ng utak sa puwang.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Kapag hindi sumasagot ang taong mahalaga sa damdamin mo, maaaring pasimulan ng kawalan ng katiyakan ang paulit-ulit na pag-iisip — paulit-ulit na pagtingin, pagsusuri, paggawa ng paliwanag.</item>
+        <item>Isa pang sagot ay pansamantala lang na nagpapakalma sa pagkabalisa.</item>
+        <item>Ang matutong tiisin ang hindi pagkaalam ang nagbabalik sa iyo ng kontrol.</item>
+    </string-array>
+    <string name="cl_d10_done">Tapos na ang Araw 10</string>
+    <string name="cl_d10_done_body">Nalampasan mo ang katahimikan nang hindi kinailangan ng isa pang sagot.</string>
+    <string name="cl_d11_title">Handa ka na ba?</string>
+    <string name="cl_d11_q1">Hiniling ba niyang huwag mo siyang kontakin?</string>
+    <string name="cl_d11_q2">Naka-block ka ba?</string>
+    <string name="cl_d11_q3">Matatanggap mo ba kung walang dumating na sagot?</string>
+    <string name="cl_d11_q4">Matatanggap mo ba ang tuwirang \"hindi\"?</string>
+    <string name="cl_d11_q5">Kaya mo bang tumigil pagkatapos ng isang mensahe?</string>
+    <string name="cl_d11_q6">Nag-te-text ka ba para makipag-ugnayan — o para patahimikin ang pagkabalisa?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Para makipag-ugnayan</item>
+        <item>Mas para gumaan ang pakiramdam ko</item>
+        <item>Hindi ako sigurado</item>
+    </string-array>
+    <string name="cl_d11_insight">Ang pagiging handa ay hindi nangangahulugang hindi ka natatakot.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Ibig sabihin, kaya mong mag-text nang hindi kailangan ng isang tiyak na sagot para maging maayos ka.</item>
+        <item>Dalawang tao ang kailangan sa muling pagkakaayos, at dapat parehong malayang makapili.</item>
+    </string-array>
+    <string name="cl_d11_done">Tapos na ang Araw 11</string>
+    <string name="cl_d11_done_body">Alam mo na ngayon nang tapat kung handa ka nang mag-text.</string>
+    <string name="cl_d12_title">Isang mensahe. Iyon lang.</string>
+    <string name="cl_d12_sub">Kung oo pa rin ang sagot ng Araw 1–11</string>
+    <string name="cl_d12_done">Tapos na ang Araw 12</string>
+    <string name="cl_d12_done_body">Anuman ang naging takbo ng araw na ito, tapos na ang bahagi mo.</string>
+    <string name="cl_d13_title">Huwag habulin ang sagot</string>
+    <string name="cl_d13_q1">Ano ang nangyari?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Mainit siyang sumagot</item>
+        <item>Neutral siyang sumagot</item>
+        <item>Malamig siyang sumagot</item>
+        <item>Sinabi niyang ayaw niya ng kontak</item>
+        <item>Hindi siya sumagot</item>
+    </string-array>
+    <string name="cl_d13_insight">Gustong gawing sagot ng isip mo ang mga senyales.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Pagkatapos ng hiwalayan — lalo na pagkatapos ng relasyong walang malinaw na pangalan — ang maliliit na senyales ay parang mas malaki kaysa sa totoo.</item>
+        <item>Bakit ang tagal bago sumagot? Bakit ganoong emoji? Bakit wala siyang itinanong tungkol sa akin?</item>
+        <item>Iyan ang utak na gustong alisin ang kawalan ng katiyakan. Maghanap ng pattern, hindi ng senyales.</item>
+    </string-array>
+    <string name="cl_d13_done">Tapos na ang Araw 13</string>
+    <string name="cl_d13_done_body">Binasa mo ang sitwasyon sa halip na humabol sa mas malinaw na sagot.</string>
+    <string name="cl_d14_title">Piliin kung ano ang susunod</string>
+    <string name="clr_d3_fear_title">Takot sa pagkawala</string>
+    <string name="clr_d3_fear_p1">Ang humihila sa iyo pabalik ay mas hindi pag-ibig sa kanya at mas takot sa ibig sabihin ng pagbitaw — ang mapag-isa, ang magsimulang muli, o ang mawala ang kinabukasang inisip mo.</string>
+    <string name="clr_d3_love_title">Emosyonal na pagkakabit</string>
+    <string name="clr_d3_love_p1">May totoong pag-ibig at ugnayan sa dahilan kung bakit mo ito gustong mabawi — pero madalas lumalakas ang pagkakabit kapag nanganganib ito, kaya mahalagang tingnan kung gumagana ba talaga ang relasyon, hindi lang ang ugnayan.</string>
+    <string name="clr_d3_mixed_title">Halo ang pag-ibig at takot</string>
+    <string name="clr_d3_mixed_p1">Halos pantay ang hila ng dalawa ngayon — totoong pag-ibig at takot sa ibig sabihin ng pagkawala. Para sa paglinaw nito ang mga susunod na araw.</string>
+    <string name="clr_d5_clear_title">Malinaw ang hangganan niya.</string>
+    <string name="clr_d5_clear_p1">Ang mag-text ulit ay hindi magdadala ng lapit. Ang magalang na hakbang ngayon ay bigyan siya ng espasyo.</string>
+    <string name="clr_d5_open_title">Walang tahasang pagbabawal sa pakikipag-ugnayan.</string>
+    <string name="clr_d5_open_p1">Hindi ibig sabihin nito na dapat ka nang mag-text. May panahon ka pang magpasya kung magiging malusog ba ito para sa inyong dalawa.</string>
+    <string name="clr_d8_strong_title">Malinaw na senyales ng pagtutumbasan</string>
+    <string name="clr_d8_strong_p1">Makikita ito sa gawa, hindi lang sa salita — nagsisimula siya, nagtatanong, nakikibahagi.</string>
+    <string name="clr_d8_low_title">Mababa ang pagtutumbasan ngayon</string>
+    <string name="clr_d8_low_p1">Ang nakikita mo ngayon ay hindi mukhang magkabilaang interes — impormasyon ito, hindi paghatol sa iyo.</string>
+    <string name="clr_d8_mixed_title">Halo-halong senyales</string>
+    <string name="clr_d8_mixed_p1">May kaunting pakikibahagi, pero hindi pa sapat ang pagkakatuloy-tuloy para basahin itong malinaw na pagtutumbasan.</string>
+    <string name="clr_d9_pressure_title">Baka umaasa kang babaguhin ng mensahe ang desisyon niya.</string>
+    <string name="clr_d9_pressure_p1">Mahalagang mapansin ito bago ka magsulat — bihirang maging ligtas ang mensaheng kailangang kumumbinsi.</string>
+    <string name="clr_d9_connection_title">Ugnayan ang hinahanap mo.</string>
+    <string name="clr_d9_connection_p1">Mas malusog itong simula kaysa sa karamihan.</string>
+    <string name="clr_d9_reassurance_title">Baka kasiguruhan pa rin ang hinahanap mo.</string>
+    <string name="clr_d9_reassurance_p1">Normal ito pagkatapos ng hiwalayan — maging tapat ka lang sa sarili mo tungkol sa kung ano talaga ang kailangan mo ngayon.</string>
+    <string name="clr_d11_ready_title">Baka handa ka na sa isang magalang na paglapit.</string>
+    <string name="clr_d11_ready_p1">Ang pagiging handa ay hindi nangangahulugang hindi ka natatakot — ibig sabihin, kaya mong mag-text nang hindi kailangan ng isang tiyak na sagot.</string>
+    <string name="clr_d11_notready_title">Hindi ka pa handang mag-text.</string>
+    <string name="clr_d11_notready_boundary">Humingi siya ng espasyo o naka-block ka — malinaw na senyales iyon, hindi hadlang na dapat iwasan.</string>
+    <string name="clr_d11_notready_silence">Pakiramdam mo pa rin ikaw ang dapat mag-ayos ng katahimikan.</string>
+    <string name="clr_d12_hold_title">Ang hindi magpadala ay pagpili rin</string>
+    <string name="clr_d12_hold_boundary">May malinaw na senyales na hindi kanais-nais ang kontak ngayon. Hindi lapit ang magiging mensahe — tatawid ito sa hangganang naitakda na.</string>
+    <string name="clr_d12_hold_notready">Hindi ka pa ganap na handa sa anumang sagot. Ang magpadala bago nito ay karaniwang nagdadala ng mas maraming pagkabalisa, hindi ng linaw.</string>
+    <string name="clr_d12_hold_p2">Ang maghintay ng tamang sandali ay hindi pag-iwas. Bihirang maging kalmado sa kabilang panig ang mensaheng ipinadala para patahimikin ang sariling pagkabalisa.</string>
+    <string name="clr_d12_send_title">Isang mensahe. Iyon lang.</string>
+    <string name="clr_d12_send_p1">Magpadala ng isang mensahe. Huwag tumawag kaagad pagkatapos. Huwag magpadala ng isa pang paliwanag. Huwag itanong kung bakit hindi siya sumagot. Mag-iwan ng puwang para sa pagpili.</string>
+    <string name="clr_d12_msg_apology">Kumusta, [Pangalan]. Pinag-isipan ko ang nangyari, at naiintindihan kong nasaktan kita. Hindi ako naghihintay ng sagot at ayaw kitang presyurin. Gusto ko lang humingi ng tapat na tawad at akuin ang bahagi ko.</string>
+    <string name="clr_d12_msg_they_first">Kumusta. Salamat sa pag-abot. Masaya akong marinig ka. Nagkaroon din ako ng panahong mag-isip, at bukas ako sa isang kalmadong usapan, walang presyon at walang madalian.</string>
+    <string name="clr_d12_msg_default">Kumusta, [Pangalan]. Naglaan ako ng panahon para pag-isipan ang nangyari at kung ano ang bahagi ko doon. Ayaw kitang presyurin at hindi ko gustong baguhin ang desisyon mo. Kung gusto mong mag-usap balang-araw, bukas ako. Kung hindi, naiintindihan at ginagalang ko iyon.</string>
+    <string name="clr_d12_send_p3">Ang magpadala ng mensahe ay pagbitaw sa kontrol sa kung ano ang susunod. Natatapos ang bahagi mo pagkaalis nito.</string>
+    <string name="clr_d13_warm_title">Tumutugon siya sa ugnayan.</string>
+    <string name="clr_d13_warm_p1">Huwag diretsong tumalon sa usapan tungkol sa relasyon.</string>
+    <string name="clr_d13_neutral_title">Sumagot siya, pero malabo pa rin ang layunin.</string>
+    <string name="clr_d13_neutral_p1">Sundin ang bilis niya sa halip na subukang lumikha ng mas maraming lapit.</string>
+    <string name="clr_d13_cold_title">Ipinapahiwatig ng sagot niya na kailangan niya ng mas malayong distansya.</string>
+    <string name="clr_d13_cold_p1">Huwag subukang gawing mainit ang malamig na sagot.</string>
+    <string name="clr_d13_no_title">Nagbigay siya ng malinaw na sagot.</string>
+    <string name="clr_d13_no_p1">Ang paggalang dito ang susunod na hakbang.</string>
+    <string name="clr_d13_silence_title">Impormasyon din ang katahimikan.</string>
+    <string name="clr_d13_silence_p1">Huwag magpadala ng isa pang mensahe para piliting makakuha ng linaw.</string>
+    <string name="clr_d14_warm_title">Dahan-dahan lang</string>
+    <string name="clr_d14_warm_p1">May mga senyales ng magkabilaang interes. Huwag magmadaling bumalik sa lumang relasyon. Hayaang ipakita ng gawa kung may mas malusog bang maaaring lumago.</string>
+    <string name="clr_d14_warm_cta">Magpatuloy nang maingat</string>
+    <string name="clr_d14_neutral_title">Hayaang ang gawa ang magbigay ng linaw</string>
+    <string name="clr_d14_neutral_p1">Hindi pa tiyak ang ugnayan. Sundin ang bilis niya at huwag madaliin ang usapan tungkol sa relasyon.</string>
+    <string name="clr_d14_neutral_cta">Bigyan ito ng panahon</string>
+    <string name="clr_d14_cold_title">Gumawa ng espasyo</string>
+    <string name="clr_d14_cold_p1">Sinasabi ng sagot niya na walang lapit ngayon. Wala kang dapat kumbinsihin.</string>
+    <string name="clr_d14_cold_cta">Umatras</string>
+    <string name="clr_d14_no_title">Igalang ang sagot</string>
+    <string name="clr_d14_no_p1">May linaw ka na, kahit hindi ito ang sagot na inaasahan mo. Huwag nang lumapit ulit.</string>
+    <string name="clr_d14_no_cta">Magpatuloy</string>
+    <string name="clr_d14_silence_title">Huwag ipadala ang mensahe 2</string>
+    <string name="clr_d14_silence_p1">Impormasyon din ang kawalan ng sagot. Bumalik sa planong isinulat mo noong Araw 10 sa halip na humanap ng isa pang sagot.</string>
+    <string name="clr_d14_silence_cta">Buksan ang plano ko</string>
+    <string-array name="je_triggers">
+        <item>Nakita ko siya</item>
+        <item>Nag-text siya</item>
+        <item>Nakaramdam ako ng lungkot</item>
+        <item>Tiningnan ko ang profile niya</item>
+        <item>Iba pa</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Malungkot</item>
+        <item>Balisa</item>
+        <item>Lungkot</item>
+        <item>Galit</item>
+        <item>May pag-asa</item>
+        <item>Wasak</item>
+    </string-array>
+    <string name="je_situation_placeholder">Nakita kong online siya nang hatinggabi…</string>
+    <string name="je_thought_placeholder">May kausap siyang iba.</string>
+    <string name="safety_detail_us_988">Tumawag o mag-text sa 988 · 24/7 · Ingles at Espanyol</string>
+    <string name="safety_detail_us_ctl">I-text ang HOME sa 741741 · sasagot ang sanay na tagapayo</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · i-text ang START sa 88788 · kung hindi ka ligtas sa kanya</string>
+    <string name="safety_detail_ca_988">Tumawag o mag-text sa 988 · 24/7 · Ingles at Pranses</string>
+    <string name="safety_detail_gb_samaritans">Tumawag sa 116 123 · libre, 24/7</string>
+    <string name="safety_detail_gb_shout">I-text ang SHOUT sa 85258 · libre, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · libre, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Tumawag sa 116 123 · libre, 24/7</string>
+    <string name="safety_detail_ie_text">I-text ang HELLO sa 50808 · libre, 24/7</string>
+    <string name="safety_detail_au_lifeline">Tumawag sa 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · karahasan sa tahanan at seksuwal na karahasan</string>
+    <string name="safety_detail_nz_1737">Tumawag o mag-text sa 1737 · libre, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · libre, 24/7</string>
+    <string name="md_coach">Ang coach</string>
+    <string name="md_coach_body">Nagmumula lamang sa nakalista sa itaas ang memorya ng coach. Walang ibinebenta. Isinusulat ang mga sagot ng aming mga AI provider, na hindi ginagamit ang mga salita mo para sanayin ang kanilang mga modelo.</string>
+    <string name="md_how_ai_works">Paano gumagana ang AI ›</string>
+    <string name="md_actions">Mga aksyon</string>
+    <string name="md_export">I-export ang lahat</string>
+    <string name="md_export_sub">Isang nababasang file, ipapadala sa email mo sa loob ng ilang minuto</string>
+    <string name="md_delete_all">Burahin lahat ng data ko</string>
+    <string name="md_delete_all_sub">Pati account. Magtatanong nang dalawang beses. Hindi na maibabalik.</string>
+    <string name="md_privacy">Privacy policy · na-update %1$s</string>
+    <string name="md_read">Basahin ›</string>
+    <string name="safety_quick_exit">Mabilis na labasan</string>
+    <string name="safety_h1">Hindi mo kailangang pasanin ito mag-isa ngayong gabi.</string>
+    <string name="safety_lede">Ang Lovence ay self-help, hindi therapy. Totoo ang mga taong ito, libre at gising.</string>
+    <string name="safety_right_now">Ngayon mismo · %1$s</string>
+    <string name="safety_text">I-text</string>
+    <string name="safety_call">Tumawag</string>
+    <string name="safety_danger">Kung nasa agarang panganib ka, tumawag sa %1$s.</string>
+    <string name="safety_danger_local">Kung nasa agarang panganib ka, tumawag sa lokal mong emergency number.</string>
+    <string name="safety_right_now_anywhere">Ngayon mismo</string>
+    <string name="safety_directory">Maghanap ng helpline</string>
+    <string name="safety_directory_sub">Pandaigdigang direktoryo ng libre at kumpidensyal na linya · findahelpline.com</string>
+    <string name="safety_open">Buksan</string>
+    <string name="safety_choose_country">Pumili ng bansa</string>
+    <string name="safety_other_country">Sa ibang lugar</string>
+    <string name="safety_friend_draft">Uy — mabigat ang gabing ito. Puwede mo ba akong tawagan o i-text kapag kaya mo na?</string>
+    <string name="safety_change_country">Wala rito? Palitan ang bansa ›</string>
+    <string name="safety_someone">Isang kakilala mo</string>
+    <string name="safety_text_friend">Mag-text sa kaibigan</string>
+    <string name="safety_text_friend_sub">Gagawa kami ng isang tapat na linya — ikaw ang magpapadala, o hindi</string>
+    <string name="safety_therapist">Maghanap ng therapist</string>
+    <string name="safety_therapist_sub">Mga direktoryo, mga opsyon na may nababagay na bayad</string>
+    <string name="safety_breathe">Huminga kasama ko nang isang minuto</string>
+    <string name="journal_h1">Bigyan ng espasyo ang mga iniisip mo.</string>
+    <string name="journal_lede">Sitwasyon → iniisip → damdamin → muling pagsasalarawan. Mga tatlong minuto, at naaalala nito.</string>
+    <string name="journal_lede_empty">Sitwasyon → iniisip → damdamin → muling pagsasalarawan. Mga tatlong minuto.</string>
+    <string name="journal_whats_on_mind">Ano ang nasa isip mo ngayon?</string>
+    <string name="journal_new_entry">Bagong entry</string>
+    <string name="journal_coach_note">Iuugnay ito ng coach sa mga naisulat mo noon — walang lumalabas sa account mo.</string>
+    <string name="journal_this_week">Ngayong linggo</string>
+    <string name="journal_n_entries">Mga entry: %1$d</string>
+    <string name="journal_entries">Mga entry</string>
+    <string name="journal_all_n">Lahat ng %1$d ›</string>
+    <string name="journal_thought_label">Iniisip:</string>
+    <string name="journal_reframe_label">Muling pagsasalarawan:</string>
+    <string name="journal_empty_h">Wala pa rito — iyan mismo ang punto.</string>
+    <string name="journal_empty_sub">Ang unang entry ay kadalasang ang pinakamalakas na isip ng gabi. Lumilitaw ang mga pattern pagkatapos ng tatlo o apat.</string>
+    <string name="journal_private_lead">Pribado bilang default.</string>
+    <string name="journal_private_body">Nananatili ang mga entry sa account mo; binabasa lang ito ng coach para ipakita pabalik sa iyo. Burahin ang kahit ano, kahit kailan, sa Aking data.</string>
+    <string name="journal_write_first">Isulat ang una</string>
+    <string name="journal_not_now_breathe">Hindi ngayon — huminga lang</string>
+    <string name="je_step1">1 · Sitwasyon</string>
+    <string name="je_step2">2 · Iniisip</string>
+    <string name="je_step3">3 · Damdamin</string>
+    <string name="je_step4">4 · Muling pagsasalarawan</string>
+    <string name="je_step5">5 · Pagninilay</string>
+    <string name="je_saved">Na-save</string>
+    <string name="je_t1">Ano ang nangyari?</string>
+    <string name="je_t2">Ano ang tumakbo sa isip mo?</string>
+    <string name="je_t3">Ano ang pakiramdam?</string>
+    <string name="je_t4">Tingnan nating muli ang isip na iyon.</string>
+    <string name="je_t5">Isang bagay na baka hindi mo napansin.</string>
+    <string name="je_t6">Itinago.</string>
+    <string name="je_s1">Sapat na ang isang linya.</string>
+    <string name="je_s2">Ang unang isip, walang pag-edit. Hindi kailangang patas.</string>
+    <string name="je_s3">Piliin ang bagay. Lakas: i-slide.</string>
+    <string name="je_s4">Pinapangalanan ng coach ang pattern. Ikaw ang sumusulat ng mas totoong bersyon.</string>
+    <string name="je_s6">Entry 24. Makikita mo ito sa ilalim ng Mga entry kahit kailan.</string>
+    <string name="je_or_your_words">O sa sarili mong salita</string>
+    <string name="je_consent_lead">Nananatili sa account mo.</string>
+    <string name="je_consent_body">Binabasa ito ng coach para ipakita pabalik — walang ibinabahagi kaninuman, at puwede mong burahin ang anumang entry sa Aking data.</string>
+    <string name="je_raw_hint">Mas nakakatulong ang hilaw na bersyon kaysa sa magalang.</string>
+    <string name="je_how_strong">Gaano kalakas, ngayon mismo</string>
+    <string name="je_barely">halos wala</string>
+    <string name="je_n_of_10">%1$d sa 10</string>
+    <string name="je_all_of_me">buong pagkatao ko</string>
+    <string name="je_truer_version">Isang mas totoo at mas mabait na bersyon</string>
+    <string name="je_starter_hint">Panimula mula sa sarili mong muling pagsasalarawan noong %1$s. Malaya kang mag-edit.</string>
+    <string name="je_feeling_now">Nararamdaman ngayon: %1$s · %2$d sa 10 (dati %3$d)</string>
+    <string name="je_scope">Self-help, hindi therapy. Kung mas mabigat ang gabing ito kaysa roon — kausapin ang isang tao.</string>
+    <string name="je_breathe_minute">Huminga nang isang minuto</string>
+    <string name="je_breathe_minute_sub">Bago mo ibaba ang telepono</string>
+    <string name="je_log_urge">Itala ito bilang pagnanasang napigilan</string>
+    <string name="je_log_urge_sub">Para sa iyo, hindi laban sa iyo</string>
+    <string name="je_save_reframe">I-save ang muling pagsasalarawan</string>
+    <string name="je_keep_entry">Itago ang entry na ito</string>
+    <string name="je_back_to_journal">Balik sa journal</string>
+    <string name="je_skip_step">Laktawan ang hakbang na ito</string>
+    <string name="pt_seg_week">Ngayong linggo</string>
+    <string name="pt_seg_month">Buwan</string>
+    <string name="pt_seg_since">Mula %1$s</string>
+    <string name="pt_h1">%1$s, sa simpleng salita.</string>
+    <string name="pt_lede">Binuo sa device na ito mula sa mga check-in, journal, SOS at tala ng Walang Kontak mo. Walang grado rito.</string>
+    <string name="pt_lead_up">Mas panatag na panahon kaysa sa pakiramdam.</string>
+    <string name="pt_lead_down">Mas mabigat na panahon — at patuloy kang sumulpot.</string>
+    <string name="pt_lead_even">Medyo matatag kang nananatili.</string>
+    <string name="pt_lead_unknown">Unang tingin sa mga pattern mo.</string>
+    <string name="pt_lead_empty">Wala pang masyadong mababasa.</string>
+    <string name="pt_story_sos_one">Isang sandali ng SOS, at napigilan mo.</string>
+    <string name="pt_story_sos">Mga sandali ng SOS: %1$d, bawat isa napigilan.</string>
+    <string name="pt_story_sos_late">Mga sandali ng SOS: %1$d, karamihan pagkatapos ng alas-10 ng gabi — at bawat isa napigilan.</string>
+    <string name="pt_story_letter_one">Isang sulat na isinulat at itinago, hindi ipinadala.</string>
+    <string name="pt_story_letters">Mga sulat na isinulat at itinago, hindi ipinadala: %1$d.</string>
+    <string name="pt_story_mood_up">Umangat ang damdamin papalapit sa dulo.</string>
+    <string name="pt_story_mood_down">Bumaba ang damdamin papalapit sa dulo.</string>
+    <string name="pt_story_mood_even">Medyo pantay na nanatili ang damdamin.</string>
+    <string name="pt_story_thought">Bumalik ang %1$s nang %2$d beses.</string>
+    <string name="pt_story_eased">Sa bawat beses, gumaan ito pagkatapos ng muling pagsasalarawan.</string>
+    <string name="pt_story_empty">Mag-check in sa Home o sumulat ng journal entry, at mapupuno ito ng sarili mong mga salita at numero.</string>
+    <string name="pt_when_it_hits">Kailan ito dumarating</string>
+    <string name="pt_sos_journal_by_hour">SOS + journal, ayon sa oras</string>
+    <string name="pt_quiet_legend">Tahimik na oras %1$s–%2$s</string>
+    <string name="pt_peak">Karamihan sa mga sandali ay nasa pagitan ng %1$s.</string>
+    <string name="pt_when_few">Ilang sandali pa lang — lumilinaw ang hugis kapag mas marami na.</string>
+    <string name="pt_how_heart_felt">Ano ang naramdaman ng puso mo</string>
+    <string name="pt_checkins">%1$d sa %2$d araw</string>
+    <string name="pt_mood_empty">Wala pang check-in sa panahong ito.</string>
+    <string name="pt_thoughts_back">Mga isip na bumalik</string>
+    <string name="pt_journal_link">Journal ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">gumaan sa bawat beses</string>
+    <string name="pt_space_kept">Espasyong napanatili</string>
+    <string name="pt_nocontact_link">Walang Kontak ›</string>
+    <string name="pt_contact_free">walang kontak</string>
+    <string name="pt_urges_held">pagnanasang napigilan</string>
+    <string name="pt_letters_kept">sulat na itinago, hindi ipinadala</string>
+    <string name="pt_one_thing">Isang bagay na susubukan sa susunod</string>
+    <string name="pt_try_breathe">Karamihan sa mga sandali ay dumarating mga %1$s. Subukan ang isang minutong paghinga sa %2$s — bago ang peak, hindi habang nangyayari.</string>
+    <string name="pt_try_journal">Sa susunod na lumitaw ang %1$s, isulat mo bago ka sumagot dito.</string>
+    <string name="pt_try_checkin">Mag-check in sa Home isang beses bawat araw. Tumatalas ang ulat sa bawat araw na itinatala mo.</string>
+    <string name="pt_breathe_now">Huminga ngayon</string>
+    <string name="pt_new_entry">Bagong entry</string>
+    <string name="pt_check_in">Mag-check in</string>
+    <string name="pt_not_now">Hindi ngayon</string>
+    <string name="pt_keep_week">Sige, maghihintay ito sa ibang pagkakataon.</string>
+    <string name="pt_undo">I-undo</string>
+    <string name="pt_closing">Nag-check in ka sa %1$d sa %2$d araw. Mas mahalaga iyon kaysa sa anumang numero rito.</string>
+    <string name="pt_closing_hard">Nag-check in ka sa %1$d sa %2$d araw, kasama ang mahihirap. Mas mahalaga iyon kaysa sa anumang numero rito.</string>
+    <string name="pt_closing_none">Mahalaga rin ang pagbalik mo para tingnan ito.</string>
+    <string name="pt_signature">— ang coach mo</string>
+    <string name="pt_scope">Bahagi ng Plus · self-help, hindi therapy.</string>
+    <string name="cs_title">Bago tayo magsimula</string>
+    <string name="cs_eyebrow">Plano ng linaw · 14 araw</string>
+    <string name="cs_h1">Una, isang tapat na minuto.</string>
+    <string name="cs_lede">Pinapayagan ang pag-iisip tungkol sa muling pagsasama. Pero may mga relasyong hindi dapat muling pag-isipan, at mas gusto naming magtanong ngayon kaysa magtayo ng plano sa paligid ng isa sa mga iyon.</string>
+    <string name="cs_question">Sa relasyong iyon, nangyari ba ang alinman sa mga ito — kahit isang beses lang?</string>
+    <string name="cs_i1">Sinaktan, sinipa, itinulak o pisikal akong sinaktan niya</string>
+    <string name="cs_i2">Pinilit o pinuwersa niya ako sa sex</string>
+    <string name="cs_i3">Madalas niya akong iniinsulto, hinihiya o minamaliit</string>
+    <string name="cs_i4">Natatakot ako sa kanya, o sa gagawin niya</string>
+    <string name="cs_i5">Kinokontrol niya ang pera ko, telepono ko o kung sino ang nakikita ko</string>
+    <string name="cs_i6">Nagbanta siyang sasaktan ako, ang sarili niya o ang taong mahalaga sa akin</string>
+    <string name="cs_unsure">Hindi ako sigurado</string>
+    <string name="cs_none">Wala sa mga ito</string>
+    <string name="cs_warn_h">Kung gayon, hindi ito ang tamang kagamitan.</string>
+    <string name="cs_warn_unsure">Kung hindi ka sigurado, pag-usapan muna ito.</string>
+    <string name="cs_warn_body">Ang inilalarawan mo ay pang-aabuso, at hindi dapat tumulong ang isang app sa linaw tungkol sa pagbalik. Ang mga taong nakakaalam nito ay puwede — libre, ngayong gabi, at hindi ka huhusgahan.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Nasa panganib ka ba ngayon? Tumawag sa %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Maghanap ng libre at kumpidensyal na linya malapit sa iyo sa findahelpline.com. Nasa panganib ka ba ngayon? Tumawag sa lokal mong emergency number.</string>
+    <string name="cs_scope">Hindi puwedeng laktawan ang hakbang na ito at itinatanong namin ito tuwing sinisimulan ang plano. Hindi iniimbak ang sagot mo.</string>
+    <string name="cs_continue">Magpatuloy sa mga tanong</string>
+    <string name="cs_answer_to_continue">Sumagot sa itaas para magpatuloy</string>
+    <string name="cq_eyebrow">Linaw · bago ang plano</string>
+    <string name="cq_free_placeholder">Halimbawa: mag-usap nang walang away, muling itayo ang tiwala, igalang ang mga hangganan…</string>
+    <string name="cq_free_hint">Isipin kung ano ang dapat maging iba — hindi kung ano ang hinihiling mong mangyari.</string>
+    <string name="cq_see_result">Tingnan kung ano ang sinasabi nito</string>
+    <string name="cr_what_you_told">Ano ang sinabi mo sa amin</string>
+    <string name="cr_your_focus">Ang pokus mo</string>
+    <string name="cr_possible_h">Sulit tuklasin — dahan-dahan.</string>
+    <string name="cr_possible_lede">Isang dahilan para tumingin, hindi dahilan para magmadali.</string>
+    <string name="cr_possible_focus">Kung handa kayong dalawa na harapin ang pinagmulan nito — hindi kung nami-miss pa ba ninyo ang isa\'t isa.</string>
+    <string name="cr_notyet_h">Hindi pa. Distansya muna.</string>
+    <string name="cr_notyet_lede">Ang muling pagsasama mula rito ay kadalasang nangangahulugan ng mas maraming sakit, hindi mas maraming linaw.</string>
+    <string name="cr_notyet_focus">30 araw na espasyo, isang maliit na gawain bawat gabi. Saka magpasya nang may mas malinaw na isip.</string>
+    <string name="cr_notyet_comfort">Puwede mo itong ulitin sa loob ng 30 araw. Maaaring magkaiba ang mga sagot.</string>
+    <string name="cr_boundary_h">Humingi siya ng espasyo. Sagot na iyon.</string>
+    <string name="cr_boundary_lede">Ang paniwalaan siya ang pinakamabait na hakbang — para sa kanya at para sa iyo. Hindi ka matutulungan ng planong ito na baguhin ang isip niya, at hindi rin ito dapat subukan.</string>
+    <string name="cr_boundary_focus">Espasyo para sa iyo, hindi estratehiya para sa kanya. Isang maliit na gawain bawat gabi.</string>
+    <string name="cr_boundary_comfort">Totoo ang pagkami-miss mo sa kanya. Sa bahaging iyon, kaya naming tumulong, isang gabi sa bawat pagkakataon.</string>
+    <string name="cr_scope_possible">Hindi ito hula kung ano ang gagawin niya. Self-help, hindi therapy.</string>
+    <string name="cr_scope_other">Hindi mo kailangang magdesisyon ngayon. Self-help, hindi therapy.</string>
+    <string name="cr_build_plan">Buuin ang 14-araw kong plano ng linaw</string>
+    <string name="cr_sit_with_this">Hayaan muna itong lumubog</string>
+    <string name="cr_start_nocontact">Magsimula sa Walang Kontak</string>
+    <string name="cr_text_anyway">Gusto ko pa rin siyang i-text → SOS</string>
+    <string name="cp_h1">Alamin kung ano talaga ang gusto mo — bago ka mag-text.</string>
+    <string name="cp_lede">14 araw, isang gawain bawat araw. Hindi planong mapabalik siya. Planong magpasya nang may malinaw na isip. Maganda ang kahit alin sa dalawang sagot.</string>
+    <string name="cp_how_it_works">Paano ito gumagana</string>
+    <string name="cp_day12_rule">Araw 12 = isang mensahe lang, pinakamarami</string>
+    <string name="cp_the_14_days">Ang 14 araw</string>
+    <string name="cp_scope">Kasabay ng counter ng Walang Kontak ang bawat araw. Ipinapakita ito dahil „linaw“ ang layunin mo; isang tap lang ang layo ng mga kagamitan sa distansya sa SOS. Self-help, hindi therapy.</string>
+    <string name="cp_start_day1">Simulan ang Araw 1</string>
+    <string name="cd_keep_for_day14">Itago ito para sa Araw 14</string>
+    <string name="cd_tonight_want">Ngayong gabi, ano ang pinakagusto mo?</string>
+    <string name="cd_one_line">Sa isang linya. Babasahin mo ulit ito sa Araw 14.</string>
+    <string name="cd_done_tonight">Tapos na para ngayong gabi</string>
+    <string name="cd_sort_n">Ayusin ang mga alaala (%1$d)</string>
+    <string name="cd_n_left">%1$d pa</string>
+    <string name="cd_i_miss_this">Nami-miss ko ito</string>
+    <string name="cd_this_hurt">Masakit ito</string>
+    <string name="cd_what_you_sorted">Ano ang inayos mo</string>
+    <string name="cd_sorted_note">Ang pagkami-miss sa isang tao ay hindi awtomatikong nangangahulugang maayos ang relasyon.</string>
+    <string name="cd_what_i_miss">Ano ang nami-miss ko</string>
+    <string name="cd_what_hurt">Ano ang masakit</string>
+    <string name="cd_sort_hint">Mga karaniwan para magsimula. I-tap ang naayos na para maibalik ito.</string>
+    <string name="cd_keep_unsent">Iwan itong hindi naipadala</string>
+    <string name="cd_release_hint">Na-save kasama ng hindi naipadalang mga sulat mo mula sa SOS. Ikaw lang ang makakabasa.</string>
+    <string name="cd_never_sent_lead">Hindi kailanman naipadala, hindi kailanman naibahagi.</string>
+    <string name="cd_never_sent_body">Burahin ito kahit kailan sa Aking data.</string>
+    <string name="cd_what_happened">Ano ang nangyari</string>
+    <string name="cd_instead_of">Sa halip na</string>
+    <string name="cd_next_time">Sa susunod ay</string>
+    <string name="cd_keep_see_choices">Itago · tingnan ang mga pagpipilian ko</string>
+    <string name="cd_on_day1_you_wrote">Noong Araw 1 isinulat mo</string>
+    <string name="cd_example_note">Halimbawa — sa totoong Araw 14, ang sarili mong linya ang nandito.</string>
+    <string name="cd_dear_day1">Mahal kong sarili noong Araw 1,</string>
+    <string name="cd_start_anywhere">Magsimula kahit saan.</string>
+    <string name="cd_next_choose">Susunod ay pipili ka: isang kalmadong mensahe, mas maraming espasyo, o pagtatapos — kasama ang mga tala ng plano.</string>
+    <string name="explore_open_clarity">Buksan ang plano ng linaw (prototype) ›</string>
+    <string name="nocontact_start_h1">Kumuha ng espasyo, may suporta.</string>
+    <string name="nocontact_start_lede">Binibilang namin ang mga araw na napanatili mo ang espasyo mo — nang patuloy. Itinatala ang pagkatisod, hindi pinaparusahan.</string>
+    <string name="nocontact_start_counter_sub">Nagsisimula ngayong gabi ang unang araw mong walang kontak.</string>
+    <string name="nocontact_from_onboarding">mula sa mga panimulang tanong</string>
+    <string name="nocontact_profile_hint">Itinala bilang pagnanasa</string>
+    <string name="nocontact_start_tonight">Simulan ang pagbibilang ngayong gabi</string>
+    <string-array name="contact_rule_names">
+        <item>Mga mensahe</item>
+        <item>Mga tawag</item>
+        <item>Pagkikita</item>
+        <item>Pag-react sa mga post niya</item>
+        <item>Pagtingin sa profile niya</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Unang hakbang</item>
+        <item>Isang linggong matatag</item>
+        <item>Nagkakaroon ng momentum</item>
+        <item>Isang buwang milestone</item>
+        <item>Balanseng damdamin</item>
+        <item>Panloob na paglago</item>
+        <item>Bagong kabanata</item>
+        <item>Mas malakas kaysa dati</item>
+        <item>Ganap nang nabawi</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d sa huling 30 araw · kumuha ng espasyo, may suporta</string>
+    <string name="milestone_recap_counts">Pagnanasang napigilan: %1$d, pagkatisod: %2$d — at patuloy kang bumalik. Iyan ang bahaging mahalaga.</string>
+    <string name="journal_week_quiet">Tahimik na linggo hanggang ngayon. Ang unang entry ay kadalasang ang pinakamalakas na isip ng gabi.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Minsan ngayong linggo lumitaw ang pattern — %2$s — at sumulat ka ng mas totoong bersyon. Ganyan ito nagsisimula.</item>
+        <item quantity="other">%1$d beses ngayong linggo lumitaw ang parehong pattern — %2$s. Sa bawat pagkakataon ay sumulat ka ng mas totoong bersyon. Nagiging iyo na ito.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× ngayong linggo</string>
+    <string name="je_distortion_explainer">Ang „%1$s“ ay hula tungkol sa nangyayari sa panig niya. Mas kaunti kaysa roon ang talagang alam mo — ang iba ay pinunan mo.</string>
+    <string name="je_reflection_with_past">Lumitaw ang %2$s nang %1$d beses ngayong linggo — at sa bawat beses, nakumbinsi mo ang sarili mong lumayo rito sa loob ng ilang linya. Noong huli, isinulat mo:</string>
+    <string name="je_reflection_close">Hindi iyon aksidente. Isa iyong kakayahang nabubuo.</string>
+    <string name="je_reflection_first">Unang beses mong pinangalanan ang %1$s dito. Ang pagpangalan dito ang karamihan ng trabaho; sa susunod, mas mabilis darating ang muling pagsasalarawan.</string>
+    <string name="je_waiting_situation">Pumili o isulat kung ano ang nangyari</string>
+    <string name="je_waiting_thought">Isulat ang iniisip para magpatuloy</string>
+    <string name="md_export_sub_local">Isang nababasang teksto na puwede mong i-save o ipadala kahit saan</string>
+    <string name="md_confirm1_title">Burahin ang lahat?</string>
+    <string name="md_confirm1_body">Mga journal entry: %1$d, hindi naipadalang sulat: %2$d, mga dahilan: %3$d, ang bilang mo sa Walang Kontak at ang mga setting mo. Hindi na ito maibabalik.</string>
+    <string name="md_confirm1_cta">Oo, burahin lahat</string>
+    <string name="md_confirm2_title">Huling tanong.</string>
+    <string name="md_confirm2_body">Mawawala ang lahat, pati ang %2$d sulat na ikaw lang ang makakabasa. Puwede kang magsimula ulit ngayong gabi kung gusto mo.</string>
+    <string name="md_confirm2_cta">Burahin, sigurado ako</string>
+    <string name="md_keep_my_data">Panatilihin ang data ko</string>
+    <string name="profile_patterns_none">Wala pang check-in ngayong linggo. Ang una ay nasa Home — isang tap lang.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Isang check-in ngayong linggo. Binabasa ng coach ang mga pattern pagkatapos ng tatlo o apat.</item>
+        <item quantity="other">%1$d check-in ngayong linggo. Ang nababasa ng coach dito ay darating kasama ng lingguhang buod.</item>
+    </plurals>
+    <string name="programs_lede_empty">Pumili ng isang programa. Ipapakita ng Home ang gawain nito para ngayong gabi; dito nagsisimula.</string>
+    <string name="programs_empty_sub">Walang tumatakbong programa. Sapat na ang isa para magsimula.</string>
+    <string name="programs_for_stage">Para sa yugtong %1$s</string>
+    <string name="programs_recommended">Inirerekomenda</string>
+    <string name="programs_day1_tonight">Araw 1 ngayong gabi.</string>
+    <string name="programs_start_30">Simulan ang 30-araw na plano</string>
+    <string name="programs_next_step">Susunod na hakbang</string>
+    <string name="programs_next_prefix">Susunod:</string>
+    <string name="programs_steps_done">%1$d sa %2$d hakbang</string>
+    <string name="programs_day_of">Araw %1$d sa %2$d</string>
+    <string name="programs_ends">Magtatapos %1$s</string>
+    <string name="programs_no_rush">Naka-pause · walang pagmamadali</string>
+    <string name="programs_pause">I-pause ang programa</string>
+    <string name="programs_done_skipped">%1$d tapos · %2$d nilaktawan</string>
+    <string name="pd_start_plain">Simulan</string>
+    <string name="pd_done_tonight">Tapos na para ngayong gabi</string>
+    <string name="pd_do_it_anyway">Gawin pa rin</string>
+    <string name="course_n_done">%1$d sa %2$d tapos</string>
+    <string name="course_finished">Tapos na · balik sa mga programa</string>
+    <string name="cl_taken_line">Bawat kursong may binuksan kang hakbang. Ituloy kung saan ka tumigil.</string>
+    <string name="cl_saved_line">Itinabi para sa mas tahimik na gabi. Walang nag-e-expire.</string>
+    <string name="cl_taken_empty_h">Wala pang sinisimulang kurso.</string>
+    <string name="cl_taken_empty_line">Ang bawat isa ay ilang maiikling hakbang na tig-dalawang minuto. Isa lang, sapat na pang-umpisa.</string>
+    <string name="cl_saved_empty_h">Wala pang na-save.</string>
+    <string name="cl_saved_empty_line">Pindutin ang bookmark sa isang kurso para manatili ito rito para mamaya.</string>
+    <string name="cl_browse">Tingnan ang mga kurso</string>
+    <string name="cl_finished">Tapos na</string>
+    <string name="cl_save">I-save para mamaya</string>
+    <string name="cl_unsave">Alisin sa mga naka-save</string>
+    <string name="si_nav">Mag-sign in</string>
+    <string name="si_title">Bumili ka ba ng Lovence sa web?</string>
+    <string name="si_note">Magpapadala kami ng anim na numerong code sa address na ito. Ginagamit lang ito para hanapin ang plano mo.</string>
+    <string name="si_email_hint">Email</string>
+    <string name="si_code_title">Tingnan ang email mo.</string>
+    <string name="si_code_sub">Nagpadala kami ng anim na numerong code sa %1$s</string>
+    <string name="si_code_hint">Walang email? Puwedeng umabot ng isang minuto — tingnan din ang spam.</string>
+    <string name="si_verify">I-verify</string>
+    <string name="si_resend">Ipadala ulit ang code</string>
+    <string name="si_resend_in">Bagong code sa %1$d s</string>
+    <string name="si_err_code">Hindi tugma ang code. Subukan ulit.</string>
+    <string name="si_err_attempts">Masyadong maraming subok. Humingi ng bagong code.</string>
+    <string name="si_err_network">Naputol ang koneksyon. Tingnan at subukan ulit.</string>
+    <string name="si_found">Bumalik na ang plano mo.</string>
+    <string name="si_found_line">Naka-link na ang email sa device na ito.</string>
+    <string name="si_no_plan_h">Naka-sign in.</string>
+    <string name="si_no_plan_line">Walang planong nakakabit sa email na ito. Libre naman ang lahat sa Lovence.</string>
+    <string name="home_no_programs">Walang tumatakbong programa. Pumili ng isa sa Lahat ng programa — sapat na ang isa.</string>
+    <string name="home_paused_task">Naka-pause — ituloy kahit kailan mo gusto.</string>
+    <string name="home_done_today">Tapos ngayon</string>
+    <string name="explore_no_programs">Wala pang tumatakbo. Pumili ng isa sa Lahat ng programa.</string>
+    <string name="ntf_channel_name">Pang-araw-araw na paalala</string>
+    <string name="ntf_channel_desc">Isa lang bawat araw, hindi kailanman sa tahimik na oras.</string>
+    <string name="ntf_push_checkin_title">Kumusta ang puso mo ngayon?</string>
+    <string name="ntf_push_checkin_body">Isang tap. Walang streak na mawawala.</string>
+    <string name="ntf_push_task_title">Ngayong gabi · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d araw na walang kontak</item>
+        <item quantity="other">%1$d araw na walang kontak</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Pinagsama-sama. Walang nag-reset.</string>
+    <string name="ntf_push_coach_title">Ang linggo mo sa mga pattern</string>
+    <string name="ntf_push_coach_body">Tatlong check-in o higit pa — may maikling tala ang coach para sa iyo.</string>
+    <string name="legal_privacy">Privacy</string>
+    <string name="legal_terms">Mga tuntunin</string>
+    <string name="legal_refund">Mga refund</string>
+    <string name="md_privacy_short">Privacy policy</string>
+    <string name="support_mail_subject">Lovence Android · suporta</string>
+    <string name="je_coach_reading">Binabasa ang iniisip mo…</string>
+    <string name="je_starter_coach">Panimula mula sa coach. Malaya kang mag-edit — ang mga salita mo ang mananaig.</string>
+    <string name="pd_takeaways">Mga dapat tandaan</string>
+    <string name="pd_mission">Misyon ngayong gabi</string>
+    <string name="cdf_continue">Magpatuloy</string>
+    <string name="cdf_done_tonight">Tapos na para ngayong gabi</string>
+    <string name="cdf_insight">Pahinga para sa pagkaunawa</string>
+    <string name="cdf_pick_up_to">Pumili ng hanggang %1$d.</string>
+    <string name="cdf_mood_title">Ano ang pakiramdam mo tungkol sa hiwalayan ngayon?</string>
+    <string name="cdf_mood_line">Isang tap. Isasama ito sa mga check-in mo.</string>
+    <string name="cdf_compare_title">Ihambing ang sarili mo.</string>
+    <string name="cdf_compare_day1">Noong Araw 1, ang pakiramdam ko ay</string>
+    <string name="cdf_compare_today">Sa Araw %1$d, ang pakiramdam ko ay</string>
+    <string name="cdf_no_mood_yet">Wala pang naitalang check-in.</string>
+    <string name="cdf_seconds_left">%1$d s · manatili rito</string>
+    <string name="cdf_timer_done">Nanatili ka rito.</string>
+    <string name="cdf_changes_title">Ano ang gagawin mo nang iba?</string>
+    <string name="cdf_changes_line">Kumpletuhin ang mga pangungusap gamit ang mga aksyong nakadepende sa iyo. Sapat na ang isa.</string>
+    <string name="cdf_when">Kapag…</string>
+    <string name="cdf_when_placeholder">hindi siya sumagot nang isang araw</string>
+    <string name="cdf_will">ako ay…</string>
+    <string name="cdf_will_placeholder">maghihintay at hindi magpapadala ng pangalawang mensahe</string>
+    <string name="cdf_save_changes">I-save ang mga pagbabago ko</string>
+    <string name="cdf_my_changes">Mga pagbabago ko</string>
+    <string name="cp_finished">Balik sa plano</string>
+    <string name="cp_continue_day">Ituloy · Araw %1$d</string>
+    <string name="ob_continue">Magpatuloy</string>
+    <string name="ob_see_result">Tingnan kung nasaan ako</string>
+    <string name="ob_your_goal">Ang layunin mo</string>
+    <string name="ob_eyebrow_feeling">Ngayon mismo</string>
+    <string name="ob_eyebrow_loop">Ang ikot</string>
+    <string name="ob_eyebrow_goal">Ang layunin mo</string>
+    <string name="ob_eyebrow_time">Oras</string>
+    <string name="ob_eyebrow_nocontact">Walang Kontak</string>
+    <string name="ob_eyebrow_quiet">Tahimik na oras</string>
+    <string name="ob_feeling_title">Ano ang pakiramdam mo ngayon mismo?</string>
+    <string name="ob_feeling_line">Walang maling sagot. Tinutukoy lang nito kung saan tayo magsisimula.</string>
+    <string name="ob_feeling_cant_accept">Hindi ko pa rin matanggap na tapos na</string>
+    <string name="ob_feeling_miss_them">Nami-miss ko siya araw-araw</string>
+    <string name="ob_feeling_moving_on">Sinusubukan kong mag-move on</string>
+    <string name="ob_feeling_better">Medyo mas maayos na ang pakiramdam ko</string>
+    <string name="ob_feeling_new_chapter">Handa na ako sa bagong kabanata</string>
+    <string name="ob_loop_title">Ano ang pinakamadalas mangyari sa mahirap na gabi?</string>
+    <string name="ob_loop_line">Piliin lahat ng pamilyar sa iyo.</string>
+    <string name="ob_loop_text">Gusto ko siyang i-text</string>
+    <string name="ob_loop_profile">Tinitingnan ko ang profile niya</string>
+    <string name="ob_loop_replay">Paulit-ulit kong iniisip kung ano ang nagkamali</string>
+    <string name="ob_loop_blame">Sinisisi ko ang sarili ko</string>
+    <string name="ob_loop_hurts">Lahat ay masakit na lang</string>
+    <string name="ob_goal_title">Ano ang gusto mo sa susunod na ilang linggo?</string>
+    <string name="ob_goal_line">Puwede mo itong palitan kahit kailan sa Ikaw. Tinutukoy nito kung ano ang ipapakita namin — at kung ano ang hindi.</string>
+    <string name="ob_goal_edit_line">Tinutukoy nito kung ano ang ipapakita namin — at kung ano ang hindi.</string>
+    <string name="ob_time_title">Gaano na katagal mula sa hiwalayan?</string>
+    <string name="ob_time_line">Sapat na ang tantiya.</string>
+    <string name="ob_time_days">Mga araw</string>
+    <string name="ob_time_weeks">Ilang linggo</string>
+    <string name="ob_time_months">Isa hanggang tatlong buwan</string>
+    <string name="ob_time_longer">Mas matagal</string>
+    <string name="ob_rule_title">Ano ang itinuturing mong kontak?</string>
+    <string name="ob_rule_line">Patakaran mo ito. Puwede mo itong i-edit mamaya.</string>
+    <string name="ob_hardest_title">Kailan ito pinakamahirap?</string>
+    <string name="ob_hardest_line">Magiging mas malumanay kami noon — at hindi kami nagpapadala ng kahit ano sa gabi.</string>
+    <string name="ob_hardest_night">Huling oras ng gabi</string>
+    <string name="ob_hardest_mornings">Tuwing umaga</string>
+    <string name="ob_hardest_weekends">Tuwing weekend</string>
+    <string name="ob_hardest_post">Kapag may ipinost siya</string>
+    <string name="ob_result_from_answers">Mula sa mga sagot mo</string>
+    <string name="ob_result_title">Nasa yugto kang %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, yugto %2$d sa %3$d</string>
+    <string name="ob_result_looks_like">Ganito ito</string>
+    <string name="ob_obs_night">Sabi mo, ang huling oras ng gabi ang pinakamahirap.</string>
+    <string name="ob_obs_mornings">Sabi mo, ang umaga ang pinakamahirap — ang unang minuto pagkagising.</string>
+    <string name="ob_obs_weekends">Sabi mo, ang weekend ang pinakamahirap, kapag mas walang hugis ang araw.</string>
+    <string name="ob_obs_post">Sabi mo, pinakamahirap kapag may ipinost siya. Trigger iyon, hindi tanda.</string>
+    <string name="ob_obs_text">Ang gustong mag-text sa kanya ang pinakamalakas na hatak. Hindi pareho ang gusto at ang ginagawa.</string>
+    <string name="ob_obs_profile">Parang awtomatiko na ang pagtingin sa profile niya. Ikot ng gantimpala iyon, hindi kahinaan.</string>
+    <string name="ob_obs_replay">Ang paulit-ulit na pag-iisip kung ano ang nagkamali ay paghahanap ng isip mo ng sagot — hindi patunay na nabigo ka.</string>
+    <string name="ob_obs_blame">Masyado mong sinisisi ang sarili mo ngayon. Karapat-dapat ang bahaging iyon sa mas malumanay na boses.</string>
+    <string name="ob_obs_hurts">Ang masakit ang lahat nang sabay — ganito talaga ang panahong ito. Hindi ito mananatiling ganito kalakas.</string>
+    <string name="ob_obs_stage_feel">Maliit muna ang layunin: malampasan ang gabing ito. Susunod ang pag-unawa.</string>
+    <string name="ob_obs_stage_understand">Nagsisimula mo nang makita ang pattern. Susunod ay ang mapansin ito kapag lumitaw.</string>
+    <string name="ob_obs_stage_rebuild">May espasyo na ngayong muling itayo ang mga gabi mo — isa-isa.</string>
+    <string name="ob_obs_stage_grow">Handa ka nang isipin kung ano ang gusto mo sa susunod — sa mga termino mo.</string>
+    <string name="ob_result_tonight">Isang bagay para ngayong gabi</string>
+    <string name="ob_result_tonight_line">Puwedeng maghintay ang lahat ng iba.</string>
+    <string name="ob_result_minutes">%1$d min</string>
+    <string name="ob_task_phone">Ilagay ang telepono sa ibang kuwarto nang 30 minuto.</string>
+    <string name="ob_task_write">Isulat nang isang beses ang pinakamalakas na isip, sa Journal ng isip.</string>
+    <string name="ob_task_breathe">Huminga nang isang minuto bago matulog.</string>
+    <string name="ob_result_not_therapy">Self-help, hindi therapy.</string>
+    <string name="ob_result_start">Magsimula sa gabing ito</string>
+    <string name="ob_result_skip">Laktawan muna</string>
+    <string name="portrait_nav">Susunod na pag-ibig</string>
+    <string name="portrait_lead">Isang larawan ng pag-ibig na bagay sa iyo.</string>
+    <string name="portrait_body">Pitong tanong tungkol sa kung paano mo gustong tratuhin — hindi tungkol sa kanya.</string>
+    <string name="portrait_duration">Mga 3 minuto.</string>
+    <string name="portrait_what_you_get">Isang nakasulat na larawan ng isa sa apat na paraan ng pagmamahal, at kung ano ang hahanapin. Walang mukha, walang ipinapalagay na kasarian.</string>
+    <string name="portrait_plus_note_b">Libre: ang pamagat at ang unang talata.</string>
+    <string name="portrait_plus_note">Bahagi ng Plus ang buong larawan.</string>
+    <string name="portrait_scope">Isang ehersisyo sa pagninilay, hindi hula. Self-help, hindi therapy.</string>
+    <string name="portrait_start">Simulan ang mga tanong</string>
+    <string name="portrait_step_of">%1$d sa %2$d</string>
+    <string name="portrait_pick_closest">Piliin ang pinakamalapit.</string>
+    <string name="portrait_waiting">Pumili ng isa para magpatuloy</string>
+    <string name="portrait_write">Isulat ang larawan ko</string>
+    <string name="portrait_loading_title">Isinusulat ang larawan mo</string>
+    <string name="portrait_loading_sub">Ginagawang isang paraan ng pagmamahal ang pitong sagot…</string>
+    <string name="portrait_stage1">Inuunawa kung ano ang kailangan mo</string>
+    <string name="portrait_stage2">Hinuhubog ang profile mo sa relasyon</string>
+    <string name="portrait_stage3">Hinahanap ang mga salita</string>
+    <string name="portrait_match_type">ISA SA APAT NA PARAAN NG PAGMAMAHAL</string>
+    <string name="portrait_sec_qualities">Ano ang hahanapin</string>
+    <string name="portrait_sec_healthy">Ano ang pakiramdam ng malusog na pag-ibig</string>
+    <string name="portrait_sec_red_flags">Ano ang ayaw mo nang maulit</string>
+    <string name="portrait_unlock_cap">Sinabi namin ito bago ang quiz. Sa iyo pa rin ang larawan sa itaas.</string>
+    <string name="portrait_result_footer">Isang ehersisyo sa pagninilay na binuo mula sa mga sagot mo — hindi test, hindi hula. Ulitin kahit kailan.</string>
+    <string name="portrait_finish">Tapusin</string>
+    <string name="portrait_share">Ibahagi ang larawan</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Salamin, hindi hula.</string>
+    <string name="palm_body">Lumang kuwento ang pagbasa ng palad, hindi hula. Ginagamit namin ito bilang salamin: ang mga linya ay mga tanong tungkol sa kung paano ka nakikipag-ugnayan at nagtitiwala.</string>
+    <string name="palm_lines_caption">1 · Linya ng puso — kung paano ka nagmamahal.\n2 · Linya ng ulo — kung paano ka nagpapasya.\n3 · Linya ng buhay — kung ano ang nagpapatatag sa iyo.\nI-tap ang alinmang linya pagkatapos ng pagbasa.</string>
+    <string name="palm_consent_b">Bago mo i-upload ang larawan:</string>
+    <string name="palm_consent">ginagamit ito nang isang beses para hanapin ang mga linya at binubura kaagad pagkatapos. Ang nakasulat na pagninilay lang ang itinatago. Walang third party na nag-iimbak nito.</string>
+    <string name="palm_plus_note_b">Libre: kung ano ang isinasalamin ng bawat isa sa tatlong linya.</string>
+    <string name="palm_plus_note">Bahagi ng Plus kung paano sila binabasa nang magkasama.</string>
+    <string name="palm_start">Naiintindihan ko — kumuha ng larawan</string>
+    <string name="palm_maybe_later">Siguro mamaya</string>
+    <string name="palm_capture_lead">Ilagay ang isang palad sa loob ng frame.</string>
+    <string name="palm_capture_body">Malambot at pantay na ilaw. Walang anino sa mga linya.</string>
+    <string name="palm_capture_hint">Relaks ang mga daliri, patag ang palad</string>
+    <string name="palm_left">Kaliwang palad</string>
+    <string name="palm_right">Kanang palad</string>
+    <string name="palm_either">Alinman</string>
+    <string name="palm_take_photo">Kumuha ng larawan</string>
+    <string name="palm_choose_photo">Pumili mula sa library</string>
+    <string name="palm_used_once">Ginagamit nang isang beses para bakasin ang mga linya, tapos binubura. Ang nakasulat na pagninilay lang ang itinatago.</string>
+    <string name="palm_review_title">Tingnan ang larawan mo</string>
+    <string name="palm_review_sub">Siguraduhing kita ang buong palad.</string>
+    <string name="palm_use_photo">Gamitin ang larawang ito</string>
+    <string name="palm_retake">Kumuha ulit</string>
+    <string name="palm_loading_title">Binabasa ang mga linya mo…</string>
+    <string name="palm_loading_sub">Ilang sandali lang ito. Salamin ito, hindi hula.</string>
+    <string name="palm_cancel_delete">Kanselahin — burahin ang larawan</string>
+    <string name="palm_stage_heart">Linya ng puso</string>
+    <string name="palm_stage_heart_done">Natagpuan ang linya ng puso</string>
+    <string name="palm_stage_head">Linya ng ulo</string>
+    <string name="palm_stage_head_sub">Minamapa kung paano ka nagpapasya</string>
+    <string name="palm_stage_life">Linya ng buhay</string>
+    <string name="palm_stage_deleted">Nabura ang larawan</string>
+    <string name="palm_stage_deleted_sub">Nangyayari bago bumukas ang pagbasa</string>
+    <string name="palm_result_lead">Tatlong linya, tatlong tanong tungkol sa kung paano ka nagmamahal.</string>
+    <string name="palm_result_sub">Nabura ang larawan. I-tap ang isang linya para basahin kung ano ang isinasalamin nito.</string>
+    <string name="palm_line_heart">Linya ng puso — kung paano ka nagmamahal</string>
+    <string name="palm_line_head">Linya ng ulo — kung paano ka nagpapasya</string>
+    <string name="palm_line_life">Linya ng buhay — kung ano ang nagpapatatag sa iyo</string>
+    <string name="palm_part_of_plus">Bahagi ng Plus</string>
+    <string name="palm_plus_together">Kung paano nag-uusap ang tatlong linya</string>
+    <string name="palm_plus_question">Isang tanong na pagnilayan ngayong linggo</string>
+    <string name="palm_unlock">I-unlock nang may 3 araw na libre</string>
+    <string name="palm_unlock_cap">Sinabi namin ito bago ang larawan. Sa iyo pa rin ang mga pagbasa ng linya sa itaas.</string>
+    <string name="palm_scope">Kuwento ang palmistry, hindi agham. Ginagamit namin ito bilang hanay ng mga tanong. Self-help, hindi therapy.</string>
+    <string name="palm_error_refused">Hindi namin nabasa ang larawang ito.</string>
+    <string name="palm_error_refused_body">Subukan ang mas malinaw na larawan ng bukas na palad. Walang itinago.</string>
+    <string name="palm_error_network">Naputol ang koneksyon.</string>
+    <string name="palm_error_network_body">Walang itinago. Suriin ang koneksyon at subukan ulit.</string>
+    <string name="common_try_again">Subukan ulit</string>
+    <string name="fw_title">Hanapin ang mga salita</string>
+    <string name="fw_history">Kasaysayan</string>
+    <string name="fw_start_h1">Para saan mo kailangan ang mga salita?</string>
+    <string name="fw_start_lede">Isang sagot at ang mga opsyon sa likod nito. Naka-tune sa layunin mo — ngayon, %1$s.</string>
+    <string name="fw_mode_reply">Tulungan akong sumagot</string>
+    <string name="fw_mode_reply_sub">Nag-text siya. Huwag ulit simulan ang ikot.</string>
+    <string name="fw_mode_sayno">Magsabi ng hindi, nang mabait</string>
+    <string name="fw_mode_sayno_sub">Isang imbitasyon o isang „puwede ba tayong mag-usap“.</string>
+    <string name="fw_mode_close">Tapusin ang usapan</string>
+    <string name="fw_mode_close_sub">Tapusin ito, walang away, walang bukas na pinto.</string>
+    <string name="fw_mode_start">Magsimula ng usapan</string>
+    <string name="fw_mode_start_sub">Ikaw ang unang lalapit. Isang mensahe, walang pilitan.</string>
+    <string name="fw_tone_title">Paano mo gustong tumunog</string>
+    <string name="fw_tone_warm">Mainit</string>
+    <string name="fw_tone_plain">Simple</string>
+    <string name="fw_tone_firm">Matatag</string>
+    <string name="fw_tone_note">Walang „landi“ habang distansya ang layunin mo — hindi susulat ng pain ang coach.</string>
+    <string name="fw_add_message">Idagdag ang mensahe</string>
+    <string name="fw_input_h1">Ano ang sinabi niya?</string>
+    <string name="fw_input_lede">Isang screenshot ng usapan. Idagdag ang anumang makakatulong para tumama ang sagot.</string>
+    <string name="fw_add_screenshot">Magdagdag ng screenshot</string>
+    <string name="fw_screenshot_note">Binabasa nang isang beses, tapos binubura</string>
+    <string name="fw_screenshots_added">Mga screenshot na naidagdag: %1$d · binabasa nang isang beses, tapos binubura</string>
+    <string name="fw_add_another">Magdagdag pa</string>
+    <string name="fw_their_message">Ang huli niyang mensahe, sa teksto (opsyonal)</string>
+    <string name="fw_their_placeholder">minsan nami-miss ko ito</string>
+    <string name="fw_context">Konteksto (opsyonal)</string>
+    <string name="fw_context_placeholder">Sino siya, ano ang nangyayari, ano ang gusto mong makamit.</string>
+    <string name="fw_kept_note">Ang hiling mo at ang sagot lang ang itinatago, sa Kasaysayan.</string>
+    <string name="fw_cta_waiting">Idagdag ang mensahe niya</string>
+    <string name="fw_cta">Hanapin ang mga salita</string>
+    <string name="fw_loading_title">Binabasa ang mensahe…</string>
+    <string name="fw_loading_sub">Kadalasan ilang segundo lang. Sumusulat ng mga sagot na parang ikaw.</string>
+    <string name="fw_error_unreadable">Hindi namin nabasa ang screenshot na ito.</string>
+    <string name="fw_error_unreadable_body">Subukan ang mas malinaw na larawan, o ilarawan ang mensahe sa teksto. Walang itinago.</string>
+    <string name="fw_error_network">Naputol ang koneksyon.</string>
+    <string name="fw_error_network_body">Ligtas sa telepono na ito ang mensahe at konteksto mo. Suriin ang koneksyon at subukan ulit.</string>
+    <string name="fw_result_h1">Isang paraan para sumagot · hindi ipinadala</string>
+    <string name="fw_result_sub">Walang ipinapadala mula rito. Piliin ang parang ikaw.</string>
+    <string name="fw_see_more">Tingnan ang %1$d pa</string>
+    <string name="fw_copy">Kopyahin ang sagot</string>
+    <string name="fw_copied">Nakopya. I-paste sa chat mo.</string>
+    <string name="fw_dont_reply">Huwag sumagot · itala bilang pagnanasang napigilan</string>
+    <string name="fw_history_lede">Ano ang hiniling mo, ano ang ipinadala mo.</string>
+    <string name="fw_history_sub">Mga hiling at sagot lang. Hindi kailanman itinago ang mga screenshot.</string>
+    <string name="fw_history_empty">Wala pang hiling.</string>
+    <string name="fw_history_empty_body">Lilitaw ang sagot dito pagkatapos ng unang hiling mo. Ang mga screenshot, hindi kailanman.</string>
+    <string name="fw_history_clear">Linisin…</string>
+    <string name="fw_history_clear_title">Linisin ang kasaysayan?</string>
+    <string name="fw_history_clear_body">Buburahin nito ang bawat hiling at sagot mula sa teleponong ito.</string>
+    <string name="fw_history_clear_confirm">Linisin ang kasaysayan</string>
+    <string name="fw_history_keep">Itago</string>
+    <string name="fw_outcome_copied">Nakopya</string>
+    <string name="fw_outcome_not_copied">Hindi nakopya</string>
+    <string name="fw_outcome_no_reply">Hindi sumagot · itinala bilang pagnanasang napigilan</string>
+    <string name="fw_find_something">Hanapin ang mga salita para sa isang bagay</string>
+    <string name="pt_share_line">Isang linggo ng mga pattern, itinago. Lovence — self-help pagkatapos ng hiwalayan.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d araw na walang kontak, at lahat ay mahalaga. Lovence.</item>
+        <item quantity="other">%1$d na araw na walang kontak, at lahat ay mahalaga. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Paano gumagana ang coach</string>
+    <string name="md_how_ai_body">Kapag tinapos mo ang isang journal entry, ang sitwasyon, ang iniisip at ang mga damdamin lang ang ipinapadala sa modelong nagpapangalan sa pattern. Wala nang ibang umaalis sa telepono, at walang screenshot o larawang itinatago kailanman. Ang Hanapin ang mga salita at Love Palm ay nagpapadala ng larawan nang isang beses at itinatago lang ang tekstong bumabalik. Walang itinatagong alaala tungkol sa iyo ang coach sa server.</string>
+    <string name="roadmap_lens_sheet_body">Nagmumula lang ito sa pinili mo sa „Ano ang pinakamadalas mangyari sa mahirap na gabi?“ — ang gustong mag-text sa kanya, o ang pagtingin sa profile niya. Pareho silang tumuturo sa paghahanap ng kontak kapag tumahimik.</string>
+    <string name="roadmap_lens_sheet_note">Ang mga istilo ng attachment ay paraan ng pagtingin sa mga pattern ng lapit, hindi label. Kaya itong tuklasin nang maayos kasama mo ng isang therapist.</string>
+    <string name="cat_recovery_name">30-araw na plano ng aksyon</string>
+    <string name="cat_recovery_caption">30 araw · isang gawain bawat gabi</string>
+    <string name="cat_recovery_about">Tatlumpung maikling aralin tungkol sa kung ano ang bumubuo sa hatak papunta sa ex mo, bawat isa may isang maliit na misyon para sa gabi.</string>
+    <string name="cat_recovery_tagline">Bawat gabi isang gawaing 3–10 minuto: ilayo ang telepono, isang magandang bagay, isang reality check.</string>
+    <string name="cat_ready_name">Kapag handa ka na</string>
+    <string name="cat_ready_caption">30 araw · isang maikling misyon bawat araw</string>
+    <string name="cat_ready_about">Para sa panahong bukas ka na ulit sa pakikipag-date: tatlumpung maliit na misyon tungkol sa pag-alam kung ano ang gusto mo at pagsasabi nito.</string>
+    <string name="cat_quest">Hamon</string>
+    <string name="cat_day_n">Araw %1$d</string>
+    <string name="cat_minutes">%1$d min</string>
+    <string name="cat_steps_minutes">%1$d hakbang · %2$d min</string>
+    <string name="cat_level_stabilise">Magpanatag</string>
+    <string name="cat_level_understand">Unawain ang sarili</string>
+    <string name="cat_level_rebuild">Muling itayo ang sarili</string>
+    <string name="cat_level_forward">Sumulong</string>
+</resources>

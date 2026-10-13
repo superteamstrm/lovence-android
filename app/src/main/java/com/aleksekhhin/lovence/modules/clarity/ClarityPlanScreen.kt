@@ -57,16 +57,21 @@ fun ClarityPlanScreen(nav: NavigationManager = koinInject(), progress: com.aleks
                 PageHeader(stringResource(R.string.cp_h1), stringResource(R.string.cp_lede))
                 SurfaceCard(kind = SurfaceKind.Sage) {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        androidx.compose.foundation.layout.FlowRow(
+                            Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalArrangement = Arrangement.spacedBy(2.dp),
+                            itemVerticalAlignment = Alignment.CenterVertically,
+                        ) {
                             Text(stringResource(R.string.cp_how_it_works), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
                             Text(stringResource(R.string.cp_day12_rule), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                         }
-                        listOf("①" to ("Days 1–4 · Break the loop." to " No contact while you look. Face the real breakup, own your part."),
-                            "②" to ("Days 5–9 · See it clearly." to " Reality checks, reciprocity, your intentions."),
-                            "③" to ("Days 10–14 · Choose." to " Survive the silence, one message if you still want to, don’t chase the answer.")).forEach { (n, pair) ->
+                        val heads = androidx.compose.ui.res.stringArrayResource(R.array.cp_phase_heads)
+                        val bodies = androidx.compose.ui.res.stringArrayResource(R.array.cp_phase_bodies)
+                        listOf("①", "②", "③").forEachIndexed { i, n ->
                             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                                 Text(n, style = t.subhead, color = c.sageText, modifier = Modifier.padding(top = 2.dp))
-                                Text(buildAnnotatedString { withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = c.text)) { append(pair.first) }; append(pair.second) }, style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.text2)
+                                Text(buildAnnotatedString { withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = c.text)) { append(heads[i]) }; append(" " + bodies[i]) }, style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.text2)
                             }
                         }
                     }
@@ -76,7 +81,7 @@ fun ClarityPlanScreen(nav: NavigationManager = koinInject(), progress: com.aleks
                     SurfaceCard {
                         com.aleksekhhin.lovence.domain.clarity.ClarityContent.days.forEachIndexed { i, d ->
                             val st = when { d.index in cs.doneDays -> StepState.Done; d.index == cs.currentDay -> StepState.Now; else -> StepState.Locked }
-                            StepRow(d.index, d.title, st, if (st != StepState.Locked) ({ nav.navigate(Route.ClarityDay(d.index)) }) else null, subtitle = d.subtitle, duration = "${d.minutes} min", first = i == 0)
+                            StepRow(d.index, stringResource(d.title), st, if (st != StepState.Locked) ({ nav.navigate(Route.ClarityDay(d.index)) }) else null, subtitle = d.subtitle?.let { stringResource(it) }, duration = stringResource(R.string.cat_minutes, d.minutes), first = i == 0)
                         }
                     }
                 }

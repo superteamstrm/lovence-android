@@ -18,7 +18,7 @@ import org.koin.core.context.startKoin
 class App : Application() {
     override fun onCreate() {
         super.onCreate()
-        ProgramCatalog.load(this)   // ~100 KB of JSON from assets; the screens read it synchronously
+        ProgramCatalog.load(this); com.aleksekhhin.lovence.domain.portrait.PortraitCatalog.load(this)   // ~100 KB of JSON from assets; the screens read it synchronously
         startKoin { androidContext(this@App); modules(allModules) }
         get<NudgeNotifier>().ensureChannel()   // inline: a WorkManager wake-up has no first frame to defer to
         get<NudgeScheduler>().schedule()

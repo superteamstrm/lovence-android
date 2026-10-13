@@ -28,6 +28,10 @@ class AdaptyClientImpl : AdaptyClient {
         Adapty.getProfile { cont.resume(it.toResult()) }
     }
 
+    override suspend fun identify(userId: String): Result<Unit> = suspendCancellableCoroutine { cont ->
+        Adapty.identify(userId) { error -> cont.resume(if (error == null) Result.success(Unit) else Result.failure(error)) }
+    }
+
     override fun logShowFlow(flow: AdaptyFlow) = Adapty.logShowFlow(flow)
 
     override fun setOnProfileUpdated(callback: (AdaptyProfile) -> Unit) = Adapty.setOnProfileUpdatedListener { callback(it) }
@@ -46,5 +50,8 @@ class AdaptyClientImpl : AdaptyClient {
 }
 
 /** Access level ids as configured in the Adapty dashboard. */
-internal fun AdaptyProfile.isSubscribed() = accessLevels[ACCESS_PREMIUM]?.isActive == true
+internal fun AdaptyProfile.isSubscribed() = accessLevels[ACCESS_PREMIUM]?.isActive == true || hasWebPlan()
+/** A plan bought on the website, claimed by email sign-in (iOS premium_web). */
+internal fun AdaptyProfile.hasWebPlan() = accessLevels[ACCESS_PREMIUM_WEB]?.isActive == true
 private const val ACCESS_PREMIUM = "premium"
+private const val ACCESS_PREMIUM_WEB = "premium_web"

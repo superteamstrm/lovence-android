@@ -56,6 +56,8 @@ fun MilestoneReachedScreen(tier: Int, nav: NavigationManager = koinInject(), vm:
     val nc by vm.state.collectAsStateWithLifecycle()
     val nextM = MILESTONES.firstOrNull { it.days > (nc?.freeTotal ?: 0) }
     val m = MILESTONES.firstOrNull { it.tier == tier } ?: MILESTONES[2]
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val shareLine = androidx.compose.ui.res.pluralStringResource(R.plurals.milestone_share_line, m.days, m.days)
     val scale = remember { Animatable(0.92f) }
     LaunchedEffect(Unit) { scale.animateTo(1f, tween(AppMotion.SLOW, easing = AppMotion.outQuart)) }
     Box(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
@@ -64,9 +66,9 @@ fun MilestoneReachedScreen(tier: Int, nav: NavigationManager = koinInject(), vm:
             Column(Modifier.padding(top = 16.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 Image(painterResource(m.badge), null, Modifier.size(122.sdp).graphicsLayer { scaleX = scale.value; scaleY = scale.value })
                 Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Eyebrow(stringResource(R.string.milestone_days_eyebrow, m.days), accent = true)
-                    Text("${m.name}.", style = t.displayL, color = c.text, textAlign = TextAlign.Center)
-                    Text(stringResource(R.string.milestone_reached_lede, m.copy), style = t.callout, color = c.text2, textAlign = TextAlign.Center)
+                    Eyebrow(androidx.compose.ui.res.pluralStringResource(R.plurals.milestone_contact_free_days, m.days, m.days), accent = true)
+                    Text("${milestoneName(m)}.", style = t.displayL, color = c.text, textAlign = TextAlign.Center)
+                    Text(stringResource(R.string.milestone_reached_lede, milestoneCopy(m)), style = t.callout, color = c.text2, textAlign = TextAlign.Center)
                 }
             }
             SurfaceCard(kind = SurfaceKind.Sage) {
@@ -75,12 +77,12 @@ fun MilestoneReachedScreen(tier: Int, nav: NavigationManager = koinInject(), vm:
                     Text(stringResource(R.string.milestone_recap_counts, nc?.urgesHeldTotal ?: 0, nc?.contactsTotal ?: 0), style = t.callout, color = c.text2)
                 }
             }
-            if (nextM != null) Text(stringResource(R.string.milestone_next_line, nextM.name, nextM.days - (nc?.freeTotal ?: 0)), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted, textAlign = TextAlign.Center)
+            if (nextM != null) Text(stringResource(R.string.milestone_next_line, milestoneName(nextM), androidx.compose.ui.res.pluralStringResource(R.plurals.milestone_days, nextM.days - (nc?.freeTotal ?: 0), nextM.days - (nc?.freeTotal ?: 0))), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted, textAlign = TextAlign.Center)
             DockSpacer(2)
         }
         BottomDock {
             AppButton(stringResource(R.string.milestone_keep_going), nav::goBack)
-            AppButton(stringResource(R.string.milestone_share), { }, variant = ButtonVariant.Quiet, icon = Icons.Default.Share)
+            AppButton(stringResource(R.string.milestone_share), { com.aleksekhhin.lovence.modules.journal.shareText(ctx, shareLine) }, variant = ButtonVariant.Quiet, icon = Icons.Default.Share)
         }
     }
 }

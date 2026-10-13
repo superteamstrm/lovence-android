@@ -29,10 +29,17 @@ interface PreferencesRepository {
     fun notificationFlag(key: String, default: Boolean): Boolean
     fun setNotificationFlag(key: String, value: Boolean)
     /** Epoch day the daily-cap push was last sent, or -1. */
+    /** Quiet hours, 0–23; default 22 → 8 (prototype). */
+    fun quietFrom(): Int
+    fun quietUntil(): Int
+    fun setQuietHours(from: Int, until: Int)
     fun nudgeDay(): Long
     fun setNudgeDay(epochDay: Long)
     fun clarityDay1Line(): Pair<String, Long>?
     fun setClarityDay1Line(text: String)
+    /** Course ids bookmarked for later (iOS FavoritesStore). */
+    fun savedCourses(): Set<String>
+    fun toggleSavedCourse(id: String): Boolean
     /** The whole Clarity plan state as one JSON blob (see domain/clarity/ClarityProgress). */
     fun profileJson(): String?
     fun setProfileJson(value: String)
@@ -74,12 +81,21 @@ class PreferencesRepositoryImpl(
 
     override fun noContactStartDay(): Long? = prefs.getLong(Keys.NC_START, -1L).takeIf { it >= 0 }
     override fun setNoContactStartDay(day: Long?) = prefs.edit { if (day == null) remove(Keys.NC_START) else putLong(Keys.NC_START, day) }
+    override fun savedCourses(): Set<String> = prefs.getStringSet(Keys.SAVED_COURSES, null) ?: emptySet()
+    override fun toggleSavedCourse(id: String): Boolean {
+        val next = savedCourses().let { if (id in it) it - id else it + id }
+        prefs.edit { putStringSet(Keys.SAVED_COURSES, next) }
+        return id in next
+    }
     override fun contactRule(): Set<Int> = prefs.getStringSet(Keys.NC_RULE, null)?.mapNotNull { it.toIntOrNull() }?.toSet() ?: setOf(0, 1, 2)
     override fun setContactRule(rule: Set<Int>) = prefs.edit { putStringSet(Keys.NC_RULE, rule.map { it.toString() }.toSet()) }
     override fun moodToday(today: Long): String? = if (prefs.getLong(Keys.MOOD_DAY, -1L) == today) prefs.getString(Keys.MOOD, null) else null
     override fun setMoodToday(today: Long, mood: String?) = prefs.edit { if (mood == null) { remove(Keys.MOOD); remove(Keys.MOOD_DAY) } else { putString(Keys.MOOD, mood); putLong(Keys.MOOD_DAY, today) } }
     override fun notificationFlag(key: String, default: Boolean) = prefs.getBoolean("ntf_$key", default)
     override fun setNotificationFlag(key: String, value: Boolean) = prefs.edit { putBoolean("ntf_$key", value) }
+    override fun quietFrom() = prefs.getInt("ntf_quiet_from", 22)
+    override fun quietUntil() = prefs.getInt("ntf_quiet_until", 8)
+    override fun setQuietHours(from: Int, until: Int) = prefs.edit { putInt("ntf_quiet_from", from); putInt("ntf_quiet_until", until) }
     override fun nudgeDay() = prefs.getLong("ntf_day", -1)
     override fun setNudgeDay(epochDay: Long) = prefs.edit { putLong("ntf_day", epochDay) }
     override fun clarityDay1Line(): Pair<String, Long>? = prefs.getString(Keys.CL_DAY1, null)?.let { it to prefs.getLong(Keys.CL_DAY1_AT, 0L) }
@@ -98,6 +114,7 @@ class PreferencesRepositoryImpl(
         const val STABLE_USER_ID = "stable_user_id"
         const val BUGGY_ANDROID_ID = "9774d56d682e549c"   // shared by many old devices
         const val CL_DAY1 = "clarity_day1_line"
+        const val SAVED_COURSES = "saved_courses"
         const val CL_DAY1_AT = "clarity_day1_at"
         const val NC_START = "nocontact_start_day"
         const val NC_RULE = "nocontact_rule"

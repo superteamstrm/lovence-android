@@ -40,6 +40,7 @@ fun PaperTextField(
     minLines: Int = 4,
     maxLines: Int = 8,
     focusRequester: FocusRequester = remember { FocusRequester() },
+    keyboardOptions: androidx.compose.foundation.text.KeyboardOptions = androidx.compose.foundation.text.KeyboardOptions.Default,
 ) {
     val c = LovenceTheme.colors
     val style = LovenceTheme.type.body
@@ -71,6 +72,7 @@ fun PaperTextField(
             interactionSource = source,
             minLines = minLines,
             maxLines = maxLines,
+            keyboardOptions = keyboardOptions,
             modifier = Modifier.fillMaxWidth().focusRequester(focusRequester),
         )
     }

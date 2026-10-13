@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Geri</string>
+    <string name="common_clear">Təmizlə</string>
+    <string name="common_close">Bağla</string>
+    <string name="common_edit">Redaktə et</string>
+    <string name="common_done">Hazırdır</string>
+    <string name="common_delete">Sil</string>
+    <string name="common_cancel">Ləğv et</string>
+    <string name="common_save">Yadda saxla</string>
+    <string name="common_leave_quietly">Sakitcə çıx</string>
+    <string name="tab_home">Ana səhifə</string>
+    <string name="tab_explore">Kəşf et</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — ona yazmaq istəyirəm</string>
+    <string name="tab_profile">Profil</string>
+    <string name="welcome_title">Lovence-ə xoş gəlmisən.</string>
+    <string name="welcome_lede">Ayrılıqdan sonrakı həftələr üçün sakit bir yer: bu axşamı yaşamaq, nümunəni anlamaq, yenidən özün olmaq.</string>
+    <string name="welcome_scope">Özünə kömək, terapiya deyil. Standart olaraq məxfidir. SOS və insan dəstəyi həmişə pulsuzdur.</string>
+    <string name="welcome_start">Başla</string>
+    <string name="welcome_have_account">Artıq hesabım var</string>
+    <string name="safety_title">Bir insanla danış</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Fasilə</string>
+    <string name="sos_pause_h1">Əvvəlcə sadəcə nəfəs alaq.</string>
+    <string name="sos_pause_lede">İndi heç nəyi qərar verməyə ehtiyacın yoxdur.</string>
+    <string name="breath_in">Nəfəs al</string>
+    <string name="breath_hold">Saxla</string>
+    <string name="breath_out">Nəfəs ver</string>
+    <string name="sos_pause_round_note">Bu bir dövr idi. İndi nə hiss edirsənsə, normaldır.</string>
+    <string name="sos_pause_pause">Fasilə</string>
+    <string name="sos_pause_resume">Davam et</string>
+    <string name="sos_pause_pause_a11y">Nəfəsalmanı dayandır</string>
+    <string name="sos_pause_resume_a11y">Nəfəsalmanı davam etdir</string>
+    <string name="sos_pause_skip">Nəfəsalmanı ötür</string>
+    <string name="sos_pause_calmer">Bir az daha sakitəm</string>
+    <string name="sos_talk_human_instead">Yaxşısı budur, bir insanla danış</string>
+    <string name="human_title">Bir insanla danış</string>
+    <string name="human_lede">Əgər bu axşam ayrılığın özündən ağırdırsa, kiməsə müraciət et. Pulsuz və məxfidir.</string>
+    <string name="human_988">988 nömrəsinə zəng et və ya yaz</string>
+    <string name="human_988_sub">Böhran xətti · ABŞ, 24 saat</string>
+    <string name="human_text">741741 nömrəsinə HOME göndər</string>
+    <string name="human_text_sub">Crisis Text Line · ABŞ</string>
+    <string name="human_local">Yaşadığın yerdə kömək tap</string>
+    <string name="human_local_sub">Ölkəndəki yerli xətlər</string>
+    <string name="human_friend">Etibar etdiyin birinə yaz</string>
+    <string name="human_friend_sub">Rəfiqənə, bacına ya qardaşına, yanında özünü təhlükəsiz hiss etdiyin hər kəsə</string>
+    <string name="human_footnote">Lovence özünə kömək vasitəsidir, terapiya və ya təcili yardım deyil. Göstərilən mənbələr mağazanın ölkəsindən asılıdır və dəyişə bilər.</string>
+    <string name="leave_title">Məktubun təhlükəsizdir</string>
+    <string name="leave_body">Qaralama kimi saxlanılıb və Göndərilməmişlərdə səni gözləyir.</string>
+    <string name="leave_leave">Çıx</string>
+    <string name="leave_keep_writing">Yazmağa davam et</string>
+    <string name="sos_options_h1">Hələ də ona yazmaq istəyirsən?</string>
+    <string name="sos_options_lede">Bu gün nəyin kömək edəcəyini seç. Buradan heç nə göndərilmir.</string>
+    <string name="sos_opt_write">Yaxşısı budur, bura yaz</string>
+    <string name="sos_opt_write_sub">Səndə qalır. Heç vaxt göndərilmir.</string>
+    <string name="sos_opt_sim">Necə bitəcəyinə bax</string>
+    <string name="sos_opt_sim_sub">O söhbətin ən ehtimal olunan variantı.</string>
+    <string name="sos_opt_reasons">Niyə bitdiyini xatırlat</string>
+    <string name="sos_opt_reasons_sub">Öz sözlərin, daha aydın bir gündən.</string>
+    <string name="sos_opt_breathe">Yenidən nəfəs al</string>
+    <string name="sos_opt_breathe_sub">Bir dəqiqə də, tələsmədən.</string>
+    <string name="sos_opt_human">Bir insanla danış</string>
+    <string name="sos_opt_human_sub">Pulsuz, məxfi, elə indi.</string>
+    <string name="sos_options_footnote">Özünə kömək, terapiya deyil. Bura yazdığın heç nə göndərilmir.</string>
+    <string name="sos_vault_title">Göndərilməmiş</string>
+    <string name="sos_vault_h1">Hamısını de. Burada.</string>
+    <string name="sos_vault_lede">Mesajın göndərilməyəcək. Sadəcə mövcud ola biləcəyi təhlükəsiz bir yer alır.</string>
+    <string name="sos_vault_restored">%1$s tarixli məktubun hələ də buradadır.</string>
+    <string name="sos_vault_start_fresh">Yenidən başla</string>
+    <string name="sos_vault_field_label">Ona — heç vaxt göndərilməyəcək</string>
+    <string name="sos_vault_placeholder">Həmişə başlayıb silirəm…</string>
+    <string name="sos_vault_private">Yalnız sən oxuya bilərsən · Göndərilməmiş məktublarda sil</string>
+    <string name="sos_vault_cta_waiting">Yadda saxlanması üçün bir sətir yaz</string>
+    <string name="sos_vault_cta">Burada qoy</string>
+    <string-array name="sos_vault_starters">
+        <item>Sənə heç vaxt demədim</item>
+        <item>Darıxıram</item>
+        <item>Hələ də ağrıdır ki</item>
+        <item>İstərdim biləydin</item>
+    </string-array>
+    <string name="sos_kept_h1">Yaxşı. İndi onu göndərmə.</string>
+    <string name="sos_kept_body">Reaksiya əvəzinə fasiləni seçdin. Bu güc tələb edir — və bu, bu gün də, sabah da əhəmiyyətlidir.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="one">bu həftə saxlanılan həvəs</item>
+        <item quantity="other">bu həftə saxlanılan həvəs</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="one">təmassız gün</item>
+        <item quantity="other">təmassız gün</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Göndərilməmiş məktublarına saxlanıldı (%1$d) ›</string>
+    <string name="sos_kept_done">Bu günlük bəsdir</string>
+    <string name="sos_kept_write_another">Birini də yaz</string>
+    <string name="sos_kept_write_instead">Yaxşısı budur, yaz</string>
+    <string name="sos_letters_title">Göndərilməmiş məktublar</string>
+    <string name="sos_letters_h1">Saxlanılıb, göndərilməyib.</string>
+    <string name="sos_letters_lede">Yalnız sən oxuya bilərsən. Hər hansını silmək üçün Redaktə et düyməsinə toxun.</string>
+    <string name="sos_letters_empty">Hələ heç nə saxlanılmayıb.</string>
+    <string name="sos_sim_title">Necə bitərdi</string>
+    <string name="sos_sim_lede">Bu axşamın gedə biləcəyi yollardan biri.</string>
+    <string name="sos_sim_frame_label">Simulyasiya · heç nə göndərilmir</string>
+    <string name="sos_sim_frame_a11y">Simulyasiya olunmuş söhbət, heç nə göndərilmir</string>
+    <string name="sos_sim_q_title">Hələ də göndərmək istəyirsən?</string>
+    <string name="sos_sim_q_body">Necə bitdiyini artıq bilirsən. Bu axşam bunu yenidən yaşamağa ehtiyacın yoxdur.</string>
+    <string name="sos_sim_keep_unsent">Xeyr — qoy göndərilməmiş qalsın</string>
+    <string name="sos_sim_talk">Kiminləsə danışmalıyam</string>
+    <string name="sos_reasons_title">Niyə bitdi</string>
+    <string name="sos_reasons_empty_h1">Aydın ikən yaz.</string>
+    <string name="sos_reasons_empty_lede">Daha ağır axşamlarda öz səbəblərini burada taparsan.</string>
+    <string name="sos_reasons_h1">Bunu daha aydın bir gündə yazmışdın.</string>
+    <string name="sos_reasons_lede">Yaraları açmaq üçün deyil — səbəblərinin olduğunu xatırlamaq üçün.</string>
+    <string name="sos_reasons_written">Yazılıb %1$s</string>
+    <string name="sos_reasons_add_more">+ Növbəti dəfə üçün bir dənə də əlavə et</string>
+    <string name="sos_reasons_add_first">İlk səbəbini əlavə et</string>
+    <string name="sos_reasons_leave">Yadımdadır. Belə qoyuram.</string>
+    <string name="sos_reasons_add_title">Səbəb əlavə et</string>
+    <string name="sos_reasons_add_hint">Aydın ikən yaz. Daha ağır axşamlarda bunu burada taparsan.</string>
+    <string name="sos_reasons_add_label">Niyə bitdiyinin səbəbi</string>
+    <string name="sos_reasons_add_placeholder">Unutmaq istəmədiyim şey…</string>
+    <string name="common_see_more">Daha çox bax ›</string>
+    <string name="common_see_all">Hamısına bax ›</string>
+    <string name="common_change">dəyiş</string>
+    <string name="stub_line">Bu ekran sonra hazırlanacaq.</string>
+    <string name="goal_distance">məsafə</string>
+    <string name="goal_clarity">aydınlıq</string>
+    <string name="goal_unsure">hələ bilmirəm</string>
+    <string name="goal_distance_title">Ondan məsafə istəyirəm</string>
+    <string name="goal_clarity_title">Qayıtmaq barədə aydınlıq istəyirəm</string>
+    <string name="goal_unsure_title">Düzünü desəm, hələ bilmirəm</string>
+    <string name="goal_distance_detail">Dəstək, təmassız, bu axşam üçün tapşırıqlar</string>
+    <string name="goal_clarity_detail">On dörd günlük aydınlıq planı, əvvəlcə təhlükəsizlik yoxlaması</string>
+    <string name="goal_unsure_detail">Bu axşamı yaşamaqdan başlayırıq</string>
+    <string name="nocontact_title">Təmassız</string>
+    <string name="breathe_title">Nəfəs al</string>
+    <string name="roadmap_title">Yol</string>
+    <string name="milestones_title">Mərhələlər</string>
+    <string name="programs_title">Proqramlar</string>
+    <string name="course_title">Kurs</string>
+    <string name="journal_title">Fikir gündəliyi</string>
+    <string name="patterns_title">Nümunələr</string>
+    <string name="notifications_title">Bildirişlər</string>
+    <string name="mydata_title">Mənim məlumatlarım</string>
+    <string name="clarity_title">Aydınlıq planı</string>
+    <string name="later_portrait">Gələcək sevginin portreti</string>
+    <string name="later_findwords">Sözləri tap</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Axşamın xeyir, %1$s</string>
+    <string name="home_sub">Bu gün sadəcə yaşamaq kifayətdir.</string>
+    <string name="home_stage">Mərhələ: %1$s</string>
+    <string name="home_programs_active">Aktiv proqramlar: %1$d</string>
+    <string name="home_roadmap_link">Yol ›</string>
+    <string name="home_mood_question">Bu gün ürəyin necədir?</string>
+    <string name="home_mood_today">Bu gün ürəyin</string>
+    <string name="home_mood_change">dəyiş</string>
+    <string name="mood_hopeful">Ümidli</string>
+    <string name="mood_calm">Sakit</string>
+    <string name="mood_uncertain">Qərarsız</string>
+    <string name="mood_tired">Yorğun</string>
+    <string name="mood_sad">Kədərli</string>
+    <string name="home_tonight">Bu axşam</string>
+    <string name="home_all_programs">Bütün proqramlar</string>
+    <string name="home_space_for_you">Sənin üçün bir az məkan</string>
+    <string name="home_here_when">Bizə ehtiyacın olanda buradayıq</string>
+    <string name="explore_optional">KƏŞF ET · İSTƏYƏ BAĞLI</string>
+    <string name="home_tail">Sən kifayətsən.</string>
+    <string name="tool_text_your_ex">Keçmişinə yaz</string>
+    <string name="tool_text_your_ex_sub">Dayan və doğru sözləri tap</string>
+    <string name="tool_no_contact">Təmassız</string>
+    <string name="tool_no_contact_sub">Özünə məkan ayır, dəstəklə</string>
+    <string name="tool_journal">Fikir gündəliyi</string>
+    <string name="tool_journal_sub">Fikirlərə yer ver · KDT</string>
+    <string name="tool_breathe">Nəfəs al</string>
+    <string name="tool_breathe_sub">60 saniyə, bir düymə</string>
+    <string name="tool_roadmap">Yol</string>
+    <string name="tool_roadmap_sub">Mərhələ: Hiss etmək · indi nə kömək edir</string>
+    <string name="tool_portrait">Gələcək sevginin portreti</string>
+    <string name="tool_portrait_sub">Xəyal üçün bir az məkan</string>
+    <string name="tool_portrait_sub_plus">Xəyal üçün bir az məkan · nəticə Plus-un bir hissəsidir</string>
+    <string name="tool_findwords">Sözləri tap</string>
+    <string name="tool_findwords_sub">Nə cavab verəcəyini bilmədiyin zaman</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Əks, proqnoz deyil</string>
+    <string name="explore_sub">Hər şey burada, öz sürətinlə.</string>
+    <string name="explore_goal_prefix">Məqsədinə görə düzülüb:</string>
+    <string name="explore_your_programs">Sənin proqramların</string>
+    <string name="explore_tools">Alətlər</string>
+    <string name="explore_mind_mood">Zehin və əhval</string>
+    <string name="explore_clarity_hidden">Aydınlıq planı sənin məqsədində gizlədilib. Onu görmək üçün Sən bölməsində məqsədi dəyiş.</string>
+    <string name="explore_tail">Burada heç nə ev tapşırığı deyil.</string>
+    <string name="program_active">Aktiv</string>
+    <string name="program_done_today">Bu gün edilib</string>
+    <string name="program_tonight">Bu axşam</string>
+    <string name="profile_title">Sən</string>
+    <string name="profile_since">%1$s · %2$s tarixindən bizimlə</string>
+    <string name="profile_stage_line">İndi hisslər aparıcıdır. Bu ən çətin hissədir və keçəcək.</string>
+    <string name="profile_goal">Məqsəd: %1$s</string>
+    <string name="profile_change_goal">məqsədi dəyiş</string>
+    <string name="profile_patterns">Sənin nümunələrin</string>
+    <string name="profile_full_report">Tam hesabat ›</string>
+    <string name="profile_days_of_30">Son 30 gündən təmassız günlər: %1$d</string>
+    <string name="profile_to_next">Növbətiyə qədər: %1$d</string>
+    <string name="profile_courses">Kurslar</string>
+    <string name="profile_courses_taken">Keçilmiş kurslar</string>
+    <string name="profile_saved">Sonraya saxlanılıb</string>
+    <string name="profile_account">Hesab</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Aktiv · Google Play-də idarə et</string>
+    <string name="profile_plus_inactive">Qeyri-aktiv · paketlərə bax</string>
+    <string name="profile_notifications_sub">Sakit saatlar 22:00–08:00 · gündə bir</string>
+    <string name="profile_mydata_sub">İxrac, silmə və hər alətin nəyi nə qədər saxladığı</string>
+    <string name="profile_safety">Kömək mənbələri</string>
+    <string name="profile_safety_sub">Bir insanla danış · yerli xətlər</string>
+    <string name="profile_support">Dəstək</string>
+    <string name="profile_tail">Özünə kömək, terapiya deyil.</string>
+    <string name="common_continue">Davam et</string>
+    <string name="common_n_of_m">%2$d-dən %1$d</string>
+    <string name="nocontact_h1">Öz rahatlığını qoruyursan.</string>
+    <string name="nocontact_lede">Günlər məcmu şəkildə sayılır. Bir an sənin irəliləyişini silmir.</string>
+    <string name="nocontact_of_last_30">son 30 gündən</string>
+    <string name="nocontact_counter_sub">təmassız · ən uzun ardıcıllıq %1$d gün · %2$s tarixindən</string>
+    <string name="nocontact_legend_free">təmassız</string>
+    <string name="nocontact_legend_urge">həvəs, saxlanıldı</string>
+    <string name="nocontact_legend_contact">təmas</string>
+    <string name="nocontact_next">Növbəti: %1$d gün</string>
+    <string name="nocontact_to_go">daha %1$d</string>
+    <string name="nocontact_next_body">„%1$s“ — ardıcıllıqdan deyil, ümumi cəmdən sayılır.</string>
+    <string name="nocontact_something_happened">Nəsə oldu?</string>
+    <string name="nocontact_had_urge">Həvəsim oldu</string>
+    <string name="nocontact_had_contact">Təmasım oldu</string>
+    <string name="nocontact_log_note">Hər halda normaldır. Qeyd etmək istəsən SOS alətlərini açır. Saxlanılan həvəslər sənin xeyrinə sayılır, heç vaxt əleyhinə yox.</string>
+    <string name="nocontact_what_counts">Nə təmas sayılır</string>
+    <string name="nocontact_rule_profile">Onun profilinə baxmaq</string>
+    <string name="nocontact_rule_note">Onun profilinə baxmaq təmas kimi deyil, həvəs kimi qeyd olunur — ilk gün belə seçmisən.</string>
+    <string name="ncs_when_h1">Məsafən nə vaxt başladı?</string>
+    <string name="ncs_when_lede">Son dəfə nə vaxt təmasda olmusunuz. Təxmini kifayətdir — sayım məcmudur, saniyəölçən deyil.</string>
+    <string name="ncs_prev_month">Əvvəlki ay</string>
+    <string name="ncs_next_month">Növbəti ay</string>
+    <string name="ncs_today">Bu gün</string>
+    <string name="ncs_yesterday">Dünən</string>
+    <string name="ncs_week_ago">Bir həftə əvvəl</string>
+    <string name="ncs_month_ago">Təxminən bir ay</string>
+    <string name="ncs_dont_remember">Yadımda deyil</string>
+    <string name="ncs_rule_h1">Sənin üçün nə təmas sayılır?</string>
+    <string name="ncs_rule_lede">Bu sənin qaydandır. Qeyd olunmayan hər şey həvəs kimi yazılır — sənin xeyrinə, heç vaxt əleyhinə yox.</string>
+    <string name="rule_messages">Mesajlar</string>
+    <string name="rule_calls">Zənglər</string>
+    <string name="rule_meeting">Görüş</string>
+    <string name="rule_reacting">Onun paylaşımlarına reaksiya</string>
+    <string name="rule_profile">Onun profilinə baxmaq</string>
+    <string name="rule_profile_hint">Əksəriyyət bunu həvəs kimi saxlayır</string>
+    <string name="ncs_rule_note">Giriş suallarından götürülüb. İstənilən vaxt Təmassız ekranında dəyişə bilərsən.</string>
+    <string name="ncs_start_counting">Saymağa başla</string>
+    <string name="breathe_h1">Altmış saniyə. Bir düymə.</string>
+    <string name="breathe_ready">Hazır</string>
+    <string name="breathe_well_done">Əla.</string>
+    <string name="breathe_how_now">İndi necədir?</string>
+    <string name="breathe_left">%1$d san qalıb</string>
+    <string name="breathe_start">Başla</string>
+    <string name="breathe_again">Yenidən</string>
+    <string name="breathe_skip">Ötür</string>
+    <string name="breathe_static_version">Statik versiya</string>
+    <string name="breathe_animated_version">Animasiyalı versiya</string>
+    <string name="roadmap_retake">Yenidən keç</string>
+    <string name="roadmap_h1">Hardasan, fellərlə.</string>
+    <string name="roadmap_lede">Beş hal, yarış deyil. Bir günlük geri addım tamamilə adidir.</string>
+    <string name="roadmap_here_since">%1$s tarixindən burada</string>
+    <string name="roadmap_feel_body">İndi hisslər aparıcıdır. Bildirişlər, xatirələr və sükut olduğundan daha ucadan səslənir. Səndə heç bir problem yoxdur — bu ən çətin hissədir və keçəcək.</string>
+    <string name="roadmap_what_helps">İndi nə kömək edir</string>
+    <string name="roadmap_tonight_task">Bu axşamın tapşırığı · 30 günlük plan ›</string>
+    <string name="roadmap_the_path">Yol</string>
+    <string name="roadmap_now">İndi</string>
+    <string name="roadmap_next">Növbəti</string>
+    <string name="stage_feel">Hiss etmək</string>
+    <string name="stage_feel_sub">Həvəsi keçmək. Zaman vahidi bu axşamdır.</string>
+    <string name="stage_understand">Anlamaq</string>
+    <string name="stage_understand_sub">Nümunəni görmək: nə vaxt vurur və özünə nə deyirsən.</string>
+    <string name="stage_rebuild">Yenidən qurmaq</string>
+    <string name="stage_rebuild_sub">Axşamların, məkanların, insanların — bir-bir geri.</string>
+    <string name="stage_grow">Böyümək</string>
+    <string name="stage_grow_sub">Növbəti dəfə nə istədiyini və daha nəyi qəbul etmədiyini bilmək.</string>
+    <string name="stage_open">Açılmaq</string>
+    <string name="stage_open_sub">Yeni biri üçün məkan — öz şərtlərinlə.</string>
+    <string name="stage_feel_line">İndi hisslər aparıcıdır. Bu ən çətin hissədir və keçəcək.</string>
+    <string name="stage_understand_line">Nümunəni görməyə başlayırsan — nə vaxt vurur və özünə nə deyirsən.</string>
+    <string name="stage_rebuild_line">Axşamların, məkanların və insanların bir-bir qayıdır.</string>
+    <string name="stage_grow_line">Növbəti dəfə nə istədiyini — və nəyi qəbul etməyəcəyini daha yaxşı bilirsən.</string>
+    <string name="stage_open_line">Yeni biri üçün məkan var, öz şərtlərinlə və öz sürətinlə.</string>
+    <string name="roadmap_attachment">Bağlılıq baxımından bir nəzər</string>
+    <string name="roadmap_hypothesis">Fərziyyə</string>
+    <string name="roadmap_attachment_body">Cavabların narahat tipə meyillidir: sükut düşəndə arxayınlıq axtarırsan. Bu bir üslubdur, səhv deyil — və hansı tapşırıqları ilk təklif edəcəyimizi müəyyən edir.</string>
+    <string name="roadmap_how_we_read">Bunu necə oxuyuruq ›</string>
+    <string name="roadmap_talk_human">Bir insanla danış ›</string>
+    <string name="milestones_h1">Ümumi cəmdən sayılır.</string>
+    <plurals name="milestones_lede">
+        <item quantity="one">İndiyə qədər %1$d gün təmassız keçib. Bir büdrəmə sayğacı bir günlük dayandırır — səni heç vaxt sıfıra qaytarmır.</item>
+        <item quantity="other">İndiyə qədər %1$d gün təmassız keçib. Bir büdrəmə sayğacı bir günlük dayandırır — səni heç vaxt sıfıra qaytarmır.</item>
+    </plurals>
+    <string name="milestones_next">Növbəti: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="one">%1$d / %2$d · öz tempinlə təxminən %3$d gün</item>
+        <item quantity="other">%1$d / %2$d · öz tempinlə təxminən %3$d gün</item>
+    </plurals>
+    <string name="milestones_tail">Heç bir mərhələ heç vaxt geri alınmır.</string>
+    <string-array name="milestone_copy">
+        <item>Hər yol tək bir seçimlə başlayır.</item>
+        <item>Bütöv bir həftə özünü seçdin.</item>
+        <item>Bunu bacardığını özünə sübut edirsən.</item>
+        <item>Bütöv bir ay sağalmana yönəldin.</item>
+        <item>İmpulsla deyil, aydın başla cavab verməyi öyrənirsən.</item>
+        <item>Sağalma gündəlik həyatının bir hissəsinə çevrilir.</item>
+        <item>Gələcəyin üçün daha möhkəm təməl qurdun.</item>
+        <item>Ardıcıllığın qalıcı dözümə çevrildi.</item>
+        <item>Bir il özünü seçdin. Bax gör nə qədər yol gəlmisən.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Ümumi cəmdən sayılır, yəni bu əbədi olaraq sənindir.</string>
+    <string name="milestone_since_day1">İlk gündən</string>
+    <string name="milestone_next_line">Növbəti: %1$s · öz sürətinlə %2$d gün.</string>
+    <string name="milestone_keep_going">Davam et</string>
+    <string name="milestone_share">Paylaş (onunla bağlı rəqəmsiz)</string>
+    <string name="programs_h1">Gündə bir kiçik tapşırıq.</string>
+    <string name="programs_lede">Hər proqram Ana səhifəyə bir tapşırıq verir. Tapşırıq burada, proqramın içində başlayır.</string>
+    <string name="programs_active">Aktiv</string>
+    <string name="programs_slots">%2$d yerdən %1$d</string>
+    <string name="programs_tonight_prefix">Bu axşam:</string>
+    <string name="programs_paused">Dayandırılıb</string>
+    <string name="programs_resume">Davam et</string>
+    <string name="programs_start">Proqrama başla</string>
+    <string name="programs_tail">Ən çoxu üç dənə. Daha az olması tamamilə normaldır.</string>
+    <string name="pd_why">Bu niyə kömək edir</string>
+    <string name="pd_how">Necə</string>
+    <string name="pd_start">Başla · %1$d dəq</string>
+    <string name="pd_not_tonight">Bu axşam yox</string>
+    <string name="course_about">Kurs haqqında</string>
+    <string name="course_steps">Addımlar</string>
+    <string name="course_continue_step">Davam et · addım %1$d</string>
+    <string name="lesson_done_next">Hazırdır · növbəti addım</string>
+    <string name="ntf_h1">Gündə bir, heç vaxt gecə.</string>
+    <string name="ntf_lede">Bu standart seçimdir. Daha az da ola bilər. „Seriyanı itirmək üzrəsən“ mesajını heç vaxt göndərmirik — itiriləsi seriya yoxdur.</string>
+    <string name="ntf_quiet_hours">Sakit saatlar</string>
+    <string name="ntf_quiet_sub">Bu aralıqda heç nə gəlmir — gündəlik tapşırıq da daxil</string>
+    <string name="ntf_from">Başlanğıc</string>
+    <string name="ntf_until">Son</string>
+    <string name="ntf_quiet_note">Sənin ən çətin saatın 22:00–23:59-dur — aralıq onu əhatə edir. Zirvə sənin nümunələr hesabatından.</string>
+    <string name="ntf_what_you_get">Nə alacaqsan</string>
+    <string name="ntf_task">Bu axşamın tapşırığı</string>
+    <string name="ntf_task_sub">Saat 21:30-da bir sətir · aktiv proqramlarından</string>
+    <string name="ntf_checkin">Qeydiyyat xatırlatması</string>
+    <string name="ntf_checkin_sub">Yalnız saat 20:00-a qədər tətbiqi açmamısansa</string>
+    <string name="ntf_milestones">Mərhələlər</string>
+    <string name="ntf_milestones_sub">Məcmu mərhələyə çatdıqda</string>
+    <string name="ntf_coach">Məşqçi düşüncələri</string>
+    <string name="ntf_coach_sub">Həftəlik nümunə qeydi, bazar günü səhər</string>
+    <string name="ntf_offers">Təkliflər</string>
+    <string name="ntf_offers_sub">Plus endirimləri. Standart olaraq sönülüdür.</string>
+    <string name="ntf_cap_note">Limit: gündə bir bildiriş, hansı əvvəl gəlsə. Mərhələlər limitə daxil deyil.</string>
+    <string name="ntf_tail">Hamısını söndürə bilərsən və Lovence yenə işləyəcək.</string>
+    <string name="md_h1">Nəyi və nə qədər saxlayırıq.</string>
+    <string name="md_lede">Aşağıdakıların hamısı sənindir. İxrac et, qısalt və ya sil — alət üzrə və ya hamısını birdən.</string>
+    <string name="md_per_tool">Alət üzrə</string>
+    <string name="md_tool_note">Bir alətin nəyi nə qədər saxladığını qısaltmaq və ya onu boşaltmaq üçün ona toxun.</string>
+    <string name="md_tool_journal">Fikir gündəliyi</string>
+    <string name="md_tool_journal_sub">%1$d qeyd · silənə qədər saxlanılır</string>
+    <string name="md_tool_letters">Göndərilməyən məktublar (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d məktub · heç kimə göndərilmir</string>
+    <string name="md_tool_letters_sub_draft">%1$d məktub, 1 qaralama · heç kimə göndərilmir</string>
+    <string name="md_tool_reasons">Səbəblər (Niyə bitdi)</string>
+    <string name="md_tool_reasons_sub">%1$d səbəb · ən ağır gecələrdə göstərilir</string>
+    <string name="md_tool_screenshots">Yazışma ekran görüntüləri (Sözləri tap)</string>
+    <string name="md_tool_screenshots_sub">Emal olunur, sonra silinir</string>
+    <string name="md_tool_palm">Ovuc şəkilləri</string>
+    <string name="md_tool_palm_sub">Oxunuşdan sonra silinir; yalnız mətn qalır</string>
+    <string name="md_tool_mood">Əhval və gündəlik qeydlər</string>
+    <string name="md_tool_mood_sub">Davranış hesabatını formalaşdırır</string>
+    <string name="md_tool_nocontact">Təmassızlıq jurnalı</string>
+    <string name="md_tool_nocontact_sub">Günlər, istəklər, təmaslar — yalnız saylar</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d gün, %2$d istək, %3$d təmas — yalnız saylar</string>
+    <string name="md_kept_forever">Həmişəlik</string>
+    <string name="md_kept_not">Saxlanılmır</string>
+    <string name="md_kept_text_only">Yalnız mətn</string>
+    <string name="md_kept_12_months">12 ay</string>
+    <string name="md_export_subject">Lovence ixracı</string>
+    <string name="cd_d1_title">Niyə yazmaq istəyi bu qədər güclü olur.</string>
+    <string name="cd_d1_sub">Anlayış fasiləsi · 2 dəq</string>
+    <string name="cd_d1_p1">Ayrılıqdan — ya da qeyri-müəyyən bir münasibətin sonundan — sonra beynin öyrəşdiyi diqqəti, mesajları və kiçik mükafatları gözləməyə davam edir. Onlar yox olanda bu fərq düşmə kimi hiss olunur.</string>
+    <string name="cd_d1_p2">Elə buna görə profilinə baxmaq və ya yazmaq istəyi az qala avtomatik görünə bilər.</string>
+    <string name="cd_d1_p3">Bu hissin keçməsi üçün ona uyğun hərəkət etməyə ehtiyac yoxdur.</string>
+    <string-array name="cd_d1_tags">
+        <item>Məni darıxıb-darıxmadığını bilmək</item>
+        <item>Baxmağı dayandırmaq</item>
+        <item>Yaxşı hiss etmək</item>
+    </string-array>
+    <string name="cd_d2_title">Xatirələri ayır.</string>
+    <string name="cd_d2_sub">Reallıq yoxlaması · bir dəfəyə bir xatirə</string>
+    <string name="cd_d2_lede">Zehnin yaxşı anları təkrar oynadır, ağrıdanı isə kəsib atır. Hər xatirəni əsl yerinə qoy.</string>
+    <string-array name="cd_memories">
+        <item>Bazar səhərləri</item>
+        <item>Zarafatlarıma necə gülürdü</item>
+        <item>Kiminsə adamı olmaq</item>
+        <item>Cavab üçün saatlarla gözləmək</item>
+        <item>«Həddindən artıqsan» eşitmək</item>
+    </string-array>
+    <string name="cd_d3_title">Deyə bilmədiyin hər şeyi yaz.</string>
+    <string name="cd_d3_sub">Buraxma mesajı · göndərilməyəcək. Bu, hissə mövcud olmaq üçün təhlükəsiz yer verir.</string>
+    <string name="cd_d4_title">Təkrar etmək istədiyin bir an.</string>
+    <string name="cd_d4_sub">Özünü günahlandırmaq üçün yox. Nəyi fərqli edəcəyini görmək üçün.</string>
+    <string name="cd_d4_ph1">Ardıcıl altı mesaj göndərdiyim gecə…</string>
+    <string name="cd_d4_ph2">Gecəyarıdan əvvəl cavab tələb etmək</string>
+    <string name="cd_d4_ph3">Bir dəfə incidiyimi deyim — və telefonu kənara qoyum</string>
+    <string name="cd_d14_title">1-ci gündəki özünə məktub.</string>
+    <string name="cd_d14_sub">1-ci gündəki özünün nəyi bilməsini istəyirsən?</string>
+    <string name="cd_d14_example">Hələ də məni düşünüb-düşünmədiyini bilmək</string>
+    <string name="common_tonight">Bu gecə</string>
+    <string name="common_today">Bu gün</string>
+    <string name="cr_line_respond">İndi necə cavab verir</string>
+    <string name="cr_line_accept_no">Əgər yox deyibsə</string>
+    <string name="cr_line_reason">Əsas səbəb</string>
+    <string name="cr_note_respect">Buna hörmət etmək buraxmağın bir hissəsidir.</string>
+    <string name="cr_note_reaching_out">Əlaqəni sən qurursan.</string>
+    <string name="cr_note_loop">İlk çıxmalı olduğun dövrə budur.</string>
+    <string name="cr_note_four_days">Planın ilk dörd günü buna gedir.</string>
+    <string name="cq_q1">Nə vaxt ayrıldınız?</string>
+    <string-array name="cq_q1_options">
+        <item>Bir həftədən az əvvəl</item>
+        <item>1–4 həftə əvvəl</item>
+        <item>1–3 ay əvvəl</item>
+        <item>3 aydan çox əvvəl</item>
+    </string-array>
+    <string name="cq_q2">Kim bitirdi?</string>
+    <string-array name="cq_q2_options">
+        <item>O</item>
+        <item>Mən</item>
+        <item>Birlikdə qərar verdik</item>
+        <item>Mürəkkəbdir</item>
+    </string-array>
+    <string name="cq_q3">Əsas səbəb nə idi?</string>
+    <string name="cq_q3_sub">İlk ağlına gələn.</string>
+    <string-array name="cq_q3_options">
+        <item>Problemlərimiz bizi üstələdi</item>
+        <item>Birimiz yaxınlıq hiss etməyi dayandırdı</item>
+        <item>Etibar qırıldı</item>
+        <item>Fərqli şeylər istəyirdik</item>
+        <item>Hirsin qızğın anında bitdi</item>
+        <item>Artıq əmin deyiləm</item>
+        <item>Başqa bir şey</item>
+    </string-array>
+    <string name="cq_q4">O vaxtdan sənin üçün nə dəyişdi?</string>
+    <string name="cq_q4_sub">Doğru olan hər şeyi seç.</string>
+    <string-array name="cq_q4_options">
+        <item>Bu münasibəti hələ də istədiyimi anladım</item>
+        <item>Darıxıram, amma qayıtmaq barədə əmin deyiləm</item>
+        <item>Problemlərimizə indi fərqli baxıram</item>
+        <item>Özümü günahkar hiss edirəm</item>
+        <item>Əsasən tənhalıq hiss edirəm</item>
+        <item>Düzgün seçim olub-olmadığını sorğulayıram</item>
+    </string-array>
+    <string name="cq_q5">Ayrılıqdan sonra nə baş verib?</string>
+    <string-array name="cq_q5_options">
+        <item>Dəfələrlə yazdım və ya zəng etdim</item>
+        <item>Bir şans da istədim</item>
+        <item>Barışdıq və yenidən ayrıldıq</item>
+        <item>Görüşdük və ya yaxınlıq etdik</item>
+        <item>O birinci yazdı</item>
+        <item>Sakit söhbətlərimiz oldu</item>
+        <item>İkimiz də bir az məsafə saxladıq</item>
+        <item>Heç nə — əlaqə saxlamamışıq</item>
+    </string-array>
+    <string name="cq_q6">İndi sənə necə cavab verir?</string>
+    <string-array name="cq_q6_options">
+        <item>İsti və səmimi maraqla</item>
+        <item>Normal — bəzən özü yazır</item>
+        <item>Cavab verir, amma əlaqəni mən qururam</item>
+        <item>Soyuq və ya uzaq</item>
+        <item>Məni görməzdən gəlir</item>
+        <item>Onu rahat buraxmağımı istəyib</item>
+        <item>Cavab verməyi dayandırıb</item>
+        <item>Əlaqə saxlamamağı mən seçmişəm</item>
+    </string-array>
+    <string name="cq_q7">İndi nəyə ümid edirsən?</string>
+    <string-array name="cq_q7_options">
+        <item>Münasibətin geri qayıtmasına</item>
+        <item>Bir sakit söhbətə</item>
+        <item>Üzr istəməyə</item>
+        <item>Hələ şans olub-olmadığını bilməyə</item>
+        <item>Bu işə nöqtə qoymağa</item>
+        <item>Onu düşünməyi dayandırmağa</item>
+    </string-array>
+    <string name="cq_q8">Barışmaq istəmədiyini desəydi — bunu qəbul edə bilərdin?</string>
+    <string name="cq_q8_sub">Dürüst cavab. Bu, nə təklif edəcəyimizi dəyişir.</string>
+    <string-array name="cq_q8_options">
+        <item>Bəli, ağrıtsa da</item>
+        <item>Deyəsən, bəli, amma çətin olardı</item>
+        <item>Əmin deyiləm</item>
+        <item>Xeyr, cəhd etməyə davam edərdim</item>
+    </string-array>
+    <string name="cq_q9">Bunun sağlam olması üçün nə dəyişməlidir?</string>
+    <string name="cq_q9_sub">Öz sözlərinlə.</string>
+    <string name="cdf_day_eyebrow">%1$d. gün · %2$s</string>
+    <string name="cdf_commitment_line">%1$s olanda, mən %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>1–4-cü günlər · Dövrəni qır.</item>
+        <item>5–9-cu günlər · Aydın gör.</item>
+        <item>10–14-cü günlər · Seç.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Baxarkən təmas yoxdur. Əsl ayrılıqla üz-üzə dur, öz payını qəbul et.</item>
+        <item>Reallıq yoxlamaları, qarşılıqlılıq, niyyətlərin.</item>
+        <item>Sükutdan sağ çıx, hələ də istəyirsənsə bir mesaj, cavabın arxasınca qaçma.</item>
+    </string-array>
+    <string name="cl_phase_break">Dövrəni qır.</string>
+    <string name="cl_phase_see">Aydın gör.</string>
+    <string name="cl_phase_choose">Seç.</string>
+    <string-array name="cl_yes_no">
+        <item>Bəli</item>
+        <item>Xeyr</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Bəli</item>
+        <item>Əmin deyiləm</item>
+        <item>Xeyr</item>
+    </string-array>
+    <string name="cl_d1_title">Təmas dövrəsini qır</string>
+    <string name="cl_d1_sub">Niyə yazmaq istəyi bu qədər güclü olur</string>
+    <string name="cl_d2_title">Əsl ayrılıqla üz-üzə dur</string>
+    <string name="cl_d3_title">Sevgi, yoxsa qorxu?</string>
+    <string name="cl_d4_title">Öz payını qəbul et</string>
+    <string name="cl_d5_title">Sərhədə hörmət et</string>
+    <string name="cl_d5_q1">Keçmiş sevgilin səndən məsafə saxlamağı və ya yazmamağı istəyib?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Bəli</item>
+        <item>Xeyr</item>
+        <item>Əmin deyiləm</item>
+    </string-array>
+    <string name="cl_d5_q2">Hazırda bloklanmısan?</string>
+    <string name="cl_d5_q3">Münasibətin bitdiyini sənə açıq dedi?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Bəli</item>
+        <item>Xeyr</item>
+        <item>Aydın deyildi</item>
+    </string-array>
+    <string name="cl_d5_insight">Narahatlıq əminlik istəyir.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Rədd edilmə və qeyri-müəyyənlik rədd həssaslığını işə sala bilər və onda cavab təcili lazım kimi görünür.</item>
+        <item>Beynin sənə deyə bilər: «Bircə bir şeyi də izah edə bilsəydim…»</item>
+        <item>Amma növbəti mesaj qarşılıqlı maraq yarada bilmir. Sərhəd sənin həll etməli olduğun bir məsələ deyil.</item>
+    </string-array>
+    <string name="cl_d5_done">5-ci gün tamamlandı</string>
+    <string name="cl_d5_done_body">Sərhədin harada olduğunu bilmək ona hörmət etməyin ilk addımıdır.</string>
+    <string name="cl_d6_title">Dəyişikliyi real et</string>
+    <string name="cl_d6_insight">«Dəyişəcəyəm» plan deyil.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Əsl dəyişiklik konkretdir.</item>
+        <item>Tamam başqa adam olacağına söz vermək əvəzinə, eyni vəziyyətlər təkrarlananda nə edəcəyinə qərar ver.</item>
+    </string-array>
+    <string name="cl_d6_done">6-cı gün tamamlandı</string>
+    <string name="cl_d6_done_body">«Dəyişəcəyəm» sözünü həqiqətən fərqli edə biləcəyin bir şeyə çevirdin.</string>
+    <string name="cl_d7_title">İlk reallıq yoxlaman</string>
+    <string name="cl_d7_q1">Məhz bu münasibəti hələ də geri istəyirsən?</string>
+    <string name="cl_d7_q2">Fikrini dəyişməyə çalışmadan «yox» cavabını qəbul edə bilərdin?</string>
+    <string name="cl_d7_insight">Məsafə kimisə darıxdırmaq üçün hiylə deyil.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Təmassızlıq emosional sisteminə sakitləşmək üçün vaxt verir ki, münasibəti daha aydın görə biləsən.</item>
+        <item>Məqsəd bu deyil: «Onu necə geri qaytarım?»</item>
+        <item>Məqsəd budur: «Növbəti qərarımı panikasız verə bilərəmmi?»</item>
+    </string-array>
+    <string name="cl_d7_done">7-ci gün tamamlandı</string>
+    <string name="cl_d7_done_body">Bir həftə keçdi — ümid etdiyini yox, əslində nəyin dəyişdiyini görürsən.</string>
+    <string name="cl_d8_title">Qarşılıqlılığı axtar</string>
+    <string name="cl_d8_q1">Ayrılıqdan sonra o…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Mənə birinci yazdı</item>
+        <item>Həyatımı soruşdu</item>
+        <item>Söhbəti davam etdirdi</item>
+        <item>Görüşmək təklif etdi</item>
+        <item>İsti cavab verdi</item>
+        <item>Qısa cavab verdi</item>
+        <item>Məni görməzdən gəldi</item>
+        <item>Yazmamağımı xahiş etdi</item>
+    </string-array>
+    <string name="cl_d8_insight">Ümid bir hissdir. Qarşılıqlılıq davranışdır.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Bu, xüsusilə qeyri-müəyyən bir münasibətdən sonra vacibdir: orada qeyri-müəyyənliyin özü bağlılığı qeyri-adi güclü hiss etdirə bilir.</item>
+        <item>«Gizlicə hələ də məni sevirmi?» soruşmaq əvəzinə\nbuna bax: Kim başlayır? Kim sual verir? Kim plan qurur? Əlaqəni kim diri saxlayır?</item>
+        <item>Qarşılıqlı maraq gec-tez davranışda görünür.</item>
+    </string-array>
+    <string name="cl_d8_done">8-ci gün tamamlandı</string>
+    <string name="cl_d8_done_body">Cavabı ümidlə uydurmaq əvəzinə davranışı oxumağı öyrənirsən.</string>
+    <string name="cl_d9_title">Niyyətlərini yoxla</string>
+    <string name="cl_d9_q1">Niyə əlaqə saxlamaq istəyirsən?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Yenidən yaxınlaşmaq istəyirəm</item>
+        <item>Üzr istəmək istəyirəm</item>
+        <item>Bu işə nöqtə qoymalıyam</item>
+        <item>Məni darıxıb-darıxmadığını bilmək istəyirəm</item>
+        <item>Bir şans da istəyirəm</item>
+        <item>O mənə birinci yazdı</item>
+    </string-array>
+    <string name="cl_d9_q2">Mesajını oxuyandan sonra nə hiss etməsini istəyirsən?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Cavab verməkdə rahat</item>
+        <item>Maraqlı</item>
+        <item>Sevilən</item>
+        <item>Günahkar</item>
+        <item>Məni itirməkdən qorxan</item>
+        <item>Anlaşılan</item>
+    </string-array>
+    <string name="cl_d9_q3">Oxuyub heç vaxt cavab verməsə, bununla barışardın?</string>
+    <string name="cl_d9_insight">Mesaj sakit görünüb yenə də təzyiq daşıya bilər.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Təzyiq günah hissi, emosional sövdələşmə və ya hisslərinə görə qarşı tərəfi məsul tutmaq vasitəsilə görünə bilər.</item>
+        <item>Təhlükəsiz yaxınlaşma cəhdi bir ehtimala yer saxlayır: o, yenidən yaxınlaşmamağı seçə bilər.</item>
+    </string-array>
+    <string name="cl_d9_done">9-cu gün tamamlandı</string>
+    <string name="cl_d9_done_body">Niyyətlərini indi yoxlamaq sonra göndərdiyin üçün daha az peşmanlıq deməkdir.</string>
+    <string name="cl_d10_title">Sükutdan sağ çıx</string>
+    <string name="cl_d10_timer">90 saniyə heç nə etmə.</string>
+    <string name="cl_d10_timer_sub">Narahatlığı düzəltməyə çalışmadan sadəcə orada olmağa burax.</string>
+    <string name="cl_d10_q1">Narahatlığı ən çox harada hiss edirsən?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Sinə</item>
+        <item>Mədə</item>
+        <item>Boğaz</item>
+        <item>Hər yerdə</item>
+        <item>Əmin deyiləm</item>
+    </string-array>
+    <string name="cl_d10_q2">Yazmadan bu istəyi keçirməkdə sənə nə kömək edə bilər?</string>
+    <string name="cl_d10_q2_sub">Həqiqətən edəcəyini seç.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Telefonu kənara qoymaq</item>
+        <item>Gəzintiyə çıxmaq</item>
+        <item>Musiqi dinləmək</item>
+        <item>Əvəzində dosta yazmaq</item>
+        <item>Göndərilməyən mesajlara yazmaq</item>
+        <item>SOS-dan istifadə etmək</item>
+        <item>Duş qəbul etmək</item>
+        <item>Bir də baxmadan yatmaq</item>
+    </string-array>
+    <string name="cl_d10_insight">Sükut məlumat boşluğu yaradır. Beynin isə məlumat boşluqlarına dözmür.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Emosional olaraq vacib biri cavab vermədikdə, qeyri-müəyyənlik təkrar düşüncələri işə sala bilər — dəfələrlə yoxlamaq, təhlil etmək, izahlar uydurmaq.</item>
+        <item>Bir cavab da almağa çalışmaq o narahatlığı müvəqqəti sakitləşdirə bilər.</item>
+        <item>Bilməməyə dözməyi öyrənmək nəzarəti sənə qaytarır.</item>
+    </string-array>
+    <string name="cl_d10_done">10-cu gün tamamlandı</string>
+    <string name="cl_d10_done_body">Yaxşı hiss etmək üçün başqa cavaba ehtiyac duymadan sükutdan keçdin.</string>
+    <string name="cl_d11_title">Hazırsan?</string>
+    <string name="cl_d11_q1">Səndən yazmamağı xahiş edib?</string>
+    <string name="cl_d11_q2">Bloklanmısan?</string>
+    <string name="cl_d11_q3">Cavabsızlığı qəbul edə bilərdin?</string>
+    <string name="cl_d11_q4">Birbaşa «yox» cavabını qəbul edə bilərdin?</string>
+    <string name="cl_d11_q5">Bir mesajdan sonra dayana bilərdin?</string>
+    <string name="cl_d11_q6">Yaxınlıq üçün yazırsan — yoxsa narahatlığını kəsmək üçün?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Yaxınlıq üçün</item>
+        <item>Əsasən özümü yaxşı hiss etmək üçün</item>
+        <item>Əmin deyiləm</item>
+    </string-array>
+    <string name="cl_d11_insight">Əlaqə saxlamağa hazır olmaq qorxmamaq demək deyil.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Bu o deməkdir ki, yaxşı hiss etmək üçün konkret cavaba ehtiyac duymadan əlaqə saxlaya bilirsən.</item>
+        <item>Yenidən yaxınlaşma bunu sərbəst seçə bilən iki adam tələb edir.</item>
+    </string-array>
+    <string name="cl_d11_done">11-ci gün tamamlandı</string>
+    <string name="cl_d11_done_body">İndi dürüstcəsinə bilirsən: əlaqə saxlamağa hazırsan, ya yox.</string>
+    <string name="cl_d12_title">Bir mesaj. Vəssalam.</string>
+    <string name="cl_d12_sub">Yalnız 1–11-ci günlər hələ də bəli deyirsə</string>
+    <string name="cl_d12_done">12-ci gün tamamlandı</string>
+    <string name="cl_d12_done_body">Bu gün hansı yolla getsə də, sənin payın bitdi.</string>
+    <string name="cl_d13_title">Cavabın arxasınca qaçma</string>
+    <string name="cl_d13_q1">Nə oldu?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>İsti cavab verdi</item>
+        <item>Neytral cavab verdi</item>
+        <item>Soyuq cavab verdi</item>
+        <item>Təmas istəmədiyini dedi</item>
+        <item>Cavab verməyib</item>
+    </string-array>
+    <string name="cl_d13_insight">Beynin işarələri cavaba çevirmək istəyəcək.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Ayrılıqdan sonra — xüsusən qeyri-müəyyən bir münasibətdən sonra — kiçik siqnallar olduğundan qat-qat böyük görünə bilər.</item>
+        <item>Niyə bu qədər gec cavab verdi? Niyə o emojini işlətdi? Niyə məndən heç nə soruşmadı?</item>
+        <item>Bu, beyninin qeyri-müəyyənliyi həll etmək cəhdidir. İşarələri yox, təkrarlanan davranışı axtar.</item>
+    </string-array>
+    <string name="cl_d13_done">13-cü gün tamamlandı</string>
+    <string name="cl_d13_done_body">Daha aydın cavabın arxasınca qaçmaq əvəzinə vəziyyəti oxudun.</string>
+    <string name="cl_d14_title">Bundan sonra nə olacağını seç</string>
+    <string name="clr_d3_fear_title">İtirmə qorxusu</string>
+    <string name="clr_d3_fear_p1">Səni geri çəkən şey onun kim olduğuna olan sevgidən çox, buraxmağın nə demək olacağından qorxuya oxşayır — tək qalmaq, yenidən başlamaq və ya təsəvvür etdiyin gələcəyi itirmək.</string>
+    <string name="clr_d3_love_title">Emosional bağlılıq</string>
+    <string name="clr_d3_love_p1">Bunu geri istəməyində əsl sevgi və əsl bağ var — amma bağlılıq çox vaxt məhz təhlükə altında olanda güclənir, ona görə təkcə bağın deyil, münasibətin özünün də işləyib-işləmədiyini yoxlamağa dəyər.</string>
+    <string name="clr_d3_mixed_title">Sevgi və qorxu qarışıb</string>
+    <string name="clr_d3_mixed_p1">Hazırda ikisi də təxminən eyni güclə çəkir — ona olan əsl sevgi və onu itirməyin nə demək olacağından qorxu. Növbəti bir neçə gün məhz bu ikisini ayırmaq üçündür.</string>
+    <string name="clr_d5_clear_title">Onun sərhədi aydındır.</string>
+    <string name="clr_d5_clear_p1">Yenidən yazmaq yaxınlıq yaratmazdı. İndi hörmətli addım ona məsafə verməkdir.</string>
+    <string name="clr_d5_open_title">Açıq-aydın təmas qadağası yoxdur.</string>
+    <string name="clr_d5_open_p1">Bu o demək deyil ki, indi yazmalısan. Təmasın hər ikiniz üçün sağlam olub-olmayacağını düşünməyə hələ vaxtın var.</string>
+    <string name="clr_d8_strong_title">Güclü qarşılıqlılıq əlamətləri</string>
+    <string name="clr_d8_strong_p1">O, təkcə sözdə deyil, davranışda da görünür — özü başlayır, soruşur, söhbətə qoşulur.</string>
+    <string name="clr_d8_low_title">Hazırda qarşılıqlılıq azdır</string>
+    <string name="clr_d8_low_p1">İndi gördüyün şey qarşılıqlı marağa oxşamır — bu məlumatdır, sənin haqqında hökm deyil.</string>
+    <string name="clr_d8_mixed_title">Qarışıq siqnallar</string>
+    <string name="clr_d8_mixed_p1">Müəyyən maraq var, amma aydın qarşılıqlılıq kimi oxunacaq qədər ardıcıl deyil.</string>
+    <string name="clr_d9_pressure_title">Deyəsən, mesajın onun qərarını dəyişəcəyinə ümid edirsən.</string>
+    <string name="clr_d9_pressure_p1">Bir şey yazmazdan əvvəl bunu görmək vacibdir — kiminsə fikrini dəyişmək üçün yazılan mesaj ona nadir hallarda təhlükəsiz görünür.</string>
+    <string name="clr_d9_connection_title">Sən yaxınlıq axtarırsan.</string>
+    <string name="clr_d9_connection_p1">Bu, əlaqə saxlamaq üçün əksər hallardan daha sağlam bir yerdir.</string>
+    <string name="clr_d9_reassurance_title">Deyəsən, hələ də təsəlli axtarırsan.</string>
+    <string name="clr_d9_reassurance_p1">Ayrılıqdan sonra bu normaldır — sadəcə indi həqiqətən nəyə ehtiyacın olduğu barədə özünə qarşı dürüst ol.</string>
+    <string name="clr_d11_ready_title">Bir hörmətli cəhd üçün hazır ola bilərsən.</string>
+    <string name="clr_d11_ready_p1">Hazır olmaq qorxmamaq demək deyil — yaxşı hiss etmək üçün konkret cavaba ehtiyac duymadan yaza bilmək deməkdir.</string>
+    <string name="clr_d11_notready_title">Hələ əlaqə saxlamağa hazır deyilsən.</string>
+    <string name="clr_d11_notready_boundary">Məsafə istəyib və ya bloklanmısan — bu aydın siqnaldır, ətrafından dolanılacaq şey deyil.</string>
+    <string name="clr_d11_notready_silence">Sükut hələ də düzəltməli olduğun bir şey kimi hiss olunur.</string>
+    <string name="clr_d12_hold_title">Göndərməmək də bir seçimdir</string>
+    <string name="clr_d12_hold_boundary">Hazırda təmasın arzuolunmaz olduğuna dair aydın siqnal var. Mesaj göndərmək yaxınlaşma olmazdı — artıq qoyduğu sərhədi pozmaq olardı.</string>
+    <string name="clr_d12_hold_notready">Gələ biləcək hər hansı cavaba hələ tam hazır deyilsən. Bu hazırlıq gəlməmiş göndərilən mesaj adətən daha çox aydınlıq yox, daha çox narahatlıq yaradır.</string>
+    <string name="clr_d12_hold_p2">Doğru anı gözləmək qaçmaq deyil. Öz narahatlığını yüngülləşdirmək üçün göndərilən mesaj qarşı tərəfə nadir hallarda sakit görünür.</string>
+    <string name="clr_d12_send_title">Bir mesaj. Vəssalam.</string>
+    <string name="clr_d12_send_p1">Bir mesaj göndər. Dərhal ardınca zəng etmə. Başqa izahat göndərmə. Niyə cavab vermədiyini soruşma. Qərar vermək üçün ona yer ver.</string>
+    <string name="clr_d12_msg_apology">Salam, [Ad]. Baş verənlər haqqında düşündüm və səni incitdiyimi anlayıram. Cavab gözləmirəm və sənə təzyiq etmək istəmirəm. Sadəcə səmimi üzr istəmək və öz payıma görə məsuliyyəti qəbul etmək istədim.</string>
+    <string name="clr_d12_msg_they_first">Salam. Yazdığın üçün sağ ol. Səndən xəbər almaq xoşdur. Mən də düşünməyə vaxt tapdım və təzyiqsiz, tələsmədən sakit danışmağa açığam.</string>
+    <string name="clr_d12_msg_default">Salam, [Ad]. Baş verənlər və bundakı öz payım haqqında düşünməyə vaxt ayırdım. Sənə təzyiq etmək və ya fikrini dəyişmək istəmirəm. Nə vaxtsa danışmağa açıq olsan, mən də açığam. Olmasa, bunu başa düşürəm və hörmətlə qarşılayıram.</string>
+    <string name="clr_d12_send_p3">Mesajı göndərmək bundan sonra olacaqlara nəzarəti əldən vermək deməkdir. Sənin payın mesaj gedəndə bitir.</string>
+    <string name="clr_d13_warm_title">O, əlaqəyə cavab verir.</string>
+    <string name="clr_d13_warm_p1">Dərhal münasibəti müzakirə etməyə tələsmə.</string>
+    <string name="clr_d13_neutral_title">Cavab verdi, amma niyyətləri hələ aydın deyil.</string>
+    <string name="clr_d13_neutral_p1">Daha çox yaxınlıq yaratmağa çalışmaq əvəzinə onun tempinə uyğunlaş.</string>
+    <string name="clr_d13_cold_title">Cavabı daha çox məsafəyə ehtiyacı olduğunu göstərir.</string>
+    <string name="clr_d13_cold_p1">Soyuq cavabı isti cavaba çevirməyə çalışma.</string>
+    <string name="clr_d13_no_title">Sənə aydın cavab verib.</string>
+    <string name="clr_d13_no_p1">Növbəti addım ona hörmət etməkdir.</string>
+    <string name="clr_d13_silence_title">Sükut da məlumatdır.</string>
+    <string name="clr_d13_silence_p1">Aydınlıq qoparmaq üçün bir mesaj da göndərmə.</string>
+    <string name="clr_d14_warm_title">Tələsmədən get</string>
+    <string name="clr_d14_warm_p1">Qarşılıqlı maraq əlamətləri var. Köhnə münasibətə tələsik qayıtma. Qoy daha sağlam bir şeyin böyüyə biləcəyini hər ikiniz hərəkətlərlə göstərsin.</string>
+    <string name="clr_d14_warm_cta">Ehtiyatla davam et</string>
+    <string name="clr_d14_neutral_title">Qoy aydınlığı onun hərəkətləri gətirsin</string>
+    <string name="clr_d14_neutral_p1">Əlaqə hələ qeyri-müəyyəndir. Onun tempinə uyğunlaş və münasibət söhbətini dərhal zorlama.</string>
+    <string name="clr_d14_neutral_cta">Vaxt ver</string>
+    <string name="clr_d14_cold_title">Məsafə yarat</string>
+    <string name="clr_d14_cold_p1">Cavabı sənə deyir ki, hazırda yaxınlaşmağa doğru getmir. Onu inandırmağa ehtiyac yoxdur.</string>
+    <string name="clr_d14_cold_cta">Geri çəkil</string>
+    <string name="clr_d14_no_title">Cavaba hörmət et</string>
+    <string name="clr_d14_no_p1">Ümid etdiyin cavab olmasa da, aydınlıq aldın. Bir daha özün yazma.</string>
+    <string name="clr_d14_no_cta">İrəli get</string>
+    <string name="clr_d14_silence_title">2-ci mesajı göndərmə</string>
+    <string name="clr_d14_silence_p1">Cavabsızlıq da məlumatdır. Başqa cavab qoparmağa çalışmaq əvəzinə 10-cu gündə qurduğun plana qayıt.</string>
+    <string name="clr_d14_silence_cta">Planımdan istifadə et</string>
+    <string-array name="je_triggers">
+        <item>Onu gördüm</item>
+        <item>Mənə yazdı</item>
+        <item>Tənhalıq hiss etdim</item>
+        <item>Profilinə baxdım</item>
+        <item>Başqa bir şey</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Tənha</item>
+        <item>Narahat</item>
+        <item>Kədərli</item>
+        <item>Hirsli</item>
+        <item>Ümidli</item>
+        <item>Qəlbisınıq</item>
+    </string-array>
+    <string name="je_situation_placeholder">Gecəyarısı onlayn olduğunu gördüm…</string>
+    <string name="je_thought_placeholder">Yeni biriylə danışır.</string>
+    <string name="safety_detail_us_988">988-ə zəng et və ya yaz · 24/7 · ingilis və ispan dillərində</string>
+    <string name="safety_detail_us_ctl">741741 nömrəsinə HOME yaz · təlim keçmiş məsləhətçi cavab verir</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 88788 nömrəsinə START yaz · onun yanında özünü təhlükəsiz hiss etmirsənsə</string>
+    <string name="safety_detail_ca_988">988-ə zəng et və ya yaz · 24/7 · ingilis və fransız dillərində</string>
+    <string name="safety_detail_gb_samaritans">116 123-ə zəng et · pulsuz, 24/7</string>
+    <string name="safety_detail_gb_shout">85258 nömrəsinə SHOUT yaz · pulsuz, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · pulsuz, 24/7</string>
+    <string name="safety_detail_ie_samaritans">116 123-ə zəng et · pulsuz, 24/7</string>
+    <string name="safety_detail_ie_text">50808 nömrəsinə HELLO yaz · pulsuz, 24/7</string>
+    <string name="safety_detail_au_lifeline">13 11 14-ə zəng et · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · məişət, ailə və cinsi zorakılıq</string>
+    <string name="safety_detail_nz_1737">1737-yə zəng et və ya yaz · pulsuz, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · pulsuz, 24/7</string>
+    <string name="md_coach">Məşqçi</string>
+    <string name="md_coach_body">Məşqçinin yaddaşı yalnız yuxarıda sadalananlardan ibarətdir. Heç nə satılmır. Cavabları bizim süni intellekt təminatçılarımız yazır və onlar sənin sözlərini öz modellərini öyrətmək üçün istifadə etmir.</string>
+    <string name="md_how_ai_works">Süni intellekt necə işləyir ›</string>
+    <string name="md_actions">Əməliyyatlar</string>
+    <string name="md_export">Hamısını ixrac et</string>
+    <string name="md_export_sub">Oxunaqlı fayl, bir neçə dəqiqəyə e-poçtuna</string>
+    <string name="md_delete_all">Bütün məlumatlarımı sil</string>
+    <string name="md_delete_all_sub">Hesab da daxil. İki dəfə soruşur. Geri qaytarıla bilməz.</string>
+    <string name="md_privacy">Məxfilik siyasəti · %1$s tarixində yeniləndi</string>
+    <string name="md_read">Oxu ›</string>
+    <string name="safety_quick_exit">Sürətli çıxış</string>
+    <string name="safety_h1">Bu axşam bunu tək daşımağa məcbur deyilsən.</string>
+    <string name="safety_lede">Lovence özünə kömək vasitəsidir, terapiya deyil. Bu insanlar realdır, pulsuzdur və ayıqdır.</string>
+    <string name="safety_right_now">Elə indi · %1$s</string>
+    <string name="safety_text">Yaz</string>
+    <string name="safety_call">Zəng et</string>
+    <string name="safety_danger">Birbaşa təhlükədəsənsə, %1$s nömrəsinə zəng et.</string>
+    <string name="safety_danger_local">Birbaşa təhlükədəsənsə, yerli təcili yardım nömrəsinə zəng et.</string>
+    <string name="safety_right_now_anywhere">Elə indi</string>
+    <string name="safety_directory">Kömək xətti tap</string>
+    <string name="safety_directory_sub">Pulsuz, məxfi xətlərin dünya kataloqu · findahelpline.com</string>
+    <string name="safety_open">Aç</string>
+    <string name="safety_choose_country">Ölkə seç</string>
+    <string name="safety_other_country">Başqa yerdə</string>
+    <string name="safety_friend_draft">Salam — bu axşam çətin keçir. Bacardığın vaxt mənə zəng edə və ya yaza bilərsən?</string>
+    <string name="safety_change_country">Burada deyilsən? Ölkəni dəyiş ›</string>
+    <string name="safety_someone">Səni tanıyan biri</string>
+    <string name="safety_text_friend">Rəfiqənə yaz</string>
+    <string name="safety_text_friend_sub">Bir səmimi sətir hazırlayarıq — onu sən göndərərsən, ya da yox</string>
+    <string name="safety_therapist">Terapevt tap</string>
+    <string name="safety_therapist_sub">Kataloqlar, çevik qiymət variantları</string>
+    <string name="safety_breathe">Bir dəqiqə mənimlə nəfəs al</string>
+    <string name="journal_h1">Fikirlərinə yer aç.</string>
+    <string name="journal_lede">Vəziyyət → fikir → hiss → yenidən ifadə. Təxminən üç dəqiqə, və yadda saxlayır.</string>
+    <string name="journal_lede_empty">Vəziyyət → fikir → hiss → yenidən ifadə. Təxminən üç dəqiqə.</string>
+    <string name="journal_whats_on_mind">İndi ağlında nə var?</string>
+    <string name="journal_new_entry">Yeni qeyd</string>
+    <string name="journal_coach_note">Məşqçi bunu əvvəl yazdıqlarınla əlaqələndirəcək — heç nə hesabından çıxmır.</string>
+    <string name="journal_this_week">Bu həftə</string>
+    <string name="journal_n_entries">Qeyd: %1$d</string>
+    <string name="journal_entries">Qeydlər</string>
+    <string name="journal_all_n">Hamısı %1$d ›</string>
+    <string name="journal_thought_label">Fikir:</string>
+    <string name="journal_reframe_label">Yenidən ifadə:</string>
+    <string name="journal_empty_h">Hələ burada heç nə yoxdur — məsələ də elə budur.</string>
+    <string name="journal_empty_sub">İlk qeyd adətən axşamın ən ucadan səslənən fikri olur. Nümunələr üç-dörd qeyddən sonra görünür.</string>
+    <string name="journal_private_lead">Standart olaraq məxfidir.</string>
+    <string name="journal_private_body">Qeydlər hesabında qalır; məşqçi onları yalnız əks etdirmək üçün oxuyur. İstənilən vaxt Mənim məlumatlarım bölməsində istədiyini sil.</string>
+    <string name="journal_write_first">İlkini yaz</string>
+    <string name="journal_not_now_breathe">İndi yox — sadəcə nəfəs al</string>
+    <string name="je_step1">1 · Vəziyyət</string>
+    <string name="je_step2">2 · Fikir</string>
+    <string name="je_step3">3 · Hiss</string>
+    <string name="je_step4">4 · Yenidən ifadə</string>
+    <string name="je_step5">5 · Düşüncə</string>
+    <string name="je_saved">Saxlanıldı</string>
+    <string name="je_t1">Nə oldu?</string>
+    <string name="je_t2">Ağlından nə keçdi?</string>
+    <string name="je_t3">Hissi necə idi?</string>
+    <string name="je_t4">Gəl o fikrə yenidən baxaq.</string>
+    <string name="je_t5">Fərq etməmiş ola biləcəyin bir şey.</string>
+    <string name="je_t6">Saxlanıldı.</string>
+    <string name="je_s1">Bir sətir kifayətdir.</string>
+    <string name="je_s2">İlk fikir, redaktəsiz. Ədalətli olmasına ehtiyac yoxdur.</string>
+    <string name="je_s3">Uyğun olanı seç. Gücünü sürüşdürücü ilə tənzimlə.</string>
+    <string name="je_s4">Məşqçi nümunəni adlandırır. Sən daha doğru variantı yazırsan.</string>
+    <string name="je_s6">Qeyd 24. İstənilən vaxt Qeydlər bölməsində tapa bilərsən.</string>
+    <string name="je_or_your_words">Və ya öz sözlərinlə</string>
+    <string name="je_consent_lead">Hesabında qalır.</string>
+    <string name="je_consent_body">Məşqçi bunu əks etdirmək üçün oxuyur — heç kimlə bölüşülmür və hər qeydi Mənim məlumatlarım bölməsində silə bilərsən.</string>
+    <string name="je_raw_hint">Xam variant nəzakətli variantdan çox kömək edir.</string>
+    <string name="je_how_strong">Nə qədər güclü, elə indi</string>
+    <string name="je_barely">çətinliklə</string>
+    <string name="je_n_of_10">10-dan %1$d</string>
+    <string name="je_all_of_me">bütün varlığımla</string>
+    <string name="je_truer_version">Daha doğru, daha mehriban variant</string>
+    <string name="je_starter_hint">%1$s tarixindəki öz yenidən ifadəndən bir başlanğıc. Sərbəst redaktə et.</string>
+    <string name="je_feeling_now">İndiki hiss: %1$s · 10-dan %2$d (%3$d idi)</string>
+    <string name="je_scope">Özünə kömək, terapiya deyil. Əgər bu axşam bundan ağırdırsa — bir insanla danış.</string>
+    <string name="je_breathe_minute">Bir dəqiqə nəfəs al</string>
+    <string name="je_breathe_minute_sub">Telefonu kənara qoymadan əvvəl</string>
+    <string name="je_log_urge">Saxlanılan həvəs kimi qeyd et</string>
+    <string name="je_log_urge_sub">Sənin xeyrinə sayılır, heç vaxt əleyhinə yox</string>
+    <string name="je_save_reframe">Yenidən ifadəni saxla</string>
+    <string name="je_keep_entry">Bu qeydi saxla</string>
+    <string name="je_back_to_journal">Gündəliyə qayıt</string>
+    <string name="je_skip_step">Bu addımı ötür</string>
+    <string name="pt_seg_week">Bu həftə</string>
+    <string name="pt_seg_month">Ay</string>
+    <string name="pt_seg_since">%1$s tarixindən</string>
+    <string name="pt_h1">%1$s, sadə sözlərlə.</string>
+    <string name="pt_lede">Bu cihazda sənin qeydiyyatlarından, gündəliyindən, SOS və Təmassız jurnalından toplanıb. Burada heç nə qiymət deyil.</string>
+    <string name="pt_lead_up">Göründüyündən daha sakit bir dövr.</string>
+    <string name="pt_lead_down">Daha ağır bir dövr — və sən yenə də gəlməyə davam etdin.</string>
+    <string name="pt_lead_even">Kifayət qədər sabit qalırsan.</string>
+    <string name="pt_lead_unknown">Nümunələrinə ilk nəzər.</string>
+    <string name="pt_lead_empty">Hələ oxumaq üçün çox şey yoxdur.</string>
+    <string name="pt_story_sos_one">Bir SOS anı və sən ona tab gətirdin.</string>
+    <string name="pt_story_sos">SOS anları: %1$d, hər birinə tab gətirdin.</string>
+    <string name="pt_story_sos_late">SOS anları: %1$d, əksəriyyəti saat 22-dən sonra — və hər birinə tab gətirdin.</string>
+    <string name="pt_story_letter_one">Bir məktub yazılıb və saxlanılıb, göndərilməyib.</string>
+    <string name="pt_story_letters">Yazılıb saxlanılan, göndərilməyən məktublar: %1$d.</string>
+    <string name="pt_story_mood_up">Əhval sona doğru yüksəldi.</string>
+    <string name="pt_story_mood_down">Əhval sona doğru düşdü.</string>
+    <string name="pt_story_mood_even">Əhval kifayət qədər sabit qaldı.</string>
+    <string name="pt_story_thought">%1$s %2$d dəfə geri qayıtdı.</string>
+    <string name="pt_story_eased">Hər dəfə yenidən ifadədən sonra yüngülləşdi.</string>
+    <string name="pt_story_empty">Ana səhifədə qeydiyyatdan keç və ya gündəliyə qeyd yaz, bu da sənin öz sözlərin və rəqəmlərinlə dolacaq.</string>
+    <string name="pt_when_it_hits">Nə vaxt vurur</string>
+    <string name="pt_sos_journal_by_hour">SOS + gündəlik, saatlar üzrə</string>
+    <string name="pt_quiet_legend">Sakit saatlar %1$s–%2$s</string>
+    <string name="pt_peak">Anların əksəriyyəti %1$s aralığına düşür.</string>
+    <string name="pt_when_few">İndiyədək yalnız bir neçə an — daha çox olduqca şəkil aydınlaşır.</string>
+    <string name="pt_how_heart_felt">Ürəyin necə hiss etdi</string>
+    <string name="pt_checkins">%2$d gündən %1$d</string>
+    <string name="pt_mood_empty">Bu dövrdə hələ qeydiyyat yoxdur.</string>
+    <string name="pt_thoughts_back">Geri qayıdan fikirlər</string>
+    <string name="pt_journal_link">Gündəlik ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">hər dəfə yüngülləşdi</string>
+    <string name="pt_space_kept">Qorunan məkan</string>
+    <string name="pt_nocontact_link">Təmassız ›</string>
+    <string name="pt_contact_free">təmassız</string>
+    <string name="pt_urges_held">saxlanılan həvəs</string>
+    <string name="pt_letters_kept">saxlanılan, göndərilməyən məktub</string>
+    <string name="pt_one_thing">Növbəti dəfə sınamaq üçün bir şey</string>
+    <string name="pt_try_breathe">Anların əksəriyyəti təxminən %1$s ətrafında olur. Saat %2$s-də bir dəqiqə nəfəs almağı sına — zirvədən əvvəl, onun ortasında yox.</string>
+    <string name="pt_try_journal">Növbəti dəfə %1$s ortaya çıxanda, cavab verməzdən əvvəl onu yaz.</string>
+    <string name="pt_try_checkin">Ana səhifədə gündə bir dəfə qeydiyyatdan keç. Hesabat qeyd etdiyin hər günlə daha dəqiq olur.</string>
+    <string name="pt_breathe_now">İndi nəfəs al</string>
+    <string name="pt_new_entry">Yeni qeyd</string>
+    <string name="pt_check_in">Qeydiyyatdan keç</string>
+    <string name="pt_not_now">İndi yox</string>
+    <string name="pt_keep_week">Yaxşı, başqa vaxta qalsın.</string>
+    <string name="pt_undo">Geri al</string>
+    <string name="pt_closing">%2$d gündən %1$d gün qeydiyyatdan keçdin. Bu buradakı hər hansı rəqəmdən daha çox şey ifadə edir.</string>
+    <string name="pt_closing_hard">%2$d gündən %1$d gün, çətin günlər də daxil, qeydiyyatdan keçdin. Bu buradakı hər hansı rəqəmdən daha çox şey ifadə edir.</string>
+    <string name="pt_closing_none">Buna baxmağa qayıtmağın da əhəmiyyətlidir.</string>
+    <string name="pt_signature">— məşqçin</string>
+    <string name="pt_scope">Plus-un bir hissəsi · özünə kömək, terapiya deyil.</string>
+    <string name="cs_title">Başlamazdan əvvəl</string>
+    <string name="cs_eyebrow">Aydınlıq planı · 14 gün</string>
+    <string name="cs_h1">Əvvəlcə bir səmimi dəqiqə.</string>
+    <string name="cs_lede">Yenidən qovuşmaq barədə düşünmək olar. Amma bəzi münasibətləri yenidən nəzərdən keçirmək olmaz, və biz belə bir münasibət ətrafında plan qurmaqdansa, indi soruşmağı üstün tuturuq.</string>
+    <string name="cs_question">O münasibətdə bunlardan hər hansı biri baş verdi — hətta bir dəfə olsun?</string>
+    <string name="cs_i1">Məni vurdu, təpiklədi, itələdi və ya fiziki olaraq zədələdi</string>
+    <string name="cs_i2">Məni cinsi əlaqəyə təzyiq etdi və ya məcbur etdi</string>
+    <string name="cs_i3">Məni tez-tez təhqir etdi, alçaltdı və ya aşağıladı</string>
+    <string name="cs_i4">Ondan və ya edəcəklərindən qorxurdum</string>
+    <string name="cs_i5">Pulumu, telefonumu və ya kimlərlə görüşdüyümü nəzarətdə saxlayırdı</string>
+    <string name="cs_i6">Mənə, özünə və ya əziz bildiyim birinə zərər verməklə hədələdi</string>
+    <string name="cs_unsure">Əmin deyiləm</string>
+    <string name="cs_none">Bunların heç biri</string>
+    <string name="cs_warn_h">Onda bu plan doğru alət deyil.</string>
+    <string name="cs_warn_unsure">Əmin deyilsənsə, əvvəlcə bu barədə danış.</string>
+    <string name="cs_warn_body">Təsvir etdiyin zorakılıqdır, və geri qayıtmaq barədə aydınlıqla bir tətbiq kömək etməməlidir. Bunu yaxşı bilən insanlar edə bilər — pulsuz, bu axşam və səni mühakimə etmədən.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Elə indi təhlükədəsən? %3$s nömrəsinə zəng et.</string>
+    <string name="cs_warn_lines_anywhere">findahelpline.com saytında yaxınlığındakı pulsuz, məxfi xətti tap. Elə indi təhlükədəsən? Yerli təcili yardım nömrəsinə zəng et.</string>
+    <string name="cs_scope">Bu addımı ötürmək mümkün deyil və plan hər dəfə başlayanda bunu soruşuruq. Cavabın saxlanılmır.</string>
+    <string name="cs_continue">Suallara keç</string>
+    <string name="cs_answer_to_continue">Davam etmək üçün yuxarıda cavab ver</string>
+    <string name="cq_eyebrow">Aydınlıq · plandan əvvəl</string>
+    <string name="cq_free_placeholder">Məsələn: dava etmədən danışmaq, etibarı bərpa etmək, sərhədlərə hörmət etmək…</string>
+    <string name="cq_free_hint">Nəyin fərqli olmalı olduğunu düşün — nəyin baş verməsini arzuladığını yox.</string>
+    <string name="cq_see_result">Bunun nə dediyinə bax</string>
+    <string name="cr_what_you_told">Bizə nə dedin</string>
+    <string name="cr_your_focus">Sənin diqqət mərkəzin</string>
+    <string name="cr_possible_h">Araşdırmağa dəyər — yavaş-yavaş.</string>
+    <string name="cr_possible_lede">Baxmaq üçün səbəb, tələsmək üçün yox.</string>
+    <string name="cr_possible_focus">Hər ikinizin buna səbəb olanı həll etməyə hazır olub-olmaması — bir-birinizin hələ də darıxıb-darıxmamağınız yox.</string>
+    <string name="cr_notyet_h">Hələ yox. Əvvəlcə məsafə.</string>
+    <string name="cr_notyet_lede">Buradan yenidən qovuşmaq adətən daha çox aydınlıq yox, daha çox ağrı deməkdir.</string>
+    <string name="cr_notyet_focus">30 gün məkan, hər gecə bir kiçik tapşırıq. Sonra daha aydın başla qərar ver.</string>
+    <string name="cr_notyet_comfort">30 gündən sonra bunu yenidən keçə bilərsən. Cavablar fərqli görünə bilər.</string>
+    <string name="cr_boundary_h">O, məkan istədi. Bu bir cavabdır.</string>
+    <string name="cr_boundary_lede">Ona inanmaq ən mehriban addımdır — onun üçün də, sənin üçün də. Bu plan onun fikrini dəyişməyə kömək edə bilməz və buna cəhd də etməməlidir.</string>
+    <string name="cr_boundary_focus">Sənin üçün məkan, onun üçün strategiya yox. Hər gecə bir kiçik tapşırıq.</string>
+    <string name="cr_boundary_comfort">Onun üçün darıxmağın realdır. Bu hissədə kömək edə bilərik, bir gecə bir gecə.</string>
+    <string name="cr_scope_possible">Bu onun nə edəcəyinin proqnozu deyil. Özünə kömək, terapiya deyil.</string>
+    <string name="cr_scope_other">Elə indi qərar verməyə məcbur deyilsən. Özünə kömək, terapiya deyil.</string>
+    <string name="cr_build_plan">14 günlük aydınlıq planımı qur</string>
+    <string name="cr_sit_with_this">Əvvəlcə bunun oturmasına imkan ver</string>
+    <string name="cr_start_nocontact">Təmassızla başla</string>
+    <string name="cr_text_anyway">Hər halda ona yazmaq istəyirəm → SOS</string>
+    <string name="cp_h1">Həqiqətən nə istədiyini öyrən — yazmadan əvvəl.</string>
+    <string name="cp_lede">14 gün, gündə bir tapşırıq. Onu geri qaytarmaq planı deyil. Aydın başla qərar vermək planı. Hər iki cavab yaxşıdır.</string>
+    <string name="cp_how_it_works">Necə işləyir</string>
+    <string name="cp_day12_rule">12-ci gün = ən çox bir mesaj</string>
+    <string name="cp_the_14_days">Həmin 14 gün</string>
+    <string name="cp_scope">Hər gün Təmassız sayğacı ilə birlikdə gedir. Məqsədin „aydınlıq“ olduğu üçün göstərilir; məsafə alətləri SOS-də bir toxunuş uzaqlıqda qalır. Özünə kömək, terapiya deyil.</string>
+    <string name="cp_start_day1">1-ci günə başla</string>
+    <string name="cd_keep_for_day14">Bunu 14-cü günə saxla</string>
+    <string name="cd_tonight_want">Bu axşam ən çox nə istəyirsən?</string>
+    <string name="cd_one_line">Bir sətirdə. 14-cü gün onu yenidən oxuyacaqsan.</string>
+    <string name="cd_done_tonight">Bu axşamlıq hazırdır</string>
+    <string name="cd_sort_n">Xatirələri çeşidlə (%1$d)</string>
+    <string name="cd_n_left">%1$d qalıb</string>
+    <string name="cd_i_miss_this">Bunun üçün darıxıram</string>
+    <string name="cd_this_hurt">Bu ağrıtdı</string>
+    <string name="cd_what_you_sorted">Nəyi çeşidlədin</string>
+    <string name="cd_sorted_note">Kimin üçünsə darıxmaq avtomatik olaraq onun işlədiyi mənasına gəlmir.</string>
+    <string name="cd_what_i_miss">Nə üçün darıxıram</string>
+    <string name="cd_what_hurt">Nə ağrıtdı</string>
+    <string name="cd_sort_hint">Başlamaq üçün adi olanlar. Çeşidlənmiş birinə toxunub geri qaytara bilərsən.</string>
+    <string name="cd_keep_unsent">Göndərilməmiş saxla</string>
+    <string name="cd_release_hint">SOS-dəki göndərilməmiş məktublarınla saxlanılıb. Yalnız sən oxuya bilərsən.</string>
+    <string name="cd_never_sent_lead">Heç vaxt göndərilməyib, heç vaxt bölüşülməyib.</string>
+    <string name="cd_never_sent_body">İstənilən vaxt Mənim məlumatlarım bölməsində sil.</string>
+    <string name="cd_what_happened">Nə oldu</string>
+    <string name="cd_instead_of">Əvəzinə</string>
+    <string name="cd_next_time">Növbəti dəfə mən</string>
+    <string name="cd_keep_see_choices">Saxla · seçimlərimə bax</string>
+    <string name="cd_on_day1_you_wrote">1-ci gün sən yazmışdın</string>
+    <string name="cd_example_note">Nümunə — əsl 14-cü gündə burada sənin öz sətrin olur.</string>
+    <string name="cd_dear_day1">Əziz 1-ci gün mən,</string>
+    <string name="cd_start_anywhere">İstədiyin yerdən başla.</string>
+    <string name="cd_next_choose">Sonra seçəcəksən: bir sakit mesaj, daha çox məkan və ya nöqtə qoymaq — planın qeydləri yanında.</string>
+    <string name="explore_open_clarity">Aydınlıq planını aç (prototip) ›</string>
+    <string name="nocontact_start_h1">Özünə məkan ayır, dəstəklə.</string>
+    <string name="nocontact_start_lede">Məkanını qoruduğun günləri sayırıq — məcmu şəkildə. Büdrəmə qeyd olunur, cəzalandırılmır.</string>
+    <string name="nocontact_start_counter_sub">İlk təmassız günün bu axşam başlayır.</string>
+    <string name="nocontact_from_onboarding">giriş suallarından</string>
+    <string name="nocontact_profile_hint">Əvəzində həvəs kimi qeyd olunur</string>
+    <string name="nocontact_start_tonight">Bu axşam saymağa başla</string>
+    <string-array name="contact_rule_names">
+        <item>Mesajlar</item>
+        <item>Zənglər</item>
+        <item>Görüşlər</item>
+        <item>Onun paylaşımlarına reaksiya</item>
+        <item>Profilinə baxmaq</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>İlk addım</item>
+        <item>Bir həftə möhkəm</item>
+        <item>Sürət yığıram</item>
+        <item>Bir aylıq mərhələ</item>
+        <item>Emosional tarazlıq</item>
+        <item>Daxili böyümə</item>
+        <item>Yeni fəsil</item>
+        <item>Əvvəlkindən güclü</item>
+        <item>Tamamilə özümə qayıtdım</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">Son 30 gündən %1$d · özünə məkan ayır, dəstəklə</string>
+    <string name="milestone_recap_counts">Saxlanılan həvəs: %1$d, büdrəmə: %2$d — və sən qayıtmağa davam etdin. Əhəmiyyətli olan da budur.</string>
+    <string name="journal_week_quiet">İndiyədək sakit bir həftə. İlk qeyd adətən axşamın ən ucadan səslənən fikri olur.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="one">Bu həftə bu fikir bir dəfə gəldi — %2$s — və sən daha doğru variantını yazdın. Elə belə başlayır.</item>
+        <item quantity="other">Bu həftə eyni fikir %1$d dəfə gəldi — %2$s. Hər dəfə daha doğru variantını yazdın. O, səninki olur.</item>
+    </plurals>
+    <string name="je_nth_time">Bu həftə %1$d×</string>
+    <string name="je_distortion_explainer">„%1$s“ onun tərəfində nə baş verdiyi barədə bir təxmindir. Həqiqətən bildiyin bundan azdır — qalanını sən tamamladın.</string>
+    <string name="je_reflection_with_past">%2$s bu həftə %1$d dəfə ortaya çıxıb — və hər dəfə bir neçə sətirdə özünü bundan daşındırmısan. Sonuncu dəfə yazmışdın:</string>
+    <string name="je_reflection_close">Bu təsadüf deyil. Bu, formalaşan bir bacarıqdır.</string>
+    <string name="je_reflection_first">Burada ilk dəfə %1$s adlandırdın. Onu adlandırmaq işin böyük hissəsidir; növbəti dəfə yenidən ifadə daha tez gələcək.</string>
+    <string name="je_waiting_situation">Nə baş verdiyini seç və ya yaz</string>
+    <string name="je_waiting_thought">Davam etmək üçün fikri yaz</string>
+    <string name="md_export_sub_local">Saxlaya və ya istənilən yerə göndərə biləcəyin oxunaqlı mətn</string>
+    <string name="md_confirm1_title">Hər şey silinsin?</string>
+    <string name="md_confirm1_body">Gündəlik qeydi: %1$d, göndərilməmiş məktub: %2$d, səbəb: %3$d, Təmassız sayımın və parametrlərin. Bu geri qaytarıla bilməz.</string>
+    <string name="md_confirm1_cta">Bəli, hamısını sil</string>
+    <string name="md_confirm2_title">Son yoxlama.</string>
+    <string name="md_confirm2_body">Yalnız sənin oxuya bildiyin %2$d məktub da daxil olmaqla hər şey gedir. İstəsən, bu axşam yenidən başlaya bilərsən.</string>
+    <string name="md_confirm2_cta">Sil, əminəm</string>
+    <string name="md_keep_my_data">Məlumatlarımı saxla</string>
+    <string name="profile_patterns_none">Bu həftə hələ qeydiyyat yoxdur. Birincisi Ana səhifədədir — bir toxunuş.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="one">Bu həftə bir qeyd. Nümunələri məşqçi üç-dörddən sonra oxuyur.</item>
+        <item quantity="other">Bu həftə %1$d qeyd. Məşqçinin onlarda oxuduğu həftəlik hesabatla gəlir.</item>
+    </plurals>
+    <string name="programs_lede_empty">Bir proqram seç. Ana səhifə onun bu axşamkı tapşırığını göstərəcək; başlanğıc burada olur.</string>
+    <string name="programs_empty_sub">Heç bir proqram işləmir. Başlamaq üçün bir dənə tam kifayətdir.</string>
+    <string name="programs_for_stage">%1$s mərhələsi üçün</string>
+    <string name="programs_recommended">Tövsiyə olunur</string>
+    <string name="programs_day1_tonight">Bu axşam 1-ci gün.</string>
+    <string name="programs_start_30">30 günlük plana başla</string>
+    <string name="programs_next_step">Növbəti addım</string>
+    <string name="programs_next_prefix">Növbəti:</string>
+    <string name="programs_steps_done">%2$d addımdan %1$d</string>
+    <string name="programs_day_of">%2$d gündən %1$d-ci gün</string>
+    <string name="programs_ends">%1$s tarixində bitir</string>
+    <string name="programs_no_rush">Dayandırılıb · tələsmə</string>
+    <string name="programs_pause">Proqramı dayandır</string>
+    <string name="programs_done_skipped">%1$d edilib · %2$d ötürülüb</string>
+    <string name="pd_start_plain">Başla</string>
+    <string name="pd_done_tonight">Bu axşamlıq hazırdır</string>
+    <string name="pd_do_it_anyway">Hər halda et</string>
+    <string name="course_n_done">%2$d-dən %1$d edilib</string>
+    <string name="course_finished">Bitirildi · proqramlara qayıt</string>
+    <string name="cl_taken_line">Ən azı bir addımını açdığın hər kurs. Qaldığın yerdən davam et.</string>
+    <string name="cl_saved_line">Daha sakit bir axşam üçün saxlanıldı. Heç nə bitmir.</string>
+    <string name="cl_taken_empty_h">Hələ heç bir kurs başlamayıb.</string>
+    <string name="cl_taken_empty_line">Hər biri bir neçə dəqiqəlik qısa addımlardan ibarətdir. Başlamaq üçün biri bəs edir.</string>
+    <string name="cl_saved_empty_h">Hələ heç nə saxlanılmayıb.</string>
+    <string name="cl_saved_empty_line">Kursdakı əlfəcinə toxun ki, sonraya burada qalsın.</string>
+    <string name="cl_browse">Kurslara bax</string>
+    <string name="cl_finished">Tamamlandı</string>
+    <string name="cl_save">Sonraya saxla</string>
+    <string name="cl_unsave">Saxlanılanlardan çıxar</string>
+    <string name="si_nav">Giriş</string>
+    <string name="si_title">Lovence-i saytdan almısan?</string>
+    <string name="si_note">Bu ünvana altı rəqəmli kod göndəririk. Yalnız planını tapmaq üçün istifadə olunur.</string>
+    <string name="si_email_hint">E-poçt</string>
+    <string name="si_code_title">E-poçtuna bax.</string>
+    <string name="si_code_sub">%1$s ünvanına altı rəqəmli kod göndərdik</string>
+    <string name="si_code_hint">Məktub gəlməyib? Bir dəqiqə çəkə bilər — spama da bax.</string>
+    <string name="si_verify">Təsdiqlə</string>
+    <string name="si_resend">Kodu yenidən göndər</string>
+    <string name="si_resend_in">Yeni kod %1$d san sonra</string>
+    <string name="si_err_code">Kod uyğun gəlmir. Yenidən yoxla.</string>
+    <string name="si_err_attempts">Çox cəhd oldu. Yeni kod istə.</string>
+    <string name="si_err_network">Bağlantı kəsildi. Yoxla və yenidən cəhd et.</string>
+    <string name="si_found">Planın geri qayıtdı.</string>
+    <string name="si_found_line">E-poçt bu cihazda bağlandı.</string>
+    <string name="si_no_plan_h">Daxil oldun.</string>
+    <string name="si_no_plan_line">Bu e-poçta bağlı plan yoxdur. Lovence-də onsuz da hər şey pulsuzdur.</string>
+    <string name="home_no_programs">Heç bir proqram işləmir. Bütün proqramlar bölməsindən birini seç — biri bəsdir.</string>
+    <string name="home_paused_task">Dayandırılıb — istədiyin vaxt davam et.</string>
+    <string name="home_done_today">Bu gün edilib</string>
+    <string name="explore_no_programs">Hələ heç nə işləmir. Bütün proqramlar bölməsindən birini seç.</string>
+    <string name="ntf_channel_name">Gündəlik xatırlatma</string>
+    <string name="ntf_channel_desc">Ən çoxu gündə bir, heç vaxt sakit saatlarda.</string>
+    <string name="ntf_push_checkin_title">Bu gün ürəyin necədir?</string>
+    <string name="ntf_push_checkin_body">Bir toxunuş. İtiriləsi seriya yoxdur.</string>
+    <string name="ntf_push_task_title">Bu axşam · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="one">%1$d təmassız gün</item>
+        <item quantity="other">%1$d təmassız gün</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Məcmudur. Heç nə sıfırlanmadı.</string>
+    <string name="ntf_push_coach_title">Nümunələrdə həftən</string>
+    <string name="ntf_push_coach_body">Üç və ya daha çox qeydiyyat — məşqçinin sənə qısa qeydi var.</string>
+    <string name="legal_privacy">Məxfilik</string>
+    <string name="legal_terms">Şərtlər</string>
+    <string name="legal_refund">Geri ödəmələr</string>
+    <string name="md_privacy_short">Məxfilik siyasəti</string>
+    <string name="support_mail_subject">Lovence Android · dəstək</string>
+    <string name="je_coach_reading">Fikrini oxuyuram…</string>
+    <string name="je_starter_coach">Məşqçidən bir başlanğıc. Sərbəst redaktə et — sənin sözlərin üstündür.</string>
+    <string name="pd_takeaways">Yadda qalanlar</string>
+    <string name="pd_mission">Bu axşamın missiyası</string>
+    <string name="cdf_continue">Davam et</string>
+    <string name="cdf_done_tonight">Bu axşamlıq hazırdır</string>
+    <string name="cdf_insight">Dərketmə fasiləsi</string>
+    <string name="cdf_pick_up_to">Ən çox %1$d seç.</string>
+    <string name="cdf_mood_title">Bu gün ayrılıq barədə nə hiss edirsən?</string>
+    <string name="cdf_mood_line">Bir toxunuş. Qeydiyyatlarına qoşulur.</string>
+    <string name="cdf_compare_title">Özünü müqayisə et.</string>
+    <string name="cdf_compare_day1">1-ci gün özümü belə hiss edirdim</string>
+    <string name="cdf_compare_today">%1$d-ci gün özümü belə hiss edirəm</string>
+    <string name="cdf_no_mood_yet">Hələ qeydə alınmış qeydiyyat yoxdur.</string>
+    <string name="cdf_seconds_left">%1$d san · bunun yanında qal</string>
+    <string name="cdf_timer_done">Bunun yanında qaldın.</string>
+    <string name="cdf_changes_title">Nəyi fərqli edərdin?</string>
+    <string name="cdf_changes_line">Cümlələri səndən asılı olan hərəkətlərlə tamamla. Biri kifayətdir.</string>
+    <string name="cdf_when">Nə vaxt ki…</string>
+    <string name="cdf_when_placeholder">bir gün cavab vermir</string>
+    <string name="cdf_will">mən…</string>
+    <string name="cdf_will_placeholder">gözləyəcəyəm və ikinci mesaj göndərməyəcəyəm</string>
+    <string name="cdf_save_changes">Dəyişikliklərimi saxla</string>
+    <string name="cdf_my_changes">Mənim dəyişikliklərim</string>
+    <string name="cp_finished">Plana qayıt</string>
+    <string name="cp_continue_day">Davam et · %1$d-ci gün</string>
+    <string name="ob_continue">Davam et</string>
+    <string name="ob_see_result">Harada olduğuma bax</string>
+    <string name="ob_your_goal">Sənin məqsədin</string>
+    <string name="ob_eyebrow_feeling">Elə indi</string>
+    <string name="ob_eyebrow_loop">Dövrə</string>
+    <string name="ob_eyebrow_goal">Sənin məqsədin</string>
+    <string name="ob_eyebrow_time">Vaxt</string>
+    <string name="ob_eyebrow_nocontact">Təmassız</string>
+    <string name="ob_eyebrow_quiet">Sakit saatlar</string>
+    <string name="ob_feeling_title">Elə indi özünü necə hiss edirsən?</string>
+    <string name="ob_feeling_line">Səhv cavab yoxdur. Bu yalnız haradan başlayacağımızı müəyyən edir.</string>
+    <string name="ob_feeling_cant_accept">Bitdiyini hələ də qəbul edə bilmirəm</string>
+    <string name="ob_feeling_miss_them">Hər gün onun üçün darıxıram</string>
+    <string name="ob_feeling_moving_on">İrəli getməyə çalışıram</string>
+    <string name="ob_feeling_better">Bir az daha yaxşıyam</string>
+    <string name="ob_feeling_new_chapter">Yeni bir fəsilə hazıram</string>
+    <string name="ob_loop_title">Çətin bir axşamda ən çox nə baş verir?</string>
+    <string name="ob_loop_line">Tanış gələn hər şeyi seç.</string>
+    <string name="ob_loop_text">Ona yazmaq istəyirəm</string>
+    <string name="ob_loop_profile">Onun profilinə baxıram</string>
+    <string name="ob_loop_replay">Nəyin səhv getdiyini təkrar-təkrar düşünürəm</string>
+    <string name="ob_loop_blame">Özümü günahlandırıram</string>
+    <string name="ob_loop_hurts">Sadəcə hər şey ağrıyır</string>
+    <string name="ob_goal_title">Növbəti bir neçə həftədən nə istəyirsən?</string>
+    <string name="ob_goal_line">Bunu istənilən vaxt Sən bölməsində dəyişə bilərsən. Bu, sənə nəyi göstərəcəyimizi — və nəyi göstərməyəcəyimizi müəyyən edir.</string>
+    <string name="ob_goal_edit_line">Bu, sənə nəyi göstərəcəyimizi — və nəyi göstərməyəcəyimizi müəyyən edir.</string>
+    <string name="ob_time_title">Ayrılıqdan nə qədər keçib?</string>
+    <string name="ob_time_line">Təxmini kifayətdir.</string>
+    <string name="ob_time_days">Günlər</string>
+    <string name="ob_time_weeks">Bir neçə həftə</string>
+    <string name="ob_time_months">Bir-üç ay</string>
+    <string name="ob_time_longer">Daha uzun</string>
+    <string name="ob_rule_title">Sənin üçün nə təmas sayılır?</string>
+    <string name="ob_rule_line">Bu sənin qaydandır. Sonra redaktə edə bilərsən.</string>
+    <string name="ob_hardest_title">Ən çətin nə vaxtdır?</string>
+    <string name="ob_hardest_line">Onda daha həssas olarıq — və gecə heç vaxt heç nə göndərmirik.</string>
+    <string name="ob_hardest_night">Gecə gec</string>
+    <string name="ob_hardest_mornings">Səhərlər</string>
+    <string name="ob_hardest_weekends">Həftəsonları</string>
+    <string name="ob_hardest_post">Nəsə paylaşanda</string>
+    <string name="ob_result_from_answers">Cavablarından</string>
+    <string name="ob_result_title">Sən %1$s mərhələsindəsən.</string>
+    <string name="ob_result_stage_of">%1$s, %3$d mərhələdən %2$d-si</string>
+    <string name="ob_result_looks_like">Necə görünür</string>
+    <string name="ob_obs_night">Dedin ki, gec axşamlar ən çətin saatdır.</string>
+    <string name="ob_obs_mornings">Dedin ki, səhərlər ən çətindir — oyandıqdan sonrakı ilk dəqiqələr.</string>
+    <string name="ob_obs_weekends">Dedin ki, günlərin forması azalanda həftəsonları ən çətindir.</string>
+    <string name="ob_obs_post">Dedin ki, o nəsə paylaşanda ən çətindir. Bu bir tetikdir, əlamət deyil.</string>
+    <string name="ob_obs_text">Ona yazmaq istəyi ən güclü cazibədir. İstəmək etməklə eyni şey deyil.</string>
+    <string name="ob_obs_profile">Onun profilinə baxmaq avtomatik görünür. Bu mükafat dövrəsidir, zəiflik yox.</string>
+    <string name="ob_obs_replay">Nəyin səhv getdiyini təkrar düşünmək zehninin cavab axtarmasıdır — uğursuz olduğunun sübutu yox.</string>
+    <string name="ob_obs_blame">İndi özünü çox günahlandırırsan. O hissə daha mehriban bir səs haqq edir.</string>
+    <string name="ob_obs_hurts">Hər şeyin eyni anda ağrıması bu dövrün hissidir. Bu qədər ucadan qalmayacaq.</string>
+    <string name="ob_obs_stage_feel">Hələlik məqsəd kiçikdir: bu axşamı yaşamaq. Anlayış sonra gəlir.</string>
+    <string name="ob_obs_stage_understand">Nümunəni görməyə başlayırsan. Növbəti mərhələ onu ortaya çıxanda fərq etməkdir.</string>
+    <string name="ob_obs_stage_rebuild">İndi axşamlarını yenidən qurmaq üçün yer var — bir-bir.</string>
+    <string name="ob_obs_stage_grow">Növbəti dəfə nə istədiyini düşünməyə hazırsan — öz şərtlərinlə.</string>
+    <string name="ob_result_tonight">Bu axşam üçün bir şey</string>
+    <string name="ob_result_tonight_line">Qalan hər şey gözləyə bilər.</string>
+    <string name="ob_result_minutes">%1$d dəq</string>
+    <string name="ob_task_phone">Telefonu 30 dəqiqəlik başqa otağa qoy.</string>
+    <string name="ob_task_write">Ən ucadan səslənən fikri bir dəfə Fikir gündəliyinə yaz.</string>
+    <string name="ob_task_breathe">Yatmazdan əvvəl bir dəqiqə nəfəs al.</string>
+    <string name="ob_result_not_therapy">Özünə kömək, terapiya deyil.</string>
+    <string name="ob_result_start">Bu axşamdan başla</string>
+    <string name="ob_result_skip">Hələlik ötür</string>
+    <string name="portrait_nav">Gələcək sevgi</string>
+    <string name="portrait_lead">Sənə uyğun gələn sevginin portreti.</string>
+    <string name="portrait_body">Sənə necə davranılmasını istədiyin barədə yeddi sual — onun haqqında yox.</string>
+    <string name="portrait_duration">Təxminən 3 dəqiqə.</string>
+    <string name="portrait_what_you_get">Dörd sevmək tərzindən birinin yazılı portreti və nəyə diqqət etmək lazım olduğu. Üz yoxdur, cinsiyyət fərziyyəsi yoxdur.</string>
+    <string name="portrait_plus_note_b">Pulsuz: başlıq və ilk abzas.</string>
+    <string name="portrait_plus_note">Tam portret Plus-un bir hissəsidir.</string>
+    <string name="portrait_scope">Düşüncə məşqi, proqnoz deyil. Özünə kömək, terapiya deyil.</string>
+    <string name="portrait_start">Suallara başla</string>
+    <string name="portrait_step_of">%2$d-dən %1$d</string>
+    <string name="portrait_pick_closest">Ən yaxın olanı seç.</string>
+    <string name="portrait_waiting">Davam etmək üçün birini seç</string>
+    <string name="portrait_write">Portretimi yaz</string>
+    <string name="portrait_loading_title">Portretini yazıram</string>
+    <string name="portrait_loading_sub">Yeddi cavabı bir sevmək tərzinə çevirirəm…</string>
+    <string name="portrait_stage1">Nəyə ehtiyacın olduğunu anlayıram</string>
+    <string name="portrait_stage2">Münasibət profilini formalaşdırıram</string>
+    <string name="portrait_stage3">Sözləri tapıram</string>
+    <string name="portrait_match_type">DÖRD SEVMƏK TƏRZİNDƏN BİRİ</string>
+    <string name="portrait_sec_qualities">Nəyə diqqət etməli</string>
+    <string name="portrait_sec_healthy">Sağlam sevgi necə hiss olunacaq</string>
+    <string name="portrait_sec_red_flags">Bir daha heç vaxt istəmədiklərin</string>
+    <string name="portrait_unlock_cap">Bunu testdən əvvəl demişdik. Yuxarıdakı portret hər halda sənindir.</string>
+    <string name="portrait_result_footer">Cavablarından qurulmuş düşüncə məşqi — test deyil, proqnoz deyil. İstənilən vaxt təkrar keç.</string>
+    <string name="portrait_finish">Bitir</string>
+    <string name="portrait_share">Portreti paylaş</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Əks, proqnoz deyil.</string>
+    <string name="palm_body">Ovucdan oxumaq köhnə bir nağıldır, proqnoz deyil. Biz onu güzgü kimi istifadə edirik: xətlər sənin necə yaxınlaşdığın və etibar etdiyin barədə düşüncə başlanğıclarıdır.</string>
+    <string name="palm_lines_caption">1 · Ürək xətti — necə sevirsən.\n2 · Baş xətti — necə qərar verirsən.\n3 · Həyat xətti — səni nə sakitləşdirir.\nOxunuşdan sonra istənilən xəttə toxun.</string>
+    <string name="palm_consent_b">Şəkli yükləməzdən əvvəl:</string>
+    <string name="palm_consent">o, xətləri tapmaq üçün bir dəfə istifadə olunur və dərhal sonra silinir. Yalnız yazılı düşüncə saxlanılır. Heç bir üçüncü tərəf onu saxlamır.</string>
+    <string name="palm_plus_note_b">Pulsuz: üç xəttin hər birinin nəyi əks etdirdiyi.</string>
+    <string name="palm_plus_note">Onların birlikdə necə oxunduğu Plus-un bir hissəsidir.</string>
+    <string name="palm_start">Başa düşdüm — şəkli çək</string>
+    <string name="palm_maybe_later">Bəlkə sonra</string>
+    <string name="palm_capture_lead">Bir ovucunu çərçivənin içinə qoy.</string>
+    <string name="palm_capture_body">Yumşaq, bərabər işıq. Xətlərin üzərində kölgə olmasın.</string>
+    <string name="palm_capture_hint">Barmaqlar rahat, ovuc düz</string>
+    <string name="palm_left">Sol ovuc</string>
+    <string name="palm_right">Sağ ovuc</string>
+    <string name="palm_either">Hər hansı</string>
+    <string name="palm_take_photo">Şəkil çək</string>
+    <string name="palm_choose_photo">Qalereyadan seç</string>
+    <string name="palm_used_once">Xətləri izləmək üçün bir dəfə istifadə olunur, sonra silinir. Yalnız yazılı düşüncə saxlanılır.</string>
+    <string name="palm_review_title">Şəkli yoxla</string>
+    <string name="palm_review_sub">Bütün ovucun göründüyünə əmin ol.</string>
+    <string name="palm_use_photo">Bu şəkli istifadə et</string>
+    <string name="palm_retake">Yenidən çək</string>
+    <string name="palm_loading_title">Xətlərini oxuyuram…</string>
+    <string name="palm_loading_sub">Bu bir neçə an çəkir. Bu bir əksdir, proqnoz deyil.</string>
+    <string name="palm_cancel_delete">Ləğv et — şəkli sil</string>
+    <string name="palm_stage_heart">Ürək xətti</string>
+    <string name="palm_stage_heart_done">Ürək xətti tapıldı</string>
+    <string name="palm_stage_head">Baş xətti</string>
+    <string name="palm_stage_head_sub">Necə qərar verdiyini xəritələyirəm</string>
+    <string name="palm_stage_life">Həyat xətti</string>
+    <string name="palm_stage_deleted">Şəkil silindi</string>
+    <string name="palm_stage_deleted_sub">Oxunuş açılmazdan əvvəl baş verir</string>
+    <string name="palm_result_lead">Üç xətt, necə sevdiyin barədə üç sual.</string>
+    <string name="palm_result_sub">Şəkil silindi. Nəyi əks etdirdiyini oxumaq üçün bir xəttə toxun.</string>
+    <string name="palm_line_heart">Ürək xətti — necə sevirsən</string>
+    <string name="palm_line_head">Baş xətti — necə qərar verirsən</string>
+    <string name="palm_line_life">Həyat xətti — səni nə sakitləşdirir</string>
+    <string name="palm_part_of_plus">Plus-un bir hissəsi</string>
+    <string name="palm_plus_together">Bu üç xəttin bir-biri ilə necə danışdığı</string>
+    <string name="palm_plus_question">Bu həftə üçün bir sual</string>
+    <string name="palm_unlock">3 pulsuz günlə aç</string>
+    <string name="palm_unlock_cap">Bunu şəkildən əvvəl demişdik. Yuxarıdakı xətt oxunuşları hər halda sənindir.</string>
+    <string name="palm_scope">Xiromantiya bir nağıldır, elm deyil. Biz onu düşüncə başlanğıcları toplusu kimi istifadə edirik. Özünə kömək, terapiya deyil.</string>
+    <string name="palm_error_refused">Bu şəkli oxuya bilmədik.</string>
+    <string name="palm_error_refused_body">Açıq ovucun daha aydın şəklini sına. Heç nə saxlanılmadı.</string>
+    <string name="palm_error_network">Bağlantı kəsildi.</string>
+    <string name="palm_error_network_body">Heç nə saxlanılmadı. Bağlantını yoxla və yenidən cəhd et.</string>
+    <string name="common_try_again">Yenidən cəhd et</string>
+    <string name="fw_title">Sözləri tap</string>
+    <string name="fw_history">Tarixçə</string>
+    <string name="fw_start_h1">Sözlər nəyə lazımdır?</string>
+    <string name="fw_start_lede">Bir cavab və onun arxasındakı variantlar. Məqsədinə uyğunlaşdırılıb — elə indi %1$s.</string>
+    <string name="fw_mode_reply">Cavab verməyə kömək et</string>
+    <string name="fw_mode_reply_sub">O yazdı. Dövrəni yenidən başlatma.</string>
+    <string name="fw_mode_sayno">Xeyr de, mehribanlıqla</string>
+    <string name="fw_mode_sayno_sub">Bir dəvət və ya „danışa bilərikmi“.</string>
+    <string name="fw_mode_close">Söhbəti bitir</string>
+    <string name="fw_mode_close_sub">Bitir, dava olmadan, açıq qapı qoymadan.</string>
+    <string name="fw_mode_start">Söhbətə başla</string>
+    <string name="fw_mode_start_sub">İlk sən yazırsan. Bir mesaj, təzyiqsiz.</string>
+    <string name="fw_tone_title">Necə səslənmək istəyirsən</string>
+    <string name="fw_tone_warm">İsti</string>
+    <string name="fw_tone_plain">Sadə</string>
+    <string name="fw_tone_firm">Qəti</string>
+    <string name="fw_tone_note">Məqsədin məsafə olduğu müddətcə „flört“ yoxdur — məşqçi tələ yazmayacaq.</string>
+    <string name="fw_add_message">Mesajı əlavə et</string>
+    <string name="fw_input_h1">O nə dedi?</string>
+    <string name="fw_input_lede">Söhbətin ekran görüntüsü. Cavabın yerinə düşməsinə kömək edən hər şeyi əlavə et.</string>
+    <string name="fw_add_screenshot">Ekran görüntüsü əlavə et</string>
+    <string name="fw_screenshot_note">Bir dəfə oxunur, sonra silinir</string>
+    <string name="fw_screenshots_added">Əlavə olunan görüntü: %1$d · bir dəfə oxunur, sonra silinir</string>
+    <string name="fw_add_another">Birini də əlavə et</string>
+    <string name="fw_their_message">Onun son mesajı, mətn şəklində (istəyə bağlı)</string>
+    <string name="fw_their_placeholder">bəzən bunun üçün darıxıram</string>
+    <string name="fw_context">Kontekst (istəyə bağlı)</string>
+    <string name="fw_context_placeholder">O kimdir, nə baş verir, nəyə nail olmaq istəyirsən.</string>
+    <string name="fw_kept_note">Yalnız sorğun və cavab saxlanılır, Tarixçədə.</string>
+    <string name="fw_cta_waiting">Onun mesajını əlavə et</string>
+    <string name="fw_cta">Sözləri tap</string>
+    <string name="fw_loading_title">Mesajı oxuyuram…</string>
+    <string name="fw_loading_sub">Adətən bir neçə saniyə. Sənə oxşayan cavablar yazıram.</string>
+    <string name="fw_error_unreadable">Bu ekran görüntüsünü oxuya bilmədik.</string>
+    <string name="fw_error_unreadable_body">Daha aydın şəkil sına və ya mesajı mətnlə təsvir et. Heç nə saxlanılmadı.</string>
+    <string name="fw_error_network">Bağlantı kəsildi.</string>
+    <string name="fw_error_network_body">Mesajın və kontekstin bu telefonda təhlükəsizdir. Bağlantını yoxla və yenidən cəhd et.</string>
+    <string name="fw_result_h1">Cavab vermənin bir yolu · göndərilməyib</string>
+    <string name="fw_result_sub">Buradan heç nə göndərilmir. Sənə oxşayanı seç.</string>
+    <string name="fw_see_more">Daha %1$d bax</string>
+    <string name="fw_copy">Cavabı kopyala</string>
+    <string name="fw_copied">Kopyalandı. Söhbətinə yapışdır.</string>
+    <string name="fw_dont_reply">Cavab vermə · saxlanılan həvəs kimi qeyd et</string>
+    <string name="fw_history_lede">Nə soruşdun, nə göndərdin.</string>
+    <string name="fw_history_sub">Yalnız sorğular və cavablar. Ekran görüntüləri heç vaxt saxlanılmayıb.</string>
+    <string name="fw_history_empty">Hələ sorğu yoxdur.</string>
+    <string name="fw_history_empty_body">Cavab ilk sorğundan sonra burada görünür. Ekran görüntüləri isə heç vaxt.</string>
+    <string name="fw_history_clear">Təmizlə…</string>
+    <string name="fw_history_clear_title">Tarixçə təmizlənsin?</string>
+    <string name="fw_history_clear_body">Bu, hər sorğunu və cavabı bu telefondan silir.</string>
+    <string name="fw_history_clear_confirm">Tarixçəni təmizlə</string>
+    <string name="fw_history_keep">Saxla</string>
+    <string name="fw_outcome_copied">Kopyalandı</string>
+    <string name="fw_outcome_not_copied">Kopyalanmadı</string>
+    <string name="fw_outcome_no_reply">Cavab vermədi · saxlanılan həvəs kimi qeyd olundu</string>
+    <string name="fw_find_something">Nəsə üçün sözləri tap</string>
+    <string name="pt_share_line">Bir həftəlik nümunələr, saxlanıldı. Lovence — ayrılıqdan sonra özünə kömək.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="one">%1$d gün təmassız, ümumi saya daxil edilib. Lovence.</item>
+        <item quantity="other">%1$d gün təmassız, ümumi saya daxil edilib. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Məşqçi necə işləyir</string>
+    <string name="md_how_ai_body">Gündəlik qeydini bitirdikdə, nümunəni adlandıran modelə yalnız vəziyyət, fikir və hisslər göndərilir. Başqa heç nə telefondan çıxmır və heç bir ekran görüntüsü ya şəkil saxlanılmır. Sözləri tap və Love Palm şəkli bir dəfə göndərir və yalnız geri gələn mətni saxlayır. Məşqçi serverdə sənin haqqında heç bir yaddaş saxlamır.</string>
+    <string name="roadmap_lens_sheet_body">Bu yalnız „Çətin bir axşamda ən çox nə baş verir?“ sualında seçdiklərindən gəlir — ona yazmaq istəyi və ya onun profilinə baxmaq. Hər ikisi sükut düşəndə təmas axtarmağa işarə edir.</string>
+    <string name="roadmap_lens_sheet_note">Bağlılıq üslubları yaxınlıq nümunələrinə baxmaq üsuludur, etiket deyil. Terapevt bunu səninlə lazımınca araşdıra bilər.</string>
+    <string name="cat_recovery_name">30 günlük fəaliyyət planı</string>
+    <string name="cat_recovery_caption">30 gün · hər gecə bir tapşırıq</string>
+    <string name="cat_recovery_about">Keçmişinə olan cazibənin nədən ibarət olduğu barədə otuz qısa dərs, hər birində axşam üçün bir kiçik missiya.</string>
+    <string name="cat_recovery_tagline">Hər axşam 3–10 dəqiqəlik bir tapşırıq: telefon kənara, bir yaxşı şey, bir reallıq yoxlaması.</string>
+    <string name="cat_ready_name">Hazır olanda</string>
+    <string name="cat_ready_caption">30 gün · gündə bir qısa missiya</string>
+    <string name="cat_ready_about">Görüşlərin yenidən gündəmə gəldiyi vaxt üçün: nə istədiyini bilmək və onu demək barədə otuz kiçik missiya.</string>
+    <string name="cat_quest">Çağırış</string>
+    <string name="cat_day_n">%1$d-ci gün</string>
+    <string name="cat_minutes">%1$d dəq</string>
+    <string name="cat_steps_minutes">%1$d addım · %2$d dəq</string>
+    <string name="cat_level_stabilise">Sabitləş</string>
+    <string name="cat_level_understand">Özünü anla</string>
+    <string name="cat_level_rebuild">Özünü yenidən qur</string>
+    <string name="cat_level_forward">İrəli get</string>
+</resources>

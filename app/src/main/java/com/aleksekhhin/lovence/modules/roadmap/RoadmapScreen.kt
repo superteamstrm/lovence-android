@@ -24,6 +24,9 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -59,6 +62,7 @@ import org.koin.compose.koinInject
 fun RoadmapScreen(nav: NavigationManager = koinInject()) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
+    var howRead by rememberSaveable { mutableStateOf(false) }
     val answers by org.koin.compose.koinInject<com.aleksekhhin.lovence.domain.profile.ProfileRepository>().answers.collectAsStateWithLifecycle()
     val current = answers.stage.ordinal
     val stages = listOf(R.string.stage_feel to R.string.stage_feel_sub, R.string.stage_understand to R.string.stage_understand_sub, R.string.stage_rebuild to R.string.stage_rebuild_sub, R.string.stage_grow to R.string.stage_grow_sub, R.string.stage_open to R.string.stage_open_sub)
@@ -70,19 +74,19 @@ fun RoadmapScreen(nav: NavigationManager = koinInject()) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(stringResource(answers.stage.nameRes), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
-                        Text(answers.completedAt?.let { stringResource(R.string.roadmap_here_since, java.text.SimpleDateFormat("d MMM", java.util.Locale.ENGLISH).format(java.util.Date(it))) } ?: "", style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
+                        Text(answers.completedAt?.let { stringResource(R.string.roadmap_here_since, java.text.SimpleDateFormat("d MMM", java.util.Locale.getDefault()).format(java.util.Date(it))) } ?: "", style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                     }
                     Text(stringResource(if (answers.stage == com.aleksekhhin.lovence.domain.profile.Stage.Feel) R.string.roadmap_feel_body else answers.stage.lineRes), style = t.callout, color = c.text2)
                     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Text(stringResource(R.string.roadmap_what_helps), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
                         FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                            Tag(stringResource(R.string.tab_sos), TagTone.Blush, onClick = nav::restartSos)
-                            Tag(stringResource(R.string.tool_breathe), TagTone.Blush, onClick = { nav.navigate(Route.Breathe) })
-                            Tag(stringResource(R.string.tool_no_contact), TagTone.Blush, onClick = { nav.navigate(Route.NoContact) })
+                            Tag(stringResource(R.string.tab_sos), TagTone.SageAction, onClick = nav::restartSos)
+                            Tag(stringResource(R.string.tool_breathe), TagTone.SageAction, onClick = { nav.navigate(Route.Breathe) })
+                            Tag(stringResource(R.string.tool_no_contact), TagTone.SageAction, onClick = { nav.navigate(Route.NoContact) })
                             Tag(stringResource(R.string.tool_journal), onClick = { nav.navigate(Route.ThoughtJournal) })
                         }
                     }
-                    TextLink(stringResource(R.string.roadmap_tonight_task), { nav.navigate(Route.ProgramDay("action-30")) }, Modifier.padding(start = 0.dp), small = false)
+                    TextLink(stringResource(R.string.roadmap_tonight_task), { nav.navigate(Route.ProgramDay(com.aleksekhhin.lovence.domain.programs.ProgramCatalog.RECOVERY_ID)) }, Modifier.padding(start = 0.dp), small = false)
                 }
             }
             Column {
@@ -110,11 +114,15 @@ fun RoadmapScreen(nav: NavigationManager = koinInject()) {
                         Tag(stringResource(R.string.roadmap_hypothesis))
                     }
                     Text(stringResource(R.string.roadmap_attachment_body), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
-                    TextLink(stringResource(R.string.roadmap_how_we_read), { }, small = true)
+                    TextLink(stringResource(R.string.roadmap_how_we_read), { howRead = true }, small = true)
                 }
             }
             Tail(stringResource(R.string.profile_tail)) { TextLink(stringResource(R.string.roadmap_talk_human), { nav.navigate(Route.Safety) }, small = true) }
             Spacer(Modifier.navigationBarsPadding().height(AppSpacing.lg))
         }
+    }
+    if (howRead) com.aleksekhhin.lovence.ui.components.AppSheet(stringResource(R.string.roadmap_how_we_read), { howRead = false }) {
+        Text(stringResource(R.string.roadmap_lens_sheet_body), style = t.body, color = c.textMuted)
+        Text(stringResource(R.string.roadmap_lens_sheet_note), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted, modifier = Modifier.padding(top = 10.dp))
     }
 }

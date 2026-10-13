@@ -1,0 +1,1357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">返回</string>
+    <string name="common_clear">清除</string>
+    <string name="common_close">關閉</string>
+    <string name="common_edit">編輯</string>
+    <string name="common_done">完成</string>
+    <string name="common_delete">刪除</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_save">儲存</string>
+    <string name="common_leave_quietly">悄悄離開</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_explore">探索</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — 我想傳訊息給對方</string>
+    <string name="tab_profile">我的</string>
+    <string name="welcome_title">歡迎來到 Lovence。</string>
+    <string name="welcome_lede">一個陪你度過分手後那幾星期的平靜空間：撐過今晚、理解模式、重新做回自己。</string>
+    <string name="welcome_scope">自助工具，並非心理治療。預設為私密。SOS 和真人支援永遠免費。</string>
+    <string name="welcome_start">開始</string>
+    <string name="welcome_have_account">我已經有賬號了</string>
+    <string name="safety_title">與真人傾談</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">暫停</string>
+    <string name="sos_pause_h1">我們先一起呼吸。</string>
+    <string name="sos_pause_lede">你現在不需要作任何決定。</string>
+    <string name="breath_in">吸氣</string>
+    <string name="breath_hold">屏息</string>
+    <string name="breath_out">呼氣</string>
+    <string name="sos_pause_round_note">這是一輪。無論你此刻有什麼感受，都沒關係。</string>
+    <string name="sos_pause_pause">暫停</string>
+    <string name="sos_pause_resume">繼續</string>
+    <string name="sos_pause_pause_a11y">暫停呼吸練習</string>
+    <string name="sos_pause_resume_a11y">繼續呼吸練習</string>
+    <string name="sos_pause_skip">略過呼吸練習</string>
+    <string name="sos_pause_calmer">我感覺平靜了一點</string>
+    <string name="sos_talk_human_instead">改為與真人傾談</string>
+    <string name="human_title">與真人傾談</string>
+    <string name="human_lede">如果今晚的沉重感超過了一次分手，請向人求助。以下服務都是免費和保密的。</string>
+    <string name="human_988">致電或傳短訊至 988</string>
+    <string name="human_988_sub">自殺與危機生命線 · 美國，24/7</string>
+    <string name="human_text">傳短訊 HOME 至 741741</string>
+    <string name="human_text_sub">危機短訊熱線 · 美國</string>
+    <string name="human_local">尋找你所在地的支援</string>
+    <string name="human_local_sub">你所在國家／地區的本地熱線</string>
+    <string name="human_friend">傳訊息給你信任的人</string>
+    <string name="human_friend_sub">朋友、兄弟姊妹，任何讓你感到安全的人</string>
+    <string name="human_footnote">Lovence 是自助工具，不是心理治療，也不是緊急救助。顯示的求助資源取決於你的應用商店所在地，可能會調整。</string>
+    <string name="leave_title">你的信很安全</string>
+    <string name="leave_body">已儲存為草稿。下次你打開「未寄出」時，它仍會在這裡。</string>
+    <string name="leave_leave">離開</string>
+    <string name="leave_keep_writing">繼續寫</string>
+    <string name="sos_options_h1">仍然想傳訊息給對方？</string>
+    <string name="sos_options_lede">選擇今晚對你有幫助的方式。這裡的內容都不會被送出。</string>
+    <string name="sos_opt_write">改為寫在這裡</string>
+    <string name="sos_opt_write_sub">只留給你自己，永遠不會送出。</string>
+    <string name="sos_opt_sim">看看會怎樣發展</string>
+    <string name="sos_opt_sim_sub">那段對話最可能的樣子。</string>
+    <string name="sos_opt_reasons">提醒我為什麼會分開</string>
+    <string name="sos_opt_reasons_sub">你在思緒較清晰的日子寫下的話。</string>
+    <string name="sos_opt_breathe">再呼吸一次</string>
+    <string name="sos_opt_breathe_sub">再多一分鐘，不用急。</string>
+    <string name="sos_opt_human">與真人傾談</string>
+    <string name="sos_opt_human_sub">免費、保密，現在就可以。</string>
+    <string name="sos_options_footnote">是自助，不是治療。你在這裏寫的任何內容都不會被髮送。</string>
+    <string name="sos_vault_title">未寄出</string>
+    <string name="sos_vault_h1">把話都說出來吧。就在這裡。</string>
+    <string name="sos_vault_lede">你的訊息不會被送出。它只是有了一個安全的地方存在。</string>
+    <string name="sos_vault_restored">你在 %1$s 寫的信仍然在這裡。</string>
+    <string name="sos_vault_start_fresh">重新開始</string>
+    <string name="sos_vault_field_label">給對方 — 永遠不會送出</string>
+    <string name="sos_vault_placeholder">我一直寫了又刪，刪了又寫……</string>
+    <string name="sos_vault_private">只有你能閱讀 · 可在「未寄出的信」中刪除</string>
+    <string name="sos_vault_cta_waiting">寫下一句就能保存</string>
+    <string name="sos_vault_cta">留在這裡</string>
+    <string-array name="sos_vault_starters">
+        <item>我從來沒有告訴你</item>
+        <item>我想念</item>
+        <item>到現在仍讓我心痛的是</item>
+        <item>我希望你知道</item>
+    </string-array>
+    <string name="sos_kept_h1">很好。現在，不要送出。</string>
+    <string name="sos_kept_body">你選擇了停一停，而不是衝動回應。這需要力量 — 而且無論今晚還是明天，都算數。</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="other">本周忍住的衝動</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="other">無聯絡的日數</item>
+    </plurals>
+    <string name="sos_kept_saved_link">已存入你未寄出的信（%1$d）›</string>
+    <string name="sos_kept_done">現在先到這裡</string>
+    <string name="sos_kept_write_another">再寫一封</string>
+    <string name="sos_kept_write_instead">改為寫下來</string>
+    <string name="sos_letters_title">未寄出的信</string>
+    <string name="sos_letters_h1">保留了，沒有寄出。</string>
+    <string name="sos_letters_lede">只有你能閱讀這些信。點按「編輯」即可刪除任何一封。</string>
+    <string name="sos_letters_empty">還沒有保存任何內容。</string>
+    <string name="sos_sim_title">可能會怎樣發展</string>
+    <string name="sos_sim_lede">今晚可能出現的其中一種情況。</string>
+    <string name="sos_sim_frame_label">模擬 · 不會送出任何內容</string>
+    <string name="sos_sim_frame_a11y">模擬對話，不會發送任何內容</string>
+    <string name="sos_sim_q_title">仍然想送出嗎？</string>
+    <string name="sos_sim_q_body">你其實已經知道結局會怎樣。今晚不必再經歷一次。</string>
+    <string name="sos_sim_keep_unsent">不 — 留著不送出</string>
+    <string name="sos_sim_talk">我需要找人傾談</string>
+    <string name="sos_reasons_title">為什麼會分開</string>
+    <string name="sos_reasons_empty_h1">趁思緒清晰時寫下來。</string>
+    <string name="sos_reasons_empty_lede">在更難熬的夜晚，你會在這裡找到自己的理由。</string>
+    <string name="sos_reasons_h1">這些是你在思緒較清晰的日子寫下的。</string>
+    <string name="sos_reasons_lede">不是為了揭開傷口 — 而是提醒你，你曾經有你的理由。</string>
+    <string name="sos_reasons_written">寫於 %1$s</string>
+    <string name="sos_reasons_add_more">+ 為下次再加一條</string>
+    <string name="sos_reasons_add_first">加入你的第一個理由</string>
+    <string name="sos_reasons_leave">我記得。我會放手。</string>
+    <string name="sos_reasons_add_title">加入一個理由</string>
+    <string name="sos_reasons_add_hint">趁思緒清晰時寫下來。在更難熬的夜晚，你會在這裡找到它。</string>
+    <string name="sos_reasons_add_label">分開的一個理由</string>
+    <string name="sos_reasons_add_placeholder">我不想忘記的是……</string>
+    <string name="common_see_more">查看更多 ›</string>
+    <string name="common_see_all">查看全部 ›</string>
+    <string name="common_change">更改</string>
+    <string name="stub_line">這個界面會在後面的階段完成。</string>
+    <string name="goal_distance">保持距離</string>
+    <string name="goal_clarity">想清楚</string>
+    <string name="goal_unsure">還不確定</string>
+    <string name="goal_distance_title">我想與對方保持距離</string>
+    <string name="goal_clarity_title">我想釐清是否要復合</string>
+    <string name="goal_unsure_title">老實說，我還不知道</string>
+    <string name="goal_distance_detail">支援、斷聯、以今晚為先的任務</string>
+    <string name="goal_clarity_detail">一個 14 日釐清計劃，先進行安全檢查</string>
+    <string name="goal_unsure_detail">我們先從撐過今晚開始</string>
+    <string name="nocontact_title">斷聯</string>
+    <string name="breathe_title">呼吸</string>
+    <string name="roadmap_title">路線圖</string>
+    <string name="milestones_title">里程碑</string>
+    <string name="programs_title">計劃</string>
+    <string name="course_title">课程</string>
+    <string name="journal_title">想法日記</string>
+    <string name="patterns_title">模式</string>
+    <string name="notifications_title">通知</string>
+    <string name="mydata_title">我的資料</string>
+    <string name="clarity_title">釐清計劃</string>
+    <string name="later_portrait">未來愛人的畫像</string>
+    <string name="later_findwords">找到合適的話</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">晚上好，%1$s</string>
+    <string name="home_sub">今晚，只要撐過去就好。</string>
+    <string name="home_stage">階段：%1$s</string>
+    <string name="home_programs_active">%1$d 個進行中的計劃</string>
+    <string name="home_roadmap_link">路線圖 ›</string>
+    <string name="home_mood_question">你的心今日感覺如何？</string>
+    <string name="home_mood_today">你今日的心情</string>
+    <string name="home_mood_change">更改</string>
+    <string name="mood_hopeful">希望</string>
+    <string name="mood_calm">平静</string>
+    <string name="mood_uncertain">不確定</string>
+    <string name="mood_tired">疲惫</string>
+    <string name="mood_sad">難過</string>
+    <string name="home_tonight">今晚</string>
+    <string name="home_all_programs">所有計劃</string>
+    <string name="home_space_for_you">屬於你的小小空間</string>
+    <string name="home_here_when">你需要時，我們都在</string>
+    <string name="explore_optional">探索 · 可選</string>
+    <string name="home_tail">你已經足夠好。</string>
+    <string name="tool_text_your_ex">想傳訊息給前度</string>
+    <string name="tool_text_your_ex_sub">停一停，找到合適的話</string>
+    <string name="tool_no_contact">斷聯</string>
+    <string name="tool_no_contact_sub">給自己空間，有我們陪伴</string>
+    <string name="tool_journal">想法日記</string>
+    <string name="tool_journal_sub">為你的想法騰出空間 · CBT</string>
+    <string name="tool_breathe">呼吸</string>
+    <string name="tool_breathe_sub">60 秒，一個按鈕</string>
+    <string name="tool_roadmap">路線圖</string>
+    <string name="tool_roadmap_sub">階段：感受 · 現在什麼有用</string>
+    <string name="tool_portrait">未來愛人的畫像</string>
+    <string name="tool_portrait_sub">給自己一點做夢的空間</string>
+    <string name="tool_portrait_sub_plus">留一點做夢的空間 · 結果屬於 Plus</string>
+    <string name="tool_findwords">找到合適的話</string>
+    <string name="tool_findwords_sub">當你不知道該怎樣回覆</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">是一種反思，而非預言</string>
+    <string name="explore_sub">這裡的一切，按你的步伐來。</string>
+    <string name="explore_goal_prefix">按你的目標排列：</string>
+    <string name="explore_your_programs">你的計劃</string>
+    <string name="explore_tools">工具</string>
+    <string name="explore_mind_mood">心智与情绪</string>
+    <string name="explore_clarity_hidden">在你當前的目標下，「想清楚」計劃是隱藏的。到「你」裏改目標就能看到。</string>
+    <string name="explore_tail">這裡沒有一樣是功課。</string>
+    <string name="program_active">進行中</string>
+    <string name="program_done_today">今天已完成</string>
+    <string name="program_tonight">今晚</string>
+    <string name="profile_title">你</string>
+    <string name="profile_since">%1$s · 自 %2$s 起與我們同行</string>
+    <string name="profile_stage_line">此刻由感受主導。這是最難熬的一段，而它會過去的。</string>
+    <string name="profile_goal">目標：%1$s</string>
+    <string name="profile_change_goal">更改目標</string>
+    <string name="profile_patterns">你的模式</string>
+    <string name="profile_full_report">完整報告 ›</string>
+    <string name="profile_days_of_30">最近 30 天裏有 %1$d 天沒有聯繫</string>
+    <string name="profile_to_next">距離下一個還有 %1$d</string>
+    <string name="profile_courses">課程</string>
+    <string name="profile_courses_taken">已学课程</string>
+    <string name="profile_saved">稍后再看</string>
+    <string name="profile_account">帳戶</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">已開通 · 在 Google Play 管理</string>
+    <string name="profile_plus_inactive">未開通 · 查看方案</string>
+    <string name="profile_notifications_sub">安靜時段 22:00–08:00 · 每天一條</string>
+    <string name="profile_mydata_sub">導出、刪除，以及每個工具保留多久</string>
+    <string name="profile_safety">安全資源</string>
+    <string name="profile_safety_sub">與真人傾談 · 本地熱線</string>
+    <string name="profile_support">支持</string>
+    <string name="profile_tail">自助工具，並非心理治療。</string>
+    <string name="common_continue">繼續</string>
+    <string name="common_n_of_m">%1$d / %2$d</string>
+    <string name="nocontact_h1">你正在守護內心的平靜。</string>
+    <string name="nocontact_lede">日數會累計計算。一時的接觸不會抹去你的進步。</string>
+    <string name="nocontact_of_last_30">過去 30 日中</string>
+    <string name="nocontact_counter_sub">沒有聯繫 · 最長 %1$d 天 · 自 %2$s 起</string>
+    <string name="nocontact_legend_free">無聯絡</string>
+    <string name="nocontact_legend_urge">有衝動，忍住了</string>
+    <string name="nocontact_legend_contact">有聯絡</string>
+    <string name="nocontact_next">下一個：%1$d 日</string>
+    <string name="nocontact_to_go">還差 %1$d</string>
+    <string name="nocontact_next_body">「%1$s」— 按累計計算，不是按連續天數。</string>
+    <string name="nocontact_something_happened">發生了什麼事嗎？</string>
+    <string name="nocontact_had_urge">我有衝動</string>
+    <string name="nocontact_had_contact">我聯絡了對方</string>
+    <string name="nocontact_log_note">無論哪一種：都沒關係。記錄後，如有需要可以打開 SOS 工具。你忍住的衝動只會為你加分，永遠不會對你不利。</string>
+    <string name="nocontact_what_counts">什麼算是聯絡</string>
+    <string name="nocontact_rule_profile">查看對方的個人檔案</string>
+    <string name="nocontact_rule_note">查看對方主頁記作一次衝動，而不是聯繫——這是你在第 1 天自己選的。</string>
+    <string name="ncs_when_h1">你的空間由何時開始？</string>
+    <string name="ncs_when_lede">你們最後一次聯絡的時間。大概就可以 — 計數是累計的，不是計時器。</string>
+    <string name="ncs_prev_month">上個月</string>
+    <string name="ncs_next_month">下個月</string>
+    <string name="ncs_today">今天</string>
+    <string name="ncs_yesterday">昨日</string>
+    <string name="ncs_week_ago">一星期前</string>
+    <string name="ncs_month_ago">大約一個月</string>
+    <string name="ncs_dont_remember">不記得</string>
+    <string name="ncs_rule_h1">對你而言，哪些算是聯絡？</string>
+    <string name="ncs_rule_lede">由你定規則。所有未剔選的項目都會記錄為衝動 — 只會為你加分，永遠不會對你不利。</string>
+    <string name="rule_messages">訊息</string>
+    <string name="rule_calls">通話</string>
+    <string name="rule_meeting">見面</string>
+    <string name="rule_reacting">回應對方的帖文</string>
+    <string name="rule_profile">查看對方的個人檔案</string>
+    <string name="rule_profile_hint">大部分人會把這項留作衝動</string>
+    <string name="ncs_rule_note">沿用初始設置。隨時可以在「不聯繫」頁面裏修改。</string>
+    <string name="ncs_start_counting">開始計數</string>
+    <string name="breathe_h1">六十秒。一個按鈕。</string>
+    <string name="breathe_ready">準備好</string>
+    <string name="breathe_well_done">做得好。</string>
+    <string name="breathe_how_now">現在感覺如何？</string>
+    <string name="breathe_left">還剩 %1$d 秒</string>
+    <string name="breathe_start">開始</string>
+    <string name="breathe_again">再來一次</string>
+    <string name="breathe_skip">略過</string>
+    <string name="breathe_static_version">靜態版本</string>
+    <string name="breathe_animated_version">動畫版本</string>
+    <string name="roadmap_retake">重新拍攝</string>
+    <string name="roadmap_h1">你身處何處，用動詞來說。</string>
+    <string name="roadmap_lede">五種狀態，不是一場比賽。偶爾倒退一日是正常的。</string>
+    <string name="roadmap_here_since">自 %1$s 起處於此階段</string>
+    <string name="roadmap_feel_body">現在是情緒在帶路。通知、回憶和沉默，聽上去都比實際更響。你沒有什麼不對勁——這是最難的一段，它會過去。</string>
+    <string name="roadmap_what_helps">此刻有什麼幫助</string>
+    <string name="roadmap_tonight_task">今晚的任務 · 30 天計劃 ›</string>
+    <string name="roadmap_the_path">路徑</string>
+    <string name="roadmap_now">現在</string>
+    <string name="roadmap_next">下一步</string>
+    <string name="stage_feel">感受</string>
+    <string name="stage_feel_sub">撐過衝動。以「今晚」作為時間單位。</string>
+    <string name="stage_understand">理解</string>
+    <string name="stage_understand_sub">看見模式：它何時出現，你又會對自己說什麼。</string>
+    <string name="stage_rebuild">重建</string>
+    <string name="stage_rebuild_sub">你的夜晚、你的地方、你身邊的人 — 一點一點回來。</string>
+    <string name="stage_grow">成長</string>
+    <string name="stage_grow_sub">清楚下次想要什麼，以及不會再接受什麼。</string>
+    <string name="stage_open">敞開</string>
+    <string name="stage_open_sub">為新的人留出空間 — 按你的條件。</string>
+    <string name="stage_feel_line">此刻由感受主導。這是最難熬的一段，而它會過去的。</string>
+    <string name="stage_understand_line">你開始看見其中的模式 — 它何時出現，你又會對自己說什麼。</string>
+    <string name="stage_rebuild_line">你的夜晚、你的地方、你身邊的人，正一點一點回來。</string>
+    <string name="stage_grow_line">你更清楚下次自己想要什麼 — 以及不會再接受什麼。</string>
+    <string name="stage_open_line">已經有空間迎接新的人，按你的條件、以你的步伐。</string>
+    <string name="roadmap_attachment">依附視角</string>
+    <string name="roadmap_hypothesis">假設</string>
+    <string name="roadmap_attachment_body">你的答案偏向焦慮：一安靜下來就想要確認。這是一種風格，不是缺點，它決定了我們先推薦哪些任務。</string>
+    <string name="roadmap_how_we_read">我們是怎麼讀的 ›</string>
+    <string name="roadmap_talk_human">找個人聊聊 ›</string>
+    <string name="milestones_h1">按總日數計算。</string>
+    <plurals name="milestones_lede">
+        <item quantity="other">目前已有 %1$d 天未聯繫。中斷只會讓計數暫停一天，絕不會讓你回到零。</item>
+    </plurals>
+    <string name="milestones_next">下一個：%1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="other">%2$d 天中的 %1$d 天 · 按你的節奏大約還有 %3$d 天</item>
+    </plurals>
+    <string name="milestones_tail">徽章一經獲得，永不收回。</string>
+    <string-array name="milestone_copy">
+        <item>每一段路都始於一個選擇。</item>
+        <item>整整一週，你選擇了自己。</item>
+        <item>你正在向自己證明，你做得到。</item>
+        <item>整整一個月，都給了自己的修復。</item>
+        <item>你在學着用清醒回應，而不是憑衝動。</item>
+        <item>修復正在成為日常的一部分。</item>
+        <item>你為自己的未來打下了更穩的地基。</item>
+        <item>你的堅持，已經變成持久的力量。</item>
+        <item>一年裏你都選擇了自己。看看你走了多遠。</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s 按總日數計算，所以這個里程碑永遠屬於你。</string>
+    <string name="milestone_since_day1">自第 1 日起</string>
+    <string name="milestone_next_line">接下來：%1$s · 按你的節奏 %2$d 天。</string>
+    <string name="milestone_keep_going">繼續前進</string>
+    <string name="milestone_share">分享（不含任何關於對方的數字）</string>
+    <string name="programs_h1">每日一個小任務。</string>
+    <string name="programs_lede">每個計劃會在主頁提供一個任務。開始任務則在這裡，在計劃之內進行。</string>
+    <string name="programs_active">進行中</string>
+    <string name="programs_slots">%2$d 個位置中的 %1$d 個</string>
+    <string name="programs_tonight_prefix">今晚：</string>
+    <string name="programs_paused">已暫停</string>
+    <string name="programs_resume">繼續</string>
+    <string name="programs_start">開始一個計劃</string>
+    <string name="programs_tail">最多同時進行三個。少一點也沒問題。</string>
+    <string name="pd_why">為什麼這有幫助</string>
+    <string name="pd_how">做法</string>
+    <string name="pd_start">開始 · %1$d 分鐘</string>
+    <string name="pd_not_tonight">今晚不了</string>
+    <string name="course_about">關於</string>
+    <string name="course_steps">步驟</string>
+    <string name="course_continue_step">繼續 · 第 %1$d 步</string>
+    <string name="lesson_done_next">完成 · 下一步</string>
+    <string name="ntf_h1">每日一則，晚上絕不打擾。</string>
+    <string name="ntf_lede">這是預設設定。你可以選擇更少。我們絕不會傳送「你即將失去連續紀錄」— 因為根本沒有連續紀錄可以失去。</string>
+    <string name="ntf_quiet_hours">免打擾時段</string>
+    <string name="ntf_quiet_sub">這段時間內不會收到任何通知 — 包括每日任務</string>
+    <string name="ntf_from">由</string>
+    <string name="ntf_until">至</string>
+    <string name="ntf_quiet_note">你最難熬的時段是 22:00–23:59，這個區間已經覆蓋了它。高峯來自你的規律報告。</string>
+    <string name="ntf_what_you_get">你會收到什麼</string>
+    <string name="ntf_task">今晚的任務</string>
+    <string name="ntf_task_sub">一行字，21:30 · 來自你進行中的計劃</string>
+    <string name="ntf_checkin">記錄心情提醒</string>
+    <string name="ntf_checkin_sub">僅在你 20:00 之前沒打開過應用時</string>
+    <string name="ntf_milestones">里程碑</string>
+    <string name="ntf_milestones_sub">當達到一個累計里程碑時</string>
+    <string name="ntf_coach">教練的隨筆</string>
+    <string name="ntf_coach_sub">每週一次關於你規律的短記，週日早上</string>
+    <string name="ntf_offers">優惠</string>
+    <string name="ntf_offers_sub">Plus 折扣。預設為關閉。</string>
+    <string name="ntf_cap_note">上限：每日一則推送通知，以先到者為準。里程碑不計算在上限之內。</string>
+    <string name="ntf_tail">即使關閉所有通知，Lovence 依然可以正常使用。</string>
+    <string name="md_h1">我們會保留什麼，保留多久。</string>
+    <string name="md_lede">下面的一切都屬於你。導出、縮短保留時間，或者刪除——可以按工具來，也可以一次全清。</string>
+    <string name="md_per_tool">按工具</string>
+    <string name="md_tool_note">點一下某個工具，可以縮短它保留內容的時間，或者清空它。</string>
+    <string name="md_tool_journal">想法日記</string>
+    <string name="md_tool_journal_sub">%1$d 條 · 直到你刪除為止</string>
+    <string name="md_tool_letters">未寄出的信（SOS）</string>
+    <string name="md_tool_letters_sub">%1$d 封 · 從未發給任何人</string>
+    <string name="md_tool_letters_sub_draft">%1$d 封，1 份草稿 · 從未發給任何人</string>
+    <string name="md_tool_reasons">原因（為什麼結束）</string>
+    <string name="md_tool_reasons_sub">%1$d 條 · 在更難熬的夜裏出現</string>
+    <string name="md_tool_screenshots">聊天截圖（找到合適的話）</string>
+    <string name="md_tool_screenshots_sub">處理後即刪除</string>
+    <string name="md_tool_palm">手掌照片</string>
+    <string name="md_tool_palm_sub">解讀後刪除，只留下文字</string>
+    <string name="md_tool_mood">心情與記錄</string>
+    <string name="md_tool_mood_sub">為你的規律報告提供依據</string>
+    <string name="md_tool_nocontact">未聯繫記錄</string>
+    <string name="md_tool_nocontact_sub">天數、衝動、聯繫 — 只有數字</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d 天，%2$d 次衝動，%3$d 次聯繫 — 只有數字</string>
+    <string name="md_kept_forever">一直保留</string>
+    <string name="md_kept_not">不保留</string>
+    <string name="md_kept_text_only">僅文字</string>
+    <string name="md_kept_12_months">12 個月</string>
+    <string name="md_export_subject">Lovence 導出</string>
+    <string name="cd_d1_title">為什麼那麼想發消息。</string>
+    <string name="cd_d1_sub">理解片刻 · 2 分鐘</string>
+    <string name="cd_d1_p1">分手之後，或者一段曖昧關係結束之後，大腦仍在等待它習慣的關注、消息和小小的獎賞。當這些消失，落差就像墜落。</string>
+    <string name="cd_d1_p2">這也是為什麼點開他的主頁、想發消息，幾乎像是自動發生的。</string>
+    <string name="cd_d1_p3">不必順着這種感覺行動，它也會過去。</string>
+    <string-array name="cd_d1_tags">
+        <item>想知道他是否想我</item>
+        <item>不再去看</item>
+        <item>讓自己舒服一點</item>
+    </string-array>
+    <string name="cd_d2_title">把回憶放回原處。</string>
+    <string name="cd_d2_sub">現實核對 · 一次一條</string>
+    <string name="cd_d2_lede">腦子會重播好的部分，剪掉疼的部分。把每段回憶放回它真正的位置。</string>
+    <string-array name="cd_memories">
+        <item>週日的早晨</item>
+        <item>他笑我的玩笑的樣子</item>
+        <item>成為某個人的那個人</item>
+        <item>等回覆等上幾個小時</item>
+        <item>被説「太過了」</item>
+    </string-array>
+    <string name="cd_d3_title">把你想説的話全寫下來。</string>
+    <string name="cd_d3_sub">放下之信 · 不會被髮送。它給情緒一個安全的地方。</string>
+    <string name="cd_d4_title">一個你想重來的瞬間。</string>
+    <string name="cd_d4_sub">不是為了自責，是為了看清下次會怎麼做。</string>
+    <string name="cd_d4_ph1">那晚我連發了六條消息…</string>
+    <string name="cd_d4_ph2">要求在午夜前回復</string>
+    <string name="cd_d4_ph3">只説一次我受傷了 — 然後放下手機</string>
+    <string name="cd_d14_title">寫給第一天的自己。</string>
+    <string name="cd_d14_sub">你想讓第一天的自己知道什麼？</string>
+    <string name="cd_d14_example">想知道他是否還想着我</string>
+    <string name="common_tonight">今晚</string>
+    <string name="common_today">今天</string>
+    <string name="cr_line_respond">他現在怎麼回</string>
+    <string name="cr_line_accept_no">如果他説不</string>
+    <string name="cr_line_reason">主要原因</string>
+    <string name="cr_note_respect">尊重這一點，也是放手的一部分。</string>
+    <string name="cr_note_reaching_out">主動的是你。</string>
+    <string name="cr_note_loop">這是最先要走出來的那個圈。</string>
+    <string name="cr_note_four_days">計劃裏有四天先用在這上面。</string>
+    <string name="cq_q1">你們分開多久了？</string>
+    <string-array name="cq_q1_options">
+        <item>不到一週</item>
+        <item>1–4 周前</item>
+        <item>1–3 個月前</item>
+        <item>超過 3 個月</item>
+    </string-array>
+    <string name="cq_q2">是誰提的？</string>
+    <string-array name="cq_q2_options">
+        <item>他</item>
+        <item>我</item>
+        <item>我們一起決定的</item>
+        <item>很複雜</item>
+    </string-array>
+    <string name="cq_q3">主要原因是什麼？</string>
+    <string name="cq_q3_sub">最先想到的那個。</string>
+    <string-array name="cq_q3_options">
+        <item>問題超出了我們能處理的範圍</item>
+        <item>有一方不再覺得親近</item>
+        <item>信任被打破了</item>
+        <item>我們想要的不一樣</item>
+        <item>在情緒裏結束的</item>
+        <item>我已經説不清了</item>
+        <item>其他</item>
+    </string-array>
+    <string name="cq_q4">從那以後，你身上有什麼變化？</string>
+    <string name="cq_q4_sub">符合的都選上。</string>
+    <string-array name="cq_q4_options">
+        <item>我發現自己仍然想要這段關係</item>
+        <item>想念他，但不確定要不要回去</item>
+        <item>現在看我們的問題不一樣了</item>
+        <item>我感到愧疚</item>
+        <item>我主要是覺得孤單</item>
+        <item>我會想那是不是正確的選擇</item>
+    </string-array>
+    <string name="cq_q5">分開之後發生了什麼？</string>
+    <string-array name="cq_q5_options">
+        <item>我反覆發消息或打電話</item>
+        <item>我請求過再給一次機會</item>
+        <item>我們複合又分開了</item>
+        <item>我們見過面或在一起過</item>
+        <item>是他先聯繫我的</item>
+        <item>我們有過平靜的對話</item>
+        <item>我們都保持了距離</item>
+        <item>什麼都沒有 — 沒有聯繫</item>
+    </string-array>
+    <string name="cq_q6">他現在怎麼回應你？</string>
+    <string-array name="cq_q6_options">
+        <item>温和，真的有興趣</item>
+        <item>正常 — 有時他先開口</item>
+        <item>會回，但都是我先發</item>
+        <item>冷淡或疏遠</item>
+        <item>不理我</item>
+        <item>讓我別再打擾他</item>
+        <item>不再回復了</item>
+        <item>是我自己選擇不聯繫</item>
+    </string-array>
+    <string name="cq_q7">你現在希望什麼？</string>
+    <string-array name="cq_q7_options">
+        <item>把關係要回來</item>
+        <item>一次平靜的談話</item>
+        <item>道歉</item>
+        <item>知道還有沒有機會</item>
+        <item>有個了結</item>
+        <item>不再想他</item>
+    </string-array>
+    <string name="cq_q8">如果他説不想複合，你能接受嗎？</string>
+    <string name="cq_q8_sub">請誠實回答，這會改變我們給的建議。</string>
+    <string-array name="cq_q8_options">
+        <item>能，哪怕會難過</item>
+        <item>應該能，但會很難</item>
+        <item>我不確定</item>
+        <item>不能，我還會繼續試</item>
+    </string-array>
+    <string name="cq_q9">要讓它變得健康，什麼需要改變？</string>
+    <string name="cq_q9_sub">用你自己的話。</string>
+    <string name="cdf_day_eyebrow">第 %1$d 天 · %2$s</string>
+    <string name="cdf_commitment_line">當%1$s時，我會%2$s。</string>
+    <string-array name="cp_phase_heads">
+        <item>第 1–4 天 · 打斷循環。</item>
+        <item>第 5–9 天 · 看清楚。</item>
+        <item>第 10–14 天 · 做選擇。</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>看清的過程裏不聯繫。面對真正的分手，承認自己的那部分。</item>
+        <item>現實核對、相互性、你的意圖。</item>
+        <item>撐過沉默；如果仍然想，只發一條；不去追答案。</item>
+    </string-array>
+    <string name="cl_phase_break">打斷循環。</string>
+    <string name="cl_phase_see">看清楚。</string>
+    <string name="cl_phase_choose">做選擇。</string>
+    <string-array name="cl_yes_no">
+        <item>是</item>
+        <item>否</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>是</item>
+        <item>我不確定</item>
+        <item>否</item>
+    </string-array>
+    <string name="cl_d1_title">打斷聯繫的循環</string>
+    <string name="cl_d1_sub">為什麼那麼想發消息</string>
+    <string name="cl_d2_title">面對真正的分手</string>
+    <string name="cl_d3_title">是愛，還是怕？</string>
+    <string name="cl_d4_title">承認自己的那部分</string>
+    <string name="cl_d5_title">尊重界線</string>
+    <string name="cl_d5_q1">他有沒有要你給空間，或別再聯繫？</string>
+    <string-array name="cl_d5_q1_options">
+        <item>有</item>
+        <item>沒有</item>
+        <item>我不確定</item>
+    </string-array>
+    <string name="cl_d5_q2">你現在被拉黑了嗎？</string>
+    <string name="cl_d5_q3">他有沒有明確説過關係結束了？</string>
+    <string-array name="cl_d5_q3_options">
+        <item>説過</item>
+        <item>沒説過</item>
+        <item>説得不清楚</item>
+    </string-array>
+    <string name="cl_d5_insight">焦慮想要確定。</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>被拒絕和不確定會放大對拒絕的敏感，讓一個答案顯得迫在眉睫。</item>
+        <item>腦子可能會説：「要是我能再解釋一件事…」</item>
+        <item>但再發一條，並不能造出相互的在意。界線不是你要解開的題。</item>
+    </string-array>
+    <string name="cl_d5_done">第 5 天完成</string>
+    <string name="cl_d5_done_body">知道界線在哪，是尊重它的第一步。</string>
+    <string name="cl_d6_title">讓改變變具體</string>
+    <string name="cl_d6_insight">「我會改」不是計劃。</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>真正的改變是具體的。</item>
+        <item>與其承諾成為另一個人，不如決定下次同樣的情形來臨時，你到底會做什麼。</item>
+    </string-array>
+    <string name="cl_d6_done">第 6 天完成</string>
+    <string name="cl_d6_done_body">你把「我會改」變成了真的可以做得不一樣的事。</string>
+    <string name="cl_d7_title">第一次現實核對</string>
+    <string name="cl_d7_q1">你仍然想要回來的，就是這段關係嗎？</string>
+    <string name="cl_d7_q2">你能接受一個「不」，而不去説服他嗎？</string>
+    <string name="cl_d7_insight">距離不是讓人想你的手段。</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>不聯繫，是給情緒時間落定，讓你把關係看得更清楚。</item>
+        <item>目標不是「怎樣讓他回來」。</item>
+        <item>而是「我能不能不慌地做下一個決定」。</item>
+    </string-array>
+    <string name="cl_d7_done">第 7 天完成</string>
+    <string name="cl_d7_done_body">一週過去 — 你看到的是真正改變的，而不只是你希望的。</string>
+    <string name="cl_d8_title">看相互性</string>
+    <string name="cl_d8_q1">分開之後，他有沒有…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>先聯繫我</item>
+        <item>問起我的生活</item>
+        <item>把對話接下去</item>
+        <item>提出見面</item>
+        <item>回得温和</item>
+        <item>回得很簡短</item>
+        <item>不理我</item>
+        <item>要我別再聯繫</item>
+    </string-array>
+    <string name="cl_d8_insight">希望是一種感覺。相互性是一種行為。</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>在一段曖昧關係之後尤其如此：不確定本身就會讓這段連接顯得格外強烈。</item>
+        <item>與其問「他是不是還偷偷喜歡我」，\n不如看：誰先開口？誰在提問？誰在約？誰在讓這段連接活着？</item>
+        <item>相互的在意，終究會出現在行為裏。</item>
+    </string-array>
+    <string name="cl_d8_done">第 8 天完成</string>
+    <string name="cl_d8_done_body">你在學着讀行為，而不是靠希望去湊一個答案。</string>
+    <string name="cl_d9_title">檢查你的意圖</string>
+    <string name="cl_d9_q1">你為什麼想聯繫？</string>
+    <string-array name="cl_d9_q1_options">
+        <item>我想重新連上</item>
+        <item>我想道歉</item>
+        <item>我需要一個了結</item>
+        <item>我想知道他是否想我</item>
+        <item>我想再要一次機會</item>
+        <item>是他先聯繫我的</item>
+    </string-array>
+    <string name="cl_d9_q2">你希望他讀完你的消息後感覺到什麼？</string>
+    <string-array name="cl_d9_q2_options">
+        <item>可以安心回覆</item>
+        <item>好奇</item>
+        <item>被愛</item>
+        <item>愧疚</item>
+        <item>怕失去我</item>
+        <item>被理解</item>
+    </string-array>
+    <string name="cl_d9_q3">如果他讀了卻一直不回，你能接受嗎？</string>
+    <string name="cl_d9_insight">一條看起來平靜的消息，也可能帶着壓力。</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>壓力可能來自愧疚、情緒上的討價還價，或是把你的感受變成對方的責任。</item>
+        <item>一次安全的嘗試，會給一種可能留出位置：他可以選擇不回來。</item>
+    </string-array>
+    <string name="cl_d9_done">第 9 天完成</string>
+    <string name="cl_d9_done_body">現在檢查意圖，之後對發出去的內容就少一些後悔。</string>
+    <string name="cl_d10_title">撐過沉默</string>
+    <string name="cl_d10_timer">90 秒內什麼都不做。</string>
+    <string name="cl_d10_timer_sub">讓那份不舒服待着，不要想着修好它。</string>
+    <string name="cl_d10_q1">不舒服最強烈的地方在哪裏？</string>
+    <string-array name="cl_d10_q1_options">
+        <item>胸口</item>
+        <item>胃</item>
+        <item>喉嚨</item>
+        <item>到處都是</item>
+        <item>我不確定</item>
+    </string-array>
+    <string name="cl_d10_q2">什麼能幫你熬過沖動而不去聯繫？</string>
+    <string name="cl_d10_q2_sub">選你真的會做的。</string>
+    <string-array name="cl_d10_q2_options">
+        <item>把手機放遠</item>
+        <item>出去走走</item>
+        <item>放點音樂</item>
+        <item>改成找朋友説</item>
+        <item>寫進「未寄出的信」</item>
+        <item>打開 SOS</item>
+        <item>去洗個澡</item>
+        <item>直接睡，不再看</item>
+    </string-array>
+    <string name="cl_d10_insight">沉默造出信息的空白。而大腦討厭空白。</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>當一個情感上重要的人不回應，不確定會引發反芻 — 反覆查看、分析、替他想理由。</item>
+        <item>再要到一個回覆，只能短暫地壓下這份不安。</item>
+        <item>學會容得下不知道，掌控感才會回到你手裏。</item>
+    </string-array>
+    <string name="cl_d10_done">第 10 天完成</string>
+    <string name="cl_d10_done_body">你撐過了沉默，不需要再一個回覆才覺得沒事。</string>
+    <string name="cl_d11_title">你準備好了嗎？</string>
+    <string name="cl_d11_q1">他有沒有要你別聯繫？</string>
+    <string name="cl_d11_q2">你被拉黑了嗎？</string>
+    <string name="cl_d11_q3">你能接受沒有回覆嗎？</string>
+    <string name="cl_d11_q4">你能接受一個直接的「不」嗎？</string>
+    <string name="cl_d11_q5">你能在一條之後停住嗎？</string>
+    <string name="cl_d11_q6">你聯繫他，是想重新連上，還是想讓焦慮停下來？</string>
+    <string-array name="cl_d11_q6_options">
+        <item>想重新連上</item>
+        <item>主要是想好受些</item>
+        <item>我不確定</item>
+    </string-array>
+    <string name="cl_d11_insight">準備好，不等於不害怕。</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>是説你可以聯繫，而不需要某一種回覆才覺得自己沒事。</item>
+        <item>重新連上需要兩個人，而且兩邊都能自由地選擇它。</item>
+    </string-array>
+    <string name="cl_d11_done">第 11 天完成</string>
+    <string name="cl_d11_done_body">現在你誠實地知道，自己是否準備好去聯繫了。</string>
+    <string name="cl_d12_title">只發一條。就這樣。</string>
+    <string name="cl_d12_sub">只有當第 1–11 天仍然説可以時</string>
+    <string name="cl_d12_done">第 12 天完成</string>
+    <string name="cl_d12_done_body">無論今天走向哪裏，你那一份已經做完了。</string>
+    <string name="cl_d13_title">別去追答案</string>
+    <string name="cl_d13_q1">發生了什麼？</string>
+    <string-array name="cl_d13_q1_options">
+        <item>他回得很温和</item>
+        <item>他回得很平淡</item>
+        <item>他回得很冷</item>
+        <item>他説不想聯繫</item>
+        <item>他沒有回</item>
+    </string-array>
+    <string name="cl_d13_insight">腦子會想把線索變成答案。</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>分手之後 — 尤其是在一段不明不白的關係之後 — 很小的信號會顯得比實際大得多。</item>
+        <item>為什麼隔這麼久？為什麼用那個表情？為什麼沒問我一句？</item>
+        <item>這是大腦在試圖消除不確定。去看規律，不要看線索。</item>
+    </string-array>
+    <string name="cl_d13_done">第 13 天完成</string>
+    <string name="cl_d13_done_body">你讀懂了處境，而不是去追一個更清楚的答案。</string>
+    <string name="cl_d14_title">選擇接下來怎麼走</string>
+    <string name="clr_d3_fear_title">害怕失去</string>
+    <string name="clr_d3_fear_p1">把你往回拉的，更像是對放手意味着什麼的害怕，而不是對他這個人的愛 — 害怕獨自一人、從頭開始，或失去你曾想象的未來。</string>
+    <string name="clr_d3_love_title">情感依戀</string>
+    <string name="clr_d3_love_p1">你想要回這一切，裏面有真實的愛和連接 — 但依戀往往正是在受到威脅時最強。所以值得看看，起作用的是關係本身，還是隻有那條紐帶。</string>
+    <string name="clr_d3_mixed_title">愛和害怕混在一起</string>
+    <string name="clr_d3_mixed_p1">現在兩邊拉扯的力氣差不多 — 真實的愛，和對失去的害怕。接下來的幾天，就是用來把它們分開的。</string>
+    <string name="clr_d5_clear_title">他的界線很清楚。</string>
+    <string name="clr_d5_clear_p1">再發一次不會帶來靠近。現在尊重的做法，是把空間留給他。</string>
+    <string name="clr_d5_open_title">沒有明確的斷聯界線。</string>
+    <string name="clr_d5_open_p1">這不代表你現在就該聯繫。你還有時間去想，聯繫對你們兩個是不是健康的。</string>
+    <string name="clr_d8_strong_title">相互性的明顯跡象</string>
+    <string name="clr_d8_strong_p1">這體現在行為上，不只是話語 — 他主動、他提問、他參與。</string>
+    <string name="clr_d8_low_title">現在相互性很少</string>
+    <string name="clr_d8_low_p1">你現在看到的，不像是相互的在意 — 這是信息，不是對你的評判。</string>
+    <string name="clr_d8_mixed_title">信號混雜</string>
+    <string name="clr_d8_mixed_p1">是有一些投入，但還不夠穩定，讀不成清楚的相互性。</string>
+    <string name="clr_d9_pressure_title">你也許在期待這條消息能改變他的決定。</string>
+    <string name="clr_d9_pressure_p1">在寫之前值得察覺到這一點 — 為了改變對方心意而寫的消息，很少讓人覺得安全。</string>
+    <string name="clr_d9_connection_title">你在尋找連接。</string>
+    <string name="clr_d9_connection_p1">這個出發點比大多數人都健康。</string>
+    <string name="clr_d9_reassurance_title">你也許還在尋找安心。</string>
+    <string name="clr_d9_reassurance_p1">分手後這很正常 — 只要對自己誠實，看清現在真正需要的是什麼。</string>
+    <string name="clr_d11_ready_title">你也許準備好做一次有分寸的嘗試。</string>
+    <string name="clr_d11_ready_p1">準備好不是不害怕 — 是你可以聯繫，而不需要某一種回覆才覺得沒事。</string>
+    <string name="clr_d11_notready_title">你還沒準備好去聯繫。</string>
+    <string name="clr_d11_notready_boundary">他要了空間，或者你被拉黑了 — 這是明確的信號，不是用來繞過的障礙。</string>
+    <string name="clr_d11_notready_silence">沉默仍然像是一件你必須去解決的事。</string>
+    <string name="clr_d12_hold_title">不發，也是一種選擇</string>
+    <string name="clr_d12_hold_boundary">現在有明確的信號表明聯繫並不受歡迎。發消息不會是靠近 — 那是越過已經劃好的界線。</string>
+    <string name="clr_d12_hold_notready">不論回來的是什麼答案，你還沒有完全準備好。在這份準備之前發出去，通常帶來的是更多焦慮，而不是更多清楚。</string>
+    <string name="clr_d12_hold_p2">等一個合適的時機不是逃避。為了壓下自己的不安而發出的消息，在對方那邊很少顯得平靜。</string>
+    <string name="clr_d12_send_title">只發一條。就這樣。</string>
+    <string name="clr_d12_send_p1">發一條。別緊接着打電話。別再補一段解釋。別問他為什麼不回。把做決定的空間留給他。</string>
+    <string name="clr_d12_msg_apology">你好，[名字]。我想過那件事，也明白我傷到你了。我不期待回覆，也不想給你壓力。我只是想真誠地道歉，承擔我的那部分。</string>
+    <string name="clr_d12_msg_they_first">你好。謝謝你來找我，聽到你的消息很好。我也有時間想了想，願意平靜地聊聊，不帶壓力，也不着急。</string>
+    <string name="clr_d12_msg_default">你好，[名字]。我花了些時間想那件事，也想了我自己的那部分。我不想給你壓力，也不想改變你的想法。如果你哪天願意聊，我也願意。如果不願意，我理解，也會尊重。</string>
+    <string name="clr_d12_send_p3">發出這條消息，意味着把之後會發生什麼的掌控交出去。消息發出，你的那一份就結束了。</string>
+    <string name="clr_d13_warm_title">他在回應這段連接。</string>
+    <string name="clr_d13_warm_p1">別一上來就談關係。</string>
+    <string name="clr_d13_neutral_title">他回了，但意圖還不清楚。</string>
+    <string name="clr_d13_neutral_p1">跟着他的節奏，而不是去製造更多親近。</string>
+    <string name="clr_d13_cold_title">這樣的回覆説明他需要更多距離。</string>
+    <string name="clr_d13_cold_p1">別想把一個冷淡的回覆變成熱絡的。</string>
+    <string name="clr_d13_no_title">他給了你一個明確的答案。</string>
+    <string name="clr_d13_no_p1">尊重它，就是下一步。</string>
+    <string name="clr_d13_silence_title">沉默也是信息。</string>
+    <string name="clr_d13_silence_p1">別再發一條去逼出清楚。</string>
+    <string name="clr_d14_warm_title">慢慢來</string>
+    <string name="clr_d14_warm_p1">有相互在意的跡象。別急着跑回原來的關係。讓雙方的行動來顯示，更健康的東西能不能長出來。</string>
+    <string name="clr_d14_warm_cta">謹慎地繼續</string>
+    <string name="clr_d14_neutral_title">讓行動帶來清楚</string>
+    <string name="clr_d14_neutral_p1">這段連接仍然不確定。跟着他的節奏，別急着談關係。</string>
+    <string name="clr_d14_neutral_cta">給它時間</string>
+    <string name="clr_d14_cold_title">留出空間</string>
+    <string name="clr_d14_cold_p1">他的回覆在告訴你，現在沒有靠近。你不需要説服任何人。</string>
+    <string name="clr_d14_cold_cta">退一步</string>
+    <string name="clr_d14_no_title">尊重這個答案</string>
+    <string name="clr_d14_no_p1">你得到了清楚，哪怕不是你希望的答案。別再主動聯繫。</string>
+    <string name="clr_d14_no_cta">繼續往前</string>
+    <string name="clr_d14_silence_title">別發第二條</string>
+    <string name="clr_d14_silence_p1">沒有回覆也是信息。回到你在第 10 天寫下的計劃，而不是再去要一個答案。</string>
+    <string name="clr_d14_silence_cta">打開我的計劃</string>
+    <string-array name="je_triggers">
+        <item>我看到他了</item>
+        <item>他給我發消息</item>
+        <item>我覺得孤單</item>
+        <item>我看了他的主頁</item>
+        <item>其他</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>孤單</item>
+        <item>焦慮</item>
+        <item>難過</item>
+        <item>生氣</item>
+        <item>有希望</item>
+        <item>心碎</item>
+    </string-array>
+    <string name="je_situation_placeholder">半夜看到他在線…</string>
+    <string name="je_thought_placeholder">他在和新的人聊天。</string>
+    <string name="safety_detail_us_988">撥打或發信息到 988 · 全天 · 英語和西班牙語</string>
+    <string name="safety_detail_us_ctl">發送 HOME 到 741741 · 由受過訓練的人回覆</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · 發送 START 到 88788 · 如果和他在一起不安全</string>
+    <string name="safety_detail_ca_988">撥打或發信息到 988 · 全天 · 英語和法語</string>
+    <string name="safety_detail_gb_samaritans">撥打 116 123 · 免費，全天</string>
+    <string name="safety_detail_gb_shout">發送 SHOUT 到 85258 · 免費，全天</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · 免費，全天</string>
+    <string name="safety_detail_ie_samaritans">撥打 116 123 · 免費，全天</string>
+    <string name="safety_detail_ie_text">發送 HELLO 到 50808 · 免費，全天</string>
+    <string name="safety_detail_au_lifeline">撥打 13 11 14 · 全天</string>
+    <string name="safety_detail_au_respect">1800 737 732 · 家庭暴力與性暴力</string>
+    <string name="safety_detail_nz_1737">撥打或發信息到 1737 · 免費，全天</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · 免費，全天</string>
+    <string name="md_coach">教練</string>
+    <string name="md_coach_body">教練的記憶只來自上面列出的內容。沒有任何東西被出售。回覆由我們的 AI 服務商撰寫，他們不會用你的文字訓練模型。</string>
+    <string name="md_how_ai_works">AI 是怎麼工作的 ›</string>
+    <string name="md_actions">操作</string>
+    <string name="md_export">匯出所有內容</string>
+    <string name="md_export_sub">一份可讀的文件，幾分鐘內發到你的郵箱</string>
+    <string name="md_delete_all">刪除我的所有資料</string>
+    <string name="md_delete_all_sub">包括帳戶。會詢問兩次。無法復原。</string>
+    <string name="md_privacy">隱私政策 · %1$s 更新</string>
+    <string name="md_read">閲讀 ›</string>
+    <string name="safety_quick_exit">快速離開</string>
+    <string name="safety_h1">今晚，你不必獨自承受。</string>
+    <string name="safety_lede">Lovence 是自助工具，並非心理治療。這些都是真實的人，免費提供協助，而且此刻醒著。</string>
+    <string name="safety_right_now">現在 · %1$s</string>
+    <string name="safety_text">短訊</string>
+    <string name="safety_call">致電</string>
+    <string name="safety_danger">如果你正身處即時危險，請致電 %1$s。</string>
+    <string name="safety_danger_local">如果你正身處即時危險，請致電當地的緊急求助號碼。</string>
+    <string name="safety_right_now_anywhere">現在</string>
+    <string name="safety_directory">尋找求助熱線</string>
+    <string name="safety_directory_sub">免費、保密熱線的全球目錄 · findahelpline.com</string>
+    <string name="safety_open">敞開</string>
+    <string name="safety_choose_country">選擇國家／地區</string>
+    <string name="safety_other_country">其他地方</string>
+    <string name="safety_friend_draft">嗨 — 今晚很難熬。你方便時可以打電話或傳訊息給我嗎？</string>
+    <string name="safety_change_country">不在這裏？更換國家 ›</string>
+    <string name="safety_someone">了解你的人</string>
+    <string name="safety_text_friend">傳訊息給朋友</string>
+    <string name="safety_text_friend_sub">我們起草一句真心話——發不發由你</string>
+    <string name="safety_therapist">尋找心理治療師</string>
+    <string name="safety_therapist_sub">名錄、按收入調整收費的選擇</string>
+    <string name="safety_breathe">陪我呼吸一分鐘</string>
+    <string name="journal_h1">為你的想法騰出空間。</string>
+    <string name="journal_lede">情境 → 想法 → 感受 → 重新詮釋。大約三分鐘，而且它會記住。</string>
+    <string name="journal_lede_empty">情境 → 想法 → 感受 → 重新詮釋。大約三分鐘。</string>
+    <string name="journal_whats_on_mind">你此刻在想什麼？</string>
+    <string name="journal_new_entry">新记录</string>
+    <string name="journal_coach_note">教練會把它和你之前寫的聯繫起來——沒有任何內容離開你的賬號。</string>
+    <string name="journal_this_week">本星期</string>
+    <string name="journal_n_entries">%1$d 篇記錄</string>
+    <string name="journal_entries">記錄</string>
+    <string name="journal_all_n">全部 %1$d 條 ›</string>
+    <string name="journal_thought_label">想法：</string>
+    <string name="journal_reframe_label">重新詮釋：</string>
+    <string name="journal_empty_h">這裡還是空的 — 這正是重點。</string>
+    <string name="journal_empty_sub">第一篇記錄通常是當晚最響亮的那個想法。寫了三、四篇後，模式就會浮現。</string>
+    <string name="journal_private_lead">默認就是私密的。</string>
+    <string name="journal_private_body">記錄留在你的賬號裏；教練只為了給你映照回去而讀。隨時可以在「我的數據」裏刪除任何內容。</string>
+    <string name="journal_write_first">寫下第一篇</string>
+    <string name="journal_not_now_breathe">暫時不用 — 只是呼吸</string>
+    <string name="je_step1">1 · 情境</string>
+    <string name="je_step2">2 · 想法</string>
+    <string name="je_step3">3 · 感受</string>
+    <string name="je_step4">4 · 重新詮釋</string>
+    <string name="je_step5">5 · 反思</string>
+    <string name="je_saved">已儲存</string>
+    <string name="je_t1">發生了什麼事？</string>
+    <string name="je_t2">你的腦海裡閃過了什麼？</string>
+    <string name="je_t3">那是什麼感受？</string>
+    <string name="je_t4">我們再看一次這個想法。</string>
+    <string name="je_t5">一些你可能沒有留意到的事。</string>
+    <string name="je_t6">已保留。</string>
+    <string name="je_s1">一句就夠了。</string>
+    <string name="je_s2">第一個想法，不用修飾。它不必公平。</string>
+    <string name="je_s3">選擇合適的。強度：拖動來調整。</string>
+    <string name="je_s4">教練會說出模式。由你寫下更真實的版本。</string>
+    <string name="je_s6">第 24 條記錄。隨時可以在「記錄」裏找到它。</string>
+    <string name="je_or_your_words">或者用你自己的話</string>
+    <string name="je_consent_lead">留在你的賬號裏。</string>
+    <string name="je_consent_body">教練讀它是為了映照回去——不會分享給任何人，你也可以在「我的數據」裏刪除任何一條。</string>
+    <string name="je_raw_hint">原始的版本比客氣的版本更有幫助。</string>
+    <string name="je_how_strong">此刻有多強烈</string>
+    <string name="je_barely">幾乎沒有</string>
+    <string name="je_n_of_10">%1$d / 10</string>
+    <string name="je_all_of_me">完全佔據我</string>
+    <string name="je_truer_version">一個更真實、更溫柔的版本</string>
+    <string name="je_starter_hint">起點取自你在 %1$s 的重新詮釋。可自由修改。</string>
+    <string name="je_feeling_now">現在的感受：%1$s · %2$d / 10（之前是 %3$d）</string>
+    <string name="je_scope">是自助，不是治療。如果今晚比這更沉，去找個人説説話。</string>
+    <string name="je_breathe_minute">呼吸一分鐘</string>
+    <string name="je_breathe_minute_sub">在你放下手機之前</string>
+    <string name="je_log_urge">記錄為一次忍住的衝動</string>
+    <string name="je_log_urge_sub">只會為你加分，永遠不會對你不利</string>
+    <string name="je_save_reframe">儲存重新詮釋</string>
+    <string name="je_keep_entry">保留這篇記錄</string>
+    <string name="je_back_to_journal">返回日記</string>
+    <string name="je_skip_step">略過這一步</string>
+    <string name="pt_seg_week">本星期</string>
+    <string name="pt_seg_month">本月</string>
+    <string name="pt_seg_since">自 %1$s 起</string>
+    <string name="pt_h1">%1$s，用簡單的話說。</string>
+    <string name="pt_lede">根據你的心情記錄、日記、SOS 和斷聯記錄，在此裝置上整合而成。這裡沒有任何評分。</string>
+    <string name="pt_lead_up">這段時間比你感覺的更穩定。</string>
+    <string name="pt_lead_down">這段時間比較沉重 — 而你一直堅持出現。</string>
+    <string name="pt_lead_even">大致保持穩定。</string>
+    <string name="pt_lead_unknown">初步看看你的模式。</string>
+    <string name="pt_lead_empty">暫時還沒有太多可以解讀的內容。</string>
+    <string name="pt_story_sos_one">一次 SOS 時刻，而你撐過去了。</string>
+    <string name="pt_story_sos">%1$d 次 SOS 時刻，每一次都撐過去了。</string>
+    <string name="pt_story_sos_late">%1$d 次 SOS 時刻，大部分在晚上 10 時後 — 每一次都撐過去了。</string>
+    <string name="pt_story_letter_one">寫了一封信並保留下來，沒有寄出。</string>
+    <string name="pt_story_letters">寫了 %1$d 封信並保留下來，沒有寄出。</string>
+    <string name="pt_story_mood_up">心情在後段有所回升。</string>
+    <string name="pt_story_mood_down">心情在後段有所回落。</string>
+    <string name="pt_story_mood_even">心情大致保持平穩。</string>
+    <string name="pt_story_thought">%1$s 再次出現了 %2$d 次。</string>
+    <string name="pt_story_eased">每一次，重新詮釋後都緩和下來。</string>
+    <string name="pt_story_empty">在主頁記錄心情或寫一篇日記，這裡就會填上你自己的文字和數字。</string>
+    <string name="pt_when_it_hits">什麼時候最難受</string>
+    <string name="pt_sos_journal_by_hour">SOS + 日記，按小時</string>
+    <string name="pt_quiet_legend">安靜時段 %1$s–%2$s</string>
+    <string name="pt_peak">大部分時刻落在 %1$s 之間。</string>
+    <string name="pt_when_few">暫時只有少數時刻 — 記錄越多，輪廓會越清晰。</string>
+    <string name="pt_how_heart_felt">你的心有什麼感受</string>
+    <string name="pt_checkins">%1$d / %2$d 日</string>
+    <string name="pt_mood_empty">這段時間暫時未有心情記錄。</string>
+    <string name="pt_thoughts_back">反覆出現的想法</string>
+    <string name="pt_journal_link">日記 ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d 次</string>
+    <string name="pt_eased_tag">每次都有所緩和</string>
+    <string name="pt_space_kept">守住的空間</string>
+    <string name="pt_nocontact_link">不聯繫 ›</string>
+    <string name="pt_contact_free">無聯絡</string>
+    <string name="pt_urges_held">忍住的衝動</string>
+    <string name="pt_letters_kept">保留而未寄出的信</string>
+    <string name="pt_one_thing">下一步可以試試</string>
+    <string name="pt_try_breathe">大部分時刻落在 %1$s 左右。試試在 %2$s 做一分鐘呼吸練習 — 在高峰之前，而不是高峰期間。</string>
+    <string name="pt_try_journal">下次 %1$s 出現時，先把它寫下來，再回應它。</string>
+    <string name="pt_try_checkin">每日在主頁記錄一次心情。你記錄的日子越多，報告就越準確。</string>
+    <string name="pt_breathe_now">現在呼吸</string>
+    <string name="pt_new_entry">新记录</string>
+    <string name="pt_check_in">記錄心情</string>
+    <string name="pt_not_now">暫時不用</string>
+    <string name="pt_keep_week">好的，留待下次吧。</string>
+    <string name="pt_undo">復原</string>
+    <string name="pt_closing">你在 %1$d / %2$d 日記錄了心情。這比這裡任何數字都更有意義。</string>
+    <string name="pt_closing_hard">你在 %1$d / %2$d 日記錄了心情，包括那些難熬的日子。這比這裡任何數字都更有意義。</string>
+    <string name="pt_closing_none">回來看看這些，也同樣算數。</string>
+    <string name="pt_signature">— 你的教練</string>
+    <string name="pt_scope">Plus 功能 · 自助工具，並非心理治療。</string>
+    <string name="cs_title">開始之前</string>
+    <string name="cs_eyebrow">釐清計劃 · 14 日</string>
+    <string name="cs_h1">首先，誠實地花一分鐘。</string>
+    <string name="cs_lede">考慮復合是可以的。但有些關係不應該重新考慮，我們寧願現在先問清楚，而不是圍繞著這樣的一段關係去制定計劃。</string>
+    <string name="cs_question">在那段關係中，以下任何一項曾經發生過嗎 — 即使只有一次？</string>
+    <string name="cs_i1">對方曾打我、踢我、推我，或以其他方式傷害我的身體</string>
+    <string name="cs_i2">對方曾施壓或強迫我發生性行為</string>
+    <string name="cs_i3">對方經常侮辱、羞辱或貶低我</string>
+    <string name="cs_i4">我害怕對方，或害怕對方會做出什麼事</string>
+    <string name="cs_i5">對方控制我的金錢、手機或我和誰見面</string>
+    <string name="cs_i6">對方曾威脅要傷害我、傷害自己，或傷害我在乎的人</string>
+    <string name="cs_unsure">我不確定</string>
+    <string name="cs_none">以上皆沒有</string>
+    <string name="cs_warn_h">那麼，這個計劃並不是合適的工具。</string>
+    <string name="cs_warn_unsure">如果你不確定，請先找人談談。</string>
+    <string name="cs_warn_body">你所描述的是虐待，而是否回到對方身邊，並不是一個 App 應該幫你釐清的事。熟悉這方面的人可以幫到你 — 免費、今晚就可以，而且不會評判你。</string>
+    <string name="cs_warn_lines">%1$s：%2$s。現在就有危險？請致電 %3$s。</string>
+    <string name="cs_warn_lines_anywhere">在 findahelpline.com 上可以找到你附近免費、保密的求助熱線。現在就有危險？請致電當地的緊急電話。</string>
+    <string name="cs_scope">這一步無法略過，而且每次開始計劃時我們都會詢問。你的答案不會被儲存。</string>
+    <string name="cs_continue">繼續回答問題</string>
+    <string name="cs_answer_to_continue">回答以上問題以繼續</string>
+    <string name="cq_eyebrow">釐清 · 計劃之前</string>
+    <string name="cq_free_placeholder">比如：能好好説話不吵架、重新建立信任、尊重邊界…</string>
+    <string name="cq_free_hint">想想什麼必須不一樣——而不是你希望發生什麼。</string>
+    <string name="cq_see_result">看看結果怎麼說</string>
+    <string name="cr_what_you_told">你告訴我們的</string>
+    <string name="cr_your_focus">你的重點</string>
+    <string name="cr_possible_h">值得探索 — 慢慢來。</string>
+    <string name="cr_possible_lede">這是一個去了解的理由，而不是一個急於行動的理由。</string>
+    <string name="cr_possible_focus">重點在於你們雙方是否都願意處理導致分手的原因 — 而不是你們是否仍然想念對方。</string>
+    <string name="cr_notyet_h">還未是時候。先保持距離。</string>
+    <string name="cr_notyet_lede">在這個階段復合，通常只會帶來更多傷痛，而不是更多清晰。</string>
+    <string name="cr_notyet_focus">30 日的空間，每晚一個小任務。然後以更清晰的頭腦作決定。</string>
+    <string name="cr_notyet_comfort">30 天后你可以再做一次。答案可能會不一樣。</string>
+    <string name="cr_boundary_h">對方要求空間。這本身就是一個答案。</string>
+    <string name="cr_boundary_lede">相信對方是最溫柔的做法 — 對對方，也對你自己。這個計劃無法幫你改變對方的心意，也不應該嘗試。</string>
+    <string name="cr_boundary_focus">為你自己留出空間，而不是對付對方的策略。每晚一個小任務。</string>
+    <string name="cr_boundary_comfort">想念對方是真實的。我們可以在這方面幫你，一次一晚。</string>
+    <string name="cr_scope_possible">這並非預測對方會怎樣做。自助工具，並非心理治療。</string>
+    <string name="cr_scope_other">你現在不需要作出決定。自助工具，並非心理治療。</string>
+    <string name="cr_build_plan">制定我的 14 日釐清計劃</string>
+    <string name="cr_sit_with_this">先沉澱一下</string>
+    <string name="cr_start_nocontact">從斷聯開始</string>
+    <string name="cr_text_anyway">我仍然想傳訊息給對方 → SOS</string>
+    <string name="cp_h1">在傳訊息之前 — 先弄清楚你真正想要什麼。</string>
+    <string name="cp_lede">14 日，每日一個任務。這不是挽回對方的計劃，而是讓你以清晰頭腦作決定的計劃。無論哪個答案，都是好答案。</string>
+    <string name="cp_how_it_works">如何運作</string>
+    <string name="cp_day12_rule">第 12 日 = 最多一則訊息</string>
+    <string name="cp_the_14_days">14 日內容</string>
+    <string name="cp_scope">每一天都和「不聯繫」計數綁在一起。你能看到它，是因為你的目標是「想清楚」；想保持距離的工具在 SOS 裏一點就到。是自助，不是治療。</string>
+    <string name="cp_start_day1">開始第 1 日</string>
+    <string name="cd_keep_for_day14">留到第 14 天</string>
+    <string name="cd_tonight_want">今晚，你最想要什麼？</string>
+    <string name="cd_one_line">用一句話。第 14 天你會再讀一遍。</string>
+    <string name="cd_done_tonight">今晚到此為止</string>
+    <string name="cd_sort_n">整理 %1$d 段回憶</string>
+    <string name="cd_n_left">還剩 %1$d 個</string>
+    <string name="cd_i_miss_this">這個我很想念</string>
+    <string name="cd_this_hurt">這件事很傷人</string>
+    <string name="cd_what_you_sorted">你整理過的</string>
+    <string name="cd_sorted_note">想念一個人，並不自動説明那段關係是合適的。</string>
+    <string name="cd_what_i_miss">我想念的</string>
+    <string name="cd_what_hurt">讓我受傷的</string>
+    <string name="cd_sort_hint">先從常見的幾條開始。點一下已整理的可以放回去。</string>
+    <string name="cd_keep_unsent">留著不送出</string>
+    <string name="cd_release_hint">和你在 SOS 裏未寄出的信存在一起。只有你能讀。</string>
+    <string name="cd_never_sent_lead">從未寄出，從未分享。</string>
+    <string name="cd_never_sent_body">隨時在「我的數據」裏刪除。</string>
+    <string name="cd_what_happened">發生了什麼事</string>
+    <string name="cd_instead_of">與其</string>
+    <string name="cd_next_time">下次我會</string>
+    <string name="cd_keep_see_choices">保留 · 看看我的選擇</string>
+    <string name="cd_on_day1_you_wrote">第 1 天你寫道</string>
+    <string name="cd_example_note">這是示例——真正的第 14 天，這裏會是你自己的句子。</string>
+    <string name="cd_dear_day1">寫給第 1 天的我：</string>
+    <string name="cd_start_anywhere">從哪裏開始都行。</string>
+    <string name="cd_next_choose">接下來你會選擇：一條平靜的消息、更多的距離，還是做個了結——計劃的筆記就在旁邊。</string>
+    <string name="explore_open_clarity">打開「想清楚」計劃（原型）›</string>
+    <string name="nocontact_start_h1">保持距離，有人陪着。</string>
+    <string name="nocontact_start_lede">我們累計記下你守住距離的日子。沒忍住只會被記錄，不會被懲罰。</string>
+    <string name="nocontact_start_counter_sub">你第一個沒有聯繫的日子今晚開始。</string>
+    <string name="nocontact_from_onboarding">來自初始設置</string>
+    <string name="nocontact_profile_hint">改為記作一次衝動</string>
+    <string name="nocontact_start_tonight">今晚開始計數</string>
+    <string-array name="contact_rule_names">
+        <item>訊息</item>
+        <item>通話</item>
+        <item>見面</item>
+        <item>回應對方的帖文</item>
+        <item>查看對方的個人檔案</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>第一步</item>
+        <item>堅持一星期</item>
+        <item>漸入佳境</item>
+        <item>一個月里程碑</item>
+        <item>情緒平衡</item>
+        <item>內在成長</item>
+        <item>全新篇章</item>
+        <item>比從前更堅強</item>
+        <item>徹底尋回自己</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">最近 30 天中的 %1$d 天 · 保持距離，有人陪着</string>
+    <string name="milestone_recap_counts">忍住了 %1$d 次衝動，%2$d 次沒忍住——而你每次都回來了。有分量的正是這一點。</string>
+    <string name="journal_week_quiet">到目前為止是平靜的一週。第一條記錄，往往是夜裏最吵的那個念頭。</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="other">這周同一個念頭出現咗 %1$d 次 — %2$s。每次你都寫低咗更貼近真實嘅講法。佢正慢慢變成你自己嘅。</item>
+    </plurals>
+    <string name="je_nth_time">本週第 %1$d 次</string>
+    <string name="je_distortion_explainer">「%1$s」是在猜對方那邊發生了什麼。你真正知道的比這少，剩下的是你自己補上的。</string>
+    <string name="je_reflection_with_past">%2$s 這週迴來了 %1$d 次——每次你都在幾行字裏把自己勸了回來。上次你寫的是：</string>
+    <string name="je_reflection_close">這不是巧合。這是一項正在形成的技巧。</string>
+    <string name="je_reflection_first">這是你第一次在這裏為 %1$s 命名。能命名它，已經是大部分工作；下次換個説法會來得更快。</string>
+    <string name="je_waiting_situation">選一個或寫下發生了什麼</string>
+    <string name="je_waiting_thought">寫下這個念頭才能繼續</string>
+    <string name="md_export_sub_local">一段可讀的文字，你可以保存或發到任何地方</string>
+    <string name="md_confirm1_title">要刪除全部嗎？</string>
+    <string name="md_confirm1_body">%1$d 條日記、%2$d 封未寄出的信、%3$d 條理由、你的「不聯繫」計數和你的設置。這無法撤銷。</string>
+    <string name="md_confirm1_cta">是的，全部刪除</string>
+    <string name="md_confirm2_title">最後確認一次。</string>
+    <string name="md_confirm2_body">全部都會消失，包括只有你能讀的 %2$d 封信。如果你願意，今晚就能重新開始。</string>
+    <string name="md_confirm2_cta">刪除，我確定</string>
+    <string name="md_keep_my_data">保留我的數據</string>
+    <string name="profile_patterns_none">這周還沒有記錄。第一條在首頁——點一下就行。</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="other">這周記錄咗 %1$d 次。教練從中讀到嘅嘢，會隨每周小結一齊嚟。</item>
+    </plurals>
+    <string name="programs_lede_empty">挑一個計劃。首頁會顯示它今晚的任務；開始是在這裏完成的。</string>
+    <string name="programs_empty_sub">目前沒有進行中的計劃。開始一個就已經足夠。</string>
+    <string name="programs_for_stage">適合「%1$s」階段</string>
+    <string name="programs_recommended">推薦</string>
+    <string name="programs_day1_tonight">今晚是第 1 天。</string>
+    <string name="programs_start_30">開始 30 天計劃</string>
+    <string name="programs_next_step">下一步</string>
+    <string name="programs_next_prefix">接下來：</string>
+    <string name="programs_steps_done">%1$d / %2$d 個步驟</string>
+    <string name="programs_day_of">第 %1$d 日，共 %2$d 日</string>
+    <string name="programs_ends">%1$s 結束</string>
+    <string name="programs_no_rush">已暫停 · 不用着急</string>
+    <string name="programs_pause">暫停這個計劃</string>
+    <string name="programs_done_skipped">完成 %1$d · 跳過 %2$d</string>
+    <string name="pd_start_plain">開始</string>
+    <string name="pd_done_tonight">今晚到此為止</string>
+    <string name="pd_do_it_anyway">還是去做</string>
+    <string name="course_n_done">已完成 %1$d / %2$d</string>
+    <string name="course_finished">已完成 · 回到計劃列表</string>
+    <string name="cl_taken_line">每一門你開啟過步驟嘅課程。由上次停低嘅地方繼續。</string>
+    <string name="cl_saved_line">留俾更安靜嘅一晚。冇嘢會過期。</string>
+    <string name="cl_taken_empty_h">仲未開始任何課程。</string>
+    <string name="cl_taken_empty_line">每門課只有幾個兩分鐘嘅小步驟。開始時一門就夠。</string>
+    <string name="cl_saved_empty_h">仲未儲存任何內容。</string>
+    <string name="cl_saved_empty_line">㩒一下課程上嘅書籤，佢就會留喺呢度，等你遲啲再睇。</string>
+    <string name="cl_browse">瀏覽課程</string>
+    <string name="cl_finished">已完成</string>
+    <string name="cl_save">留返遲啲睇</string>
+    <string name="cl_unsave">由已儲存中移除</string>
+    <string name="si_nav">登入</string>
+    <string name="si_title">你係喺網頁買 Lovence 嘅嗎？</string>
+    <string name="si_note">我哋會寄一組六位數驗證碼到呢個地址，只係用嚟搵返你嘅訂閱。</string>
+    <string name="si_email_hint">電郵</string>
+    <string name="si_code_title">睇吓你嘅電郵。</string>
+    <string name="si_code_sub">我哋已將六位數驗證碼寄到 %1$s</string>
+    <string name="si_code_hint">收唔到？可能要一分鐘，亦都睇吓垃圾郵件。</string>
+    <string name="si_verify">驗證</string>
+    <string name="si_resend">重新寄驗證碼</string>
+    <string name="si_resend_in">%1$d 秒後可重寄</string>
+    <string name="si_err_code">驗證碼唔啱，請再試一次。</string>
+    <string name="si_err_attempts">嘗試太多次，請攞新嘅驗證碼。</string>
+    <string name="si_err_network">連線中斷，請檢查後再試。</string>
+    <string name="si_found">你嘅訂閱返咗嚟。</string>
+    <string name="si_found_line">呢部裝置已連結該電郵。</string>
+    <string name="si_no_plan_h">已登入。</string>
+    <string name="si_no_plan_line">呢個電郵冇連結任何訂閱。反正 Lovence 入面一切都係免費。</string>
+    <string name="home_no_programs">沒有正在進行的計劃。到「全部計劃」裏挑一個——一個就夠了。</string>
+    <string name="home_paused_task">已暫停——想繼續時隨時回來。</string>
+    <string name="home_done_today">今天已完成</string>
+    <string name="explore_no_programs">還沒有正在進行的。到「全部計劃」裏挑一個。</string>
+    <string name="ntf_channel_name">每日提醒</string>
+    <string name="ntf_channel_desc">每天最多一條，安靜時段絕不打擾。</string>
+    <string name="ntf_push_checkin_title">你的心今日好嗎？</string>
+    <string name="ntf_push_checkin_body">點一下就好。沒有什麼連續記錄會丟。</string>
+    <string name="ntf_push_task_title">今晚 · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="other">%1$d 日無聯絡</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">是累計的。什麼都沒有被清零。</string>
+    <string name="ntf_push_coach_title">用規律看你的這一週</string>
+    <string name="ntf_push_coach_body">三次或更多記錄——教練給你留了一小段話。</string>
+    <string name="legal_privacy">隱私</string>
+    <string name="legal_terms">條款</string>
+    <string name="legal_refund">退款</string>
+    <string name="md_privacy_short">隐私政策</string>
+    <string name="support_mail_subject">Lovence Android · 支持</string>
+    <string name="je_coach_reading">正在讀你的念頭…</string>
+    <string name="je_starter_coach">教練起的頭。隨便改——你的説法才算數。</string>
+    <string name="pd_takeaways">可以帶走的</string>
+    <string name="pd_mission">今晚的任務</string>
+    <string name="cdf_continue">繼續</string>
+    <string name="cdf_done_tonight">今晚到此為止</string>
+    <string name="cdf_insight">洞察時間</string>
+    <string name="cdf_pick_up_to">最多選 %1$d 個。</string>
+    <string name="cdf_mood_title">你今日對這次分手有什麼感受？</string>
+    <string name="cdf_mood_line">點按一下。它會加入你的心情記錄。</string>
+    <string name="cdf_compare_title">比較一下自己。</string>
+    <string name="cdf_compare_day1">第 1 日，我感到</string>
+    <string name="cdf_compare_today">第 %1$d 日，我感到</string>
+    <string name="cdf_no_mood_yet">還沒有記錄過。</string>
+    <string name="cdf_seconds_left">%1$d 秒 · 再待一會兒</string>
+    <string name="cdf_timer_done">你堅持下來了。</string>
+    <string name="cdf_changes_title">你會有什麼不同的做法？</string>
+    <string name="cdf_changes_line">用取決於你自己的行動來完成句子。一句就夠了。</string>
+    <string name="cdf_when">當…</string>
+    <string name="cdf_when_placeholder">他們整整一天沒回消息</string>
+    <string name="cdf_will">我會…</string>
+    <string name="cdf_will_placeholder">等着，不發第二條消息</string>
+    <string name="cdf_save_changes">儲存我的改變</string>
+    <string name="cdf_my_changes">我的修改</string>
+    <string name="cp_finished">回到計劃</string>
+    <string name="cp_continue_day">繼續 · 第 %1$d 日</string>
+    <string name="ob_continue">繼續</string>
+    <string name="ob_see_result">看看我身處何處</string>
+    <string name="ob_your_goal">你的目標</string>
+    <string name="ob_eyebrow_feeling">現在</string>
+    <string name="ob_eyebrow_loop">循環</string>
+    <string name="ob_eyebrow_goal">你的目標</string>
+    <string name="ob_eyebrow_time">時間</string>
+    <string name="ob_eyebrow_nocontact">斷聯</string>
+    <string name="ob_eyebrow_quiet">免打擾時段</string>
+    <string name="ob_feeling_title">你此刻感覺如何？</string>
+    <string name="ob_feeling_line">沒有錯誤的答案。這只會決定我們從哪裡開始。</string>
+    <string name="ob_feeling_cant_accept">我仍然無法接受已經結束了</string>
+    <string name="ob_feeling_miss_them">我每天都想念對方</string>
+    <string name="ob_feeling_moving_on">我在努力向前走</string>
+    <string name="ob_feeling_better">我感覺好了一點</string>
+    <string name="ob_feeling_new_chapter">我準備好開啟新篇章了</string>
+    <string name="ob_loop_title">在難熬的夜晚，最常發生的是什麼？</string>
+    <string name="ob_loop_line">選出所有聽起來熟悉的。</string>
+    <string name="ob_loop_text">我想傳訊息給對方</string>
+    <string name="ob_loop_profile">我會查看對方的個人檔案</string>
+    <string name="ob_loop_replay">我反覆回想出了什麼問題</string>
+    <string name="ob_loop_blame">我責怪自己</string>
+    <string name="ob_loop_hurts">一切都讓我很痛</string>
+    <string name="ob_goal_title">接下來幾星期，你希望得到什麼？</string>
+    <string name="ob_goal_line">你隨時可以在「你」中更改。它會決定我們顯示什麼 — 以及不顯示什麼。</string>
+    <string name="ob_goal_edit_line">它會決定我們顯示什麼 — 以及不顯示什麼。</string>
+    <string name="ob_time_title">分手多久了？</string>
+    <string name="ob_time_line">大概就可以。</string>
+    <string name="ob_time_days">日</string>
+    <string name="ob_time_weeks">幾星期</string>
+    <string name="ob_time_months">一至三個月</string>
+    <string name="ob_time_longer">更長時間</string>
+    <string name="ob_rule_title">對你而言，哪些算是聯絡？</string>
+    <string name="ob_rule_line">這是你的規則。之後可以修改。</string>
+    <string name="ob_hardest_title">什麼時候最難熬？</string>
+    <string name="ob_hardest_line">那些時候我們會更溫柔 — 而且晚上絕不會傳送任何通知。</string>
+    <string name="ob_hardest_night">深夜</string>
+    <string name="ob_hardest_mornings">早上</string>
+    <string name="ob_hardest_weekends">週末</string>
+    <string name="ob_hardest_post">當對方發帖時</string>
+    <string name="ob_result_from_answers">根據你的答案</string>
+    <string name="ob_result_title">你正處於「%1$s」階段。</string>
+    <string name="ob_result_stage_of">%1$s，第 %2$d 個階段，共 %3$d 個</string>
+    <string name="ob_result_looks_like">大概是這樣</string>
+    <string name="ob_obs_night">你說深夜是最難熬的時段。</string>
+    <string name="ob_obs_mornings">你說早上最難熬 — 醒來後的最初幾分鐘。</string>
+    <string name="ob_obs_weekends">你說週末最難熬，因為日子少了規律。</string>
+    <string name="ob_obs_post">你說對方發帖時最難熬。那是一個觸發點，而不是一個徵兆。</string>
+    <string name="ob_obs_text">想傳訊息給對方是最強烈的拉扯。想做，並不等於真的去做。</string>
+    <string name="ob_obs_profile">查看對方的個人檔案感覺像是不自覺的。那是獎勵循環，而不是軟弱。</string>
+    <string name="ob_obs_replay">反覆回想出了什麼問題，是你的大腦在尋找答案 — 而不是你失敗的證明。</string>
+    <string name="ob_obs_blame">你此刻非常責怪自己。這部分值得一把更溫柔的聲音。</string>
+    <string name="ob_obs_hurts">一切同時都在痛，這正是這段時期的感受。它不會一直這麼強烈。</string>
+    <string name="ob_obs_stage_feel">目前的目標很小：撐過今晚。理解會隨後而來。</string>
+    <string name="ob_obs_stage_understand">你開始看見其中的模式。下一步是在它出現時察覺到它。</string>
+    <string name="ob_obs_stage_rebuild">現在有空間重建你的夜晚了 — 一次一晚。</string>
+    <string name="ob_obs_stage_grow">你已準備好思考自己接下來想要什麼 — 按你的條件。</string>
+    <string name="ob_result_tonight">今晚的一件事</string>
+    <string name="ob_result_tonight_line">其他一切都可以等。</string>
+    <string name="ob_result_minutes">%1$d 分鐘</string>
+    <string name="ob_task_phone">把手機放到另一個房間 30 分鐘。</string>
+    <string name="ob_task_write">在想法日記中，把最響亮的想法寫下一次。</string>
+    <string name="ob_task_breathe">睡前呼吸一分鐘。</string>
+    <string name="ob_result_not_therapy">自助工具，並非心理治療。</string>
+    <string name="ob_result_start">從今晚開始</string>
+    <string name="ob_result_skip">暫時略過</string>
+    <string name="portrait_nav">未來的愛</string>
+    <string name="portrait_lead">一幅適合你的愛的畫像。</string>
+    <string name="portrait_body">七個問題，關於你希望被怎樣對待 — 而不是關於對方。</string>
+    <string name="portrait_duration">大約 3 分鐘。</string>
+    <string name="portrait_what_you_get">一份文字畫像，描述四種愛的方式之一，以及值得留意的地方。不涉及外貌，也不預設性別。</string>
+    <string name="portrait_plus_note_b">免費：標題和第一段。</string>
+    <string name="portrait_plus_note">完整的描摹屬於 Plus。</string>
+    <string name="portrait_scope">一個反思練習，而非預言。自助工具，並非心理治療。</string>
+    <string name="portrait_start">開始回答問題</string>
+    <string name="portrait_step_of">%1$d / %2$d</string>
+    <string name="portrait_pick_closest">選擇最接近的一項。</string>
+    <string name="portrait_waiting">選擇一項以繼續</string>
+    <string name="portrait_write">寫出我的畫像</string>
+    <string name="portrait_loading_title">正在寫你的描摹</string>
+    <string name="portrait_loading_sub">把七個答案變成一種愛人的方式…</string>
+    <string name="portrait_stage1">正在了解你的需求</string>
+    <string name="portrait_stage2">正在塑造你的關係檔案</string>
+    <string name="portrait_stage3">正在找到合適的詞</string>
+    <string name="portrait_match_type">四種愛人方式中的一種</string>
+    <string name="portrait_sec_qualities">可以留意什麼</string>
+    <string name="portrait_sec_healthy">健康的愛會是什麼感覺</string>
+    <string name="portrait_sec_red_flags">你再也不想要的</string>
+    <string name="portrait_unlock_cap">我們在測試前就説過了。上面的內容無論如何都是你的。</string>
+    <string name="portrait_result_footer">根據你的答案而成的反思練習 — 不是測驗，也不是預言。隨時可以重做。</string>
+    <string name="portrait_finish">完成</string>
+    <string name="portrait_share">分享畫像</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">是一種反思，而非預言。</string>
+    <string name="palm_body">看手相是個古老的故事，不是預言。我們把它當鏡子用：那些線，是關於你如何建立聯繫、如何信任的提問。</string>
+    <string name="palm_lines_caption">1 · 感情線 — 你如何去愛\n2 · 智慧線 — 你如何做決定\n3 · 生命線 — 什麼讓你站得穩\n讀完之後，點任意一條線。</string>
+    <string name="palm_consent_b">上傳之前：</string>
+    <string name="palm_consent">照片只用一次來找到這些線，隨後立刻刪除。保留下來的只有寫成文字的解讀。沒有第三方會存它。</string>
+    <string name="palm_plus_note_b">免費：三條線各自映照出什麼。</string>
+    <string name="palm_plus_note">三條線合起來怎麼讀，屬於 Plus。</string>
+    <string name="palm_start">我明白 — 開始拍攝</string>
+    <string name="palm_maybe_later">稍後再說</string>
+    <string name="palm_capture_lead">把一隻手掌放在框內。</string>
+    <string name="palm_capture_body">柔和、均勻的光線。掌紋上不要有陰影。</string>
+    <string name="palm_capture_hint">手指放鬆，手掌平放</string>
+    <string name="palm_left">左手</string>
+    <string name="palm_right">右手</string>
+    <string name="palm_either">都可以</string>
+    <string name="palm_take_photo">拍攝相片</string>
+    <string name="palm_choose_photo">從相簿選擇</string>
+    <string name="palm_used_once">只用一次來描出這些線，之後刪除。保留下來的只有寫成文字的解讀。</string>
+    <string name="palm_review_title">檢查你的照片</string>
+    <string name="palm_review_sub">確認整個手掌都在畫面裡。</string>
+    <string name="palm_use_photo">使用這張照片</string>
+    <string name="palm_retake">重新拍攝</string>
+    <string name="palm_loading_title">正在讀你的掌紋…</string>
+    <string name="palm_loading_sub">需要一點時間。這是映照，不是預言。</string>
+    <string name="palm_cancel_delete">取消 — 刪除照片</string>
+    <string name="palm_stage_heart">感情線</string>
+    <string name="palm_stage_heart_done">已找到感情線</string>
+    <string name="palm_stage_head">智慧線</string>
+    <string name="palm_stage_head_sub">正在描出你如何做決定</string>
+    <string name="palm_stage_life">生命線</string>
+    <string name="palm_stage_deleted">照片已刪除</string>
+    <string name="palm_stage_deleted_sub">在解讀打開之前完成</string>
+    <string name="palm_result_lead">三條線，三個關於你如何去愛的問題。</string>
+    <string name="palm_result_sub">照片已刪除。點一條線，讀讀它映照出什麼。</string>
+    <string name="palm_line_heart">感情線 — 你如何去愛</string>
+    <string name="palm_line_head">智慧線 — 你如何做決定</string>
+    <string name="palm_line_life">生命線 — 什麼讓你站得穩</string>
+    <string name="palm_part_of_plus">屬於 Plus</string>
+    <string name="palm_plus_together">三條線之間如何對話</string>
+    <string name="palm_plus_question">這一週可以帶着的一個問題</string>
+    <string name="palm_unlock">用 3 天免費解鎖</string>
+    <string name="palm_unlock_cap">我們在拍照之前就説過了。上面這些線的解讀無論如何都是你的。</string>
+    <string name="palm_scope">看手相是個故事，不是科學。我們把它當作一組提問來用。是自助，不是治療。</string>
+    <string name="palm_error_refused">我們沒能讀出這張照片。</string>
+    <string name="palm_error_refused_body">換一張更清楚的、攤開手掌的照片試試。沒有保存任何內容。</string>
+    <string name="palm_error_network">連接中斷了。</string>
+    <string name="palm_error_network_body">沒有保存任何內容。檢查一下網絡再試一次。</string>
+    <string name="common_try_again">重試</string>
+    <string name="fw_title">找到合適的話</string>
+    <string name="fw_history">記錄</string>
+    <string name="fw_start_h1">你需要用話來做什麼？</string>
+    <string name="fw_start_lede">一條回覆，以及它背後的幾種選擇。按你的目標調整過——此刻是%1$s。</string>
+    <string name="fw_mode_reply">幫我回覆</string>
+    <string name="fw_mode_reply_sub">他們發消息了。別把那個循環重新啓動。</string>
+    <string name="fw_mode_sayno">温和地拒絕</string>
+    <string name="fw_mode_sayno_sub">一次邀約，或者一句「能聊聊嗎」。</string>
+    <string name="fw_mode_close">結束一段對話</string>
+    <string name="fw_mode_close_sub">收尾，不吵架，也不留着門。</string>
+    <string name="fw_mode_start">主動開啓對話</string>
+    <string name="fw_mode_start_sub">由你先開口。一條訊息，不施壓。</string>
+    <string name="fw_tone_title">你希望聽起來怎樣</string>
+    <string name="fw_tone_warm">温暖</string>
+    <string name="fw_tone_plain">平實</string>
+    <string name="fw_tone_firm">堅定</string>
+    <string name="fw_tone_note">只要你的目標是保持距離，就沒有「撩」的語氣——教練不會寫勾人的話。</string>
+    <string name="fw_add_message">添加這條消息</string>
+    <string name="fw_input_h1">他們説了什麼？</string>
+    <string name="fw_input_lede">對話的截圖。任何有助於回覆説到點上的內容，都可以補充。</string>
+    <string name="fw_add_screenshot">新增截圖</string>
+    <string name="fw_screenshot_note">只讀一次，隨後刪除</string>
+    <string name="fw_screenshots_added">已添加 %1$d 張截圖 · 只讀一次，隨後刪除</string>
+    <string name="fw_add_another">再加一張</string>
+    <string name="fw_their_message">他們最後一條消息，用文字寫（可選）</string>
+    <string name="fw_their_placeholder">有時候會想念這個</string>
+    <string name="fw_context">背景（可選）</string>
+    <string name="fw_context_placeholder">他們是誰，正在發生什麼，你想達成什麼。</string>
+    <string name="fw_kept_note">只有你的請求和回覆會保留，在「歷史」裏。</string>
+    <string name="fw_cta_waiting">加入對方的訊息</string>
+    <string name="fw_cta">找到合適的話</string>
+    <string name="fw_loading_title">正在讀這條消息…</string>
+    <string name="fw_loading_sub">通常幾秒鐘。正在寫聽起來像你的回覆。</string>
+    <string name="fw_error_unreadable">我們沒能讀出這張截圖。</string>
+    <string name="fw_error_unreadable_body">換一張更清楚的圖，或者用文字描述這條消息。沒有保存任何內容。</string>
+    <string name="fw_error_network">連接中斷了。</string>
+    <string name="fw_error_network_body">你的消息和背景都安全地留在這部手機上。檢查一下網絡再試一次。</string>
+    <string name="fw_result_h1">一種回覆的方式 · 未發送</string>
+    <string name="fw_result_sub">這裏不會發送任何內容。挑一個像你的。</string>
+    <string name="fw_see_more">再看%1$d則</string>
+    <string name="fw_copy">複製回覆</string>
+    <string name="fw_copied">已複製。粘貼到你的聊天裏。</string>
+    <string name="fw_dont_reply">不回覆 · 記為一次忍住的衝動</string>
+    <string name="fw_history_lede">你問過什麼，你送出了什麼。</string>
+    <string name="fw_history_sub">只有請求和回覆。截圖從未被保存過。</string>
+    <string name="fw_history_empty">還沒有請求。</string>
+    <string name="fw_history_empty_body">你第一次請求之後，回覆會出現在這裏。截圖永遠不會。</string>
+    <string name="fw_history_clear">清空…</string>
+    <string name="fw_history_clear_title">要清空歷史嗎？</string>
+    <string name="fw_history_clear_body">這會從這部手機上刪除每一條請求和回覆。</string>
+    <string name="fw_history_clear_confirm">清空歷史</string>
+    <string name="fw_history_keep">先留着</string>
+    <string name="fw_outcome_copied">已複製</string>
+    <string name="fw_outcome_not_copied">未複製</string>
+    <string name="fw_outcome_no_reply">沒有回覆 · 記為一次忍住的衝動</string>
+    <string name="fw_find_something">為某件事找到合適的話</string>
+    <string name="pt_share_line">一週的規律，留住了。Lovence — 分手之後的自助。</string>
+    <plurals name="milestone_share_line">
+        <item quantity="other">%1$d 天未聯繫，計入總數。Lovence。</item>
+    </plurals>
+    <string name="md_how_ai_title">教練是怎麼工作的</string>
+    <string name="md_how_ai_body">你寫完一條日記後，只有情境、念頭和感受會發給那個為規律命名的模型。除此之外沒有任何內容離開手機，截圖和照片也從不被保存。「找到合適的話」和 Love Palm 只發送一次圖片，並且只保留返回的文字。教練不在服務器上保留關於你的任何記憶。</string>
+    <string name="roadmap_lens_sheet_body">這隻來自你在「難熬的夜裏最常發生什麼？」裏選的內容——想給他們發消息，或者去看他們的主頁。兩者都指向：一安靜下來，就伸手去找聯繫。</string>
+    <string name="roadmap_lens_sheet_note">依附風格是觀察親密關係中模式的一種方式，而不是一個標籤。心理治療師可以與你更深入地探討。</string>
+    <string name="cat_recovery_name">30 天行動計畫</string>
+    <string name="cat_recovery_caption">30 天 · 每晚一件事</string>
+    <string name="cat_recovery_about">三十堂短課，講清楚你對前度的牽掛究竟由甚麼組成，每堂都配一個小小的晚間任務。</string>
+    <string name="cat_recovery_tagline">每晚一個 3 至 10 分鐘的任務：手機放遠，一件好事，一次現實核對。</string>
+    <string name="cat_ready_name">等你準備好</string>
+    <string name="cat_ready_caption">30 天 · 每天一個小任務</string>
+    <string name="cat_ready_about">當約會重新進入視野時：三十個小任務，幫你知道自己想要甚麼，並把它說出口。</string>
+    <string name="cat_quest">任務</string>
+    <string name="cat_day_n">第 %1$d 天</string>
+    <string name="cat_minutes">%1$d 分鐘</string>
+    <string name="cat_steps_minutes">%1$d 步 · %2$d 分鐘</string>
+    <string name="cat_level_stabilise">穩住自己</string>
+    <string name="cat_level_understand">理解自己</string>
+    <string name="cat_level_rebuild">重建自己</string>
+    <string name="cat_level_forward">向前走</string>
+</resources>

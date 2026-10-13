@@ -25,6 +25,8 @@ import androidx.compose.material.icons.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -57,6 +59,7 @@ fun MyDataScreen(nav: NavigationManager = koinInject(), actions: com.aleksekhhin
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     val ctx = androidx.compose.ui.platform.LocalContext.current
+    var howAi by rememberSaveable { mutableStateOf(false) }
     val scope = androidx.compose.runtime.rememberCoroutineScope()
     val nJournal by journal.entries.collectAsStateWithLifecycle(emptyList())
     val nLetters by letters.letters.collectAsStateWithLifecycle(emptyList())
@@ -64,14 +67,27 @@ fun MyDataScreen(nav: NavigationManager = koinInject(), actions: com.aleksekhhin
     val nc by noContact.state.collectAsStateWithLifecycle(null)
     var confirm by androidx.compose.runtime.remember { androidx.compose.runtime.mutableIntStateOf(0) }
     val draft = androidx.compose.runtime.remember { org.koin.core.context.GlobalContext.get().get<com.aleksekhhin.lovence.data.PreferencesRepository>().unsentDraft() != null }
+    val keptForever = stringResource(R.string.md_kept_forever)
     val tools = listOf(
-        Triple(R.drawable.icon_thought_journal, "Thought Journal" to "${nJournal.size} entries · kept until you delete", "Forever"),
-        Triple(R.drawable.sticker_sos_unsent_jar, "Unsent letters (SOS)" to "${nLetters.size} letters${if (draft) ", 1 draft" else ""} · never sent to anyone", "Forever"),
-        Triple(R.drawable.sticker_sos_reasons_note, "Reasons (Why it ended)" to "${nReasons.size} reasons · shown on the harder nights", "Forever"),
-        Triple(R.drawable.icon_find_the_words, "Chat screenshots (Find the words)" to "Processed, then deleted", "Not kept"),
-        Triple(R.drawable.icon_love_palm, "Palm photos" to "Deleted after the reading; only the text stays", "Text only"),
-        Triple(R.drawable.mood_calm, "Mood and check-ins" to "Powers your patterns report", "12 months"),
-        Triple(R.drawable.icon_no_contact, "No Contact log" to (nc?.takeIf { it.isSetUp }?.let { "${it.freeTotal} days, ${it.urgesHeldTotal} urges, ${it.contactsTotal} contacts — counts only" } ?: "Days, urges, contact — counts only"), "Forever"),
+        Triple(R.drawable.icon_thought_journal, stringResource(R.string.md_tool_journal) to stringResource(R.string.md_tool_journal_sub, nJournal.size), keptForever),
+        Triple(
+            R.drawable.sticker_sos_unsent_jar,
+            stringResource(R.string.md_tool_letters) to
+                if (draft) stringResource(R.string.md_tool_letters_sub_draft, nLetters.size) else stringResource(R.string.md_tool_letters_sub, nLetters.size),
+            keptForever,
+        ),
+        Triple(R.drawable.sticker_sos_reasons_note, stringResource(R.string.md_tool_reasons) to stringResource(R.string.md_tool_reasons_sub, nReasons.size), keptForever),
+        Triple(R.drawable.icon_find_the_words, stringResource(R.string.md_tool_screenshots) to stringResource(R.string.md_tool_screenshots_sub), stringResource(R.string.md_kept_not)),
+        Triple(R.drawable.icon_love_palm, stringResource(R.string.md_tool_palm) to stringResource(R.string.md_tool_palm_sub), stringResource(R.string.md_kept_text_only)),
+        Triple(R.drawable.mood_calm, stringResource(R.string.md_tool_mood) to stringResource(R.string.md_tool_mood_sub), stringResource(R.string.md_kept_12_months)),
+        Triple(
+            R.drawable.icon_no_contact,
+            stringResource(R.string.md_tool_nocontact) to (
+                nc?.takeIf { it.isSetUp }?.let { stringResource(R.string.md_tool_nocontact_sub_counted, it.freeTotal, it.urgesHeldTotal, it.contactsTotal) }
+                    ?: stringResource(R.string.md_tool_nocontact_sub)
+                ),
+            keptForever,
+        ),
     )
     Column(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
         NavBar(stringResource(R.string.mydata_title), NavLeading.Back, nav::goBack)
@@ -102,7 +118,7 @@ fun MyDataScreen(nav: NavigationManager = koinInject(), actions: com.aleksekhhin
                 SurfaceCard {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(stringResource(R.string.md_coach_body), style = t.callout, color = c.text2)
-                        TextLink(stringResource(R.string.md_how_ai_works), { }, small = true)
+                        TextLink(stringResource(R.string.md_how_ai_works), { howAi = true }, small = true)
                     }
                 }
             }
@@ -112,17 +128,19 @@ fun MyDataScreen(nav: NavigationManager = koinInject(), actions: com.aleksekhhin
                     SettingsRow(stringResource(R.string.md_export), Icons.Default.Share, {
                         scope.launch {
                             val text = actions.exportText()
-                            val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(android.content.Intent.EXTRA_SUBJECT, "Lovence export"); putExtra(android.content.Intent.EXTRA_TEXT, text) }
+                            val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(android.content.Intent.EXTRA_SUBJECT, ctx.getString(R.string.md_export_subject)); putExtra(android.content.Intent.EXTRA_TEXT, text) }
                             runCatching { ctx.startActivity(android.content.Intent.createChooser(send, null)) }
                         }
                     }, subtitle = stringResource(R.string.md_export_sub_local), first = true)
-                    SettingsRow(stringResource(R.string.md_reset_memory), Icons.Default.Psychology, { }, subtitle = stringResource(R.string.md_reset_memory_sub))
                     SettingsRow(stringResource(R.string.md_delete_all), Icons.Default.DeleteOutline, { confirm = 1 }, subtitle = stringResource(R.string.md_delete_all_sub), danger = true)
                 }
             }
             Tail(stringResource(R.string.md_privacy_short)) { val ctx = androidx.compose.ui.platform.LocalContext.current; TextLink(stringResource(R.string.md_read), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.PRIVACY) }, small = true) }
             Spacer(Modifier.navigationBarsPadding().height(AppSpacing.lg))
         }
+    }
+    if (howAi) com.aleksekhhin.lovence.ui.components.AppSheet(stringResource(R.string.md_how_ai_title), { howAi = false }) {
+        Text(stringResource(R.string.md_how_ai_body), style = t.body, color = c.textMuted)
     }
     // "Asks twice. Can’t be undone." — two sheets, the second names what goes.
     if (confirm > 0) com.aleksekhhin.lovence.ui.components.AppSheet(stringResource(if (confirm == 1) R.string.md_confirm1_title else R.string.md_confirm2_title), { confirm = 0 }) {

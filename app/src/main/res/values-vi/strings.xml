@@ -1,0 +1,1357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Quay lại</string>
+    <string name="common_clear">Xóa</string>
+    <string name="common_close">Đóng</string>
+    <string name="common_edit">Sửa</string>
+    <string name="common_done">Xong</string>
+    <string name="common_delete">Xóa</string>
+    <string name="common_cancel">Hủy</string>
+    <string name="common_save">Lưu</string>
+    <string name="common_leave_quietly">Rời đi nhẹ nhàng</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_explore">Khám phá</string>
+    <string name="tab_sos">SOS</string>
+    <string name="tab_sos_a11y">SOS — Tôi muốn nhắn tin cho họ</string>
+    <string name="tab_profile">Hồ sơ</string>
+    <string name="welcome_title">Chào mừng đến với Lovence.</string>
+    <string name="welcome_lede">Một nơi bình yên cho những tuần sau chia tay: vượt qua tối nay, hiểu khuôn mẫu, trở lại là chính mình.</string>
+    <string name="welcome_scope">Tự giúp bản thân, không phải trị liệu. Riêng tư theo mặc định. SOS và hỗ trợ từ người thật luôn miễn phí.</string>
+    <string name="welcome_start">Bắt đầu</string>
+    <string name="welcome_have_account">Tôi đã có tài khoản</string>
+    <string name="safety_title">Nói chuyện với một người thật</string>
+    <string name="sos_title">SOS</string>
+    <string name="sos_pause_title">Tạm dừng</string>
+    <string name="sos_pause_h1">Trước hết, mình cùng hít thở nhé.</string>
+    <string name="sos_pause_lede">Bạn không cần quyết định gì ngay lúc này.</string>
+    <string name="breath_in">Hít vào</string>
+    <string name="breath_hold">Giữ hơi</string>
+    <string name="breath_out">Thở ra</string>
+    <string name="sos_pause_round_note">Vậy là xong một vòng. Dù bạn đang cảm thấy gì lúc này cũng đều không sao.</string>
+    <string name="sos_pause_pause">Tạm dừng</string>
+    <string name="sos_pause_resume">Tiếp tục</string>
+    <string name="sos_pause_pause_a11y">Tạm dừng hít thở</string>
+    <string name="sos_pause_resume_a11y">Tiếp tục hít thở</string>
+    <string name="sos_pause_skip">Bỏ qua hít thở</string>
+    <string name="sos_pause_calmer">Tôi thấy bình tĩnh hơn một chút</string>
+    <string name="sos_talk_human_instead">Nói chuyện với một người thật</string>
+    <string name="human_title">Nói chuyện với một người thật</string>
+    <string name="human_lede">Nếu tối nay nặng nề hơn cả một cuộc chia tay, hãy tìm đến sự giúp đỡ. Các dịch vụ này miễn phí và bảo mật.</string>
+    <string name="human_988">Gọi hoặc nhắn tin 988</string>
+    <string name="human_988_sub">Đường dây Suicide &amp; Crisis Lifeline · Mỹ, 24/7</string>
+    <string name="human_text">Nhắn HOME đến 741741</string>
+    <string name="human_text_sub">Crisis Text Line · Mỹ</string>
+    <string name="human_local">Tìm trợ giúp nơi bạn sống</string>
+    <string name="human_local_sub">Đường dây hỗ trợ tại quốc gia của bạn</string>
+    <string name="human_friend">Nhắn cho người bạn tin tưởng</string>
+    <string name="human_friend_sub">Một người bạn, anh chị em, bất kỳ ai an toàn</string>
+    <string name="human_footnote">Lovence là công cụ tự giúp mình, không phải trị liệu hay cấp cứu. Các nguồn hỗ trợ hiển thị theo cửa hàng của bạn và có thể thay đổi.</string>
+    <string name="leave_title">Lá thư của bạn vẫn an toàn</string>
+    <string name="leave_body">Nó đã được lưu dưới dạng bản nháp. Nó sẽ ở đây khi bạn mở lại Chưa gửi.</string>
+    <string name="leave_leave">Rời đi</string>
+    <string name="leave_keep_writing">Tiếp tục viết</string>
+    <string name="sos_options_h1">Vẫn muốn nhắn cho họ?</string>
+    <string name="sos_options_lede">Chọn bất cứ điều gì giúp bạn tối nay. Không có gì ở đây được gửi đi.</string>
+    <string name="sos_opt_write">Viết ra đây thay vì gửi</string>
+    <string name="sos_opt_write_sub">Nó chỉ ở lại với bạn. Không bao giờ được gửi.</string>
+    <string name="sos_opt_sim">Xem chuyện có thể diễn ra thế nào</string>
+    <string name="sos_opt_sim_sub">Phiên bản dễ xảy ra nhất của cuộc trò chuyện đó.</string>
+    <string name="sos_opt_reasons">Nhắc tôi vì sao đã kết thúc</string>
+    <string name="sos_opt_reasons_sub">Lời của chính bạn, từ một ngày tỉnh táo hơn.</string>
+    <string name="sos_opt_breathe">Hít thở thêm lần nữa</string>
+    <string name="sos_opt_breathe_sub">Thêm một phút, không vội.</string>
+    <string name="sos_opt_human">Nói chuyện với một người thật</string>
+    <string name="sos_opt_human_sub">Miễn phí, bảo mật, ngay bây giờ.</string>
+    <string name="sos_options_footnote">Tự giúp mình, không phải trị liệu. Không có gì bạn viết ở đây được gửi đi.</string>
+    <string name="sos_vault_title">Chưa gửi</string>
+    <string name="sos_vault_h1">Hãy nói hết ra. Ở đây.</string>
+    <string name="sos_vault_lede">Tin nhắn của bạn sẽ không được gửi. Nó chỉ có một nơi an toàn để tồn tại.</string>
+    <string name="sos_vault_restored">Lá thư của bạn từ %1$s vẫn còn ở đây.</string>
+    <string name="sos_vault_start_fresh">Viết lại từ đầu</string>
+    <string name="sos_vault_field_label">Gửi họ — không bao giờ được gửi</string>
+    <string name="sos_vault_placeholder">Tôi cứ bắt đầu viết rồi lại xóa…</string>
+    <string name="sos_vault_private">Chỉ bạn đọc được · xóa trong Thư chưa gửi</string>
+    <string name="sos_vault_cta_waiting">Viết một dòng để lưu lại</string>
+    <string name="sos_vault_cta">Giữ lại ở đây</string>
+    <string-array name="sos_vault_starters">
+        <item>Tôi chưa bao giờ nói với bạn</item>
+        <item>Tôi nhớ</item>
+        <item>Tôi vẫn đau vì</item>
+        <item>Tôi ước bạn biết</item>
+    </string-array>
+    <string name="sos_kept_h1">Tốt lắm. Giờ đừng gửi nó nhé.</string>
+    <string name="sos_kept_body">Bạn đã chọn dừng lại thay vì phản ứng. Điều đó cần sức mạnh — và nó có ý nghĩa, cả tối nay lẫn ngày mai.</string>
+    <plurals name="sos_kept_urges">
+        <item quantity="other">lần kiềm chế trong tuần này</item>
+    </plurals>
+    <plurals name="sos_kept_days">
+        <item quantity="other">ngày không liên lạc</item>
+    </plurals>
+    <string name="sos_kept_saved_link">Đã lưu vào những lá thư chưa gửi của bạn (%1$d) ›</string>
+    <string name="sos_kept_done">Tạm thời vậy đã</string>
+    <string name="sos_kept_write_another">Viết thêm thư khác</string>
+    <string name="sos_kept_write_instead">Viết ra thay vì gửi</string>
+    <string name="sos_letters_title">Thư chưa gửi</string>
+    <string name="sos_letters_h1">Giữ lại, không gửi đi.</string>
+    <string name="sos_letters_lede">Chỉ bạn mới đọc được những thư này. Chạm Sửa để xóa bất kỳ thư nào.</string>
+    <string name="sos_letters_empty">Chưa giữ lại gì cả.</string>
+    <string name="sos_sim_title">Chuyện có thể diễn ra thế nào</string>
+    <string name="sos_sim_lede">Một cách mà tối nay có thể diễn ra.</string>
+    <string name="sos_sim_frame_label">Mô phỏng · không có gì được gửi</string>
+    <string name="sos_sim_frame_a11y">Cuộc trò chuyện mô phỏng, không gửi đi gì cả</string>
+    <string name="sos_sim_q_title">Vẫn muốn gửi chứ?</string>
+    <string name="sos_sim_q_body">Bạn đã biết chuyện này kết thúc thế nào. Bạn không cần phải trải qua lại nó tối nay.</string>
+    <string name="sos_sim_keep_unsent">Không — để nó chưa gửi</string>
+    <string name="sos_sim_talk">Tôi cần nói chuyện với ai đó</string>
+    <string name="sos_reasons_title">Vì sao đã kết thúc</string>
+    <string name="sos_reasons_empty_h1">Hãy viết ra khi mọi thứ còn rõ ràng.</string>
+    <string name="sos_reasons_empty_lede">Vào những đêm khó khăn hơn, đây là nơi bạn sẽ tìm thấy lý do của chính mình.</string>
+    <string name="sos_reasons_h1">Bạn đã viết những điều này vào một ngày tỉnh táo hơn.</string>
+    <string name="sos_reasons_lede">Không phải để khơi lại vết thương — mà để nhớ rằng bạn đã có lý do.</string>
+    <string name="sos_reasons_written">Viết ngày %1$s</string>
+    <string name="sos_reasons_add_more">+ Thêm một lý do cho lần sau</string>
+    <string name="sos_reasons_add_first">Thêm lý do đầu tiên</string>
+    <string name="sos_reasons_leave">Tôi nhớ rồi. Tôi sẽ để nó lại.</string>
+    <string name="sos_reasons_add_title">Thêm một lý do</string>
+    <string name="sos_reasons_add_hint">Hãy viết ra khi mọi thứ còn rõ ràng. Bạn sẽ tìm thấy nó ở đây vào những đêm khó khăn hơn.</string>
+    <string name="sos_reasons_add_label">Một lý do khiến mọi thứ kết thúc</string>
+    <string name="sos_reasons_add_placeholder">Điều tôi không muốn quên là…</string>
+    <string name="common_see_more">Xem thêm ›</string>
+    <string name="common_see_all">Xem tất cả ›</string>
+    <string name="common_change">thay đổi</string>
+    <string name="stub_line">Màn hình này sẽ được dựng sau.</string>
+    <string name="goal_distance">khoảng cách</string>
+    <string name="goal_clarity">sự rõ ràng</string>
+    <string name="goal_unsure">chưa chắc chắn</string>
+    <string name="goal_distance_title">Tôi muốn giữ khoảng cách với họ</string>
+    <string name="goal_clarity_title">Tôi muốn rõ ràng về việc nối lại</string>
+    <string name="goal_unsure_title">Thật lòng tôi chưa biết</string>
+    <string name="goal_distance_detail">Hỗ trợ, không liên lạc, ưu tiên nhiệm vụ cho tối nay</string>
+    <string name="goal_clarity_detail">Kế hoạch 14 ngày để rõ ràng hơn, bắt đầu bằng một bước kiểm tra an toàn</string>
+    <string name="goal_unsure_detail">Chúng ta bắt đầu bằng việc vượt qua tối nay</string>
+    <string name="nocontact_title">Không liên lạc</string>
+    <string name="breathe_title">Hít thở</string>
+    <string name="roadmap_title">Lộ trình</string>
+    <string name="milestones_title">Cột mốc</string>
+    <string name="programs_title">Chương trình</string>
+    <string name="course_title">Khóa học</string>
+    <string name="journal_title">Nhật ký suy nghĩ</string>
+    <string name="patterns_title">Khuôn mẫu</string>
+    <string name="notifications_title">Thông báo</string>
+    <string name="mydata_title">Dữ liệu của tôi</string>
+    <string name="clarity_title">Kế hoạch Rõ ràng</string>
+    <string name="later_portrait">Chân dung tình yêu tương lai</string>
+    <string name="later_findwords">Tìm lời muốn nói</string>
+    <string name="later_palm">Love Palm</string>
+    <string name="home_greeting">Chào buổi tối, %1$s</string>
+    <string name="home_sub">Tối nay, chỉ cần vượt qua là được.</string>
+    <string name="home_stage">Giai đoạn: %1$s</string>
+    <string name="home_programs_active">%1$d chương trình đang chạy</string>
+    <string name="home_roadmap_link">Lộ trình ›</string>
+    <string name="home_mood_question">Hôm nay trái tim bạn cảm thấy thế nào?</string>
+    <string name="home_mood_today">Trái tim bạn hôm nay</string>
+    <string name="home_mood_change">thay đổi</string>
+    <string name="mood_hopeful">Hy vọng</string>
+    <string name="mood_calm">Bình tĩnh</string>
+    <string name="mood_uncertain">Băn khoăn</string>
+    <string name="mood_tired">Mệt mỏi</string>
+    <string name="mood_sad">Buồn</string>
+    <string name="home_tonight">Tối nay</string>
+    <string name="home_all_programs">Tất cả chương trình</string>
+    <string name="home_space_for_you">Một chút không gian cho bạn</string>
+    <string name="home_here_when">Luôn ở đây khi bạn cần</string>
+    <string name="explore_optional">Khám phá · tùy chọn</string>
+    <string name="home_tail">Bạn là đủ.</string>
+    <string name="tool_text_your_ex">Nhắn cho người cũ</string>
+    <string name="tool_text_your_ex_sub">Dừng lại và tìm lời phù hợp</string>
+    <string name="tool_no_contact">Không liên lạc</string>
+    <string name="tool_no_contact_sub">Giữ khoảng cách, có người đồng hành</string>
+    <string name="tool_journal">Nhật ký suy nghĩ</string>
+    <string name="tool_journal_sub">Dành chỗ cho suy nghĩ của bạn · CBT</string>
+    <string name="tool_breathe">Hít thở</string>
+    <string name="tool_breathe_sub">60 giây, một nút bấm</string>
+    <string name="tool_roadmap">Lộ trình</string>
+    <string name="tool_roadmap_sub">Giai đoạn: Cảm nhận · điều gì giúp được lúc này</string>
+    <string name="tool_portrait">Chân dung tình yêu tương lai</string>
+    <string name="tool_portrait_sub">Một chút không gian để mơ</string>
+    <string name="tool_portrait_sub_plus">Một chút chỗ để mơ · kết quả thuộc gói Plus</string>
+    <string name="tool_findwords">Tìm lời muốn nói</string>
+    <string name="tool_findwords_sub">Khi bạn không biết trả lời thế nào</string>
+    <string name="tool_palm">Love Palm</string>
+    <string name="tool_palm_sub">Một sự chiêm nghiệm, không phải lời tiên đoán</string>
+    <string name="explore_sub">Mọi thứ ở đây, theo nhịp của bạn.</string>
+    <string name="explore_goal_prefix">Sắp xếp theo mục tiêu của bạn:</string>
+    <string name="explore_your_programs">Chương trình của bạn</string>
+    <string name="explore_tools">Công cụ</string>
+    <string name="explore_mind_mood">Tâm trí và tâm trạng</string>
+    <string name="explore_clarity_hidden">Kế hoạch Rõ ràng đang ẩn với mục tiêu của bạn. Đổi mục tiêu ở mục «Bạn» để thấy nó.</string>
+    <string name="explore_tail">Không có gì ở đây là bài tập bắt buộc.</string>
+    <string name="program_active">Đang thực hiện</string>
+    <string name="program_done_today">Hôm nay đã xong</string>
+    <string name="program_tonight">Tối nay</string>
+    <string name="profile_title">Bạn</string>
+    <string name="profile_since">%1$s · ở cùng chúng tôi từ %2$s</string>
+    <string name="profile_stage_line">Lúc này cảm xúc đang dẫn dắt. Đó là chặng khó khăn nhất, và nó sẽ qua.</string>
+    <string name="profile_goal">Mục tiêu: %1$s</string>
+    <string name="profile_change_goal">đổi mục tiêu</string>
+    <string name="profile_patterns">Khuôn mẫu của bạn</string>
+    <string name="profile_full_report">Báo cáo đầy đủ ›</string>
+    <string name="profile_days_of_30">%1$d ngày không liên lạc trong 30 ngày qua</string>
+    <string name="profile_to_next">Còn %1$d đến mốc tiếp</string>
+    <string name="profile_courses">Khóa học</string>
+    <string name="profile_courses_taken">Khóa học đã tham gia</string>
+    <string name="profile_saved">Đã lưu để xem sau</string>
+    <string name="profile_account">Tài khoản</string>
+    <string name="profile_plus">Lovence Plus</string>
+    <string name="profile_plus_active">Đang hoạt động · quản lý trong Google Play</string>
+    <string name="profile_plus_inactive">Chưa hoạt động · xem các gói</string>
+    <string name="profile_notifications_sub">Giờ yên tĩnh 22:00–08:00 · mỗi ngày một lần</string>
+    <string name="profile_mydata_sub">Xuất, xoá, mỗi công cụ giữ dữ liệu trong bao lâu</string>
+    <string name="profile_safety">Nguồn hỗ trợ an toàn</string>
+    <string name="profile_safety_sub">Nói chuyện với người thật · đường dây địa phương</string>
+    <string name="profile_support">Hỗ trợ</string>
+    <string name="profile_tail">Tự giúp bản thân, không phải trị liệu.</string>
+    <string name="common_continue">Tiếp tục</string>
+    <string name="common_n_of_m">%1$d / %2$d</string>
+    <string name="nocontact_h1">Bạn đang bảo vệ sự bình yên của mình.</string>
+    <string name="nocontact_lede">Số ngày được cộng dồn. Một khoảnh khắc không xóa đi tiến trình của bạn.</string>
+    <string name="nocontact_of_last_30">trong 30 ngày qua</string>
+    <string name="nocontact_counter_sub">không liên lạc · chuỗi dài nhất %1$d ngày · từ %2$s</string>
+    <string name="nocontact_legend_free">không liên lạc</string>
+    <string name="nocontact_legend_urge">muốn liên lạc, đã kiềm chế</string>
+    <string name="nocontact_legend_contact">có liên lạc</string>
+    <string name="nocontact_next">Tiếp theo: %1$d ngày</string>
+    <string name="nocontact_to_go">Còn %1$d</string>
+    <string name="nocontact_next_body">„%1$s” — tính trên tổng số, không phải trên chuỗi liên tiếp.</string>
+    <string name="nocontact_something_happened">Có chuyện gì xảy ra?</string>
+    <string name="nocontact_had_urge">Tôi đã muốn liên lạc</string>
+    <string name="nocontact_had_contact">Tôi đã liên lạc</string>
+    <string name="nocontact_log_note">Dù thế nào: cũng không sao cả. Ghi lại sẽ mở các công cụ SOS nếu bạn cần. Những lần bạn kiềm chế được luôn được tính cho bạn, không bao giờ chống lại bạn.</string>
+    <string name="nocontact_what_counts">Điều gì được xem là liên lạc</string>
+    <string name="nocontact_rule_profile">Xem trang cá nhân của họ</string>
+    <string name="nocontact_rule_note">Xem hồ sơ của họ được ghi là một cơn thôi thúc, không phải liên lạc — bạn đã chọn vậy từ ngày 1.</string>
+    <string name="ncs_when_h1">Khoảng cách của bạn bắt đầu khi nào?</string>
+    <string name="ncs_when_lede">Lần cuối hai người liên lạc. Ước chừng cũng được — số ngày được cộng dồn, không phải đồng hồ bấm giờ.</string>
+    <string name="ncs_prev_month">Tháng trước</string>
+    <string name="ncs_next_month">Tháng sau</string>
+    <string name="ncs_today">Hôm nay</string>
+    <string name="ncs_yesterday">Hôm qua</string>
+    <string name="ncs_week_ago">Một tuần trước</string>
+    <string name="ncs_month_ago">Khoảng một tháng</string>
+    <string name="ncs_dont_remember">Không nhớ</string>
+    <string name="ncs_rule_h1">Điều gì được xem là liên lạc đối với bạn?</string>
+    <string name="ncs_rule_lede">Quy tắc của bạn. Mục nào không được đánh dấu sẽ được ghi là thôi thúc — tính cho bạn, không bao giờ chống lại bạn.</string>
+    <string name="rule_messages">Tin nhắn</string>
+    <string name="rule_calls">Cuộc gọi</string>
+    <string name="rule_meeting">Gặp mặt</string>
+    <string name="rule_reacting">Thả cảm xúc bài đăng của họ</string>
+    <string name="rule_profile">Xem trang cá nhân của họ</string>
+    <string name="rule_profile_hint">Hầu hết mọi người để mục này là thôi thúc</string>
+    <string name="ncs_rule_note">Lấy từ phần thiết lập ban đầu. Bạn đổi lúc nào cũng được ở màn hình Không liên lạc.</string>
+    <string name="ncs_start_counting">Bắt đầu đếm</string>
+    <string name="breathe_h1">Sáu mươi giây. Một nút bấm.</string>
+    <string name="breathe_ready">Sẵn sàng</string>
+    <string name="breathe_well_done">Làm tốt lắm.</string>
+    <string name="breathe_how_now">Giờ bạn cảm thấy thế nào?</string>
+    <string name="breathe_left">Còn %1$d giây</string>
+    <string name="breathe_start">Bắt đầu</string>
+    <string name="breathe_again">Lần nữa</string>
+    <string name="breathe_skip">Bỏ qua</string>
+    <string name="breathe_static_version">Phiên bản tĩnh</string>
+    <string name="breathe_animated_version">Phiên bản động</string>
+    <string name="roadmap_retake">Chụp lại</string>
+    <string name="roadmap_h1">Bạn đang ở đâu, qua những động từ.</string>
+    <string name="roadmap_lede">Năm trạng thái, không phải một cuộc đua. Lùi lại một ngày là chuyện bình thường.</string>
+    <string name="roadmap_here_since">ở đây từ %1$s</string>
+    <string name="roadmap_feel_body">Lúc này cảm xúc đang dẫn đường. Thông báo, ký ức và sự im lặng nghe to hơn thực tế. Bạn không có gì sai cả — đây là đoạn khó nhất, và nó sẽ qua.</string>
+    <string name="roadmap_what_helps">Điều giúp ích lúc này</string>
+    <string name="roadmap_tonight_task">Việc tối nay · kế hoạch 30 ngày ›</string>
+    <string name="roadmap_the_path">Con đường</string>
+    <string name="roadmap_now">Hiện tại</string>
+    <string name="roadmap_next">Tiếp</string>
+    <string name="stage_feel">Cảm nhận</string>
+    <string name="stage_feel_sub">Vượt qua cơn thôi thúc. Đơn vị thời gian là tối nay.</string>
+    <string name="stage_understand">Thấu hiểu</string>
+    <string name="stage_understand_sub">Nhận ra khuôn mẫu: khi nào nó ập đến, bạn tự nói gì với mình.</string>
+    <string name="stage_rebuild">Xây dựng lại</string>
+    <string name="stage_rebuild_sub">Những buổi tối, nơi chốn, người thân quen của bạn — lần lượt trở lại.</string>
+    <string name="stage_grow">Trưởng thành</string>
+    <string name="stage_grow_sub">Biết mình muốn gì cho lần sau, và điều gì bạn sẽ không chấp nhận.</string>
+    <string name="stage_open">Mở lòng</string>
+    <string name="stage_open_sub">Chỗ cho một người mới — theo cách của bạn.</string>
+    <string name="stage_feel_line">Lúc này cảm xúc đang dẫn dắt. Đó là chặng khó khăn nhất, và nó sẽ qua.</string>
+    <string name="stage_understand_line">Bạn bắt đầu nhận ra khuôn mẫu — khi nào nó ập đến, bạn tự nói gì với mình.</string>
+    <string name="stage_rebuild_line">Những buổi tối, những nơi chốn, những người thân quen của bạn đang lần lượt trở lại.</string>
+    <string name="stage_grow_line">Bạn hiểu rõ hơn mình muốn gì cho lần sau — và điều gì bạn sẽ không chấp nhận.</string>
+    <string name="stage_open_line">Đã có chỗ cho một người mới, theo cách của bạn và theo nhịp của bạn.</string>
+    <string name="roadmap_attachment">Góc nhìn gắn bó</string>
+    <string name="roadmap_hypothesis">Giả thuyết</string>
+    <string name="roadmap_attachment_body">Câu trả lời của bạn nghiêng về lo âu: bạn tìm sự trấn an khi mọi thứ im ắng. Đó là một kiểu, không phải khuyết điểm — và nó quyết định chúng tôi gợi ý việc nào trước.</string>
+    <string name="roadmap_how_we_read">Chúng tôi đọc điều này thế nào ›</string>
+    <string name="roadmap_talk_human">Nói chuyện với một con người ›</string>
+    <string name="milestones_h1">Tính trên tổng số ngày.</string>
+    <plurals name="milestones_lede">
+        <item quantity="other">%1$d ngày không liên lạc tính đến giờ. Một lần trượt chỉ làm số đếm dừng một ngày — nó không bao giờ đưa bạn về số không.</item>
+    </plurals>
+    <string name="milestones_next">Tiếp theo: %1$s</string>
+    <plurals name="milestones_pace">
+        <item quantity="other">%1$d trong %2$d · khoảng %3$d ngày theo nhịp của bạn</item>
+    </plurals>
+    <string name="milestones_tail">Không huy hiệu nào bị lấy lại.</string>
+    <string-array name="milestone_copy">
+        <item>Mọi con đường đều bắt đầu bằng một lựa chọn.</item>
+        <item>Trọn một tuần bạn chọn chính mình.</item>
+        <item>Bạn đang chứng minh với bản thân rằng bạn làm được.</item>
+        <item>Trọn một tháng dành cho việc hồi phục của bạn.</item>
+        <item>Bạn đang học cách đáp lại bằng sự sáng suốt thay vì bốc đồng.</item>
+        <item>Hồi phục đang trở thành một phần của ngày thường.</item>
+        <item>Bạn đã dựng nền vững hơn cho tương lai của mình.</item>
+        <item>Sự bền bỉ của bạn đã thành sức mạnh ở lại.</item>
+        <item>Một năm bạn chọn chính mình. Nhìn xem bạn đã đi xa thế nào.</item>
+    </string-array>
+    <plurals name="milestone_days">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <string name="milestone_reached_lede">%1$s Tính trên tổng số ngày, nên cột mốc này mãi là của bạn.</string>
+    <string name="milestone_since_day1">Kể từ ngày 1</string>
+    <string name="milestone_next_line">Tiếp theo: %1$s · %2$d ngày theo nhịp của bạn.</string>
+    <string name="milestone_keep_going">Tiếp tục nhé</string>
+    <string name="milestone_share">Chia sẻ (không có con số nào về họ)</string>
+    <string name="programs_h1">Mỗi ngày một nhiệm vụ nhỏ.</string>
+    <string name="programs_lede">Mỗi chương trình đưa một nhiệm vụ lên Trang chủ. Bạn bắt đầu nhiệm vụ ngay tại đây, bên trong chương trình.</string>
+    <string name="programs_active">Đang thực hiện</string>
+    <string name="programs_slots">%1$d trên %2$d chỗ</string>
+    <string name="programs_tonight_prefix">Tối nay:</string>
+    <string name="programs_paused">Đang tạm dừng</string>
+    <string name="programs_resume">Tiếp tục</string>
+    <string name="programs_start">Bắt đầu một chương trình</string>
+    <string name="programs_tail">Tối đa ba chương trình cùng lúc. Ít hơn cũng được.</string>
+    <string name="pd_why">Vì sao điều này giúp ích</string>
+    <string name="pd_how">Cách làm</string>
+    <string name="pd_start">Bắt đầu · %1$d phút</string>
+    <string name="pd_not_tonight">Tối nay thì chưa</string>
+    <string name="course_about">Giới thiệu</string>
+    <string name="course_steps">Các bước</string>
+    <string name="course_continue_step">Tiếp tục · Bước %1$d</string>
+    <string name="lesson_done_next">Xong · bước tiếp theo</string>
+    <string name="ntf_h1">Mỗi ngày một lần, không bao giờ vào ban đêm.</string>
+    <string name="ntf_lede">Đó là mặc định. Bạn có thể nhận ít hơn. Chúng tôi không bao giờ gửi “bạn sắp mất chuỗi ngày” — vì không có chuỗi nào để mất.</string>
+    <string name="ntf_quiet_hours">Giờ yên tĩnh</string>
+    <string name="ntf_quiet_sub">Không có gì được gửi đến trong khoảng thời gian này — kể cả nhiệm vụ hằng ngày</string>
+    <string name="ntf_from">Từ</string>
+    <string name="ntf_until">Đến</string>
+    <string name="ntf_quiet_note">Giờ khó nhất của bạn là 22:00–23:59 — khung giờ này đã bao phủ nó. Đỉnh lấy từ báo cáo khuôn mẫu của bạn.</string>
+    <string name="ntf_what_you_get">Bạn sẽ nhận được gì</string>
+    <string name="ntf_task">Nhiệm vụ tối nay</string>
+    <string name="ntf_task_sub">Một dòng, lúc 21:30 · từ các chương trình đang chạy của bạn</string>
+    <string name="ntf_checkin">Lời nhắc check-in</string>
+    <string name="ntf_checkin_sub">Chỉ khi bạn chưa mở ứng dụng trước 20:00</string>
+    <string name="ntf_milestones">Cột mốc</string>
+    <string name="ntf_milestones_sub">Khi đạt được một cột mốc cộng dồn</string>
+    <string name="ntf_coach">Ghi chú của người đồng hành</string>
+    <string name="ntf_coach_sub">Một ghi chú hằng tuần về khuôn mẫu của bạn, sáng Chủ nhật</string>
+    <string name="ntf_offers">Ưu đãi</string>
+    <string name="ntf_offers_sub">Giảm giá Plus. Tắt theo mặc định.</string>
+    <string name="ntf_cap_note">Giới hạn: một thông báo mỗi ngày, tùy cái nào đến trước. Cột mốc không tính vào giới hạn.</string>
+    <string name="ntf_tail">Bạn có thể tắt tất cả và Lovence vẫn hoạt động.</string>
+    <string name="md_h1">Chúng tôi lưu gì, và trong bao lâu.</string>
+    <string name="md_lede">Mọi thứ bên dưới là của bạn. Xuất ra, rút ngắn hoặc xoá — theo từng công cụ hoặc tất cả cùng lúc.</string>
+    <string name="md_per_tool">Theo công cụ</string>
+    <string name="md_tool_note">Chạm vào một công cụ để rút ngắn thời gian nó giữ dữ liệu, hoặc để xoá sạch.</string>
+    <string name="md_tool_journal">Nhật ký suy nghĩ</string>
+    <string name="md_tool_journal_sub">%1$d mục · giữ đến khi bạn xoá</string>
+    <string name="md_tool_letters">Những lá thư chưa gửi (SOS)</string>
+    <string name="md_tool_letters_sub">%1$d lá · chưa gửi cho ai</string>
+    <string name="md_tool_letters_sub_draft">%1$d lá, 1 bản nháp · chưa gửi cho ai</string>
+    <string name="md_tool_reasons">Lý do (vì sao đã kết thúc)</string>
+    <string name="md_tool_reasons_sub">%1$d lý do · hiện ra vào những đêm khó hơn</string>
+    <string name="md_tool_screenshots">Ảnh chụp tin nhắn (Tìm lời để nói)</string>
+    <string name="md_tool_screenshots_sub">Xử lý xong rồi xoá</string>
+    <string name="md_tool_palm">Ảnh lòng bàn tay</string>
+    <string name="md_tool_palm_sub">Xoá sau khi đọc; chỉ còn lại phần chữ</string>
+    <string name="md_tool_mood">Tâm trạng và ghi nhận</string>
+    <string name="md_tool_mood_sub">Là dữ liệu cho báo cáo quy luật của bạn</string>
+    <string name="md_tool_nocontact">Nhật ký Không liên lạc</string>
+    <string name="md_tool_nocontact_sub">Ngày, cơn thôi thúc, liên lạc — chỉ là con số</string>
+    <string name="md_tool_nocontact_sub_counted">%1$d ngày, %2$d cơn thôi thúc, %3$d lần liên lạc — chỉ là con số</string>
+    <string name="md_kept_forever">Mãi mãi</string>
+    <string name="md_kept_not">Không lưu</string>
+    <string name="md_kept_text_only">Chỉ văn bản</string>
+    <string name="md_kept_12_months">12 tháng</string>
+    <string name="md_export_subject">Bản xuất từ Lovence</string>
+    <string name="cd_d1_title">Vì sao cơn muốn nhắn tin lại mạnh đến vậy.</string>
+    <string name="cd_d1_sub">Dừng lại để hiểu · 2 phút</string>
+    <string name="cd_d1_p1">Sau chia tay — hoặc sau khi một mối quan hệ chưa rõ ràng kết thúc — não vẫn chờ sự chú ý, những tin nhắn và những phần thưởng nhỏ mà nó đã quen. Khi tất cả biến mất, khoảng hụt ấy giống như một cú rơi.</string>
+    <string name="cd_d1_p2">Đó là một lý do khiến việc mở trang cá nhân hay muốn nhắn tin thấy gần như tự động.</string>
+    <string name="cd_d1_p3">Bạn không cần làm theo cảm giác đó thì nó mới qua.</string>
+    <string-array name="cd_d1_tags">
+        <item>Biết anh ấy có nhớ không</item>
+        <item>Ngừng kiểm tra</item>
+        <item>Thấy ổn hơn</item>
+    </string-array>
+    <string name="cd_d2_title">Xếp lại những ký ức.</string>
+    <string name="cd_d2_sub">Đối chiếu thực tế · mỗi lần một ký ức</string>
+    <string name="cd_d2_lede">Đầu bạn phát lại những phần đẹp và cắt đi phần đau. Hãy đặt mỗi ký ức về đúng chỗ của nó.</string>
+    <string-array name="cd_memories">
+        <item>Những sáng Chủ nhật</item>
+        <item>Cách anh ấy cười với câu đùa của tôi</item>
+        <item>Được là người đặc biệt của ai đó</item>
+        <item>Chờ trả lời hàng giờ</item>
+        <item>Bị nói rằng tôi «quá nhiều»</item>
+    </string-array>
+    <string name="cd_d3_title">Viết ra tất cả những gì bạn muốn nói.</string>
+    <string name="cd_d3_sub">Lá thư buông bỏ · sẽ không được gửi. Nó cho cảm xúc một chỗ an toàn.</string>
+    <string name="cd_d4_title">Một khoảnh khắc bạn muốn làm lại.</string>
+    <string name="cd_d4_sub">Không phải để tự trách, mà để thấy mình sẽ làm khác đi thế nào.</string>
+    <string name="cd_d4_ph1">Đêm tôi gửi liền sáu tin nhắn…</string>
+    <string name="cd_d4_ph2">Đòi một câu trả lời trước nửa đêm</string>
+    <string name="cd_d4_ph3">Nói một lần rằng tôi tổn thương — rồi đặt điện thoại xuống</string>
+    <string name="cd_d14_title">Lá thư gửi bạn của ngày đầu tiên.</string>
+    <string name="cd_d14_sub">Bạn muốn bạn của ngày đầu tiên biết điều gì?</string>
+    <string name="cd_d14_example">Biết anh ấy còn nghĩ về tôi không</string>
+    <string name="common_tonight">Tối nay</string>
+    <string name="common_today">Hôm nay</string>
+    <string name="cr_line_respond">Giờ anh ấy đáp lại thế nào</string>
+    <string name="cr_line_accept_no">Nếu anh ấy nói không</string>
+    <string name="cr_line_reason">Lý do chính</string>
+    <string name="cr_note_respect">Tôn trọng điều đó cũng là một phần của việc buông.</string>
+    <string name="cr_note_reaching_out">Người chủ động là bạn.</string>
+    <string name="cr_note_loop">Đó là vòng lặp cần bước ra trước tiên.</string>
+    <string name="cr_note_four_days">Bốn ngày của kế hoạch dành cho việc này trước.</string>
+    <string name="cq_q1">Hai người chia tay bao lâu rồi?</string>
+    <string-array name="cq_q1_options">
+        <item>Chưa đầy một tuần</item>
+        <item>1–4 tuần trước</item>
+        <item>1–3 tháng trước</item>
+        <item>Hơn 3 tháng</item>
+    </string-array>
+    <string name="cq_q2">Ai là người kết thúc?</string>
+    <string-array name="cq_q2_options">
+        <item>Anh ấy</item>
+        <item>Tôi</item>
+        <item>Chúng tôi cùng quyết định</item>
+        <item>Phức tạp lắm</item>
+    </string-array>
+    <string name="cq_q3">Lý do chính là gì?</string>
+    <string name="cq_q3_sub">Điều nghĩ đến đầu tiên.</string>
+    <string-array name="cq_q3_options">
+        <item>Vấn đề vượt quá sức chúng tôi</item>
+        <item>Một trong hai không còn thấy gần gũi</item>
+        <item>Niềm tin bị phá vỡ</item>
+        <item>Chúng tôi muốn những thứ khác nhau</item>
+        <item>Kết thúc trong lúc nóng giận</item>
+        <item>Giờ tôi không chắc nữa</item>
+        <item>Điều khác</item>
+    </string-array>
+    <string name="cq_q4">Từ đó đến nay điều gì đã đổi khác với bạn?</string>
+    <string name="cq_q4_sub">Chọn tất cả những gì đúng.</string>
+    <string-array name="cq_q4_options">
+        <item>Tôi nhận ra mình vẫn muốn mối quan hệ này</item>
+        <item>Tôi nhớ nhưng chưa chắc về chuyện quay lại</item>
+        <item>Giờ tôi nhìn vấn đề của chúng tôi khác đi</item>
+        <item>Tôi thấy có lỗi</item>
+        <item>Chủ yếu tôi thấy cô đơn</item>
+        <item>Tôi tự hỏi đó có phải lựa chọn đúng không</item>
+    </string-array>
+    <string name="cq_q5">Sau chia tay đã có chuyện gì?</string>
+    <string-array name="cq_q5_options">
+        <item>Tôi nhắn hoặc gọi nhiều lần</item>
+        <item>Tôi xin thêm một cơ hội</item>
+        <item>Chúng tôi quay lại rồi chia tay lần nữa</item>
+        <item>Chúng tôi gặp nhau hoặc ở bên nhau</item>
+        <item>Anh ấy chủ động trước</item>
+        <item>Chúng tôi có những cuộc trò chuyện bình tĩnh</item>
+        <item>Cả hai đều giữ khoảng cách</item>
+        <item>Không gì cả — chúng tôi không liên lạc</item>
+    </string-array>
+    <string name="cq_q6">Giờ anh ấy đáp lại bạn thế nào?</string>
+    <string-array name="cq_q6_options">
+        <item>Ấm áp và thật sự quan tâm</item>
+        <item>Bình thường — đôi khi anh ấy nhắn trước</item>
+        <item>Có trả lời, nhưng người nhắn là tôi</item>
+        <item>Lạnh nhạt hoặc xa cách</item>
+        <item>Phớt lờ tôi</item>
+        <item>Bảo tôi để anh ấy yên</item>
+        <item>Đã ngừng trả lời</item>
+        <item>Tôi tự chọn không liên lạc</item>
+    </string-array>
+    <string name="cq_q7">Bây giờ bạn mong điều gì?</string>
+    <string-array name="cq_q7_options">
+        <item>Lấy lại mối quan hệ</item>
+        <item>Một cuộc trò chuyện bình tĩnh</item>
+        <item>Được xin lỗi</item>
+        <item>Biết còn cơ hội hay không</item>
+        <item>Khép lại</item>
+        <item>Ngừng nghĩ về anh ấy</item>
+    </string-array>
+    <string name="cq_q8">Nếu anh ấy nói không muốn quay lại — bạn có chấp nhận được không?</string>
+    <string name="cq_q8_sub">Hãy trả lời thật. Nó đổi điều chúng tôi gợi ý.</string>
+    <string-array name="cq_q8_options">
+        <item>Có, dù sẽ đau</item>
+        <item>Chắc là có, nhưng sẽ khó</item>
+        <item>Tôi không chắc</item>
+        <item>Không, tôi sẽ vẫn cố</item>
+    </string-array>
+    <string name="cq_q9">Điều gì cần đổi để nó lành mạnh?</string>
+    <string name="cq_q9_sub">Bằng lời của bạn.</string>
+    <string name="cdf_day_eyebrow">Ngày %1$d · %2$s</string>
+    <string name="cdf_commitment_line">Khi %1$s, tôi sẽ %2$s.</string>
+    <string-array name="cp_phase_heads">
+        <item>Ngày 1–4 · Cắt vòng lặp.</item>
+        <item>Ngày 5–9 · Nhìn cho rõ.</item>
+        <item>Ngày 10–14 · Chọn.</item>
+    </string-array>
+    <string-array name="cp_phase_bodies">
+        <item>Không liên lạc trong lúc nhìn lại. Đối diện cuộc chia tay thật, nhận phần của mình.</item>
+        <item>Đối chiếu thực tế, sự qua lại, ý định của bạn.</item>
+        <item>Chịu được im lặng, một tin nhắn nếu bạn vẫn muốn, và không đuổi theo câu trả lời.</item>
+    </string-array>
+    <string name="cl_phase_break">Cắt vòng lặp.</string>
+    <string name="cl_phase_see">Nhìn cho rõ.</string>
+    <string name="cl_phase_choose">Chọn.</string>
+    <string-array name="cl_yes_no">
+        <item>Có</item>
+        <item>Không</item>
+    </string-array>
+    <string-array name="cl_yes_unsure_no">
+        <item>Có</item>
+        <item>Tôi không chắc</item>
+        <item>Không</item>
+    </string-array>
+    <string name="cl_d1_title">Cắt vòng lặp liên lạc</string>
+    <string name="cl_d1_sub">Vì sao cơn muốn nhắn tin lại mạnh đến vậy</string>
+    <string name="cl_d2_title">Đối diện cuộc chia tay thật</string>
+    <string name="cl_d3_title">Yêu hay sợ?</string>
+    <string name="cl_d4_title">Nhận phần của mình</string>
+    <string name="cl_d5_title">Tôn trọng ranh giới</string>
+    <string name="cl_d5_q1">Anh ấy có xin khoảng cách hoặc bảo bạn ngừng nhắn không?</string>
+    <string-array name="cl_d5_q1_options">
+        <item>Có</item>
+        <item>Không</item>
+        <item>Tôi không chắc</item>
+    </string-array>
+    <string name="cl_d5_q2">Bạn có đang bị chặn không?</string>
+    <string name="cl_d5_q3">Anh ấy có nói rõ rằng mối quan hệ đã kết thúc không?</string>
+    <string-array name="cl_d5_q3_options">
+        <item>Có</item>
+        <item>Không</item>
+        <item>Không rõ ràng</item>
+    </string-array>
+    <string name="cl_d5_insight">Lo âu muốn sự chắc chắn.</string>
+    <string-array name="cl_d5_insight_paragraphs">
+        <item>Bị từ chối và sự mơ hồ có thể làm tăng độ nhạy với từ chối, khiến một câu trả lời trở nên cấp bách.</item>
+        <item>Đầu bạn có thể nói: \"Giá mà mình giải thích thêm một điều nữa…\"</item>
+        <item>Nhưng thêm một tin nhắn không tạo ra sự quan tâm hai chiều. Ranh giới không phải bài toán bạn phải giải.</item>
+    </string-array>
+    <string name="cl_d5_done">Xong ngày 5</string>
+    <string name="cl_d5_done_body">Biết ranh giới nằm ở đâu là bước đầu để tôn trọng nó.</string>
+    <string name="cl_d6_title">Biến thay đổi thành thật</string>
+    <string name="cl_d6_insight">\"Tôi sẽ thay đổi\" không phải một kế hoạch.</string>
+    <string-array name="cl_d6_insight_paragraphs">
+        <item>Thay đổi thật thì cụ thể.</item>
+        <item>Thay vì hứa trở thành một người hoàn toàn khác, hãy quyết định bạn sẽ thật sự làm gì khi những tình huống cũ quay lại.</item>
+    </string-array>
+    <string name="cl_d6_done">Xong ngày 6</string>
+    <string name="cl_d6_done_body">Bạn đã biến \"tôi sẽ thay đổi\" thành điều thật sự có thể làm khác đi.</string>
+    <string name="cl_d7_title">Lần đối chiếu thực tế đầu tiên</string>
+    <string name="cl_d7_q1">Bạn có còn muốn lại đúng mối quan hệ này không?</string>
+    <string name="cl_d7_q2">Bạn có chấp nhận được một câu \"không\" mà không cố thuyết phục?</string>
+    <string name="cl_d7_insight">Khoảng cách không phải mẹo để ai đó nhớ bạn.</string>
+    <string-array name="cl_d7_insight_paragraphs">
+        <item>Không liên lạc cho hệ cảm xúc của bạn thời gian lắng xuống, để bạn nhìn mối quan hệ rõ hơn.</item>
+        <item>Mục tiêu không phải: \"Làm sao để anh ấy quay lại?\"</item>
+        <item>Mà là: \"Tôi có thể ra quyết định tiếp theo mà không hoảng không?\"</item>
+    </string-array>
+    <string name="cl_d7_done">Xong ngày 7</string>
+    <string name="cl_d7_done_body">Một tuần đã qua — bạn thấy điều gì thật sự đổi, không chỉ điều bạn mong.</string>
+    <string name="cl_d8_title">Tìm sự qua lại</string>
+    <string name="cl_d8_q1">Từ khi chia tay, anh ấy có…</string>
+    <string-array name="cl_d8_q1_options">
+        <item>Nhắn trước</item>
+        <item>Hỏi về cuộc sống của tôi</item>
+        <item>Giữ cuộc trò chuyện tiếp tục</item>
+        <item>Rủ gặp nhau</item>
+        <item>Trả lời ấm áp</item>
+        <item>Trả lời cụt lủn</item>
+        <item>Phớt lờ tôi</item>
+        <item>Bảo tôi đừng nhắn</item>
+    </string-array>
+    <string name="cl_d8_insight">Hy vọng là cảm xúc. Sự qua lại là hành vi.</string>
+    <string-array name="cl_d8_insight_paragraphs">
+        <item>Điều này đặc biệt đúng sau một mối quan hệ mập mờ, nơi chính sự mơ hồ khiến kết nối thấy mạnh bất thường.</item>
+        <item>Thay vì hỏi: \"Liệu anh ấy có còn thầm yêu mình?\"\nhãy nhìn: ai chủ động? Ai đặt câu hỏi? Ai rủ gặp? Ai giữ cho kết nối sống?</item>
+        <item>Sự quan tâm hai chiều rồi sẽ hiện ra trong hành vi.</item>
+    </string-array>
+    <string name="cl_d8_done">Xong ngày 8</string>
+    <string name="cl_d8_done_body">Bạn đang học đọc hành vi thay vì nặn ra câu trả lời từ hy vọng.</string>
+    <string name="cl_d9_title">Kiểm lại ý định của bạn</string>
+    <string name="cl_d9_q1">Vì sao bạn muốn nhắn?</string>
+    <string-array name="cl_d9_q1_options">
+        <item>Tôi muốn nối lại</item>
+        <item>Tôi muốn xin lỗi</item>
+        <item>Tôi cần khép lại</item>
+        <item>Tôi muốn biết anh ấy có nhớ không</item>
+        <item>Tôi muốn thêm một cơ hội</item>
+        <item>Anh ấy nhắn trước</item>
+    </string-array>
+    <string name="cl_d9_q2">Bạn muốn anh ấy cảm thấy gì sau khi đọc?</string>
+    <string-array name="cl_d9_q2_options">
+        <item>Thấy an toàn để trả lời</item>
+        <item>Tò mò</item>
+        <item>Được yêu</item>
+        <item>Có lỗi</item>
+        <item>Sợ mất tôi</item>
+        <item>Được thấu hiểu</item>
+    </string-array>
+    <string name="cl_d9_q3">Bạn có ổn không nếu anh ấy đọc và không bao giờ trả lời?</string>
+    <string name="cl_d9_insight">Một tin nhắn có thể trông bình tĩnh mà vẫn gây áp lực.</string>
+    <string-array name="cl_d9_insight_paragraphs">
+        <item>Áp lực có thể đến qua cảm giác tội lỗi, mặc cả cảm xúc, hoặc khiến ai đó chịu trách nhiệm cho cảm xúc của bạn.</item>
+        <item>Một lần thử an toàn chừa chỗ cho một khả năng: anh ấy có thể chọn không nối lại.</item>
+    </string-array>
+    <string name="cl_d9_done">Xong ngày 9</string>
+    <string name="cl_d9_done_body">Kiểm ý định bây giờ nghĩa là bớt tiếc về điều bạn gửi sau này.</string>
+    <string name="cl_d10_title">Chịu được im lặng</string>
+    <string name="cl_d10_timer">Đừng làm gì trong 90 giây.</string>
+    <string name="cl_d10_timer_sub">Cứ để sự khó chịu ở đó mà không cố sửa nó.</string>
+    <string name="cl_d10_q1">Bạn thấy khó chịu rõ nhất ở đâu?</string>
+    <string-array name="cl_d10_q1_options">
+        <item>Ngực</item>
+        <item>Bụng</item>
+        <item>Cổ họng</item>
+        <item>Khắp người</item>
+        <item>Tôi không chắc</item>
+    </string-array>
+    <string name="cl_d10_q2">Điều gì giúp bạn vượt qua cơn thôi thúc mà không nhắn?</string>
+    <string name="cl_d10_q2_sub">Chọn điều bạn thật sự sẽ làm.</string>
+    <string-array name="cl_d10_q2_options">
+        <item>Cất điện thoại đi</item>
+        <item>Ra ngoài đi bộ</item>
+        <item>Bật nhạc</item>
+        <item>Nhắn cho một người bạn thay vì</item>
+        <item>Viết vào «Thư chưa gửi»</item>
+        <item>Mở SOS</item>
+        <item>Đi tắm</item>
+        <item>Đi ngủ và không xem lại</item>
+    </string-array>
+    <string name="cl_d10_insight">Im lặng tạo ra một khoảng trống thông tin. Và não thì ghét khoảng trống.</string>
+    <string-array name="cl_d10_insight_paragraphs">
+        <item>Khi một người quan trọng về mặt cảm xúc không trả lời, sự mơ hồ có thể kích hoạt việc nghĩ lặp — liên tục kiểm tra, phân tích và tự dựng lời giải thích.</item>
+        <item>Có thêm một câu trả lời chỉ làm dịu nỗi lo ấy trong chốc lát.</item>
+        <item>Học chịu được việc không biết sẽ trả lại quyền chủ động cho bạn.</item>
+    </string-array>
+    <string name="cl_d10_done">Xong ngày 10</string>
+    <string name="cl_d10_done_body">Bạn đã đi qua im lặng mà không cần thêm một câu trả lời để thấy ổn.</string>
+    <string name="cl_d11_title">Bạn đã sẵn sàng chưa?</string>
+    <string name="cl_d11_q1">Anh ấy có bảo bạn đừng nhắn không?</string>
+    <string name="cl_d11_q2">Bạn có bị chặn không?</string>
+    <string name="cl_d11_q3">Bạn có chấp nhận được việc không có hồi đáp?</string>
+    <string name="cl_d11_q4">Bạn có chấp nhận được một câu \"không\" thẳng thừng?</string>
+    <string name="cl_d11_q5">Bạn có dừng được sau một tin nhắn không?</string>
+    <string name="cl_d11_q6">Bạn nhắn để nối lại — hay để dập cơn lo?</string>
+    <string-array name="cl_d11_q6_options">
+        <item>Để nối lại</item>
+        <item>Chủ yếu để thấy nhẹ hơn</item>
+        <item>Tôi không chắc</item>
+    </string-array>
+    <string name="cl_d11_insight">Sẵn sàng không có nghĩa là hết sợ.</string>
+    <string-array name="cl_d11_insight_paragraphs">
+        <item>Nghĩa là bạn có thể nhắn mà không cần một hồi đáp cụ thể để thấy ổn.</item>
+        <item>Nối lại cần hai người, và cả hai đều tự do chọn điều đó.</item>
+    </string-array>
+    <string name="cl_d11_done">Xong ngày 11</string>
+    <string name="cl_d11_done_body">Giờ bạn biết một cách thành thật rằng mình đã sẵn sàng nhắn hay chưa.</string>
+    <string name="cl_d12_title">Một tin nhắn. Chỉ vậy thôi.</string>
+    <string name="cl_d12_sub">Chỉ khi ngày 1–11 vẫn nói có</string>
+    <string name="cl_d12_done">Xong ngày 12</string>
+    <string name="cl_d12_done_body">Ngày hôm nay đi theo hướng nào thì phần của bạn cũng đã xong.</string>
+    <string name="cl_d13_title">Đừng đuổi theo câu trả lời</string>
+    <string name="cl_d13_q1">Chuyện gì đã xảy ra?</string>
+    <string-array name="cl_d13_q1_options">
+        <item>Anh ấy trả lời ấm áp</item>
+        <item>Anh ấy trả lời nhạt</item>
+        <item>Anh ấy trả lời lạnh</item>
+        <item>Anh ấy nói không muốn liên lạc</item>
+        <item>Anh ấy không trả lời</item>
+    </string-array>
+    <string name="cl_d13_insight">Đầu bạn sẽ muốn biến manh mối thành câu trả lời.</string>
+    <string-array name="cl_d13_insight_paragraphs">
+        <item>Sau chia tay — nhất là sau một mối quan hệ mập mờ — những tín hiệu nhỏ trông lớn hơn thực tế rất nhiều.</item>
+        <item>Sao lâu thế? Sao lại emoji đó? Sao không hỏi gì về mình?</item>
+        <item>Đó là não đang cố xoá sự mơ hồ. Hãy tìm quy luật, đừng tìm manh mối.</item>
+    </string-array>
+    <string name="cl_d13_done">Xong ngày 13</string>
+    <string name="cl_d13_done_body">Bạn đã đọc tình huống thay vì đuổi theo một câu trả lời rõ hơn.</string>
+    <string name="cl_d14_title">Chọn điều sẽ đến tiếp theo</string>
+    <string name="clr_d3_fear_title">Sợ mất</string>
+    <string name="clr_d3_fear_p1">Thứ kéo bạn lại giống nỗi sợ về ý nghĩa của việc buông hơn là tình yêu dành cho anh ấy — sợ ở một mình, sợ bắt đầu lại, hoặc sợ mất tương lai bạn từng hình dung.</string>
+    <string name="clr_d3_love_title">Gắn bó cảm xúc</string>
+    <string name="clr_d3_love_p1">Trong mong muốn lấy lại điều này có tình yêu và sự gắn kết thật — nhưng gắn bó thường mạnh nhất đúng lúc bị đe dọa, nên đáng để xem chính mối quan hệ có vận hành không, chứ không chỉ sợi dây gắn bó.</string>
+    <string name="clr_d3_mixed_title">Yêu và sợ trộn vào nhau</string>
+    <string name="clr_d3_mixed_p1">Hiện cả hai đang kéo bạn gần như ngang nhau — tình yêu thật, và nỗi sợ về ý nghĩa của mất mát. Những ngày tới là để gỡ chúng ra.</string>
+    <string name="clr_d5_clear_title">Ranh giới của anh ấy đã rõ.</string>
+    <string name="clr_d5_clear_p1">Nhắn lại sẽ không tạo ra sự xích lại. Bây giờ bước tôn trọng là cho anh ấy khoảng trống.</string>
+    <string name="clr_d5_open_title">Không có lệnh cấm liên lạc rõ ràng.</string>
+    <string name="clr_d5_open_p1">Điều đó không có nghĩa bạn phải nhắn ngay. Bạn vẫn còn thời gian để quyết xem liên lạc có lành mạnh cho cả hai không.</string>
+    <string name="clr_d8_strong_title">Dấu hiệu qua lại rõ ràng</string>
+    <string name="clr_d8_strong_p1">Nó hiện ra trong hành vi, không chỉ trong lời nói — anh ấy chủ động, hỏi han, tham gia.</string>
+    <string name="clr_d8_low_title">Hiện có rất ít sự qua lại</string>
+    <string name="clr_d8_low_p1">Điều bạn thấy lúc này không giống sự quan tâm hai chiều — đó là thông tin, không phải phán xét về bạn.</string>
+    <string name="clr_d8_mixed_title">Tín hiệu lẫn lộn</string>
+    <string name="clr_d8_mixed_p1">Có một chút tham gia, nhưng chưa đủ đều để đọc thành sự qua lại rõ ràng.</string>
+    <string name="clr_d9_pressure_title">Có thể bạn mong tin nhắn sẽ đổi quyết định của anh ấy.</string>
+    <string name="clr_d9_pressure_p1">Đáng để nhận ra điều đó trước khi viết — một tin nhắn nhằm đổi ý người khác hiếm khi được đọc là an toàn.</string>
+    <string name="clr_d9_connection_title">Bạn đang tìm sự kết nối.</string>
+    <string name="clr_d9_connection_p1">Đó là điểm xuất phát lành mạnh hơn phần đông.</string>
+    <string name="clr_d9_reassurance_title">Có thể bạn vẫn đang tìm sự trấn an.</string>
+    <string name="clr_d9_reassurance_p1">Sau chia tay thì điều đó bình thường — chỉ cần thành thật với mình về điều bạn thật sự cần lúc này.</string>
+    <string name="clr_d11_ready_title">Có thể bạn đã sẵn sàng cho một lần thử tôn trọng.</string>
+    <string name="clr_d11_ready_p1">Sẵn sàng không phải là hết sợ — là có thể nhắn mà không cần một hồi đáp cụ thể để thấy ổn.</string>
+    <string name="clr_d11_notready_title">Bạn chưa sẵn sàng để nhắn.</string>
+    <string name="clr_d11_notready_boundary">Anh ấy đã xin khoảng trống, hoặc bạn bị chặn — đó là tín hiệu rõ, không phải chướng ngại để lách qua.</string>
+    <string name="clr_d11_notready_silence">Im lặng vẫn còn giống một việc bạn phải sửa.</string>
+    <string name="clr_d12_hold_title">Không gửi cũng là một lựa chọn</string>
+    <string name="clr_d12_hold_boundary">Hiện có tín hiệu rõ rằng liên lạc không được chào đón. Một tin nhắn sẽ không phải là xích lại — nó sẽ bước qua ranh giới đã được đặt.</string>
+    <string name="clr_d12_hold_notready">Bạn chưa hoàn toàn sẵn sàng cho bất kỳ câu trả lời nào. Gửi trước khi có sự sẵn sàng đó thường tạo thêm lo âu, chứ không thêm rõ ràng.</string>
+    <string name="clr_d12_hold_p2">Chờ đúng lúc không phải là né tránh. Tin nhắn gửi đi để làm dịu nỗi lo của chính bạn hiếm khi được đọc là bình tĩnh.</string>
+    <string name="clr_d12_send_title">Một tin nhắn. Chỉ vậy thôi.</string>
+    <string name="clr_d12_send_p1">Gửi một tin nhắn. Đừng gọi ngay sau đó. Đừng gửi thêm lời giải thích. Đừng hỏi vì sao chưa trả lời. Chừa chỗ cho anh ấy quyết định.</string>
+    <string name="clr_d12_msg_apology">Chào [Tên]. Mình đã nghĩ về chuyện đã xảy ra, và mình hiểu rằng mình làm bạn tổn thương. Mình không mong một câu trả lời và không muốn tạo áp lực. Mình chỉ muốn xin lỗi thật lòng và nhận phần của mình.</string>
+    <string name="clr_d12_msg_they_first">Chào. Cảm ơn bạn đã nhắn. Nghe tin bạn thật tốt. Mình cũng đã có thời gian suy nghĩ, và mình sẵn sàng nói chuyện bình tĩnh, không áp lực và không vội.</string>
+    <string name="clr_d12_msg_default">Chào [Tên]. Mình đã dành thời gian nghĩ về chuyện đã xảy ra và phần của mình trong đó. Mình không muốn tạo áp lực hay làm bạn đổi ý. Nếu khi nào bạn muốn nói chuyện, mình cũng sẵn sàng. Nếu không, mình hiểu và sẽ tôn trọng.</string>
+    <string name="clr_d12_send_p3">Gửi tin nhắn nghĩa là buông quyền kiểm soát điều xảy ra tiếp theo. Phần của bạn kết thúc khi nó đã đi.</string>
+    <string name="clr_d13_warm_title">Anh ấy đang đáp lại kết nối.</string>
+    <string name="clr_d13_warm_p1">Đừng lao ngay vào chuyện mối quan hệ.</string>
+    <string name="clr_d13_neutral_title">Anh ấy có trả lời, nhưng ý định vẫn chưa rõ.</string>
+    <string name="clr_d13_neutral_p1">Đi theo nhịp của anh ấy thay vì cố tạo thêm gần gũi.</string>
+    <string name="clr_d13_cold_title">Câu trả lời cho thấy anh ấy cần thêm khoảng cách.</string>
+    <string name="clr_d13_cold_p1">Đừng cố biến một câu trả lời lạnh thành ấm.</string>
+    <string name="clr_d13_no_title">Anh ấy đã cho bạn một câu trả lời rõ ràng.</string>
+    <string name="clr_d13_no_p1">Tôn trọng nó là bước tiếp theo.</string>
+    <string name="clr_d13_silence_title">Im lặng cũng là thông tin.</string>
+    <string name="clr_d13_silence_p1">Đừng gửi thêm tin nhắn để ép sự rõ ràng.</string>
+    <string name="clr_d14_warm_title">Đi chậm thôi</string>
+    <string name="clr_d14_warm_p1">Có dấu hiệu quan tâm hai chiều. Đừng chạy ngược về mối quan hệ cũ. Hãy để hành động của cả hai cho thấy liệu điều gì lành mạnh hơn có thể lớn lên.</string>
+    <string name="clr_d14_warm_cta">Tiếp tục thận trọng</string>
+    <string name="clr_d14_neutral_title">Để hành động tạo ra sự rõ ràng</string>
+    <string name="clr_d14_neutral_p1">Kết nối vẫn chưa chắc chắn. Đi theo nhịp của anh ấy và đừng thúc một cuộc nói chuyện về mối quan hệ ngay.</string>
+    <string name="clr_d14_neutral_cta">Cho thêm thời gian</string>
+    <string name="clr_d14_cold_title">Tạo khoảng trống</string>
+    <string name="clr_d14_cold_p1">Câu trả lời của anh ấy nói với bạn rằng hiện không có sự xích lại. Bạn không phải thuyết phục ai cả.</string>
+    <string name="clr_d14_cold_cta">Lùi một bước</string>
+    <string name="clr_d14_no_title">Tôn trọng câu trả lời</string>
+    <string name="clr_d14_no_p1">Bạn đã có sự rõ ràng, dù không phải câu trả lời bạn mong. Đừng chủ động liên lạc lại.</string>
+    <string name="clr_d14_no_cta">Đi tiếp</string>
+    <string name="clr_d14_silence_title">Đừng gửi tin nhắn thứ hai</string>
+    <string name="clr_d14_silence_p1">Không có hồi đáp cũng là thông tin. Hãy quay lại kế hoạch bạn viết ở ngày 10 thay vì tìm thêm một câu trả lời.</string>
+    <string name="clr_d14_silence_cta">Mở kế hoạch của tôi</string>
+    <string-array name="je_triggers">
+        <item>Tôi thấy anh ấy</item>
+        <item>Anh ấy nhắn cho tôi</item>
+        <item>Tôi thấy cô đơn</item>
+        <item>Tôi xem trang của anh ấy</item>
+        <item>Chuyện khác</item>
+    </string-array>
+    <string-array name="je_feelings">
+        <item>Cô đơn</item>
+        <item>Lo lắng</item>
+        <item>Buồn</item>
+        <item>Giận</item>
+        <item>Hy vọng</item>
+        <item>Tan nát</item>
+    </string-array>
+    <string name="je_situation_placeholder">Thấy anh ấy online lúc nửa đêm…</string>
+    <string name="je_thought_placeholder">Anh ấy đang nói chuyện với người mới.</string>
+    <string name="safety_detail_us_988">Gọi hoặc nhắn 988 · 24/7 · tiếng Anh và tiếng Tây Ban Nha</string>
+    <string name="safety_detail_us_ctl">Nhắn HOME tới 741741 · một chuyên viên được đào tạo sẽ trả lời</string>
+    <string name="safety_detail_us_dv">1-800-799-7233 · nhắn START tới 88788 · nếu bạn thấy không an toàn khi ở bên anh ấy</string>
+    <string name="safety_detail_ca_988">Gọi hoặc nhắn 988 · 24/7 · tiếng Anh và tiếng Pháp</string>
+    <string name="safety_detail_gb_samaritans">Gọi 116 123 · miễn phí, 24/7</string>
+    <string name="safety_detail_gb_shout">Nhắn SHOUT tới 85258 · miễn phí, 24/7</string>
+    <string name="safety_detail_gb_dv">0808 2000 247 · miễn phí, 24/7</string>
+    <string name="safety_detail_ie_samaritans">Gọi 116 123 · miễn phí, 24/7</string>
+    <string name="safety_detail_ie_text">Nhắn HELLO tới 50808 · miễn phí, 24/7</string>
+    <string name="safety_detail_au_lifeline">Gọi 13 11 14 · 24/7</string>
+    <string name="safety_detail_au_respect">1800 737 732 · bạo lực gia đình và bạo lực tình dục</string>
+    <string name="safety_detail_nz_1737">Gọi hoặc nhắn 1737 · miễn phí, 24/7</string>
+    <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · miễn phí, 24/7</string>
+    <string name="md_coach">Người đồng hành</string>
+    <string name="md_coach_body">Trí nhớ của người đồng hành chỉ đến từ những gì liệt kê ở trên. Không có gì bị bán đi. Câu trả lời do các nhà cung cấp AI của chúng tôi viết, họ không dùng lời của bạn để huấn luyện mô hình.</string>
+    <string name="md_how_ai_works">AI hoạt động thế nào ›</string>
+    <string name="md_actions">Thao tác</string>
+    <string name="md_export">Xuất toàn bộ</string>
+    <string name="md_export_sub">Một tệp dễ đọc, gửi tới email của bạn trong vài phút</string>
+    <string name="md_delete_all">Xóa toàn bộ dữ liệu của tôi</string>
+    <string name="md_delete_all_sub">Cả tài khoản. Hỏi lại hai lần. Không thể hoàn tác.</string>
+    <string name="md_privacy">Chính sách quyền riêng tư · cập nhật %1$s</string>
+    <string name="md_read">Đọc ›</string>
+    <string name="safety_quick_exit">Thoát nhanh</string>
+    <string name="safety_h1">Tối nay bạn không phải gánh chuyện này một mình.</string>
+    <string name="safety_lede">Lovence là công cụ tự giúp bản thân, không phải trị liệu. Những người này là người thật, miễn phí và đang thức.</string>
+    <string name="safety_right_now">Ngay bây giờ · %1$s</string>
+    <string name="safety_text">Nhắn tin</string>
+    <string name="safety_call">Gọi</string>
+    <string name="safety_danger">Nếu bạn đang gặp nguy hiểm ngay lập tức, hãy gọi %1$s.</string>
+    <string name="safety_danger_local">Nếu bạn đang gặp nguy hiểm ngay lập tức, hãy gọi số khẩn cấp tại địa phương.</string>
+    <string name="safety_right_now_anywhere">Ngay bây giờ</string>
+    <string name="safety_directory">Tìm đường dây hỗ trợ</string>
+    <string name="safety_directory_sub">Danh bạ toàn cầu các đường dây miễn phí và bảo mật · findahelpline.com</string>
+    <string name="safety_open">Mở lòng</string>
+    <string name="safety_choose_country">Chọn quốc gia</string>
+    <string name="safety_other_country">Nơi khác</string>
+    <string name="safety_friend_draft">Này — tối nay mình thấy khó khăn quá. Khi nào tiện, bạn gọi hoặc nhắn cho mình được không?</string>
+    <string name="safety_change_country">Không phải ở đây? Đổi quốc gia ›</string>
+    <string name="safety_someone">Một người hiểu bạn</string>
+    <string name="safety_text_friend">Nhắn cho một người bạn</string>
+    <string name="safety_text_friend_sub">Chúng tôi soạn một câu thành thật — gửi hay không là tuỳ bạn</string>
+    <string name="safety_therapist">Tìm nhà trị liệu</string>
+    <string name="safety_therapist_sub">Danh bạ, các lựa chọn chi phí linh hoạt</string>
+    <string name="safety_breathe">Hít thở cùng tôi một phút</string>
+    <string name="journal_h1">Dành chỗ cho suy nghĩ của bạn.</string>
+    <string name="journal_lede">Tình huống → suy nghĩ → cảm xúc → nhìn lại. Khoảng ba phút, và nhật ký sẽ ghi nhớ.</string>
+    <string name="journal_lede_empty">Tình huống → suy nghĩ → cảm xúc → nhìn lại. Khoảng ba phút.</string>
+    <string name="journal_whats_on_mind">Bạn đang nghĩ gì lúc này?</string>
+    <string name="journal_new_entry">Bản ghi mới</string>
+    <string name="journal_coach_note">Người đồng hành sẽ nối nó với những gì bạn viết trước đó — không có gì rời khỏi tài khoản của bạn.</string>
+    <string name="journal_this_week">Tuần này</string>
+    <string name="journal_n_entries">%1$d bản ghi</string>
+    <string name="journal_entries">Bản ghi</string>
+    <string name="journal_all_n">Tất cả %1$d ›</string>
+    <string name="journal_thought_label">Suy nghĩ:</string>
+    <string name="journal_reframe_label">Nhìn lại:</string>
+    <string name="journal_empty_h">Chưa có gì ở đây — đó chính là ý nghĩa.</string>
+    <string name="journal_empty_sub">Bản ghi đầu tiên thường là suy nghĩ ồn ào nhất của buổi tối. Khuôn mẫu sẽ xuất hiện sau ba hoặc bốn lần.</string>
+    <string name="journal_private_lead">Riêng tư theo mặc định.</string>
+    <string name="journal_private_body">Các ghi chép ở lại trong tài khoản của bạn; người đồng hành chỉ đọc để phản chiếu lại. Xoá bất cứ gì, bất cứ lúc nào, trong Dữ liệu của tôi.</string>
+    <string name="journal_write_first">Viết bản ghi đầu tiên</string>
+    <string name="journal_not_now_breathe">Để sau — chỉ hít thở thôi</string>
+    <string name="je_step1">1 · Tình huống</string>
+    <string name="je_step2">2 · Suy nghĩ</string>
+    <string name="je_step3">3 · Cảm xúc</string>
+    <string name="je_step4">4 · Nhìn lại</string>
+    <string name="je_step5">5 · Chiêm nghiệm</string>
+    <string name="je_saved">Đã lưu</string>
+    <string name="je_t1">Chuyện gì đã xảy ra?</string>
+    <string name="je_t2">Điều gì đã lướt qua tâm trí bạn?</string>
+    <string name="je_t3">Bạn cảm thấy thế nào?</string>
+    <string name="je_t4">Cùng nhìn lại suy nghĩ đó nhé.</string>
+    <string name="je_t5">Một điều có thể bạn chưa nhận ra.</string>
+    <string name="je_t6">Đã lưu.</string>
+    <string name="je_s1">Một dòng là đủ.</string>
+    <string name="je_s2">Suy nghĩ đầu tiên, không chỉnh sửa. Nó không cần phải công bằng.</string>
+    <string name="je_s3">Chọn điều phù hợp. Mức độ: kéo thanh trượt.</string>
+    <string name="je_s4">Coach gọi tên khuôn mẫu. Bạn viết phiên bản chân thực hơn.</string>
+    <string name="je_s6">Ghi chép 24. Bạn có thể tìm nó trong mục Ghi chép bất cứ lúc nào.</string>
+    <string name="je_or_your_words">Hoặc bằng lời của bạn</string>
+    <string name="je_consent_lead">Ở lại trong tài khoản của bạn.</string>
+    <string name="je_consent_body">Người đồng hành đọc nó để phản chiếu lại — không chia sẻ với ai, và bạn có thể xoá bất kỳ ghi chép nào trong Dữ liệu của tôi.</string>
+    <string name="je_raw_hint">Phiên bản thô thật giúp ích hơn phiên bản lịch sự.</string>
+    <string name="je_how_strong">Mạnh đến mức nào, ngay lúc này</string>
+    <string name="je_barely">rất nhẹ</string>
+    <string name="je_n_of_10">%1$d / 10</string>
+    <string name="je_all_of_me">tràn ngập</string>
+    <string name="je_truer_version">Một phiên bản chân thực, tử tế hơn</string>
+    <string name="je_starter_hint">Gợi ý từ cách nhìn lại của chính bạn vào %1$s. Tùy ý chỉnh sửa.</string>
+    <string name="je_feeling_now">Cảm xúc lúc này: %1$s · %2$d / 10 (trước đó %3$d)</string>
+    <string name="je_scope">Tự giúp mình, không phải trị liệu. Nếu tối nay nặng hơn thế — hãy nói chuyện với một con người.</string>
+    <string name="je_breathe_minute">Hít thở một phút</string>
+    <string name="je_breathe_minute_sub">Trước khi bạn đặt điện thoại xuống</string>
+    <string name="je_log_urge">Ghi lại là một lần đã kiềm chế</string>
+    <string name="je_log_urge_sub">Tính cho bạn, không bao giờ chống lại bạn</string>
+    <string name="je_save_reframe">Lưu cách nhìn lại</string>
+    <string name="je_keep_entry">Giữ bản ghi này</string>
+    <string name="je_back_to_journal">Quay lại nhật ký</string>
+    <string name="je_skip_step">Bỏ qua bước này</string>
+    <string name="pt_seg_week">Tuần này</string>
+    <string name="pt_seg_month">Tháng</string>
+    <string name="pt_seg_since">Từ %1$s</string>
+    <string name="pt_h1">%1$s, bằng lời đơn giản.</string>
+    <string name="pt_lede">Được tổng hợp trên thiết bị này từ check-in, nhật ký, SOS và ghi nhận Không liên lạc của bạn. Không có gì ở đây là điểm số.</string>
+    <string name="pt_lead_up">Một chặng ổn định hơn bạn tưởng.</string>
+    <string name="pt_lead_down">Một chặng nặng nề hơn — và bạn vẫn luôn có mặt.</string>
+    <string name="pt_lead_even">Khá ổn định.</string>
+    <string name="pt_lead_unknown">Cái nhìn đầu tiên về khuôn mẫu của bạn.</string>
+    <string name="pt_lead_empty">Chưa có nhiều điều để đọc.</string>
+    <string name="pt_story_sos_one">Một khoảnh khắc SOS, và bạn đã vượt qua.</string>
+    <string name="pt_story_sos">%1$d khoảnh khắc SOS, lần nào bạn cũng vượt qua.</string>
+    <string name="pt_story_sos_late">%1$d khoảnh khắc SOS, phần lớn sau 10 giờ tối — lần nào bạn cũng vượt qua.</string>
+    <string name="pt_story_letter_one">Một lá thư đã viết và giữ lại, không gửi đi.</string>
+    <string name="pt_story_letters">%1$d lá thư đã viết và giữ lại, không gửi đi.</string>
+    <string name="pt_story_mood_up">Tâm trạng khá lên về cuối.</string>
+    <string name="pt_story_mood_down">Tâm trạng đi xuống về cuối.</string>
+    <string name="pt_story_mood_even">Tâm trạng khá ổn định.</string>
+    <string name="pt_story_thought">%1$s đã quay lại %2$d lần.</string>
+    <string name="pt_story_eased">Lần nào nó cũng dịu đi sau khi bạn nhìn lại.</string>
+    <string name="pt_story_empty">Check-in ở Trang chủ hoặc viết một bản ghi nhật ký, và phần này sẽ được lấp đầy bằng lời và con số của chính bạn.</string>
+    <string name="pt_when_it_hits">Khi nào nó ập đến</string>
+    <string name="pt_sos_journal_by_hour">SOS + nhật ký, theo giờ</string>
+    <string name="pt_quiet_legend">Giờ yên tĩnh %1$s–%2$s</string>
+    <string name="pt_peak">Phần lớn các khoảnh khắc rơi vào khoảng %1$s.</string>
+    <string name="pt_when_few">Mới có vài khoảnh khắc — hình dạng sẽ rõ hơn khi có thêm dữ liệu.</string>
+    <string name="pt_how_heart_felt">Trái tim bạn đã cảm thấy thế nào</string>
+    <string name="pt_checkins">%1$d / %2$d ngày</string>
+    <string name="pt_mood_empty">Chưa có check-in nào trong khoảng thời gian này.</string>
+    <string name="pt_thoughts_back">Những suy nghĩ quay trở lại</string>
+    <string name="pt_journal_link">Nhật ký ›</string>
+    <string name="pt_thought_meta">%1$s · %2$d×</string>
+    <string name="pt_eased_tag">lần nào cũng dịu đi</string>
+    <string name="pt_space_kept">Khoảng cách đã giữ</string>
+    <string name="pt_nocontact_link">Không liên lạc ›</string>
+    <string name="pt_contact_free">không liên lạc</string>
+    <string name="pt_urges_held">lần kiềm chế</string>
+    <string name="pt_letters_kept">lá thư giữ lại, không gửi</string>
+    <string name="pt_one_thing">Một điều để thử tiếp theo</string>
+    <string name="pt_try_breathe">Phần lớn các khoảnh khắc rơi vào khoảng %1$s. Hãy thử hít thở một phút lúc %2$s — trước thời điểm cao điểm, không phải trong lúc đó.</string>
+    <string name="pt_try_journal">Lần tới khi %1$s xuất hiện, hãy viết nó ra trước khi bạn đáp lại.</string>
+    <string name="pt_try_checkin">Check-in ở Trang chủ mỗi ngày một lần. Báo cáo sẽ rõ nét hơn với mỗi ngày bạn ghi lại.</string>
+    <string name="pt_breathe_now">Hít thở ngay</string>
+    <string name="pt_new_entry">Bản ghi mới</string>
+    <string name="pt_check_in">Check-in</string>
+    <string name="pt_not_now">Để sau</string>
+    <string name="pt_keep_week">Được rồi, để dành cho lần khác.</string>
+    <string name="pt_undo">Hoàn tác</string>
+    <string name="pt_closing">Bạn đã check-in %1$d / %2$d ngày. Điều đó có ý nghĩa hơn bất kỳ con số nào ở đây.</string>
+    <string name="pt_closing_hard">Bạn đã check-in %1$d / %2$d ngày, kể cả những ngày khó khăn. Điều đó có ý nghĩa hơn bất kỳ con số nào ở đây.</string>
+    <string name="pt_closing_none">Quay lại xem phần này cũng là điều đáng kể.</string>
+    <string name="pt_signature">— người đồng hành của bạn</string>
+    <string name="pt_scope">Thuộc Plus · tự giúp bản thân, không phải trị liệu.</string>
+    <string name="cs_title">Trước khi bắt đầu</string>
+    <string name="cs_eyebrow">Kế hoạch Rõ ràng · 14 ngày</string>
+    <string name="cs_h1">Trước tiên, một phút thành thật.</string>
+    <string name="cs_lede">Nghĩ đến việc nối lại là điều bình thường. Nhưng có những mối quan hệ không nên được cân nhắc lại, và chúng tôi muốn hỏi ngay bây giờ thay vì xây dựng kế hoạch xoay quanh một mối quan hệ như vậy.</string>
+    <string name="cs_question">Trong mối quan hệ đó, có điều nào dưới đây từng xảy ra — dù chỉ một lần?</string>
+    <string name="cs_i1">Họ đánh, đá, xô đẩy hoặc làm tổn thương tôi về thể chất</string>
+    <string name="cs_i2">Họ gây áp lực hoặc ép buộc tôi quan hệ tình dục</string>
+    <string name="cs_i3">Họ thường xúc phạm, làm nhục hoặc hạ thấp tôi</string>
+    <string name="cs_i4">Tôi sợ họ, hoặc sợ những gì họ có thể làm</string>
+    <string name="cs_i5">Họ kiểm soát tiền bạc, điện thoại hoặc việc tôi gặp ai</string>
+    <string name="cs_i6">Họ đe dọa làm hại tôi, bản thân họ hoặc người tôi quan tâm</string>
+    <string name="cs_unsure">Tôi không chắc</string>
+    <string name="cs_none">Không có điều nào</string>
+    <string name="cs_warn_h">Vậy thì kế hoạch này không phải là công cụ phù hợp.</string>
+    <string name="cs_warn_unsure">Nếu bạn không chắc, hãy nói chuyện với ai đó trước.</string>
+    <string name="cs_warn_body">Những gì bạn mô tả là bạo hành, và việc cân nhắc có nên quay lại hay không không phải là điều một ứng dụng nên giúp. Những người am hiểu về điều này có thể giúp bạn — miễn phí, ngay tối nay, và không phán xét bạn.</string>
+    <string name="cs_warn_lines">%1$s: %2$s. Đang gặp nguy hiểm ngay lúc này? Gọi %3$s.</string>
+    <string name="cs_warn_lines_anywhere">Tìm một đường dây miễn phí và bảo mật gần bạn tại findahelpline.com. Đang gặp nguy hiểm ngay lúc này? Gọi số khẩn cấp tại địa phương.</string>
+    <string name="cs_scope">Không thể bỏ qua bước này và chúng tôi sẽ hỏi mỗi khi bắt đầu kế hoạch. Câu trả lời của bạn không được lưu lại.</string>
+    <string name="cs_continue">Tiếp tục đến các câu hỏi</string>
+    <string name="cs_answer_to_continue">Trả lời câu hỏi bên trên để tiếp tục</string>
+    <string name="cq_eyebrow">Rõ ràng · trước kế hoạch</string>
+    <string name="cq_free_placeholder">Ví dụ: nói chuyện mà không cãi nhau, xây lại niềm tin, tôn trọng ranh giới…</string>
+    <string name="cq_free_hint">Hãy nghĩ về điều gì cần phải khác đi — chứ không phải điều bạn mong sẽ xảy ra.</string>
+    <string name="cq_see_result">Xem kết quả</string>
+    <string name="cr_what_you_told">Những gì bạn đã chia sẻ</string>
+    <string name="cr_your_focus">Trọng tâm của bạn</string>
+    <string name="cr_possible_h">Đáng để tìm hiểu — từ từ.</string>
+    <string name="cr_possible_lede">Một lý do để xem xét, không phải lý do để vội vàng.</string>
+    <string name="cr_possible_focus">Liệu cả hai có sẵn sàng giải quyết điều đã gây ra chuyện này không — chứ không phải liệu hai người có còn nhớ nhau.</string>
+    <string name="cr_notyet_h">Chưa phải lúc. Khoảng cách trước đã.</string>
+    <string name="cr_notyet_lede">Nối lại từ điểm này thường mang đến thêm tổn thương, không phải thêm rõ ràng.</string>
+    <string name="cr_notyet_focus">30 ngày giữ khoảng cách, mỗi tối một nhiệm vụ nhỏ. Sau đó hãy quyết định với cái đầu tỉnh táo hơn.</string>
+    <string name="cr_notyet_comfort">Bạn có thể làm lại sau 30 ngày. Câu trả lời có thể sẽ khác.</string>
+    <string name="cr_boundary_h">Họ đã xin khoảng cách. Đó là một câu trả lời.</string>
+    <string name="cr_boundary_lede">Tin họ là điều tử tế nhất — cho họ và cho bạn. Kế hoạch này không thể giúp bạn thay đổi ý định của họ, và cũng không nên cố làm vậy.</string>
+    <string name="cr_boundary_focus">Khoảng không gian cho bạn, không phải chiến lược dành cho họ. Mỗi tối một nhiệm vụ nhỏ.</string>
+    <string name="cr_boundary_comfort">Nỗi nhớ là thật. Chúng tôi có thể giúp bạn với phần đó, từng đêm một.</string>
+    <string name="cr_scope_possible">Không phải lời tiên đoán về điều họ sẽ làm. Tự giúp bản thân, không phải trị liệu.</string>
+    <string name="cr_scope_other">Bạn không cần phải quyết định ngay bây giờ. Tự giúp bản thân, không phải trị liệu.</string>
+    <string name="cr_build_plan">Lập kế hoạch Rõ ràng 14 ngày của tôi</string>
+    <string name="cr_sit_with_this">Để tôi ngẫm thêm đã</string>
+    <string name="cr_start_nocontact">Bắt đầu với Không liên lạc</string>
+    <string name="cr_text_anyway">Tôi vẫn muốn nhắn cho họ → SOS</string>
+    <string name="cp_h1">Tìm ra điều bạn thực sự muốn — trước khi nhắn tin.</string>
+    <string name="cp_lede">14 ngày, mỗi ngày một nhiệm vụ. Không phải kế hoạch để níu kéo họ. Mà là kế hoạch để quyết định với cái đầu tỉnh táo. Câu trả lời nào cũng đều tốt.</string>
+    <string name="cp_how_it_works">Cách hoạt động</string>
+    <string name="cp_day12_rule">Ngày 12 = tối đa một tin nhắn</string>
+    <string name="cp_the_14_days">14 ngày</string>
+    <string name="cp_scope">Mỗi ngày đều gắn với bộ đếm Không liên lạc. Hiển thị vì mục tiêu của bạn là „sự rõ ràng”; các công cụ giữ khoảng cách vẫn chỉ cách một lần chạm trong SOS. Tự giúp mình, không phải trị liệu.</string>
+    <string name="cp_start_day1">Bắt đầu Ngày 1</string>
+    <string name="cd_keep_for_day14">Giữ lại cho ngày 14</string>
+    <string name="cd_tonight_want">Tối nay, bạn muốn điều gì nhất?</string>
+    <string name="cd_one_line">Trong một dòng. Bạn sẽ đọc lại nó vào ngày 14.</string>
+    <string name="cd_done_tonight">Xong cho tối nay</string>
+    <string name="cd_sort_n">Sắp xếp %1$d ký ức</string>
+    <string name="cd_n_left">Còn %1$d</string>
+    <string name="cd_i_miss_this">Tôi nhớ điều này</string>
+    <string name="cd_this_hurt">Điều này làm tôi đau</string>
+    <string name="cd_what_you_sorted">Những gì bạn đã sắp xếp</string>
+    <string name="cd_sorted_note">Nhớ một người không tự động có nghĩa là mối quan hệ đó đang ổn.</string>
+    <string name="cd_what_i_miss">Điều tôi nhớ</string>
+    <string name="cd_what_hurt">Điều làm tôi đau</string>
+    <string name="cd_sort_hint">Vài điều quen thuộc để bắt đầu. Chạm vào một mục đã sắp để đưa nó trở lại.</string>
+    <string name="cd_keep_unsent">Giữ lại, không gửi</string>
+    <string name="cd_release_hint">Lưu cùng những lá thư chưa gửi của bạn từ SOS. Chỉ bạn đọc được.</string>
+    <string name="cd_never_sent_lead">Chưa từng gửi, chưa từng chia sẻ.</string>
+    <string name="cd_never_sent_body">Xoá nó bất cứ lúc nào trong Dữ liệu của tôi.</string>
+    <string name="cd_what_happened">Chuyện gì đã xảy ra</string>
+    <string name="cd_instead_of">Thay vì</string>
+    <string name="cd_next_time">Lần sau tôi sẽ</string>
+    <string name="cd_keep_see_choices">Giữ lại · xem các lựa chọn của tôi</string>
+    <string name="cd_on_day1_you_wrote">Vào ngày 1 bạn đã viết</string>
+    <string name="cd_example_note">Ví dụ — vào một ngày 14 thật sự, đây sẽ là dòng của chính bạn.</string>
+    <string name="cd_dear_day1">Gửi tôi của ngày 1,</string>
+    <string name="cd_start_anywhere">Bắt đầu từ đâu cũng được.</string>
+    <string name="cd_next_choose">Tiếp theo bạn sẽ chọn: một tin nhắn điềm tĩnh, thêm khoảng cách, hay khép lại — với ghi chú của kế hoạch bên cạnh.</string>
+    <string name="explore_open_clarity">Mở kế hoạch Rõ ràng (bản mẫu) ›</string>
+    <string name="nocontact_start_h1">Giữ khoảng cách, có người đồng hành.</string>
+    <string name="nocontact_start_lede">Chúng tôi đếm những ngày bạn giữ được khoảng cách — cộng dồn. Một lần trượt được ghi lại, không bị phạt.</string>
+    <string name="nocontact_start_counter_sub">Ngày không liên lạc đầu tiên của bạn bắt đầu tối nay.</string>
+    <string name="nocontact_from_onboarding">từ phần thiết lập</string>
+    <string name="nocontact_profile_hint">Được ghi là một cơn thôi thúc thay vì liên lạc</string>
+    <string name="nocontact_start_tonight">Bắt đầu đếm từ tối nay</string>
+    <string-array name="contact_rule_names">
+        <item>Tin nhắn</item>
+        <item>Cuộc gọi</item>
+        <item>Gặp mặt</item>
+        <item>Thả cảm xúc bài đăng của họ</item>
+        <item>Xem trang cá nhân của họ</item>
+    </string-array>
+    <string-array name="milestone_names">
+        <item>Bước đầu tiên</item>
+        <item>Vững vàng một tuần</item>
+        <item>Tạo đà</item>
+        <item>Cột mốc một tháng</item>
+        <item>Cân bằng cảm xúc</item>
+        <item>Trưởng thành từ bên trong</item>
+        <item>Chương mới</item>
+        <item>Mạnh mẽ hơn trước</item>
+        <item>Hoàn toàn tìm lại chính mình</item>
+    </string-array>
+    <string name="tool_no_contact_sub_counted">%1$d trong 30 ngày qua · giữ khoảng cách, có người đồng hành</string>
+    <string name="milestone_recap_counts">%1$d cơn thôi thúc đã giữ được, %2$d lần trượt — và bạn vẫn quay lại. Đó mới là phần đáng kể.</string>
+    <string name="journal_week_quiet">Một tuần yên ả cho đến giờ. Ghi chép đầu tiên thường là suy nghĩ ồn ào nhất của buổi tối.</string>
+    <plurals name="journal_week_reflection">
+        <item quantity="other">Tuần này cùng một lối nghĩ quay lại %1$d lần — %2$s. Lần nào bạn cũng viết một phiên bản thật hơn. Nó đang thành của bạn.</item>
+    </plurals>
+    <string name="je_nth_time">%1$d× tuần này</string>
+    <string name="je_distortion_explainer">„%1$s” là một phỏng đoán về chuyện đang xảy ra ở phía họ. Những gì bạn thật sự biết ít hơn thế — phần còn lại là bạn tự điền vào.</string>
+    <string name="je_reflection_with_past">%2$s đã quay lại %1$d lần trong tuần này — và lần nào bạn cũng tự gỡ được trong vài dòng. Lần trước bạn viết:</string>
+    <string name="je_reflection_close">Đó không phải là trùng hợp. Đó là một kỹ năng đang hình thành.</string>
+    <string name="je_reflection_first">Đây là lần đầu bạn gọi tên %1$s ở đây. Gọi tên được nó đã là phần lớn công việc; lần sau cách nhìn mới sẽ đến nhanh hơn.</string>
+    <string name="je_waiting_situation">Chọn hoặc viết ra chuyện đã xảy ra</string>
+    <string name="je_waiting_thought">Viết suy nghĩ đó để tiếp tục</string>
+    <string name="md_export_sub_local">Một văn bản dễ đọc mà bạn có thể lưu hoặc gửi đi bất cứ đâu</string>
+    <string name="md_confirm1_title">Xoá tất cả?</string>
+    <string name="md_confirm1_body">%1$d ghi chép nhật ký, %2$d lá thư chưa gửi, %3$d lý do, số đếm Không liên lạc và các cài đặt của bạn. Việc này không thể hoàn tác.</string>
+    <string name="md_confirm1_cta">Vâng, xoá hết</string>
+    <string name="md_confirm2_title">Kiểm tra lần cuối.</string>
+    <string name="md_confirm2_body">Tất cả sẽ mất, kể cả %2$d lá thư chỉ mình bạn đọc được. Nếu muốn, bạn có thể bắt đầu lại ngay tối nay.</string>
+    <string name="md_confirm2_cta">Xoá, tôi chắc chắn</string>
+    <string name="md_keep_my_data">Giữ dữ liệu của tôi</string>
+    <string name="profile_patterns_none">Tuần này chưa có lần ghi nhận nào. Lần đầu tiên nằm ở Trang chính — một lần chạm.</string>
+    <plurals name="profile_patterns_checked">
+        <item quantity="other">%1$d lần ghi nhận trong tuần này. Những gì người đồng hành đọc được từ đó sẽ đến cùng bản tổng kết tuần.</item>
+    </plurals>
+    <string name="programs_lede_empty">Chọn một chương trình. Trang chính sẽ hiện việc của tối nay; việc bắt đầu diễn ra ở đây.</string>
+    <string name="programs_empty_sub">Chưa có chương trình nào đang chạy. Một chương trình là đủ để bắt đầu.</string>
+    <string name="programs_for_stage">Cho giai đoạn %1$s</string>
+    <string name="programs_recommended">Đề xuất</string>
+    <string name="programs_day1_tonight">Ngày 1 vào tối nay.</string>
+    <string name="programs_start_30">Bắt đầu kế hoạch 30 ngày</string>
+    <string name="programs_next_step">Bước tiếp theo</string>
+    <string name="programs_next_prefix">Tiếp theo:</string>
+    <string name="programs_steps_done">%1$d / %2$d bước</string>
+    <string name="programs_day_of">Ngày %1$d / %2$d</string>
+    <string name="programs_ends">Kết thúc %1$s</string>
+    <string name="programs_no_rush">Đang tạm dừng · không vội</string>
+    <string name="programs_pause">Tạm dừng chương trình</string>
+    <string name="programs_done_skipped">%1$d đã xong · %2$d đã bỏ qua</string>
+    <string name="pd_start_plain">Bắt đầu</string>
+    <string name="pd_done_tonight">Xong cho tối nay</string>
+    <string name="pd_do_it_anyway">Vẫn cứ làm</string>
+    <string name="course_n_done">Đã xong %1$d / %2$d</string>
+    <string name="course_finished">Đã hoàn thành · quay lại các chương trình</string>
+    <string name="cl_taken_line">Mọi khóa học bạn đã mở ít nhất một bước. Tiếp tục từ chỗ bạn dừng lại.</string>
+    <string name="cl_saved_line">Để dành cho một buổi tối yên hơn. Không có gì hết hạn.</string>
+    <string name="cl_taken_empty_h">Chưa bắt đầu khóa nào.</string>
+    <string name="cl_taken_empty_line">Mỗi khóa là vài bước ngắn, mỗi bước đôi phút. Một khóa là đủ để bắt đầu.</string>
+    <string name="cl_saved_empty_h">Chưa lưu gì cả.</string>
+    <string name="cl_saved_empty_line">Chạm vào dấu trang trên một khóa để giữ nó ở đây cho lần sau.</string>
+    <string name="cl_browse">Xem các khóa học</string>
+    <string name="cl_finished">Đã xong</string>
+    <string name="cl_save">Lưu để xem sau</string>
+    <string name="cl_unsave">Bỏ khỏi mục đã lưu</string>
+    <string name="si_nav">Đăng nhập</string>
+    <string name="si_title">Bạn mua Lovence trên web?</string>
+    <string name="si_note">Chúng tôi gửi mã sáu chữ số tới địa chỉ này. Mã chỉ dùng để tìm gói của bạn.</string>
+    <string name="si_email_hint">Email</string>
+    <string name="si_code_title">Kiểm tra email.</string>
+    <string name="si_code_sub">Chúng tôi đã gửi mã sáu chữ số tới %1$s</string>
+    <string name="si_code_hint">Chưa thấy email? Có thể mất một phút — xem cả thư rác.</string>
+    <string name="si_verify">Xác nhận</string>
+    <string name="si_resend">Gửi lại mã</string>
+    <string name="si_resend_in">Mã mới sau %1$d giây</string>
+    <string name="si_err_code">Mã không khớp. Thử lại nhé.</string>
+    <string name="si_err_attempts">Thử quá nhiều lần. Hãy yêu cầu mã mới.</string>
+    <string name="si_err_network">Mất kết nối. Kiểm tra rồi thử lại.</string>
+    <string name="si_found">Gói của bạn đã trở lại.</string>
+    <string name="si_found_line">Email đã được liên kết trên máy này.</string>
+    <string name="si_no_plan_h">Đã đăng nhập.</string>
+    <string name="si_no_plan_line">Không có gói nào gắn với email này. Dù sao mọi thứ trong Lovence đều miễn phí.</string>
+    <string name="home_no_programs">Không có chương trình nào đang chạy. Chọn một ở mục Tất cả chương trình — một là đủ.</string>
+    <string name="home_paused_task">Đang tạm dừng — quay lại khi nào bạn muốn.</string>
+    <string name="home_done_today">Hôm nay đã xong</string>
+    <string name="explore_no_programs">Chưa có gì đang chạy. Chọn một ở mục Tất cả chương trình.</string>
+    <string name="ntf_channel_name">Lời nhắc hằng ngày</string>
+    <string name="ntf_channel_desc">Nhiều nhất một lần mỗi ngày, không bao giờ vào giờ yên tĩnh.</string>
+    <string name="ntf_push_checkin_title">Hôm nay trái tim bạn thế nào?</string>
+    <string name="ntf_push_checkin_body">Một lần chạm. Không có chuỗi nào để mất cả.</string>
+    <string name="ntf_push_task_title">Tối nay · %1$s</string>
+    <plurals name="milestone_contact_free_days">
+        <item quantity="other">%1$d ngày không liên lạc</item>
+    </plurals>
+    <string name="ntf_push_milestone_body">Cộng dồn. Không có gì bị đặt lại.</string>
+    <string name="ntf_push_coach_title">Tuần của bạn qua các khuôn mẫu</string>
+    <string name="ntf_push_coach_body">Ba lần ghi nhận trở lên — người đồng hành có một ghi chú ngắn cho bạn.</string>
+    <string name="legal_privacy">Quyền riêng tư</string>
+    <string name="legal_terms">Điều khoản</string>
+    <string name="legal_refund">Hoàn tiền</string>
+    <string name="md_privacy_short">Chính sách quyền riêng tư</string>
+    <string name="support_mail_subject">Lovence Android · hỗ trợ</string>
+    <string name="je_coach_reading">Đang đọc suy nghĩ của bạn…</string>
+    <string name="je_starter_coach">Một khởi đầu từ người đồng hành. Cứ sửa thoải mái — lời của bạn mới là chính.</string>
+    <string name="pd_takeaways">Điều đáng nhớ</string>
+    <string name="pd_mission">Nhiệm vụ tối nay</string>
+    <string name="cdf_continue">Tiếp tục</string>
+    <string name="cdf_done_tonight">Xong cho tối nay</string>
+    <string name="cdf_insight">Khoảng lặng suy ngẫm</string>
+    <string name="cdf_pick_up_to">Chọn tối đa %1$d.</string>
+    <string name="cdf_mood_title">Hôm nay bạn cảm thấy thế nào về cuộc chia tay?</string>
+    <string name="cdf_mood_line">Một chạm. Nó sẽ được thêm vào các check-in của bạn.</string>
+    <string name="cdf_compare_title">So sánh chính mình.</string>
+    <string name="cdf_compare_day1">Ngày 1 tôi cảm thấy</string>
+    <string name="cdf_compare_today">Ngày %1$d tôi cảm thấy</string>
+    <string name="cdf_no_mood_yet">Chưa ghi nhận lần nào.</string>
+    <string name="cdf_seconds_left">%1$d giây · ở lại với nó</string>
+    <string name="cdf_timer_done">Bạn đã ở lại cùng cảm xúc đó.</string>
+    <string name="cdf_changes_title">Bạn sẽ làm gì khác đi?</string>
+    <string name="cdf_changes_line">Hoàn thành các câu bằng những hành động phụ thuộc vào bạn. Một câu là đủ.</string>
+    <string name="cdf_when">Khi…</string>
+    <string name="cdf_when_placeholder">họ không trả lời suốt một ngày</string>
+    <string name="cdf_will">Tôi sẽ…</string>
+    <string name="cdf_will_placeholder">chờ, và không gửi tin nhắn thứ hai</string>
+    <string name="cdf_save_changes">Lưu thay đổi của tôi</string>
+    <string name="cdf_my_changes">Những thay đổi của tôi</string>
+    <string name="cp_finished">Quay lại kế hoạch</string>
+    <string name="cp_continue_day">Tiếp tục · Ngày %1$d</string>
+    <string name="ob_continue">Tiếp tục</string>
+    <string name="ob_see_result">Xem tôi đang ở đâu</string>
+    <string name="ob_your_goal">Mục tiêu của bạn</string>
+    <string name="ob_eyebrow_feeling">Ngay bây giờ</string>
+    <string name="ob_eyebrow_loop">Vòng lặp</string>
+    <string name="ob_eyebrow_goal">Mục tiêu của bạn</string>
+    <string name="ob_eyebrow_time">Thời gian</string>
+    <string name="ob_eyebrow_nocontact">Không liên lạc</string>
+    <string name="ob_eyebrow_quiet">Giờ yên tĩnh</string>
+    <string name="ob_feeling_title">Lúc này bạn đang cảm thấy thế nào?</string>
+    <string name="ob_feeling_line">Không có câu trả lời sai. Điều này chỉ giúp xác định nơi chúng ta bắt đầu.</string>
+    <string name="ob_feeling_cant_accept">Tôi vẫn chưa thể chấp nhận rằng mọi chuyện đã kết thúc</string>
+    <string name="ob_feeling_miss_them">Tôi nhớ người ấy mỗi ngày</string>
+    <string name="ob_feeling_moving_on">Tôi đang cố gắng bước tiếp</string>
+    <string name="ob_feeling_better">Tôi cảm thấy khá hơn một chút</string>
+    <string name="ob_feeling_new_chapter">Tôi đã sẵn sàng cho một chương mới</string>
+    <string name="ob_loop_title">Vào một buổi tối khó khăn, điều gì thường xảy ra nhất?</string>
+    <string name="ob_loop_line">Chọn tất cả những gì nghe quen thuộc.</string>
+    <string name="ob_loop_text">Tôi muốn nhắn tin cho người ấy</string>
+    <string name="ob_loop_profile">Tôi xem trang cá nhân của họ</string>
+    <string name="ob_loop_replay">Tôi tua lại những gì đã sai</string>
+    <string name="ob_loop_blame">Tôi tự trách mình</string>
+    <string name="ob_loop_hurts">Mọi thứ đều đau</string>
+    <string name="ob_goal_title">Bạn mong muốn điều gì trong vài tuần tới?</string>
+    <string name="ob_goal_line">Bạn có thể thay đổi bất cứ lúc nào trong mục Bạn. Nó quyết định những gì chúng tôi hiển thị — và những gì không.</string>
+    <string name="ob_goal_edit_line">Điều này quyết định những gì chúng tôi hiển thị — và những gì không.</string>
+    <string name="ob_time_title">Đã bao lâu kể từ khi chia tay?</string>
+    <string name="ob_time_line">Ước chừng cũng được.</string>
+    <string name="ob_time_days">Ngày</string>
+    <string name="ob_time_weeks">Vài tuần</string>
+    <string name="ob_time_months">Một đến ba tháng</string>
+    <string name="ob_time_longer">Lâu hơn</string>
+    <string name="ob_rule_title">Điều gì được xem là liên lạc đối với bạn?</string>
+    <string name="ob_rule_line">Đây là quy tắc của bạn. Bạn có thể sửa sau.</string>
+    <string name="ob_hardest_title">Khi nào là khó khăn nhất?</string>
+    <string name="ob_hardest_line">Chúng tôi sẽ nhẹ nhàng hơn vào lúc đó — và không bao giờ gửi gì vào ban đêm.</string>
+    <string name="ob_hardest_night">Đêm khuya</string>
+    <string name="ob_hardest_mornings">Buổi sáng</string>
+    <string name="ob_hardest_weekends">Cuối tuần</string>
+    <string name="ob_hardest_post">Khi họ đăng gì đó</string>
+    <string name="ob_result_from_answers">Từ câu trả lời của bạn</string>
+    <string name="ob_result_title">Bạn đang ở giai đoạn %1$s.</string>
+    <string name="ob_result_stage_of">%1$s, giai đoạn %2$d / %3$d</string>
+    <string name="ob_result_looks_like">Điều đó trông như thế nào</string>
+    <string name="ob_obs_night">Bạn nói rằng buổi tối muộn là khoảng thời gian khó khăn nhất.</string>
+    <string name="ob_obs_mornings">Bạn nói rằng buổi sáng là khó khăn nhất — những phút đầu tiên sau khi thức dậy.</string>
+    <string name="ob_obs_weekends">Bạn nói rằng cuối tuần là khó khăn nhất, khi các ngày ít khuôn khổ hơn.</string>
+    <string name="ob_obs_post">Bạn nói rằng khó khăn nhất là khi họ đăng gì đó. Đó là một tác nhân kích hoạt, không phải một dấu hiệu.</string>
+    <string name="ob_obs_text">Muốn nhắn tin cho họ là lực kéo mạnh nhất. Muốn không có nghĩa là làm.</string>
+    <string name="ob_obs_profile">Việc xem trang cá nhân của họ có vẻ như tự động. Đó là vòng lặp phần thưởng, không phải sự yếu đuối.</string>
+    <string name="ob_obs_replay">Tua lại những gì đã sai là cách tâm trí bạn đi tìm câu trả lời — không phải bằng chứng bạn đã thất bại.</string>
+    <string name="ob_obs_blame">Lúc này bạn đang tự trách mình rất nhiều. Phần đó xứng đáng được lắng nghe bằng một giọng nói dịu dàng hơn.</string>
+    <string name="ob_obs_hurts">Mọi thứ cùng đau một lúc chính là cảm giác của chặng này. Nó sẽ không ồn ào mãi như vậy.</string>
+    <string name="ob_obs_stage_feel">Mục tiêu lúc này rất nhỏ: vượt qua tối nay. Thấu hiểu sẽ đến sau.</string>
+    <string name="ob_obs_stage_understand">Bạn bắt đầu nhận ra khuôn mẫu. Tiếp theo là nhận ra nó khi nó xuất hiện.</string>
+    <string name="ob_obs_stage_rebuild">Giờ đã có chỗ để xây dựng lại những buổi tối của bạn — từng buổi một.</string>
+    <string name="ob_obs_stage_grow">Bạn đã sẵn sàng nghĩ về điều mình muốn tiếp theo — theo cách của bạn.</string>
+    <string name="ob_result_tonight">Một điều cho tối nay</string>
+    <string name="ob_result_tonight_line">Mọi thứ khác có thể chờ.</string>
+    <string name="ob_result_minutes">%1$d phút</string>
+    <string name="ob_task_phone">Để điện thoại ở phòng khác trong 30 phút.</string>
+    <string name="ob_task_write">Viết suy nghĩ ồn ào nhất ra một lần, trong Nhật ký suy nghĩ.</string>
+    <string name="ob_task_breathe">Hít thở một phút trước khi ngủ.</string>
+    <string name="ob_result_not_therapy">Tự giúp bản thân, không phải trị liệu.</string>
+    <string name="ob_result_start">Bắt đầu với tối nay</string>
+    <string name="ob_result_skip">Bỏ qua lúc này</string>
+    <string name="portrait_nav">Tình yêu tương lai</string>
+    <string name="portrait_lead">Chân dung của tình yêu phù hợp với bạn.</string>
+    <string name="portrait_body">Bảy câu hỏi về cách bạn muốn được đối xử — không phải về họ.</string>
+    <string name="portrait_duration">Khoảng 3 phút.</string>
+    <string name="portrait_what_you_get">Một bức chân dung bằng lời về một trong bốn cách yêu, và những điều cần tìm kiếm. Không có khuôn mặt, không mặc định giới tính.</string>
+    <string name="portrait_plus_note_b">Miễn phí: tiêu đề và đoạn đầu tiên.</string>
+    <string name="portrait_plus_note">Bức chân dung đầy đủ thuộc gói Plus.</string>
+    <string name="portrait_scope">Một bài tập chiêm nghiệm, không phải lời tiên đoán. Tự giúp bản thân, không phải trị liệu.</string>
+    <string name="portrait_start">Bắt đầu trả lời</string>
+    <string name="portrait_step_of">%1$d / %2$d</string>
+    <string name="portrait_pick_closest">Chọn đáp án gần nhất.</string>
+    <string name="portrait_waiting">Chọn một đáp án để tiếp tục</string>
+    <string name="portrait_write">Viết chân dung của tôi</string>
+    <string name="portrait_loading_title">Đang viết chân dung của bạn</string>
+    <string name="portrait_loading_sub">Biến bảy câu trả lời thành một cách yêu…</string>
+    <string name="portrait_stage1">Đang thấu hiểu điều bạn cần</string>
+    <string name="portrait_stage2">Đang định hình hồ sơ mối quan hệ của bạn</string>
+    <string name="portrait_stage3">Đang tìm từ ngữ</string>
+    <string name="portrait_match_type">MỘT TRONG BỐN CÁCH YÊU</string>
+    <string name="portrait_sec_qualities">Điều cần tìm kiếm</string>
+    <string name="portrait_sec_healthy">Tình yêu lành mạnh sẽ cảm thấy như thế nào</string>
+    <string name="portrait_sec_red_flags">Điều bạn không bao giờ muốn gặp lại</string>
+    <string name="portrait_unlock_cap">Chúng tôi đã nói điều này trước bài trắc nghiệm. Bức chân dung ở trên vẫn là của bạn.</string>
+    <string name="portrait_result_footer">Một bài tập chiêm nghiệm dựa trên câu trả lời của bạn — không phải bài kiểm tra, không phải lời tiên đoán. Làm lại bất cứ lúc nào.</string>
+    <string name="portrait_finish">Hoàn tất</string>
+    <string name="portrait_share">Chia sẻ chân dung</string>
+    <string name="palm_title">Love Palm</string>
+    <string name="palm_lead">Một sự chiêm nghiệm, không phải lời tiên đoán.</string>
+    <string name="palm_body">Xem chỉ tay là một câu chuyện xưa, không phải lời tiên đoán. Chúng tôi dùng nó như một tấm gương: các đường chỉ là những gợi ý về cách bạn gắn bó và tin tưởng.</string>
+    <string name="palm_lines_caption">1 · Đường tình cảm — cách bạn yêu.\n2 · Đường trí tuệ — cách bạn quyết định.\n3 · Đường sinh mệnh — điều giữ bạn vững vàng.\nSau khi đọc xong, hãy chạm vào bất kỳ đường nào.</string>
+    <string name="palm_consent_b">Trước khi tải lên:</string>
+    <string name="palm_consent">ảnh được dùng một lần để tìm các đường chỉ rồi xoá ngay sau đó. Chỉ phần diễn giải bằng chữ được giữ lại. Không bên thứ ba nào lưu nó.</string>
+    <string name="palm_plus_note_b">Miễn phí: mỗi đường trong ba đường phản chiếu điều gì.</string>
+    <string name="palm_plus_note">Cách đọc ba đường cùng nhau thuộc gói Plus.</string>
+    <string name="palm_start">Tôi hiểu — chụp ảnh</string>
+    <string name="palm_maybe_later">Để sau</string>
+    <string name="palm_capture_lead">Đặt một lòng bàn tay vào trong khung.</string>
+    <string name="palm_capture_body">Ánh sáng dịu, đều. Không có bóng đổ lên các đường chỉ tay.</string>
+    <string name="palm_capture_hint">Thả lỏng ngón tay, giữ lòng bàn tay phẳng</string>
+    <string name="palm_left">Bàn tay trái</string>
+    <string name="palm_right">Bàn tay phải</string>
+    <string name="palm_either">Tay nào cũng được</string>
+    <string name="palm_take_photo">Chụp ảnh</string>
+    <string name="palm_choose_photo">Chọn từ thư viện</string>
+    <string name="palm_used_once">Dùng một lần để dò các đường chỉ, sau đó xoá. Chỉ phần diễn giải bằng chữ được giữ lại.</string>
+    <string name="palm_review_title">Kiểm tra ảnh của bạn</string>
+    <string name="palm_review_sub">Hãy chắc chắn thấy rõ toàn bộ lòng bàn tay.</string>
+    <string name="palm_use_photo">Dùng ảnh này</string>
+    <string name="palm_retake">Chụp lại</string>
+    <string name="palm_loading_title">Đang đọc các đường chỉ của bạn…</string>
+    <string name="palm_loading_sub">Việc này mất một lát. Đây là sự phản chiếu, không phải lời tiên đoán.</string>
+    <string name="palm_cancel_delete">Huỷ — xoá ảnh</string>
+    <string name="palm_stage_heart">Đường tình cảm</string>
+    <string name="palm_stage_heart_done">Đã tìm thấy đường tình cảm</string>
+    <string name="palm_stage_head">Đường trí tuệ</string>
+    <string name="palm_stage_head_sub">Đang phác cách bạn quyết định</string>
+    <string name="palm_stage_life">Đường sinh mệnh</string>
+    <string name="palm_stage_deleted">Đã xoá ảnh</string>
+    <string name="palm_stage_deleted_sub">Diễn ra trước khi phần diễn giải mở ra</string>
+    <string name="palm_result_lead">Ba đường chỉ, ba câu hỏi về cách bạn yêu.</string>
+    <string name="palm_result_sub">Đã xoá ảnh. Chạm vào một đường để đọc điều nó phản chiếu.</string>
+    <string name="palm_line_heart">Đường tình cảm — cách bạn yêu</string>
+    <string name="palm_line_head">Đường trí tuệ — cách bạn quyết định</string>
+    <string name="palm_line_life">Đường sinh mệnh — điều giữ bạn vững vàng</string>
+    <string name="palm_part_of_plus">Thuộc gói Plus</string>
+    <string name="palm_plus_together">Ba đường chỉ nói chuyện với nhau thế nào</string>
+    <string name="palm_plus_question">Một câu hỏi để mang theo tuần này</string>
+    <string name="palm_unlock">Mở khoá với 3 ngày miễn phí</string>
+    <string name="palm_unlock_cap">Chúng tôi đã nói điều này trước khi chụp ảnh. Phần diễn giải các đường ở trên vẫn là của bạn.</string>
+    <string name="palm_scope">Xem chỉ tay là một câu chuyện, không phải khoa học. Chúng tôi dùng nó như một tập hợp câu hỏi. Tự giúp mình, không phải trị liệu.</string>
+    <string name="palm_error_refused">Chúng tôi không đọc được ảnh này.</string>
+    <string name="palm_error_refused_body">Hãy thử một bức ảnh rõ hơn của lòng bàn tay mở. Không có gì được giữ lại.</string>
+    <string name="palm_error_network">Kết nối bị gián đoạn.</string>
+    <string name="palm_error_network_body">Không có gì được giữ lại. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="common_try_again">Thử lại</string>
+    <string name="fw_title">Tìm lời muốn nói</string>
+    <string name="fw_history">Lịch sử</string>
+    <string name="fw_start_h1">Bạn cần lời lẽ cho việc gì?</string>
+    <string name="fw_start_lede">Một câu trả lời và các lựa chọn đằng sau nó. Điều chỉnh theo mục tiêu của bạn — hiện giờ là %1$s.</string>
+    <string name="fw_mode_reply">Giúp tôi trả lời</string>
+    <string name="fw_mode_reply_sub">Họ đã nhắn. Đừng khởi động lại vòng lặp.</string>
+    <string name="fw_mode_sayno">Từ chối một cách tử tế</string>
+    <string name="fw_mode_sayno_sub">Một lời mời hoặc một câu „mình nói chuyện được không”.</string>
+    <string name="fw_mode_close">Khép lại một cuộc trò chuyện</string>
+    <string name="fw_mode_close_sub">Kết thúc nó, không cãi vã và không để ngỏ cửa.</string>
+    <string name="fw_mode_start">Bắt đầu một cuộc trò chuyện</string>
+    <string name="fw_mode_start_sub">Bạn là người chủ động trước. Một tin nhắn, không gây áp lực.</string>
+    <string name="fw_tone_title">Bạn muốn mình nghe như thế nào</string>
+    <string name="fw_tone_warm">Ấm áp</string>
+    <string name="fw_tone_plain">Giản dị</string>
+    <string name="fw_tone_firm">Dứt khoát</string>
+    <string name="fw_tone_note">Không có giọng „tán tỉnh” khi mục tiêu của bạn là giữ khoảng cách — người đồng hành sẽ không viết lời câu kéo.</string>
+    <string name="fw_add_message">Thêm tin nhắn</string>
+    <string name="fw_input_h1">Họ đã nói gì?</string>
+    <string name="fw_input_lede">Ảnh chụp màn hình cuộc trò chuyện. Thêm bất cứ điều gì giúp câu trả lời đúng chỗ.</string>
+    <string name="fw_add_screenshot">Thêm ảnh chụp màn hình</string>
+    <string name="fw_screenshot_note">Đọc một lần, rồi xoá</string>
+    <string name="fw_screenshots_added">Đã thêm %1$d ảnh chụp màn hình · đọc một lần, rồi xoá</string>
+    <string name="fw_add_another">Thêm ảnh nữa</string>
+    <string name="fw_their_message">Tin nhắn cuối của họ, dạng chữ (không bắt buộc)</string>
+    <string name="fw_their_placeholder">đôi khi tôi nhớ điều này</string>
+    <string name="fw_context">Bối cảnh (không bắt buộc)</string>
+    <string name="fw_context_placeholder">Họ là ai, chuyện gì đang xảy ra, bạn muốn đạt được điều gì.</string>
+    <string name="fw_kept_note">Chỉ yêu cầu của bạn và câu trả lời được giữ lại, trong Lịch sử.</string>
+    <string name="fw_cta_waiting">Thêm tin nhắn của họ</string>
+    <string name="fw_cta">Tìm lời muốn nói</string>
+    <string name="fw_loading_title">Đang đọc tin nhắn…</string>
+    <string name="fw_loading_sub">Thường mất vài giây. Đang viết những câu trả lời nghe giống bạn.</string>
+    <string name="fw_error_unreadable">Chúng tôi không đọc được ảnh chụp màn hình này.</string>
+    <string name="fw_error_unreadable_body">Hãy thử ảnh rõ hơn, hoặc mô tả tin nhắn bằng chữ. Không có gì được giữ lại.</string>
+    <string name="fw_error_network">Kết nối bị gián đoạn.</string>
+    <string name="fw_error_network_body">Tin nhắn và bối cảnh của bạn vẫn an toàn trên điện thoại này. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="fw_result_h1">Một cách trả lời · chưa gửi</string>
+    <string name="fw_result_sub">Không có gì được gửi từ đây. Hãy chọn câu nghe giống bạn.</string>
+    <string name="fw_see_more">Xem thêm %1$d</string>
+    <string name="fw_copy">Sao chép câu trả lời</string>
+    <string name="fw_copied">Đã sao chép. Dán vào cuộc trò chuyện của bạn.</string>
+    <string name="fw_dont_reply">Đừng trả lời · ghi lại như một cơn thôi thúc đã giữ được</string>
+    <string name="fw_history_lede">Những gì bạn đã hỏi, những gì bạn đã gửi.</string>
+    <string name="fw_history_sub">Chỉ có yêu cầu và câu trả lời. Ảnh chụp màn hình chưa bao giờ được giữ lại.</string>
+    <string name="fw_history_empty">Chưa có yêu cầu nào.</string>
+    <string name="fw_history_empty_body">Câu trả lời sẽ hiện ở đây sau yêu cầu đầu tiên của bạn. Ảnh chụp màn hình thì không bao giờ.</string>
+    <string name="fw_history_clear">Xoá…</string>
+    <string name="fw_history_clear_title">Xoá lịch sử?</string>
+    <string name="fw_history_clear_body">Việc này xoá mọi yêu cầu và câu trả lời khỏi điện thoại này.</string>
+    <string name="fw_history_clear_confirm">Xoá lịch sử</string>
+    <string name="fw_history_keep">Giữ lại</string>
+    <string name="fw_outcome_copied">Đã sao chép</string>
+    <string name="fw_outcome_not_copied">Chưa sao chép</string>
+    <string name="fw_outcome_no_reply">Không trả lời · ghi lại như một cơn thôi thúc đã giữ được</string>
+    <string name="fw_find_something">Tìm lời cho một việc gì đó</string>
+    <string name="pt_share_line">Một tuần khuôn mẫu, được giữ lại. Lovence — tự giúp mình sau chia tay.</string>
+    <plurals name="milestone_share_line">
+        <item quantity="other">%1$d ngày không liên lạc, tính vào tổng. Lovence.</item>
+    </plurals>
+    <string name="md_how_ai_title">Người đồng hành làm việc thế nào</string>
+    <string name="md_how_ai_body">Khi bạn hoàn tất một ghi chép nhật ký, chỉ tình huống, suy nghĩ và cảm xúc được gửi tới mô hình gọi tên khuôn mẫu. Không có gì khác rời khỏi điện thoại, và không ảnh chụp màn hình hay bức ảnh nào từng được giữ lại. Tìm lời và Love Palm gửi hình ảnh một lần và chỉ giữ lại phần chữ trả về. Người đồng hành không lưu bất kỳ ký ức nào về bạn trên máy chủ.</string>
+    <string name="roadmap_lens_sheet_body">Điều này chỉ đến từ lựa chọn của bạn ở câu „Điều gì hay xảy ra nhất vào một buổi tối nặng nề?” — muốn nhắn cho họ, hoặc xem hồ sơ của họ. Cả hai đều cho thấy xu hướng với tay tìm liên lạc khi mọi thứ im ắng.</string>
+    <string name="roadmap_lens_sheet_note">Kiểu gắn bó là một cách nhìn các khuôn mẫu trong sự gần gũi, không phải một cái nhãn. Một nhà trị liệu có thể cùng bạn tìm hiểu điều này một cách đầy đủ.</string>
+    <string name="cat_recovery_name">Kế hoạch hành động 30 ngày</string>
+    <string name="cat_recovery_caption">30 ngày · mỗi tối một việc</string>
+    <string name="cat_recovery_about">Ba mươi bài học ngắn về việc sức hút hướng về người cũ được tạo nên từ gì, mỗi bài kèm một nhiệm vụ nhỏ cho buổi tối.</string>
+    <string name="cat_recovery_tagline">Mỗi tối một việc từ 3 đến 10 phút: cất điện thoại, một điều tốt, một lần nhìn lại thực tế.</string>
+    <string name="cat_ready_name">Sẵn sàng khi bạn muốn</string>
+    <string name="cat_ready_caption">30 ngày · mỗi ngày một nhiệm vụ ngắn</string>
+    <string name="cat_ready_about">Cho lúc hẹn hò trở lại: ba mươi nhiệm vụ nhỏ về việc biết mình muốn gì và nói ra.</string>
+    <string name="cat_quest">Nhiệm vụ</string>
+    <string name="cat_day_n">Ngày %1$d</string>
+    <string name="cat_minutes">%1$d phút</string>
+    <string name="cat_steps_minutes">%1$d bước · %2$d phút</string>
+    <string name="cat_level_stabilise">Ổn định lại</string>
+    <string name="cat_level_understand">Hiểu chính mình</string>
+    <string name="cat_level_rebuild">Dựng lại chính mình</string>
+    <string name="cat_level_forward">Bước tiếp</string>
+</resources>

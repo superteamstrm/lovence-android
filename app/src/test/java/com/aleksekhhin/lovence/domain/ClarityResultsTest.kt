@@ -1,5 +1,6 @@
 package com.aleksekhhin.lovence.domain
 
+import com.aleksekhhin.lovence.R
 import com.aleksekhhin.lovence.domain.clarity.ClarityContent
 import com.aleksekhhin.lovence.domain.clarity.ClarityResults
 import com.aleksekhhin.lovence.domain.clarity.ResultKind
@@ -19,13 +20,13 @@ class ClarityResultsTest {
 
     @Test fun `day 3 fear beats love`() {
         val a = mapOf("day3ReconnectionReasons" to listOf("i'm_scared_of_being_alone", "i_miss_how_they_made_me_feel", "i_genuinely_love_them"))
-        assertEquals("Fear of Loss", ClarityResults.content(ResultKind.Day3, a).title)
+        assertEquals(R.string.clr_d3_fear_title, ClarityResults.content(ResultKind.Day3, a).titleRes)
     }
 
     @Test fun `a stated boundary blocks day 12`() {
         val a = mapOf("day5BoundaryRequest" to listOf("yes"))
         assertFalse(ClarityResults.contactAllowed(a))
-        assertEquals("Not Sending Is Also a Choice", ClarityResults.content(ResultKind.Day12Message, a).title)
+        assertEquals(R.string.clr_d12_hold_title, ClarityResults.content(ResultKind.Day12Message, a).titleRes)
     }
 
     @Test fun `ready and allowed gets the one message, apology variant`() {
@@ -33,7 +34,7 @@ class ClarityResultsTest {
             "day11AcceptNoResponse" to listOf("yes"), "day11AcceptDirectRejection" to listOf("yes"), "day11StopAfterOneMessage" to listOf("yes"), "day9ContactReason" to listOf("i_want_to_apologize"))
         assertTrue(ClarityResults.reconnectionReady(a))
         val c = ClarityResults.content(ResultKind.Day12Message, a)
-        assertEquals("One Message. That's It.", c.title); assertTrue(c.paragraphs[1].startsWith("Hi, [Name]. I've thought about what happened"))
+        assertEquals(R.string.clr_d12_send_title, c.titleRes); assertEquals(R.string.clr_d12_msg_apology, c.paragraphs[1])
     }
 
     @Test fun `reciprocity needs three positives and no negatives`() {

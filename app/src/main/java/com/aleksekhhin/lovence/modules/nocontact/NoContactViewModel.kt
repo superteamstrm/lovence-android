@@ -18,6 +18,8 @@ class NoContactViewModel(private val repo: NoContactRepository, private val nav:
     fun hadUrge() = viewModelScope.launch { repo.logUrge(); nav.restartSos() }
     fun setUp(startDay: Long, rule: Set<Int>) { repo.setUp(startDay, rule); nav.goBack() }
     fun setRule(rule: Set<Int>) { repo.setRule(rule); nav.goBack() }
+    /** In-place edit on the No Contact screen: no navigation, the counter re-reads the rule. */
+    fun toggleRule(current: Set<Int>, i: Int) = repo.setRule(if (i in current) current - i else current + i)
     fun openSetup() = nav.navigate(Route.NoContactSetup)
     fun openMilestones() = nav.navigate(Route.Milestones)
     fun back() = nav.goBack()

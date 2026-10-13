@@ -25,15 +25,26 @@ android {
         minSdk = 26            // Android 8.0, confirmed 2026-10-02
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.0"
         buildConfigField("String", "SKARB_CLIENT_ID", "\"${secret("SKARB_CLIENT_ID")}\"")
         buildConfigField("String", "APPSFLYER_DEV_KEY", "\"${secret("APPSFLYER_DEV_KEY")}\"")
         buildConfigField("String", "ADAPTY_PUBLIC_KEY", "\"${secret("ADAPTY_PUBLIC_KEY")}\"")
+        buildConfigField("String", "MAIL_TOKEN", "\"${secret("MAIL_TOKEN")}\"")
+    }
+
+    // Upload key for Google Play. The keystore and its passwords live in secrets.properties (git-ignored);
+    // without them the release build type is simply unsigned, so debug/releaseCheck builds never need them.
+    signingConfigs {
+        if (secrets.getProperty("KEYSTORE_PATH") != null) create("upload") {
+            storeFile = file(secret("KEYSTORE_PATH")); storePassword = secret("KEYSTORE_PASSWORD")
+            keyAlias = secret("KEY_ALIAS"); keyPassword = secret("KEY_PASSWORD")
+        }
     }
 
     buildTypes {
         debug { isPseudoLocalesEnabled = true }
         release {
+            signingConfig = signingConfigs.findByName("upload")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

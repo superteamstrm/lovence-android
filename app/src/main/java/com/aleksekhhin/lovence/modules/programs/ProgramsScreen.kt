@@ -93,14 +93,14 @@ fun ProgramsScreen(vm: ProgramsViewModel = koinViewModel()) {
                                     Text(ProgramCatalog.recovery.tagline + " " + stringResource(R.string.programs_day1_tonight), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
                                 }
                             }
-                            catalog.filter { it.id in listOf("morning", "sleep") }.forEach { p -> SupportRow(p.name, p.caption, p.sticker ?: R.drawable.fig_rebuilding, { vm.start(p.id); vm.open(p.id, true) }) }
+                            catalog.filter { it.id in listOf("morning_routine", "sleeping_guide") }.forEach { p -> SupportRow(p.name, p.caption, p.sticker ?: R.drawable.fig_rebuilding, { vm.start(p.id); vm.open(p.id, true) }) }
                         }
                     }
                     DockSpacer(1)
                 } else {
                     if (active.isNotEmpty()) Column {
                         Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                            SectionTitle(stringResource(R.string.programs_active)); Text(stringResource(R.string.programs_slots, active.size, ProgramCatalog.MAX_ACTIVE), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted)
+                            SectionTitle(stringResource(R.string.programs_active))
                         }
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { active.forEach { ActiveProgramCard(it, vm) } }
                     }
@@ -111,7 +111,9 @@ fun ProgramsScreen(vm: ProgramsViewModel = koinViewModel()) {
                     if (catalog.isNotEmpty()) Column {
                         SectionHeader(stringResource(R.string.programs_start))
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            catalog.forEach { p -> SupportRow(p.name, p.caption, p.sticker ?: R.drawable.fig_rebuilding, { if (active.size < ProgramCatalog.MAX_ACTIVE) { vm.start(p.id); vm.open(p.id, p.kind == ProgramKind.Course) } }) }
+                            // The row only opens the program — this screen's own lede says "Starting a task happens here, inside the program",
+                            // and Home/Explore open a course the same way. Coupling start+open here made the row do nothing once 3 were active.
+                            catalog.forEach { p -> SupportRow(p.name, p.caption, p.sticker ?: R.drawable.fig_rebuilding, { vm.open(p.id, p.kind == ProgramKind.Course) }) }
                         }
                         if (!answers.showsClarity) Text(stringResource(R.string.explore_clarity_hidden), style = t.footnote.copy(fontWeight = FontWeight.Medium), color = c.textMuted, modifier = Modifier.padding(top = 10.dp))
                     }
@@ -129,12 +131,12 @@ private fun ActiveProgramCard(p: ProgramProgress, vm: ProgramsViewModel) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     val isCourse = p.program.kind == ProgramKind.Course
-    val ends = LocalDate.now().plusDays((p.program.units.size - p.currentUnit).toLong()).format(DateTimeFormatter.ofPattern("EEE d MMM", Locale.ENGLISH))
+    val ends = LocalDate.now().plusDays((p.program.units.size - p.currentUnit).toLong()).format(DateTimeFormatter.ofPattern("EEE d MMM", Locale.getDefault()))
     SurfaceCard {
         Column(Modifier.clickableWithHaptics(useDefaultIndication = false) { vm.open(p.program.id, isCourse) }, verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                 Text(p.program.name, style = t.callout.copy(fontWeight = FontWeight.SemiBold), color = c.text, modifier = Modifier.weight(1f))
-                if (p.todayDone) Tag(stringResource(R.string.program_done_today), TagTone.Sage) else Tag(stringResource(if (isCourse) R.string.programs_next_step else R.string.program_tonight), TagTone.Blush)
+                if (p.todayDone) Tag(stringResource(R.string.program_done_today), TagTone.Sage) else Tag(stringResource(if (isCourse) R.string.programs_next_step else R.string.program_tonight), TagTone.SageAction)
             }
             Track(p.fraction)
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {

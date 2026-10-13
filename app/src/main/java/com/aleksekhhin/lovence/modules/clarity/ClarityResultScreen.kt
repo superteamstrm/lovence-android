@@ -72,12 +72,24 @@ fun ClarityResultScreen(kind: String, nav: NavigationManager = koinInject(), ses
     val t = LovenceTheme.type
     val ans = session.answers.value
     val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
-    val dateline = (if (hour >= 18 || hour < 5) "Tonight" else "Today") + " · " + SimpleDateFormat("EEEE d MMMM", Locale.ENGLISH).format(Date())
+    val dateline = stringResource(if (hour >= 18 || hour < 5) R.string.common_tonight else R.string.common_today) + " · " + SimpleDateFormat("EEEE d MMMM", Locale.getDefault()).format(Date())
     val cardKind = if (kind == "possible") SurfaceKind.Sage else SurfaceKind.Blush
+    val respondOptions = androidx.compose.ui.res.stringArrayResource(R.array.cq_q6_options)
+    val acceptOptions = androidx.compose.ui.res.stringArrayResource(R.array.cq_q8_options)
+    val reasonOptions = androidx.compose.ui.res.stringArrayResource(R.array.cq_q3_options)
+    val qRespond = stringResource(R.string.cr_line_respond)
+    val qAcceptNo = stringResource(R.string.cr_line_accept_no)
     val lines = if (ans != null) linesFromAnswers(kind, ans) else when (kind) {   // opened without a quiz: example answers, as in the gallery
-        "notyet" -> listOf(AnswerLine(true, "How they respond now", "Cold or distant", "You’re the one reaching out."), AnswerLine(true, "If they said no", "No, I’d keep trying", "That’s the loop to step out of first."))
-        "boundary" -> listOf(AnswerLine(true, "How they respond now", "They’ve asked me to leave them alone", "Respecting that is part of letting go."))
-        else -> listOf(AnswerLine(false, "How they respond now", "Normally — sometimes they initiate"), AnswerLine(false, "If they said no", "Yes, even though it would hurt"), AnswerLine(true, "The main reason", "Trust was broken", "Four days of the plan go to this first."))
+        "notyet" -> listOf(
+            AnswerLine(true, qRespond, respondOptions[3], stringResource(R.string.cr_note_reaching_out)),
+            AnswerLine(true, qAcceptNo, acceptOptions[3], stringResource(R.string.cr_note_loop)),
+        )
+        "boundary" -> listOf(AnswerLine(true, qRespond, respondOptions[5], stringResource(R.string.cr_note_respect)))
+        else -> listOf(
+            AnswerLine(false, qRespond, respondOptions[1]),
+            AnswerLine(false, qAcceptNo, acceptOptions[0]),
+            AnswerLine(true, stringResource(R.string.cr_line_reason), reasonOptions[2], stringResource(R.string.cr_note_four_days)),
+        )
     }
     val (title, lede) = when (kind) {
         "notyet" -> R.string.cr_notyet_h to R.string.cr_notyet_lede
@@ -127,20 +139,24 @@ fun ClarityResultScreen(kind: String, nav: NavigationManager = koinInject(), ses
 }
 
 /** PRD §4: "What you told us" is built only from the answers that chose the result. Never quote an answer the user did not give. */
+@Composable
 fun linesFromAnswers(kind: String, ans: List<Set<Int>>): List<AnswerLine> {
     val q = CLARITY_QUESTIONS
-    fun one(i: Int) = ans[i].firstOrNull()?.let { q[i].options[it] }
+    @Composable fun one(i: Int) = ans[i].firstOrNull()?.let { androidx.compose.ui.res.stringArrayResource(q[i].options!!)[it] }
     val respond = one(5); val acceptNo = one(7); val reason = one(2)
+    val qRespond = stringResource(R.string.cr_line_respond)
+    val qAcceptNo = stringResource(R.string.cr_line_accept_no)
+    val qReason = stringResource(R.string.cr_line_reason)
     return when (kind) {
-        "boundary" -> listOfNotNull(respond?.let { AnswerLine(true, "How they respond now", it, "Respecting that is part of letting go.") })
+        "boundary" -> listOfNotNull(respond?.let { AnswerLine(true, qRespond, it, stringResource(R.string.cr_note_respect)) })
         "notyet" -> listOfNotNull(
-            respond?.takeIf { ans[5].any { k -> k in listOf(3, 4, 6) } }?.let { AnswerLine(true, "How they respond now", it, "You’re the one reaching out.") },
-            acceptNo?.takeIf { 3 in ans[7] }?.let { AnswerLine(true, "If they said no", it, "That’s the loop to step out of first.") },
+            respond?.takeIf { ans[5].any { k -> k in listOf(3, 4, 6) } }?.let { AnswerLine(true, qRespond, it, stringResource(R.string.cr_note_reaching_out)) },
+            acceptNo?.takeIf { 3 in ans[7] }?.let { AnswerLine(true, qAcceptNo, it, stringResource(R.string.cr_note_loop)) },
         )
         else -> listOfNotNull(
-            respond?.let { AnswerLine(false, "How they respond now", it) },
-            acceptNo?.let { AnswerLine(false, "If they said no", it) },
-            reason?.takeIf { 2 in ans[2] }?.let { AnswerLine(true, "The main reason", it, "Four days of the plan go to this first.") },
+            respond?.let { AnswerLine(false, qRespond, it) },
+            acceptNo?.let { AnswerLine(false, qAcceptNo, it) },
+            reason?.takeIf { 2 in ans[2] }?.let { AnswerLine(true, qReason, it, stringResource(R.string.cr_note_four_days)) },
         )
     }
 }

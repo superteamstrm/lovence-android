@@ -35,6 +35,10 @@ val domainModule = module {
     single { SosStatsRepositoryImpl(get(), get()) } bind SosStatsRepository::class
     single { StubReflectionService() } bind ReflectionService::class   // SOS "how it would go" is scripted on iOS too
     single { GeminiCoachService(get()) } bind CoachService::class
+    single { com.aleksekhhin.lovence.domain.palm.PalmServiceImpl(get(), get()) } bind com.aleksekhhin.lovence.domain.palm.PalmService::class
+    single { com.aleksekhhin.lovence.domain.findwords.FindWordsServiceImpl(get(), get()) } bind com.aleksekhhin.lovence.domain.findwords.FindWordsService::class
+    single { com.aleksekhhin.lovence.domain.auth.MailCodeServiceImpl() } bind com.aleksekhhin.lovence.domain.auth.MailCodeService::class
+    single { com.aleksekhhin.lovence.domain.findwords.FindWordsRepositoryImpl(get()) } bind com.aleksekhhin.lovence.domain.findwords.FindWordsRepository::class
     single { NoContactRepositoryImpl(get(), get(), get()) } bind NoContactRepository::class
     single { JournalRepositoryImpl(get()) } bind JournalRepository::class
     single { ClaritySession() }
@@ -42,5 +46,6 @@ val domainModule = module {
     single { ClarityProgressImpl(get()) } bind ClarityProgress::class
     single { ProgramsRepositoryImpl(get()) } bind ProgramsRepository::class
     single { CheckInRepositoryImpl(get()) } bind CheckInRepository::class
+    single { com.aleksekhhin.lovence.domain.patterns.PatternsReportBuilder(get(), get(), get(), get(), get()) }
     single { DataActionsImpl(get(), get(), get(), get(), get(), get()) } bind DataActions::class
 }
