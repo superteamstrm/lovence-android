@@ -54,7 +54,7 @@ class FlowViewModel(
 
     /** Builder button `open_main_paywall`: onboarding is over, show the main paywall unless subscribed. */
     fun onCustomAction(id: String) {
-        if (id == ACTION_OPEN_MAIN_PAYWALL) finishOnboardingThen { if (subscription.state.value.isSubscribed) nav.popToShell() else nav.navigate(Route.Flow(Placement.Main.name, afterOnboarding = true)) }
+        if (id == ACTION_OPEN_MAIN_PAYWALL) finishOnboardingThen { if (subscription.state.value.isSubscribed || subscription.config.value.freeAccess) nav.popToShell() else nav.navigate(Route.Flow(Placement.Main.name, afterOnboarding = true)) }
     }
 
     /** The paywall's close button: forward into the app, never back to the onboarding. */
@@ -68,10 +68,16 @@ class FlowViewModel(
     fun onError() = when (placement) {
         // After the native onboarding the paywall is this flow's own layout (screenType adaptyFlow); with no flow there is nothing to sell yet → app.
         Placement.Onboarding -> if (afterOnboarding) onClose() else onCustomAction(ACTION_OPEN_MAIN_PAYWALL)
-        Placement.Main -> onClose()
+        // GeneralConfig is config-only and never routed to; closing is the harmless answer if it ever is.
+        Placement.Main, Placement.LovePalm, Placement.FlirtOne, Placement.GeneralConfig -> onClose()
     }
 
-    private fun leave() { if (placement == Placement.Main && !afterOnboarding) nav.goBack() else nav.popToShell() }
+    /**
+     * Every paywall but the onboarding one is pushed on top of the screen that asked for it, so
+     * leaving means going back to that screen — Love Palm has a photo waiting on it, and Find the
+     * words a set of screenshots. Popping to the shell would throw both away.
+     */
+    private fun leave() { if (placement != Placement.Onboarding && !afterOnboarding) nav.goBack() else nav.popToShell() }
 
     private fun finishOnboardingThen(then: () -> Unit) {
         if (ended) return

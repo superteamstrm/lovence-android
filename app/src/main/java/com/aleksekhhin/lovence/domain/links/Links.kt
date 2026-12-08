@@ -16,8 +16,22 @@ object Links {
         runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) }
     }
 
-    fun openSupportMail(context: Context) {
-        val intent = Intent(Intent.ACTION_SENDTO, "mailto:$SUPPORT_EMAIL".toUri()).putExtra(Intent.EXTRA_SUBJECT, context.getString(R.string.support_mail_subject))
+    /** The store listing, built from the running package so it cannot drift from applicationId. */
+    fun openPlayListing(context: Context) {
+        open(context, "https://play.google.com/store/apps/details?id=${context.packageName}")
+    }
+
+    fun share(context: Context, text: String) {
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, "$text https://play.google.com/store/apps/details?id=${context.packageName}")
+        }
+        runCatching { context.startActivity(Intent.createChooser(send, null)) }
+    }
+
+    /** [address] lets a web2app buyer be routed to their own support mailbox (`ff_web_support`). */
+    fun openSupportMail(context: Context, address: String = SUPPORT_EMAIL) {
+        val intent = Intent(Intent.ACTION_SENDTO, "mailto:$address".toUri()).putExtra(Intent.EXTRA_SUBJECT, context.getString(R.string.support_mail_subject))
         runCatching { context.startActivity(intent) }
     }
 }

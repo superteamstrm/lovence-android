@@ -21,7 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DeleteOutline
 import androidx.compose.material.icons.filled.Psychology
 import androidx.compose.material.icons.filled.Share
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -106,7 +106,7 @@ fun MyDataScreen(nav: NavigationManager = koinInject(), actions: com.aleksekhhin
                                     Text(titles.second, style = t.footnote, color = c.textMuted, modifier = Modifier.padding(top = 1.dp))
                                 }
                                 Text(value, style = t.subhead, color = c.textMuted)
-                                Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
+                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
                             }
                         }
                     }

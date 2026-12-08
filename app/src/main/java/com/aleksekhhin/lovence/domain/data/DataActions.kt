@@ -6,7 +6,9 @@ import com.aleksekhhin.lovence.domain.journal.JournalRepository
 import com.aleksekhhin.lovence.domain.nocontact.NoContactRepository
 import com.aleksekhhin.lovence.domain.sos.ReasonsRepository
 import com.aleksekhhin.lovence.domain.sos.UnsentLettersRepository
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -15,6 +17,16 @@ import java.util.Locale
 interface DataActions {
     suspend fun exportText(): String
     suspend fun deleteAll()
+
+    /**
+     * Settings → Delete Account. The same local wipe as [deleteAll], plus the one thing that makes
+     * it an account: a web2app buyer is unlinked first (`WebFunnelRepository.unlink`), where
+     * [deleteAll] leaves the link and the access alone. The user is then sent back to Welcome —
+     * iOS does the same (`AccountDeletionService`). There is no server step (iOS's is a stub with
+     * no endpoint behind it) and Adapty is not logged out: the web plan is not in this Adapty
+     * account, and a Play purchase belongs to the Google account, not to this one.
+     */
+    suspend fun deleteAccount()
 }
 
 class DataActionsImpl(
@@ -24,6 +36,7 @@ class DataActionsImpl(
     private val reasons: ReasonsRepository,
     private val journal: JournalRepository,
     private val noContact: NoContactRepository,
+    private val webFunnel: com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository,
 ) : DataActions {
     override suspend fun exportText(): String {
         val f = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.ENGLISH)
@@ -40,9 +53,23 @@ class DataActionsImpl(
         }
     }
 
-    override suspend fun deleteAll() {
+    override suspend fun deleteAll() = withContext(Dispatchers.IO) {
+        wipe()
+        prefs.setHasSeenWelcome(true)
+    }
+
+    override suspend fun deleteAccount() = withContext(Dispatchers.IO) {
+        webFunnel.unlink()
+        wipe()
+    }
+
+    /**
+     * Off the main thread, always: both callers launch from a Compose scope, and Room refuses
+     * `clearAllTables` there by throwing — which crashed both Delete Account and "delete my data"
+     * on the confirming tap (found on the emulator, 2026-12-08).
+     */
+    private fun wipe() {
         db.clearAllTables()
         prefs.clearAll()
-        prefs.setHasSeenWelcome(true)
     }
 }

@@ -20,7 +20,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -91,7 +91,7 @@ fun LettersScreen(flow: SosFlowViewModel, vm: LettersViewModel = koinViewModel()
                                     )
                                 }
                                 if (editing) AppButton(stringResource(R.string.common_delete), { vm.delete(l.id) }, variant = ButtonVariant.Tertiary, fullWidth = false)
-                                else Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
+                                else Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
                             }
                         }
                     }

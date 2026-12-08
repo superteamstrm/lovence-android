@@ -5,10 +5,10 @@ import com.aleksekhhin.lovence.modules.sos.letters.LettersViewModel
 import com.aleksekhhin.lovence.modules.sos.pause.PauseViewModel
 import com.aleksekhhin.lovence.modules.sos.reasons.ReasonsViewModel
 import com.aleksekhhin.lovence.modules.sos.simulator.SimulatorViewModel
-import com.aleksekhhin.lovence.modules.signin.SignInViewModel
 import com.aleksekhhin.lovence.modules.welcome.WelcomeViewModel
 import com.aleksekhhin.lovence.modules.onboarding.OnboardingViewModel
 import com.aleksekhhin.lovence.modules.palm.LovePalmViewModel
+import com.aleksekhhin.lovence.modules.splash.SplashViewModel
 import com.aleksekhhin.lovence.modules.portrait.PortraitViewModel
 import com.aleksekhhin.lovence.modules.findwords.FindWordsViewModel
 import com.aleksekhhin.lovence.modules.nocontact.NoContactViewModel
@@ -23,8 +23,8 @@ import org.koin.dsl.module
 
 val viewModelModule = module {
     viewModelOf(::WelcomeViewModel)
-    viewModelOf(::SignInViewModel)
     viewModelOf(::OnboardingViewModel)
+    viewModelOf(::SplashViewModel)
     viewModelOf(::LovePalmViewModel)
     viewModelOf(::PortraitViewModel)
     viewModelOf(::FindWordsViewModel)

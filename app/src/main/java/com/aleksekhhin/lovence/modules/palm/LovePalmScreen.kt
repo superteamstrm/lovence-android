@@ -162,7 +162,7 @@ fun LovePalmScreen(vm: LovePalmViewModel = koinViewModel()) {
             when (val s = step) {
                 PalmStep.Intro -> { AppButton(stringResource(R.string.palm_start), vm::start); AppButton(stringResource(R.string.palm_maybe_later), vm::finish, variant = ButtonVariant.Quiet) }
                 PalmStep.Capture -> { AppButton(stringResource(R.string.palm_take_photo), { camera.launch(null) }); AppButton(stringResource(R.string.palm_choose_photo), { picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }, variant = ButtonVariant.Quiet) }
-                is PalmStep.Review -> { AppButton(stringResource(R.string.palm_use_photo), { vm.read(s.photo) }); AppButton(stringResource(R.string.palm_retake), vm::retake, variant = ButtonVariant.Quiet) }
+                is PalmStep.Review -> { AppButton(stringResource(R.string.palm_use_photo), { vm.usePhoto(s.photo) }); AppButton(stringResource(R.string.palm_retake), vm::retake, variant = ButtonVariant.Quiet) }
                 is PalmStep.Loading -> AppButton(stringResource(R.string.palm_cancel_delete), vm::cancel, variant = ButtonVariant.Quiet)
                 is PalmStep.Error -> { if (!s.refused) AppButton(stringResource(R.string.common_try_again), { vm.read(s.photo) }); AppButton(stringResource(R.string.palm_retake), vm::retake, variant = if (s.refused) ButtonVariant.Primary else ButtonVariant.Quiet) }
                 is PalmStep.Result -> Unit

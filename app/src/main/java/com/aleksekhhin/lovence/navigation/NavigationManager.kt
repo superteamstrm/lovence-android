@@ -11,6 +11,8 @@ sealed interface NavigationCommand {
     data object PopToShell : NavigationCommand
     /** Enter SOS fresh on Pause, dropping any earlier SOS state. */
     data object RestartSos : NavigationCommand
+    /** Leave the splash: go to [route] and drop everything behind, so Back cannot return to a loader. */
+    data class Replace(val route: Any) : NavigationCommand
 }
 
 interface NavigationManager {
@@ -19,6 +21,7 @@ interface NavigationManager {
     fun goBack()
     fun popToShell()
     fun restartSos()
+    fun replace(route: Any)
 }
 
 /** A channel, not a SharedFlow: every command is delivered exactly once, in order. */
@@ -29,4 +32,5 @@ class NavigationManagerImpl : NavigationManager {
     override fun goBack() { channel.trySend(NavigationCommand.Back) }
     override fun popToShell() { channel.trySend(NavigationCommand.PopToShell) }
     override fun restartSos() { channel.trySend(NavigationCommand.RestartSos) }
+    override fun replace(route: Any) { channel.trySend(NavigationCommand.Replace(route)) }
 }

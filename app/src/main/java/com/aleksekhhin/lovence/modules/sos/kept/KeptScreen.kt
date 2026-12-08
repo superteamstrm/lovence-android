@@ -41,6 +41,7 @@ import com.aleksekhhin.lovence.ui.components.NavBar
 import com.aleksekhhin.lovence.ui.components.NavLeading
 import com.aleksekhhin.lovence.ui.components.StatPair
 import com.aleksekhhin.lovence.ui.components.Sticker
+import com.aleksekhhin.lovence.ui.components.TextLink
 import com.aleksekhhin.lovence.ui.components.clickableWithHaptics
 import com.aleksekhhin.lovence.ui.theme.AppSpacing
 import com.aleksekhhin.lovence.ui.theme.LovenceTheme
@@ -80,7 +81,7 @@ fun KeptScreen(
                     st.urgesHeldThisWeek.toString() to pluralStringResource(R.plurals.sos_kept_urges, st.urgesHeldThisWeek),
                     st.daysOfNoContact.toString() to pluralStringResource(R.plurals.sos_kept_days, st.daysOfNoContact),
                 )
-                if (!fromReasons) AppButton(stringResource(R.string.sos_kept_saved_link, all.size), { flow.go(SosRoute.Letters) }, variant = ButtonVariant.Tertiary, fullWidth = false)
+                if (!fromReasons) TextLink(stringResource(R.string.sos_kept_saved_link, all.size), { flow.go(SosRoute.Letters) })
             }
             DockSpacer(2)
         }

@@ -20,11 +20,14 @@
     <string name="tab_profile">Profile</string>
 
     <!-- Welcome -->
+    <!-- 00a Splash. The count is a marketing figure taken from the design; verify it before release. -->
+    <string name="splash_tagline">Less about them. More about you.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">people got through a hard night with us</string>
     <string name="welcome_title">Welcome to Lovence.</string>
     <string name="welcome_lede">A calm place for the weeks after a breakup: get through tonight, understand the pattern, become yourself again.</string>
     <string name="welcome_scope">Self-help, not therapy. Private by default. SOS and human help are always free.</string>
     <string name="welcome_start">Start</string>
-    <string name="welcome_have_account">I already have an account</string>
 
     <!-- Placeholders (content arrives in later parts) -->
     <string name="safety_title">Talk to a human</string>
@@ -109,7 +112,7 @@
         <item quantity="one">day of no contact</item>
         <item quantity="other">days of no contact</item>
     </plurals>
-    <string name="sos_kept_saved_link">Saved to your unsent letters (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Saved to your unsent letters (%1$d)</string>
     <string name="sos_kept_done">I’m done for now</string>
     <string name="sos_kept_write_another">Write another</string>
     <string name="sos_kept_write_instead">Write it down instead</string>
@@ -146,8 +149,8 @@
     <string name="sos_reasons_add_placeholder">What I don’t want to forget is…</string>
 
     <!-- Common additions -->
-    <string name="common_see_more">See more ›</string>
-    <string name="common_see_all">See all ›</string>
+    <string name="common_see_more">See more</string>
+    <string name="common_see_all">See all</string>
     <string name="common_change">change</string>
     <string name="stub_line">This screen is laid out in a later batch.</string>
     <string name="goal_distance">distance</string>
@@ -181,7 +184,7 @@
     <string name="home_sub">Tonight, just get through it.</string>
     <string name="home_stage">Stage: %1$s</string>
     <string name="home_programs_active">%1$d programs active</string>
-    <string name="home_roadmap_link">Roadmap ›</string>
+    <string name="home_roadmap_link">Roadmap</string>
     <string name="home_mood_question">How does your heart feel today?</string>
     <string name="home_mood_today">Your heart today</string>
     <string name="home_mood_change">change</string>
@@ -233,7 +236,7 @@
     <string name="profile_goal">Goal: %1$s</string>
     <string name="profile_change_goal">change goal</string>
     <string name="profile_patterns">Your patterns</string>
-    <string name="profile_full_report">Full report ›</string>
+    <string name="profile_full_report">Full report</string>
     <string name="profile_days_of_30">%1$d contact-free days of the last 30</string>
     <string name="profile_to_next">%1$d to next</string>
     <string name="profile_courses">Courses</string>
@@ -241,8 +244,10 @@
     <string name="profile_saved">Saved for later</string>
     <string name="profile_account">Account</string>
     <string name="profile_plus">Lovence Plus</string>
-    <string name="profile_plus_active">Active · manage in Google Play</string>
+    <string name="profile_plus_active">Active · thank you</string>
+    <!-- web2app: the plan was bought on the website, so Google Play has nothing to show. -->
     <string name="profile_plus_inactive">Not active · see plans</string>
+    <string name="profile_manage_subscription">Manage subscription</string>
     <string name="profile_notifications_sub">Quiet hours 22:00–08:00 · one per day</string>
     <string name="profile_mydata_sub">Export, delete, how long each tool keeps things</string>
     <string name="profile_safety">Safety resources</string>
@@ -313,7 +318,7 @@
     <string name="roadmap_here_since">here since %1$s</string>
     <string name="roadmap_feel_body">Feelings lead right now. Notifications, memories and silence all sound louder than they are. Nothing is wrong with you — this is the hardest stretch, and it passes.</string>
     <string name="roadmap_what_helps">What helps now</string>
-    <string name="roadmap_tonight_task">Tonight’s task · 30-day action plan ›</string>
+    <string name="roadmap_tonight_task">Tonight’s task · 30-day action plan</string>
     <string name="roadmap_the_path">The path</string>
     <string name="roadmap_now">Now</string>
     <string name="roadmap_next">Next</string>
@@ -335,8 +340,8 @@
     <string name="roadmap_attachment">Attachment lens</string>
     <string name="roadmap_hypothesis">Hypothesis</string>
     <string name="roadmap_attachment_body">Your answers lean anxious: reassurance-seeking after silence. That’s a style, not a flaw — and it shapes which tasks we suggest first.</string>
-    <string name="roadmap_how_we_read">How we read this ›</string>
-    <string name="roadmap_talk_human">Talk to a human ›</string>
+    <string name="roadmap_how_we_read">How we read this</string>
+    <string name="roadmap_talk_human">Talk to a human</string>
 
     <!-- Milestones -->
     <string name="milestones_h1">Counted on the total.</string>
@@ -850,14 +855,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · free, 24/7</string>
     <string name="md_coach">The coach</string>
     <string name="md_coach_body">The coach’s memory comes only from what’s listed above. Nothing is sold. Replies are written by our AI providers, who don’t use your words to train their models.</string>
-    <string name="md_how_ai_works">How the AI works ›</string>
+    <string name="md_how_ai_works">How the AI works</string>
     <string name="md_actions">Actions</string>
     <string name="md_export">Export everything</string>
     <string name="md_export_sub">A readable file, sent to your email in a few minutes</string>
     <string name="md_delete_all">Delete all my data</string>
     <string name="md_delete_all_sub">Account too. Asks twice. Can’t be undone.</string>
     <string name="md_privacy">Privacy policy · updated %1$s</string>
-    <string name="md_read">Read ›</string>
+    <string name="md_read">Read</string>
 
     <!-- Safety -->
     <string name="safety_quick_exit">Quick exit</string>
@@ -875,7 +880,7 @@
     <string name="safety_choose_country">Choose a country</string>
     <string name="safety_other_country">Somewhere else</string>
     <string name="safety_friend_draft">Hey — tonight’s been hard. Could you call or text me when you can?</string>
-    <string name="safety_change_country">Not here? Change country ›</string>
+    <string name="safety_change_country">Not here? Change country</string>
     <string name="safety_someone">Someone who knows you</string>
     <string name="safety_text_friend">Text a friend</string>
     <string name="safety_text_friend_sub">We’ll draft one honest line — you send it, or not</string>
@@ -893,7 +898,7 @@
     <string name="journal_this_week">This week</string>
     <string name="journal_n_entries">%1$d entries</string>
     <string name="journal_entries">Entries</string>
-    <string name="journal_all_n">All %1$d ›</string>
+    <string name="journal_all_n">All %1$d</string>
     <string name="journal_thought_label">Thought:</string>
     <string name="journal_reframe_label">Reframe:</string>
     <string name="journal_empty_h">Nothing here yet — that’s the point.</string>
@@ -973,11 +978,11 @@
     <string name="pt_checkins">%1$d of %2$d days</string>
     <string name="pt_mood_empty">No check-ins in this stretch yet.</string>
     <string name="pt_thoughts_back">Thoughts that came back</string>
-    <string name="pt_journal_link">Journal ›</string>
+    <string name="pt_journal_link">Journal</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">eased each time</string>
     <string name="pt_space_kept">Space kept</string>
-    <string name="pt_nocontact_link">No Contact ›</string>
+    <string name="pt_nocontact_link">No Contact</string>
     <string name="pt_contact_free">contact-free</string>
     <string name="pt_urges_held">urges held</string>
     <string name="pt_letters_kept">letters kept, not sent</string>
@@ -1083,7 +1088,7 @@
     <string name="cd_dear_day1">Dear Day‑1 me,</string>
     <string name="cd_start_anywhere">Start anywhere.</string>
     <string name="cd_next_choose">Next, you’ll choose: one calm message, more space, or closure — with the plan’s notes beside you.</string>
-    <string name="explore_open_clarity">Open the Clarity plan (prototype) ›</string>
+    <string name="explore_open_clarity">Open the Clarity plan (prototype)</string>
 
     <!-- No Contact · start state + data -->
     <string name="nocontact_start_h1">Take space, with support.</string>
@@ -1171,23 +1176,6 @@
     <string name="cl_finished">Finished</string>
     <string name="cl_save">Save for later</string>
     <string name="cl_unsave">Remove from saved</string>
-    <string name="si_nav">Sign in</string>
-    <string name="si_title">Bought Lovence on the web?</string>
-    <string name="si_note">We send a six-digit code to this address. It is only used to find your plan.</string>
-    <string name="si_email_hint">Email</string>
-    <string name="si_code_title">Check your email.</string>
-    <string name="si_code_sub">We sent a six-digit code to %1$s</string>
-    <string name="si_code_hint">No email? It can take a minute — and check spam.</string>
-    <string name="si_verify">Verify</string>
-    <string name="si_resend">Resend code</string>
-    <string name="si_resend_in">Resend code in %1$ds</string>
-    <string name="si_err_code">That code does not match. Try again.</string>
-    <string name="si_err_attempts">Too many attempts. Request a new code.</string>
-    <string name="si_err_network">Connection interrupted. Check it and try again.</string>
-    <string name="si_found">Your plan is back.</string>
-    <string name="si_found_line">This email is linked now, on this device.</string>
-    <string name="si_no_plan_h">Signed in.</string>
-    <string name="si_no_plan_line">No plan is attached to this email. Everything in Lovence is free anyway.</string>
     <string name="home_no_programs">No program running. Pick one under All programs — one is plenty.</string>
     <string name="home_paused_task">Paused — pick up whenever you like.</string>
     <string name="home_done_today">Done today</string>
@@ -1459,4 +1447,32 @@
     <string name="cat_level_understand">Understand yourself</string>
     <string name="cat_level_rebuild">Rebuild yourself</string>
     <string name="cat_level_forward">Move forward</string>
+
+    <!-- Settings. Copy from the iOS screen (Redesign.Settings.*); Manage Subscription and Sign In
+         are deliberately absent — on iOS both are gated on a web account, which Android has none of yet. -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_h1">The quiet part of the app.</string>
+    <string name="settings_lede">Support, sharing, the legal bits and your account.</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_legal">Legal</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_sub">Write to us — a person reads it</string>
+    <string name="settings_rate">Rate Us</string>
+    <string name="settings_rate_sub">A review helps others find us</string>
+    <string name="settings_share">Share</string>
+    <string name="settings_share_sub">Send Lovence to someone who needs it</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_terms">Terms of use</string>
+    <!-- web2app: claiming a plan bought on the website, same entry as iOS keeps in Settings. -->
+    <string name="settings_delete">Delete Account</string>
+    <string name="settings_delete_sub">Your data and your account, for good</string>
+    <string name="settings_data_note">What each tool keeps, export and clearing live in You → My data.</string>
+    <string name="settings_delete_title">Delete account?</string>
+    <!-- Word for word as on iOS (Settings.DeleteAccount.Confirm.Message), so
+         import_ios_translations.py — which matches on the English text, not the key — can lift the
+         28 professional translations instead of us writing them again. -->
+    <string name="settings_delete_body">This permanently deletes your account and all your data — mood entries, journeys, courses and progress. This cannot be undone.</string>
+    <string name="settings_delete_cta">Delete</string>
+    <string name="settings_delete_keep">Cancel</string>
 </resources>

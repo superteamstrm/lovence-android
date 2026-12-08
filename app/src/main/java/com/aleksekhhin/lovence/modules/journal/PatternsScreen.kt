@@ -26,7 +26,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Icon
@@ -311,7 +311,7 @@ private fun ThoughtLine(quote: String, meta: String, tag: String?, onClick: () -
                     if (tag != null) Tag(tag, TagTone.Sage)
                 }
             }
-            Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
         }
     }
 }

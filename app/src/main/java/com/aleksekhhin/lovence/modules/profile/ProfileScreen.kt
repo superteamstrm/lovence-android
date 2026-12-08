@@ -18,13 +18,15 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.CheckCircleOutline
-import androidx.compose.material.icons.filled.FavoriteBorder
-import androidx.compose.material.icons.filled.HelpOutline
-import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.outlined.AutoAwesome
+import androidx.compose.material.icons.automirrored.outlined.HelpOutline
+import androidx.compose.material.icons.outlined.NotificationsNone
+import androidx.compose.material.icons.outlined.OpenInNew
+import androidx.compose.material.icons.outlined.Security
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.VolunteerActivism
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -64,7 +66,24 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
     val week by tabs.week.collectAsStateWithLifecycle()
     val programs by programsVm.progress.collectAsStateWithLifecycle()
     val sub by subscription.state.collectAsStateWithLifecycle()
+    val cfg by subscription.config.collectAsStateWithLifecycle()
     val ctx = androidx.compose.ui.platform.LocalContext.current
+    val webFunnel = koinInject<com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository>()
+    val analytics = koinInject<com.aleksekhhin.lovence.data.AnalyticsRepository>()
+    val isWebUser by webFunnel.isWebUser.collectAsStateWithLifecycle()
+    /**
+     * The cancellation funnel's address, or null while it is unknown or there is nothing to open.
+     * Built off the main thread because `fpid` is read from the Adapty profile; a null simply
+     * hides the row, which is also what a blank `ff_cancel_link` does.
+     */
+    val cancelUrl by androidx.compose.runtime.produceState<String?>(null, isWebUser, cfg.ff) {
+        value = if (isWebUser) webFunnel.cancellationUrl(cfg.ff.cancelLink, cfg.ff.fpidAttribute) else null
+    }
+    /** Web buyers write to their own mailbox when the config names one. */
+    val supportEmail = cfg.ff.supportEmail.takeIf { isWebUser && cfg.ff.showSupport && it.isNotBlank() }
+        ?: com.aleksekhhin.lovence.domain.links.Links.SUPPORT_EMAIL
+    /** A web buyer is entitled by the link alone, exactly as in `PaywallGate`. */
+    val entitled = sub.isSubscribed || isWebUser
     val coursesTaken = programs?.count { it.program.kind == com.aleksekhhin.lovence.domain.programs.ProgramKind.Course && it.doneCount > 0 } ?: 0
     val savedCourses = org.koin.compose.koinInject<com.aleksekhhin.lovence.data.PreferencesRepository>().savedCourses().size
     val anyNudge = listOf("task", "checkin", "milestones", "coach").any { prefs.notificationFlag(it, true) }
@@ -78,7 +97,7 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(stringResource(R.string.home_stage, stringResource(answers.stage.nameRes)), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
-                    TextLink(stringResource(R.string.tool_roadmap), { nav.navigate(Route.Roadmap) }, chevron = true, small = true)
+                    TextLink(stringResource(R.string.tool_roadmap), { nav.navigate(Route.Roadmap) }, small = true)
                 }
                 StageStrip(current = answers.stage.ordinal)
                 Text(stringResource(answers.stage.lineRes), style = t.subhead.copy(fontWeight = FontWeight.Normal), color = c.textMuted)
@@ -138,25 +157,31 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
         Column {
             SectionHeader(stringResource(R.string.profile_account))
             SurfaceCard(padding = false) {
-                SettingsRow(stringResource(R.string.profile_plus), Icons.Default.AutoAwesome, { if (!sub.isSubscribed) nav.navigate(Route.Flow(com.aleksekhhin.lovence.domain.adapty.Placement.Main.name)) }, subtitle = stringResource(if (sub.isSubscribed) R.string.profile_plus_active else R.string.profile_plus_inactive), first = true)
-                SettingsRow(stringResource(R.string.notifications_title), Icons.Default.Notifications, { nav.navigate(Route.Notifications) }, subtitle = stringResource(R.string.profile_notifications_sub), chevron = false, trailing = { AppSwitch(anyNudge, null) })
-                SettingsRow(stringResource(R.string.mydata_title), Icons.Default.Lock, { nav.navigate(Route.MyData) }, subtitle = stringResource(R.string.profile_mydata_sub))
-                SettingsRow(stringResource(R.string.profile_safety), Icons.Default.FavoriteBorder, { nav.navigate(Route.Safety) }, subtitle = stringResource(R.string.profile_safety_sub))
-                SettingsRow(stringResource(R.string.profile_support), Icons.Default.HelpOutline, { com.aleksekhhin.lovence.domain.links.Links.openSupportMail(ctx) }, subtitle = com.aleksekhhin.lovence.domain.links.Links.SUPPORT_EMAIL)
+                // Material Symbols shaped after the Figma rows (sparkles, bell, lock-in-shield,
+                // heart, question mark). The Figma masters are outlined SF Symbols — Apple's, and
+                // licensed for Apple platforms only, so they must not ship in the APK.
+                // Hidden for the review audience: the row is a door to the paywall, and `free_access`
+                // means no paywall is shown anywhere. A subscriber still sees it, to read "active".
+                if (entitled || !cfg.freeAccess) SettingsRow(stringResource(R.string.profile_plus), Icons.Outlined.AutoAwesome, { if (!entitled) nav.navigate(Route.Flow(com.aleksekhhin.lovence.domain.adapty.Placement.Main.name)) }, subtitle = stringResource(if (entitled) R.string.profile_plus_active else R.string.profile_plus_inactive), first = true)
+                // web2app only: the plan was bought on the website, so Google Play has nothing to
+                // cancel — the FunnelFox cancellation funnel does, and it recognises the buyer by
+                // the `fpid` this URL carries.
+                if (cancelUrl != null && cfg.ff.showManageSubscription) {
+                    SettingsRow(stringResource(R.string.profile_manage_subscription), Icons.Outlined.OpenInNew, {
+                        analytics.logEvent(com.aleksekhhin.lovence.data.Event.web_funnel_cancel_opened)
+                        com.aleksekhhin.lovence.domain.links.Links.open(ctx, cancelUrl!!)
+                    })
+                }
+                SettingsRow(stringResource(R.string.notifications_title), Icons.Outlined.NotificationsNone, { nav.navigate(Route.Notifications) }, subtitle = stringResource(R.string.profile_notifications_sub), chevron = false, trailing = { AppSwitch(anyNudge, null) })
+                SettingsRow(stringResource(R.string.mydata_title), Icons.Outlined.Security, { nav.navigate(Route.MyData) }, subtitle = stringResource(R.string.profile_mydata_sub))
+                SettingsRow(stringResource(R.string.profile_safety), Icons.Outlined.VolunteerActivism, { nav.navigate(Route.Safety) }, subtitle = stringResource(R.string.profile_safety_sub))
+                SettingsRow(stringResource(R.string.profile_support), Icons.AutoMirrored.Outlined.HelpOutline, { com.aleksekhhin.lovence.domain.links.Links.openSupportMail(ctx, supportEmail) }, subtitle = supportEmail)
+                SettingsRow(stringResource(R.string.settings_title), Icons.Outlined.Settings, { nav.navigate(Route.Settings) })
             }
         }
-        Tail(stringResource(R.string.profile_tail)) {
-            // FlowRow so a long label (de "Rückerstattungen") moves to the next line whole
-            // instead of breaking mid-word.
-            androidx.compose.foundation.layout.FlowRow(
-                horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(14.dp),
-                verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(4.dp),
-            ) {
-                TextLink(stringResource(R.string.legal_privacy), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.PRIVACY) }, small = true)
-                TextLink(stringResource(R.string.legal_terms), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.TERMS) }, small = true)
-                TextLink(stringResource(R.string.legal_refund), { com.aleksekhhin.lovence.domain.links.Links.open(ctx, com.aleksekhhin.lovence.domain.links.Links.REFUND) }, small = true)
-            }
-        }
+        // No legal links here any more: they live in Settings → Legal, and Figma's tail carries
+        // only this line (plus Sign out, which waits on the account work).
+        Tail(stringResource(R.string.profile_tail))
         Spacer(Modifier.height(AppSpacing.lg))
     }
 }

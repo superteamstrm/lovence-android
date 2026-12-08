@@ -34,11 +34,11 @@ import com.aleksekhhin.lovence.ui.theme.sdp
 import org.koin.androidx.compose.koinViewModel
 
 @Composable
-fun WelcomeScreen(viewModel: WelcomeViewModel = koinViewModel()) = WelcomeContent(viewModel::onStart, viewModel::onHaveAccount)
+fun WelcomeScreen(viewModel: WelcomeViewModel = koinViewModel()) = WelcomeContent(viewModel::onStart)
 
 /** Figma 00b: the 393×704 art shifted up 119 px and clipped to the top 586; header at y≈457. */
 @Composable
-private fun WelcomeContent(onStart: () -> Unit, onHaveAccount: () -> Unit) {
+private fun WelcomeContent(onStart: () -> Unit) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     Box(Modifier.fillMaxSize().background(c.bg)) {
@@ -59,7 +59,6 @@ private fun WelcomeContent(onStart: () -> Unit, onHaveAccount: () -> Unit) {
         }
         BottomDock {
             AppButton(stringResource(R.string.welcome_start), onStart)
-            AppButton(stringResource(R.string.welcome_have_account), onHaveAccount, variant = ButtonVariant.Quiet)
         }
     }
 }
