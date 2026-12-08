@@ -17,11 +17,12 @@ interface DataActions {
     suspend fun deleteAll()
 
     /**
-     * Settings → Delete Account. Same local wipe as [deleteAll], but the user is sent back to
-     * Welcome instead of staying in the app — iOS does the same (`AccountDeletionService`, PHASE 4
-     * hands off to onboarding). The server step iOS runs first is skipped: it only applies to web
-     * accounts (`guard let webUserId`), and Android has no web identity yet. Adapty is not logged
-     * out either — nothing to unlink while the app has no purchases on Play.
+     * Settings → Delete Account. The same local wipe as [deleteAll], plus the one thing that makes
+     * it an account: a web2app buyer is unlinked first (`WebFunnelRepository.unlink`), where
+     * [deleteAll] leaves the link and the access alone. The user is then sent back to Welcome —
+     * iOS does the same (`AccountDeletionService`). There is no server step (iOS's is a stub with
+     * no endpoint behind it) and Adapty is not logged out: the web plan is not in this Adapty
+     * account, and a Play purchase belongs to the Google account, not to this one.
      */
     suspend fun deleteAccount()
 }
@@ -33,6 +34,7 @@ class DataActionsImpl(
     private val reasons: ReasonsRepository,
     private val journal: JournalRepository,
     private val noContact: NoContactRepository,
+    private val webFunnel: com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository,
 ) : DataActions {
     override suspend fun exportText(): String {
         val f = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.ENGLISH)
@@ -54,7 +56,10 @@ class DataActionsImpl(
         prefs.setHasSeenWelcome(true)
     }
 
-    override suspend fun deleteAccount() = wipe()
+    override suspend fun deleteAccount() {
+        webFunnel.unlink()
+        wipe()
+    }
 
     private suspend fun wipe() {
         db.clearAllTables()

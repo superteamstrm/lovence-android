@@ -16,6 +16,11 @@ interface PreferencesRepository {
     fun webFunnelUserId(): String?
     fun webFunnelEmail(): String?
     fun setWebFunnelIdentity(userId: String, email: String?)
+    /** Delete Account: the web2app identity goes, unlike on "delete my data" ([clearAll] keeps it). */
+    fun clearWebFunnelIdentity()
+    /** The funnel id an account deletion erased, so the install's replayed conversion data cannot bring it back. */
+    fun deletedWebFunnelUserId(): String?
+    fun setDeletedWebFunnelUserId(id: String?)
     fun setHasSeenWelcome(value: Boolean)
     /** Set on first read; Part 1 uses it as the "days of no contact" origin. */
     fun firstLaunchAt(): Long
@@ -72,6 +77,11 @@ class PreferencesRepositoryImpl(
         putString(Keys.WEB_FUNNEL_USER_ID, userId)
         if (email == null) remove(Keys.WEB_FUNNEL_EMAIL) else putString(Keys.WEB_FUNNEL_EMAIL, email)
     }
+    override fun clearWebFunnelIdentity() = prefs.edit { remove(Keys.WEB_FUNNEL_USER_ID); remove(Keys.WEB_FUNNEL_EMAIL) }
+    override fun deletedWebFunnelUserId(): String? = prefs.getString(Keys.WEB_FUNNEL_DELETED_USER_ID, null)?.takeIf { it.isNotBlank() }
+    override fun setDeletedWebFunnelUserId(id: String?) = prefs.edit {
+        if (id == null) remove(Keys.WEB_FUNNEL_DELETED_USER_ID) else putString(Keys.WEB_FUNNEL_DELETED_USER_ID, id)
+    }
 
     override fun firstLaunchAt(): Long {
         val v = prefs.getLong(Keys.FIRST_LAUNCH_AT, 0L)
@@ -117,17 +127,21 @@ class PreferencesRepositoryImpl(
     /**
      * Everything but the identities a purchase is recognised by: the Adapty customerUserId, and
      * the web2app identity from the FunnelFox link — a plan bought on the website must survive
-     * "delete my data" exactly as a Play purchase does.
+     * "delete my data" exactly as a Play purchase does. Delete Account is the one that unlinks the
+     * buyer; it clears the identity itself first and leaves the id it erased, which is kept here
+     * too so the install's replayed conversion data cannot link it again.
      */
     override fun clearAll() {
         val id = prefs.getString(Keys.STABLE_USER_ID, null)
         val webUser = prefs.getString(Keys.WEB_FUNNEL_USER_ID, null)
         val webEmail = prefs.getString(Keys.WEB_FUNNEL_EMAIL, null)
+        val webDeleted = prefs.getString(Keys.WEB_FUNNEL_DELETED_USER_ID, null)
         prefs.edit {
             clear()
             if (id != null) putString(Keys.STABLE_USER_ID, id)
             if (webUser != null) putString(Keys.WEB_FUNNEL_USER_ID, webUser)
             if (webEmail != null) putString(Keys.WEB_FUNNEL_EMAIL, webEmail)
+            if (webDeleted != null) putString(Keys.WEB_FUNNEL_DELETED_USER_ID, webDeleted)
         }
     }
 
@@ -138,6 +152,7 @@ class PreferencesRepositoryImpl(
         const val STABLE_USER_ID = "stable_user_id"
         const val WEB_FUNNEL_USER_ID = "web_funnel_user_id"
         const val WEB_FUNNEL_EMAIL = "web_funnel_email"
+        const val WEB_FUNNEL_DELETED_USER_ID = "web_funnel_deleted_user_id"
         const val BUGGY_ANDROID_ID = "9774d56d682e549c"   // shared by many old devices
         const val CL_DAY1 = "clarity_day1_line"
         const val SAVED_COURSES = "saved_courses"

@@ -45,6 +45,7 @@ class PaywallGateTest {
         override fun noLink() = Unit
         override suspend fun awaitFirstLink() = Unit
         override suspend fun cancellationUrl(base: String?, attributeOverride: String?): String? = null
+        override suspend fun unlink() = Unit
     }
 
     private fun gate(subscribed: Boolean, available: Set<Placement>, free: Boolean = false, webUser: Boolean = false) =

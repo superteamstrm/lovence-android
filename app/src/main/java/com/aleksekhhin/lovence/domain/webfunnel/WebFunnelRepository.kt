@@ -61,7 +61,25 @@ interface WebFunnelRepository {
      * profile, falling back to the deeplink's own `user_id`.
      */
     suspend fun cancellationUrl(base: String?, attributeOverride: String?): String?
+
+    /**
+     * Delete Account: forgets the web2app identity and drops the flag. The app has no
+     * registration, so this link is the only account there is to delete. The erased id is
+     * remembered, because AppsFlyer replays the install's conversion data on every launch and
+     * would otherwise link the same buyer straight back; a link they tap again still does.
+     * Nothing is cancelled on the website — the plan itself lives there.
+     */
+    suspend fun unlink()
+
+    companion object {
+        /** [link] source of the install's conversion data — the only one a deletion is held against. */
+        const val SOURCE_CONVERSION = "conversion"
+    }
 }
+
+/** Whether this payload is only the install's data repeating an identity the user deleted. */
+internal fun isReplayOfDeleted(source: String, userId: String, deletedUserId: String?): Boolean =
+    source == WebFunnelRepository.SOURCE_CONVERSION && userId == deletedUserId
 
 class WebFunnelRepositoryImpl(
     private val prefs: PreferencesRepository,
@@ -133,7 +151,24 @@ class WebFunnelRepositoryImpl(
         return trimmed + separator + FPID_QUERY + "=" + java.net.URLEncoder.encode(fpid, "UTF-8")
     }
 
+    override suspend fun unlink() = mutex.withLock {
+        val erased = prefs.webFunnelUserId() ?: return@withLock
+        prefs.setDeletedWebFunnelUserId(erased)
+        prefs.clearWebFunnelIdentity()
+        _isWebUser.value = false
+        identified = null
+        // The erased identity was the analytics user id: whatever comes next is the device again.
+        analytics.setUserId(prefs.getOrCreateStableUserId(null))
+        web2app("unlink: userId=$erased erased -> isWebUser=false")
+    }
+
     private suspend fun runLink(payload: WebFunnelPayload, source: String) = mutex.withLock {
+        if (isReplayOfDeleted(source, payload.userId, prefs.deletedWebFunnelUserId())) {
+            web2app("ignored(source=$source): userId=${payload.userId} was deleted with the account")
+            firstLink.complete(Unit)
+            return@withLock
+        }
+        prefs.setDeletedWebFunnelUserId(null)
         val isNewIdentity = prefs.webFunnelUserId() != payload.userId ||
             (payload.email != null && prefs.webFunnelEmail() != payload.email)
         prefs.setWebFunnelIdentity(userId = payload.userId, email = payload.email ?: prefs.webFunnelEmail())

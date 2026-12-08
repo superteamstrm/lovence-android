@@ -47,7 +47,7 @@ class AppsFlyerInit(private val adapty: AdaptyClient, private val webFunnel: Web
                 val info = conversionInfo.orEmpty()
                 val isClick = WebFunnelPayload.isWebFunnelClick(info)
                 web2app("appsflyer conversion: isWebFunnelClick=$isClick data=$info")
-                if (isClick) webFunnel.link(info, source = SOURCE_CONVERSION)
+                if (isClick) webFunnel.link(info, source = WebFunnelRepository.SOURCE_CONVERSION)
                 else webFunnel.noLink()
             }
 
@@ -99,7 +99,6 @@ class AppsFlyerInit(private val adapty: AdaptyClient, private val webFunnel: Web
 
     private companion object {
         const val KEY_DEEP_LINK_VALUE = "deep_link_value"
-        const val SOURCE_CONVERSION = "conversion"
         const val SOURCE_DEEPLINK = "deeplink"
     }
 }
