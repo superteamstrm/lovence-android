@@ -96,4 +96,18 @@ class WebFunnelPayloadTest {
         assertFalse(WebFunnelPayload.isWebFunnelClick(mapOf("pid" to "facebook", "deep_link_value" to "x")))
         assertFalse(WebFunnelPayload.isWebFunnelClick(emptyMap()))
     }
+
+    @Test fun `attribution loses the identity keys and nothing else`() {
+        val data = mapOf<String, Any>(
+            "media_source" to "fnlfx", "campaign_id" to "c-7",
+            "deep_link_value" to """{"user_id":"ff-1","email":"a@b.co"}""",
+            "ffkey" to "ff-1", "user_id" to "ff-1", "email" to "a@b.co",
+        )
+        assertEquals(mapOf<String, Any>("media_source" to "fnlfx", "campaign_id" to "c-7"), WebFunnelPayload.withoutIdentity(data))
+    }
+
+    @Test fun `organic data passes through whole`() {
+        val data = mapOf<String, Any>("af_status" to "Organic", "is_first_launch" to true)
+        assertEquals(data, WebFunnelPayload.withoutIdentity(data))
+    }
 }

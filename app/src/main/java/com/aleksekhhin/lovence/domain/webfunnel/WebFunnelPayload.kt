@@ -60,6 +60,13 @@ data class WebFunnelPayload(val userId: String, val email: String?) {
                 keys.firstNotNullOfOrNull { key -> clean(asString(parameters[key])) }?.let { property to it }
             }.toMap()
 
+        /**
+         * The same data without the parameters that say who the buyer is — what attribution
+         * (Skarb, Adapty) gets. A web2app OneLink carries the buyer's email and ids; attribution
+         * needs none of them. Same four keys AI Baby Android strips.
+         */
+        fun <V> withoutIdentity(data: Map<String, V>): Map<String, V> = data.filterKeys { it !in IDENTITY_KEYS }
+
         private fun of(userId: String?, email: String?): WebFunnelPayload? {
             val id = validUserId(userId) ?: return null
             return WebFunnelPayload(id, validEmail(email))
@@ -104,6 +111,8 @@ data class WebFunnelPayload(val userId: String, val email: String?) {
         private const val KEY_DEEP_LINK_VALUE = "deep_link_value"
         private const val KEY_USER_ID = "user_id"
         private const val KEY_EMAIL = "email"
+
+        private val IDENTITY_KEYS = setOf(KEY_DEEP_LINK_VALUE, KEY_FFKEY, KEY_USER_ID, KEY_EMAIL)
 
         /** Flat parameter carrying the FunnelFox user id. */
         private const val KEY_FFKEY = "ffkey"

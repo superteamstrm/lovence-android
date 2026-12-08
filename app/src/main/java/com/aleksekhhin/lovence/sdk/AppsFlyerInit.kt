@@ -36,8 +36,10 @@ class AppsFlyerInit(private val adapty: AdaptyClient, private val webFunnel: Web
             override fun onConversionDataSuccess(conversionInfo: MutableMap<String, Any>?) {
                 af.getAppsFlyerUID(app)?.let(adapty::setAppsFlyerId)
                 conversionInfo?.let { info ->
-                    SkarbSDK.sendSource(broker = SKBroker.Appsflyer, features = info, brokerUserID = af.getAppsFlyerUID(app))
-                    adapty.updateAppsFlyerAttribution(info)
+                    // Attribution only: the buyer's email and ids stay out of Skarb and Adapty.
+                    val attribution = WebFunnelPayload.withoutIdentity(info)
+                    SkarbSDK.sendSource(broker = SKBroker.Appsflyer, features = attribution, brokerUserID = af.getAppsFlyerUID(app))
+                    adapty.updateAppsFlyerAttribution(attribution)
                     (info["media_source"] as? String)?.let(adapty::setMediaSource)
                 }
                 // The deferred route. Conversion data is re-delivered on every launch, so this is
