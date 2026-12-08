@@ -15,6 +15,9 @@ class WebFunnelUnlinkTest {
     @Test fun `install data does not bring a deleted buyer back`() =
         assertTrue(isReplayOfDeleted(WebFunnelRepository.SOURCE_CONVERSION, "ff-1", deletedUserId = "ff-1"))
 
+    @Test fun `nor does a copy of them left in Block Store`() =
+        assertTrue(isReplayOfDeleted(WebFunnelRepository.SOURCE_RESTORED, "ff-1", deletedUserId = "ff-1"))
+
     @Test fun `a fresh tap on the link does`() {
         assertFalse(isReplayOfDeleted("deeplink", "ff-1", deletedUserId = "ff-1"))
         assertFalse(isReplayOfDeleted("uri", "ff-1", deletedUserId = "ff-1"))

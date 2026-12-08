@@ -24,6 +24,7 @@ appsflyer = "7.0.1"
 installreferrer = "2.2"
 skarb = "2.2.10"
 amplitude = "1.21.3"
+blockstore = "16.4.0"
 
 [libraries]
 compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
@@ -61,6 +62,7 @@ firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashly
 firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
 appsflyer = { group = "com.appsflyer", name = "af-android-sdk", version.ref = "appsflyer" }
 amplitude = { group = "com.amplitude", name = "analytics-android", version.ref = "amplitude" }
+play-services-auth-blockstore = { group = "com.google.android.gms", name = "play-services-auth-blockstore", version.ref = "blockstore" }
 installreferrer = { group = "com.android.installreferrer", name = "installreferrer", version.ref = "installreferrer" }
 skarb = { group = "com.bitlica.skarbsdk", name = "skarb", version.ref = "skarb" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }

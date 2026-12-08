@@ -74,18 +74,26 @@ interface WebFunnelRepository {
     companion object {
         /** [link] source of the install's conversion data — the only one a deletion is held against. */
         const val SOURCE_CONVERSION = "conversion"
+
+        /** [link] source of an identity read back from [WebFunnelVault] after a reinstall. */
+        const val SOURCE_RESTORED = "restored"
     }
 }
 
-/** Whether this payload is only the install's data repeating an identity the user deleted. */
+/**
+ * Whether this payload is only a stored copy repeating an identity the user deleted — the
+ * install's conversion data, or a Block Store entry whose deletion did not go through. Anything
+ * the person did themselves (a tap on the link) is not a replay.
+ */
 internal fun isReplayOfDeleted(source: String, userId: String, deletedUserId: String?): Boolean =
-    source == WebFunnelRepository.SOURCE_CONVERSION && userId == deletedUserId
+    userId == deletedUserId && (source == WebFunnelRepository.SOURCE_CONVERSION || source == WebFunnelRepository.SOURCE_RESTORED)
 
 class WebFunnelRepositoryImpl(
     private val prefs: PreferencesRepository,
     private val adapty: AdaptyClient,
     private val analytics: AnalyticsRepository,
     private val scope: CoroutineScope,
+    private val vault: WebFunnelVault,
 ) : WebFunnelRepository {
     private val _isWebUser = MutableStateFlow(false)
     override val isWebUser = _isWebUser.asStateFlow()
@@ -96,6 +104,9 @@ class WebFunnelRepositoryImpl(
 
     /** One link at a time: the two callbacks must not interleave a write with an identify. */
     private val mutex = Mutex()
+
+    /** Vault writes are serialised on their own lock so a link and a deletion racing each other leave it on the last word. */
+    private val vaultMutex = Mutex()
 
     /** `Adapty.identify` runs once per launch per identity; a new link resets it. */
     private var identified: String? = null
@@ -111,7 +122,16 @@ class WebFunnelRepositoryImpl(
     override fun start() {
         val stored = prefs.webFunnelUserId()
         web2app("start: storedUserId=$stored")
-        if (stored == null) return
+        if (stored == null) {
+            // A fresh install with no link yet: a previous install may have left the buyer's
+            // identity in Block Store. Replayed as an ordinary link; a real one arriving
+            // meanwhile is the newer truth and wins.
+            scope.launch {
+                val restored = vault.readOnceAfterInstall() ?: return@launch
+                if (prefs.webFunnelUserId() == null) runLink(restored, source = WebFunnelRepository.SOURCE_RESTORED)
+            }
+            return
+        }
         _isWebUser.value = true
         // A relaunch: the stored identity is re-attached so `premium_web` is read again.
         // Idempotent, and the profile listener carries the result as usual.
@@ -155,11 +175,26 @@ class WebFunnelRepositoryImpl(
         val erased = prefs.webFunnelUserId() ?: return@withLock
         prefs.setDeletedWebFunnelUserId(erased)
         prefs.clearWebFunnelIdentity()
+        syncVault()
         _isWebUser.value = false
         identified = null
         // The erased identity was the analytics user id: whatever comes next is the device again.
         analytics.setUserId(prefs.getOrCreateStableUserId(null))
         web2app("unlink: userId=$erased erased -> isWebUser=false")
+    }
+
+    /**
+     * Mirrors the preferences into the vault, off the link path — Play services can take seconds
+     * and neither the splash nor the gate waits for it. Each run writes what the preferences say
+     * at that moment, so the order the runs happen in does not matter.
+     */
+    private fun syncVault() {
+        scope.launch {
+            vaultMutex.withLock {
+                val userId = prefs.webFunnelUserId()
+                if (userId != null) vault.save(WebFunnelPayload(userId, prefs.webFunnelEmail())) else vault.clear()
+            }
+        }
     }
 
     private suspend fun runLink(payload: WebFunnelPayload, source: String) = mutex.withLock {
@@ -172,6 +207,7 @@ class WebFunnelRepositoryImpl(
         val isNewIdentity = prefs.webFunnelUserId() != payload.userId ||
             (payload.email != null && prefs.webFunnelEmail() != payload.email)
         prefs.setWebFunnelIdentity(userId = payload.userId, email = payload.email ?: prefs.webFunnelEmail())
+        syncVault()
         _isWebUser.value = true
         web2app("stored: userId=${payload.userId} email=${payload.email} new=$isNewIdentity -> isWebUser=true")
         if (isNewIdentity) {

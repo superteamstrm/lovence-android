@@ -97,6 +97,13 @@ class WebFunnelPayloadTest {
         assertFalse(WebFunnelPayload.isWebFunnelClick(emptyMap()))
     }
 
+    @Test fun `a plus in the email is a plus, not a space`() {
+        // name+tag@ addresses are common; URL-decoding the value as a form field would eat the plus.
+        assertEquals("a+b@c.co", WebFunnelPayload.from(mapOf("ffkey" to "ff-1", "email" to "a+b@c.co"))?.email)
+        assertEquals("a+b@c.co", WebFunnelPayload.from(mapOf("ffkey" to "ff-1", "email" to "a%2Bb%40c.co"))?.email)
+        assertEquals("a+b@c.co", WebFunnelPayload.fromDeepLinkValue("""{"user_id":"ff-1","email":"a+b@c.co"}""")?.email)
+    }
+
     @Test fun `attribution loses the identity keys and nothing else`() {
         val data = mapOf<String, Any>(
             "media_source" to "fnlfx", "campaign_id" to "c-7",

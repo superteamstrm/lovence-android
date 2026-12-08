@@ -95,6 +95,7 @@ dependencies {
     implementation(libs.firebase.auth)   // anonymous sign-in: the AI proxy wants a Firebase ID token
     implementation(libs.appsflyer)
     implementation(libs.amplitude)
+    implementation(libs.play.services.auth.blockstore)   // web2app: the buyer's link survives a reinstall
     implementation(libs.installreferrer)
     implementation(libs.skarb)   // no protobuf-javalite exclude: no Firestore in this app
 

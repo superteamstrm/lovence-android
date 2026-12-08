@@ -97,8 +97,13 @@ data class WebFunnelPayload(val userId: String, val email: String?) {
         private fun parseObject(raw: String): JsonObject? =
             runCatching { JSON.parseToJsonElement(raw).jsonObject }.getOrNull()
 
+        /**
+         * Percent-escapes only. `URLDecoder` also turns `+` into a space, which is right for a
+         * form field and wrong here: a literal plus is valid in an email (`name+tag@…`), and the
+         * link never encodes a space that way.
+         */
         private fun decodeOrNull(raw: String): String? =
-            runCatching { URLDecoder.decode(raw, "UTF-8") }.getOrNull()
+            runCatching { URLDecoder.decode(raw.replace("+", "%2B"), "UTF-8") }.getOrNull()
 
         /** `user_id` may arrive as a string or a number depending on how the link was built. */
         private fun asString(value: Any?): String? = when (value) {
