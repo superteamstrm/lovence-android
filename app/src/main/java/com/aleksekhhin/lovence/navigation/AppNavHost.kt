@@ -57,7 +57,6 @@ fun AppNavHost(navigationManager: NavigationManager = koinInject(), prefs: Prefe
     ) {
         composable<Route.Splash> { com.aleksekhhin.lovence.modules.splash.SplashScreen() }
         composable<Route.Welcome> { WelcomeScreen() }
-        composable<Route.SignIn> { com.aleksekhhin.lovence.modules.signin.SignInScreen() }
         composable<Route.Onboarding>(enterTransition = fadeEnter, exitTransition = fadeExit, popEnterTransition = fadeEnter, popExitTransition = fadeExit) { com.aleksekhhin.lovence.modules.onboarding.OnboardingScreen() }
         composable<Route.Portrait> { com.aleksekhhin.lovence.modules.portrait.PortraitScreen() }
         composable<Route.LovePalm> { com.aleksekhhin.lovence.modules.palm.LovePalmScreen() }

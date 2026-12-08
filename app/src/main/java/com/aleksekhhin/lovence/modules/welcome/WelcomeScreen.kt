@@ -31,16 +31,14 @@ import com.aleksekhhin.lovence.ui.components.DockSpacer
 import com.aleksekhhin.lovence.ui.theme.AppSpacing
 import com.aleksekhhin.lovence.ui.theme.LovenceTheme
 import com.aleksekhhin.lovence.ui.theme.sdp
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.koin.androidx.compose.koinViewModel
 
 @Composable
-fun WelcomeScreen(viewModel: WelcomeViewModel = koinViewModel()) =
-    WelcomeContent(viewModel::onStart, viewModel::onHaveAccount, viewModel.webSubscription.collectAsStateWithLifecycle().value)
+fun WelcomeScreen(viewModel: WelcomeViewModel = koinViewModel()) = WelcomeContent(viewModel::onStart)
 
 /** Figma 00b: the 393×704 art shifted up 119 px and clipped to the top 586; header at y≈457. */
 @Composable
-private fun WelcomeContent(onStart: () -> Unit, onHaveAccount: () -> Unit, webSubscription: Boolean) {
+private fun WelcomeContent(onStart: () -> Unit) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
     Box(Modifier.fillMaxSize().background(c.bg)) {
@@ -61,9 +59,6 @@ private fun WelcomeContent(onStart: () -> Unit, onHaveAccount: () -> Unit, webSu
         }
         BottomDock {
             AppButton(stringResource(R.string.welcome_start), onStart)
-            // Sign-in only claims a plan bought on the website. While there are no web plans the
-            // row would promise something that does not exist, so the config hides it entirely.
-            if (webSubscription) AppButton(stringResource(R.string.welcome_have_account), onHaveAccount, variant = ButtonVariant.Quiet)
         }
     }
 }

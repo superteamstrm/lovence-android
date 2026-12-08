@@ -105,9 +105,9 @@ class PaywallGateTest {
         assertEquals(true, parseGeneralConfig("""{"ff_config":{"web_show_support":"maybe"}}""").ff.showSupport)
     }
 
-    @Test fun `both flags read as false unless the config says so explicitly`() {
+    @Test fun `free access reads as false unless the config says so explicitly, and an unused settings block is ignored`() {
         val live = parseGeneralConfig("""{"review":{"free_access":true},"settings":{"web_subscription":true}}""")
-        assertEquals(GeneralConfig(freeAccess = true, webSubscription = true), live)
+        assertEquals(GeneralConfig(freeAccess = true), live)
         // what is actually in the dashboard today, for both audiences
         assertEquals(GeneralConfig(), parseGeneralConfig("""{"review":{"free_access":false},"settings":{"web_subscription":false}}"""))
         // a boolean typed into a string field still counts

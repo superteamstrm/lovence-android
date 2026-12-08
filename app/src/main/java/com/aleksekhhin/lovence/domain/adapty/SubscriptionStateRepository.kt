@@ -20,15 +20,12 @@ data class SubscriptionState(val isSubscribed: Boolean = false, val isKnown: Boo
  * `general.config` — a placement that is never rendered, read only for this. Adapty serves a
  * different remote config per audience, which is how a Play reviewer is recognised.
  *
- * Both default to false, and that is the safe direction for both: a malformed config or a dead
- * network must not hand the app out for free, nor advertise a web subscription that does not
- * exist yet.
+ * `free_access` defaults to false, the safe direction: a malformed config or a dead network must
+ * not hand the app out for free.
  */
 data class GeneralConfig(
     /** The review audience's pass: no paywall anywhere, no matter what Adapty says about the profile. */
     val freeAccess: Boolean = false,
-    /** Whether web plans exist at all. While false the app shows no sign-in and no mention of them. */
-    val webSubscription: Boolean = false,
     /** web2app (`ff_config`) — everything a FunnelFox buyer's Settings rows need. */
     val ff: FfConfig = FfConfig(),
 )
@@ -37,7 +34,7 @@ data class GeneralConfig(
  * `ff_config` from the same remote config, keys matching iOS `GeneralConfig.FFConfig` so the two
  * dashboards stay one shape. Only a web user ever reads any of it.
  *
- * The two `show*` flags default to **true**, unlike `free_access` and `web_subscription` above.
+ * The two `show*` flags default to **true**, unlike `free_access` above.
  * They are not the barrier: a blank [cancelLink] or [supportEmail] already hides its own row, so
  * the safe-off direction is covered by the value itself, and the flag is only there to hide a row
  * whose value *is* configured. Defaulting it false would hide a working row every time the config
@@ -97,7 +94,6 @@ internal fun parseGeneralConfig(json: String): GeneralConfig = runCatching {
     val ff = root["ff_config"] as? JsonObject
     GeneralConfig(
         freeAccess = root.flag("review", "free_access"),
-        webSubscription = root.flag("settings", "web_subscription"),
         ff = FfConfig(
             cancelLink = ff.text("ff_cancel_link"),
             supportEmail = ff.text("ff_web_support"),

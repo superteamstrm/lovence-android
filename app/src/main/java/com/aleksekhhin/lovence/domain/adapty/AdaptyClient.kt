@@ -41,7 +41,7 @@ interface AdaptyClient {
     suspend fun getFlow(placement: Placement, revalidate: Boolean = false): Result<AdaptyFlow>
     suspend fun getFlowConfiguration(flow: AdaptyFlow): Result<AdaptyUI.FlowConfiguration>
     suspend fun getProfile(): Result<AdaptyProfile>
-    /** Binds the Adapty profile to a real identity (email sign-in); the web plan, if any, follows it. */
+    /** Binds the Adapty profile to the web2app identity (the FunnelFox link's `user_id`); the web plan, if this account ever holds it, follows. */
     suspend fun identify(userId: String): Result<Unit>
     /**
      * The FunnelFox profile id the cancellation funnel recognises the buyer by, read from the

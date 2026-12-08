@@ -16,7 +16,6 @@ import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.IosShare
 import androidx.compose.material.icons.outlined.MailOutline
-import androidx.compose.material.icons.automirrored.outlined.Login
 import androidx.compose.material.icons.outlined.ThumbUpOffAlt
 import androidx.compose.material.icons.outlined.VerifiedUser
 import androidx.compose.material3.Text
@@ -48,15 +47,12 @@ import com.aleksekhhin.lovence.ui.theme.AppSpacing
 import com.aleksekhhin.lovence.ui.theme.LovenceTheme
 import kotlinx.coroutines.launch
 import org.koin.compose.koinInject
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.aleksekhhin.lovence.domain.adapty.SubscriptionStateRepository
-import com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository
 
 /**
  * Settings — the iOS screen (`RDSettingsView`) brought over: Support, Legal, then Account with the
- * destructive row in its own card. Sign In sits where iOS keeps it, behind the same
- * `settings.web_subscription` switch as the Welcome entry, so one flag in the dashboard opens or
- * closes both doors at once. Manage Subscription lives on Profile here rather than in Settings.
+ * destructive row in its own card. There is no Sign In row, unlike iOS: a web purchase lands in
+ * the iOS Adapty account, so on Android an email has nothing to be checked against — the buyer is
+ * recognised by the FunnelFox link alone. Manage Subscription lives on Profile here.
  * Delete Account is never gated — on iOS that is Apple 5.1.1(v); Google Play's data-deletion
  * policy asks the same of us.
  */
@@ -64,8 +60,6 @@ import com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository
 fun SettingsScreen(
     nav: NavigationManager = koinInject(),
     actions: DataActions = koinInject(),
-    subscription: SubscriptionStateRepository = koinInject(),
-    webFunnel: WebFunnelRepository = koinInject(),
 ) {
     val c = LovenceTheme.colors
     val t = LovenceTheme.type
@@ -74,9 +68,6 @@ fun SettingsScreen(
     var confirmDelete by rememberSaveable { mutableStateOf(false) }
     // The Welcome lede doubles as the share blurb — same sentence, already in all 62 locales.
     val shareText = stringResource(R.string.welcome_lede)
-    val cfg by subscription.config.collectAsStateWithLifecycle()
-    val isWebUser by webFunnel.isWebUser.collectAsStateWithLifecycle()
-    val showSignIn = cfg.webSubscription && !isWebUser
 
     Column(Modifier.fillMaxSize().background(c.bg).statusBarsPadding()) {
         NavBar(stringResource(R.string.settings_title), NavLeading.Back, nav::goBack)
@@ -106,14 +97,7 @@ fun SettingsScreen(
             Column {
                 SectionHeader(stringResource(R.string.settings_account))
                 SurfaceCard(padding = false) {
-                    // Mutually exclusive with Manage Subscription on Profile, as on iOS: either we
-                    // do not know this buyer's web identity and offer the way in, or we do and
-                    // offer the portal. Hidden entirely while `web_subscription` is off, because
-                    // then there is no web plan to claim.
-                    if (showSignIn) {
-                        SettingsRow(stringResource(R.string.settings_sign_in), Icons.AutoMirrored.Outlined.Login, { nav.navigate(Route.SignIn) }, subtitle = stringResource(R.string.settings_sign_in_sub), first = true)
-                    }
-                    SettingsRow(stringResource(R.string.settings_delete), Icons.Outlined.DeleteOutline, { confirmDelete = true }, subtitle = stringResource(R.string.settings_delete_sub), chevron = false, danger = true, first = !showSignIn)
+                    SettingsRow(stringResource(R.string.settings_delete), Icons.Outlined.DeleteOutline, { confirmDelete = true }, subtitle = stringResource(R.string.settings_delete_sub), chevron = false, danger = true, first = true)
                 }
             }
 

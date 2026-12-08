@@ -37,7 +37,6 @@ val domainModule = module {
     single { GeminiCoachService(get()) } bind CoachService::class
     single { com.aleksekhhin.lovence.domain.palm.PalmServiceImpl(get(), get()) } bind com.aleksekhhin.lovence.domain.palm.PalmService::class
     single { com.aleksekhhin.lovence.domain.findwords.FindWordsServiceImpl(get(), get()) } bind com.aleksekhhin.lovence.domain.findwords.FindWordsService::class
-    single { com.aleksekhhin.lovence.domain.auth.MailCodeServiceImpl() } bind com.aleksekhhin.lovence.domain.auth.MailCodeService::class
     single { com.aleksekhhin.lovence.domain.findwords.FindWordsRepositoryImpl(get()) } bind com.aleksekhhin.lovence.domain.findwords.FindWordsRepository::class
     single { NoContactRepositoryImpl(get(), get(), get()) } bind NoContactRepository::class
     single { JournalRepositoryImpl(get()) } bind JournalRepository::class

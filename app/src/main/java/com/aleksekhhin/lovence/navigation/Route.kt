@@ -6,7 +6,6 @@ sealed interface Route {
     /** 00a Splash: the launch screen that waits for whatever the first real screen needs. */
     @Serializable data object Splash : Route
     @Serializable data object Welcome : Route
-    @Serializable data object SignIn : Route
     @Serializable data object Shell : Route
     /** An Adapty Flow Builder flow; `placement` is a [com.aleksekhhin.lovence.domain.adapty.Placement] name. */
     @Serializable data class Flow(val placement: String, val afterOnboarding: Boolean = false) : Route

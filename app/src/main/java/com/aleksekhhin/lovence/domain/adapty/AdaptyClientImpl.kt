@@ -56,7 +56,7 @@ class AdaptyClientImpl : AdaptyClient {
 
 /** Access level ids as configured in the Adapty dashboard. */
 internal fun AdaptyProfile.isSubscribed() = accessLevels[ACCESS_PREMIUM]?.isActive == true || hasWebPlan()
-/** A plan bought on the website, claimed by email sign-in (iOS premium_web). */
+/** A plan bought on the website (`premium_web`). The funnel writes it to the iOS Adapty account, so here it is a bonus, never the gate — the link flag is. */
 internal fun AdaptyProfile.hasWebPlan() = accessLevels[ACCESS_PREMIUM_WEB]?.isActive == true
 private const val ACCESS_PREMIUM = "premium"
 private const val ACCESS_PREMIUM_WEB = "premium_web"

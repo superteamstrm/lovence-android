@@ -29,7 +29,6 @@ android {
         buildConfigField("String", "SKARB_CLIENT_ID", "\"${secret("SKARB_CLIENT_ID")}\"")
         buildConfigField("String", "APPSFLYER_DEV_KEY", "\"${secret("APPSFLYER_DEV_KEY")}\"")
         buildConfigField("String", "ADAPTY_PUBLIC_KEY", "\"${secret("ADAPTY_PUBLIC_KEY")}\"")
-        buildConfigField("String", "MAIL_TOKEN", "\"${secret("MAIL_TOKEN")}\"")
         buildConfigField("String", "AMPLITUDE_API_KEY", "\"${secret("AMPLITUDE_API_KEY")}\"")
     }
 
