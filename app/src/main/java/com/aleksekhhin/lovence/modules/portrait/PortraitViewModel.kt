@@ -107,7 +107,9 @@ class PortraitViewModel(
         if (step.value !is PortraitStep.Gender) return
         stopWaitingForPurchase()
         waitingForPurchase = viewModelScope.launch {
-            when (val admission = gate.admit(Placement.Portrait)) {
+            // The main paywall, not a placement of its own (Anna, 2026-12-08): iOS has a separate
+            // `portrait` one, but here there is nothing it would show differently.
+            when (val admission = gate.admit(Placement.Main)) {
                 Admission.Open -> write(picked)
                 // No paywall could be loaded and nothing is paid for: stay on this step (iOS `requiresSubscription`).
                 Admission.Closed -> Unit

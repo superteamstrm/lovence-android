@@ -13,9 +13,6 @@ enum class Placement(val id: String) {
     LovePalm("love_palm"),
     FlirtOne("flirtone"),
 
-    /** The Future Love sketch: one paid image request per drawing (iOS `portrait`). */
-    Portrait("portrait"),
-
     /**
      * Config only — never rendered. Its remote config is served per Adapty audience, which is how
      * a Play reviewer is recognised: the review audience gets `review.free_access`, everyone else
@@ -31,7 +28,7 @@ enum class Placement(val id: String) {
      * (iOS `PlacementID.fallback`). If the fallback is missing too, the gate stays closed
      * ([Admission.Closed]): these are paid requests, and iOS refuses them the same way.
      */
-    val fallback: Placement? get() = when (this) { LovePalm, FlirtOne, Portrait -> Main; Onboarding, Main, GeneralConfig -> null }
+    val fallback: Placement? get() = when (this) { LovePalm, FlirtOne -> Main; Onboarding, Main, GeneralConfig -> null }
 }
 
 /** Coroutine face of the Adapty SDK; the only place (with AdaptyInit and FlowScreen) that imports com.adapty. */
