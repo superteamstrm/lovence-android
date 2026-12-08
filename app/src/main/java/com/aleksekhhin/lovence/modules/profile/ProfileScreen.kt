@@ -162,7 +162,7 @@ fun ProfileScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.l
                 // licensed for Apple platforms only, so they must not ship in the APK.
                 // Hidden for the review audience: the row is a door to the paywall, and `free_access`
                 // means no paywall is shown anywhere. A subscriber still sees it, to read "active".
-                if (entitled || !cfg.freeAccess) SettingsRow(stringResource(R.string.profile_plus), Icons.Outlined.AutoAwesome, { if (!entitled) nav.navigate(Route.Flow(com.aleksekhhin.lovence.domain.adapty.Placement.Main.name)) }, subtitle = stringResource(if (isWebUser) R.string.profile_plus_active_web else if (entitled) R.string.profile_plus_active else R.string.profile_plus_inactive), first = true)
+                if (entitled || !cfg.freeAccess) SettingsRow(stringResource(R.string.profile_plus), Icons.Outlined.AutoAwesome, { if (!entitled) nav.navigate(Route.Flow(com.aleksekhhin.lovence.domain.adapty.Placement.Main.name)) }, subtitle = stringResource(if (entitled) R.string.profile_plus_active else R.string.profile_plus_inactive), first = true)
                 // web2app only: the plan was bought on the website, so Google Play has nothing to
                 // cancel — the FunnelFox cancellation funnel does, and it recognises the buyer by
                 // the `fpid` this URL carries.
