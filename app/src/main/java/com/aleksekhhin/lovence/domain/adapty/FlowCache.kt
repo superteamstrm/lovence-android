@@ -27,8 +27,16 @@ class FlowCacheImpl(private val client: AdaptyClient, private val scope: Corouti
     override fun prefetch() { load(Placement.Onboarding); load(Placement.Main) }
 
     override suspend fun flow(placement: Placement): AdaptyFlow? {
-        val got = load(placement).await()
-        if (got == null) synchronized(pending) { pending.remove(placement) }
+        val first = load(placement)
+        // An answer that was already in is yesterday's news if it is a failure: the prefetch at
+        // boot may have run without network. Ask once more now, when someone actually needs it —
+        // otherwise the gate stays closed until the app is restarted.
+        val stale = first.isCompleted
+        var got = first.await()
+        if (got == null) {
+            synchronized(pending) { pending.remove(placement) }
+            if (stale) { got = load(placement).await(); if (got == null) synchronized(pending) { pending.remove(placement) } }
+        }
         return got
     }
 

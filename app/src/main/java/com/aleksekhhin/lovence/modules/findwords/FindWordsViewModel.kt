@@ -72,11 +72,15 @@ class FindWordsViewModel(
         if (mode.value == null || screenshots.value.isEmpty()) return
         stopWaitingForPurchase()
         waitingForPurchase = viewModelScope.launch {
-            val paywall = gate.paywallFor(Placement.FlirtOne)
-            if (paywall == null) { request(); return@launch }
-            nav.navigate(Route.Flow(paywall.name))
-            subscription.state.first { it.isSubscribed }
-            if (step.value == WordsStep.Input) request()
+            when (val admission = gate.admit(Placement.FlirtOne)) {
+                com.aleksekhhin.lovence.domain.adapty.Admission.Open -> request()
+                com.aleksekhhin.lovence.domain.adapty.Admission.Closed -> Unit   // no paywall could be loaded: a paid request is not handed out for free
+                is com.aleksekhhin.lovence.domain.adapty.Admission.Paywall -> {
+                    nav.navigate(Route.Flow(admission.placement.name))
+                    subscription.state.first { it.isSubscribed }
+                    if (step.value == WordsStep.Input) request()
+                }
+            }
         }
     }
 
