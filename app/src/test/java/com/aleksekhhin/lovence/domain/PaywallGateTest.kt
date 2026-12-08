@@ -129,14 +129,12 @@ class PaywallGateTest {
         val g = gate(subscribed = false, available = emptySet())
         assertEquals(Admission.Closed, g.admit(Placement.LovePalm))
         assertEquals(Admission.Closed, g.admit(Placement.FlirtOne))
-        assertEquals(Admission.Closed, g.admit(Placement.Portrait))
+        assertEquals(Admission.Closed, g.admit(Placement.Main))
     }
 
-    @Test fun `the sketch is gated like the other paid requests`() = runTest {
-        assertEquals(Admission.Paywall(Placement.Portrait), gate(subscribed = false, available = setOf(Placement.Portrait, Placement.Main)).admit(Placement.Portrait))
-        // `portrait` is not in the dashboard yet: the main paywall stands in.
-        assertEquals(Admission.Paywall(Placement.Main), gate(subscribed = false, available = setOf(Placement.Main)).admit(Placement.Portrait))
-        assertEquals(Admission.Open, gate(subscribed = true, available = emptySet()).admit(Placement.Portrait))
-        assertEquals(Admission.Open, gate(subscribed = false, available = emptySet(), webUser = true).admit(Placement.Portrait))
+    @Test fun `the main paywall can be asked for directly, as the Future Love sketch does`() = runTest {
+        assertEquals(Admission.Paywall(Placement.Main), gate(subscribed = false, available = setOf(Placement.Main)).admit(Placement.Main))
+        assertEquals(Admission.Open, gate(subscribed = true, available = emptySet()).admit(Placement.Main))
+        assertEquals(Admission.Open, gate(subscribed = false, available = emptySet(), webUser = true).admit(Placement.Main))
     }
 }
