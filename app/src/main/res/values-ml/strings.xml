@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — അവനു എഴുതണം</string>
     <string name="tab_profile">പ്രൊഫൈൽ</string>
+    <string name="splash_tagline">അവനെക്കുറിച്ച് കുറച്ച്. നിന്നെക്കുറിച്ച് കൂടുതൽ.</string>
+    <string name="splash_proof_count">2,76,000+</string>
+    <string name="splash_proof_line">പേർ ഞങ്ങളോടൊപ്പം ഒരു കഠിന രാത്രി കടന്നു</string>
     <string name="welcome_title">Lovence-ലേക്ക് സ്വാഗതം.</string>
     <string name="welcome_lede">പിരിഞ്ഞതിനു ശേഷമുള്ള ആഴ്ചകൾക്കായി ഒരു ശാന്തമായ ഇടം: ഇന്നത്തെ രാത്രി കടന്നുപോകുക, മാതൃക മനസ്സിലാക്കുക, വീണ്ടും നീ ആകുക.</string>
     <string name="welcome_scope">സ്വയം സഹായം, ചികിത്സയല്ല. സ്ഥിരസ്ഥിതിയായി സ്വകാര്യം. SOS-ഉം മനുഷ്യസഹായവും എപ്പോഴും സൗജന്യം.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">ബന്ധമില്ലാത്ത ദിവസം</item>
         <item quantity="other">ബന്ധമില്ലാത്ത ദിവസങ്ങൾ</item>
     </plurals>
-    <string name="sos_kept_saved_link">നിന്റെ അയയ്ക്കാത്ത കത്തുകളിൽ സൂക്ഷിച്ചു (%1$d) ›</string>
+    <string name="sos_kept_saved_link">നിന്റെ അയയ്ക്കാത്ത കത്തുകളിൽ സൂക്ഷിച്ചു (%1$d)</string>
     <string name="sos_kept_done">ഇന്നത്തേക്ക് മതി</string>
     <string name="sos_kept_write_another">ഒന്നുകൂടി എഴുതുക</string>
     <string name="sos_kept_write_instead">പകരം എഴുതിവയ്ക്കുക</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">തെളിഞ്ഞിരിക്കുമ്പോൾ എഴുതിവയ്ക്കുക. ഭാരമുള്ള രാത്രികളിൽ ഇവിടെ കാണാം.</string>
     <string name="sos_reasons_add_label">അവസാനിക്കാനുള്ള കാരണം</string>
     <string name="sos_reasons_add_placeholder">ഞാൻ മറക്കാൻ ആഗ്രഹിക്കാത്തത്…</string>
-    <string name="common_see_more">കൂടുതൽ കാണുക ›</string>
-    <string name="common_see_all">എല്ലാം കാണുക ›</string>
+    <string name="common_see_more">കൂടുതൽ കാണുക</string>
+    <string name="common_see_all">എല്ലാം കാണുക</string>
     <string name="common_change">മാറ്റുക</string>
     <string name="stub_line">ഈ സ്ക്രീൻ പിന്നീട് ഉണ്ടാക്കും.</string>
     <string name="goal_distance">അകലം</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">ഇന്ന് വെറുതെ കടന്നുപോയാൽ മതി.</string>
     <string name="home_stage">ഘട്ടം: %1$s</string>
     <string name="home_programs_active">സജീവ പരിപാടികൾ: %1$d</string>
-    <string name="home_roadmap_link">വഴി ›</string>
+    <string name="home_roadmap_link">വഴി</string>
     <string name="home_mood_question">ഇന്ന് നിന്റെ മനസ്സ് എങ്ങനെയുണ്ട്?</string>
     <string name="home_mood_today">ഇന്ന് നിന്റെ മനസ്സ്</string>
     <string name="home_mood_change">മാറ്റുക</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">ലക്ഷ്യം: %1$s</string>
     <string name="profile_change_goal">ലക്ഷ്യം മാറ്റുക</string>
     <string name="profile_patterns">നിന്റെ മാതൃകകൾ</string>
-    <string name="profile_full_report">പൂർണ്ണ റിപ്പോർട്ട് ›</string>
+    <string name="profile_full_report">പൂർണ്ണ റിപ്പോർട്ട്</string>
     <string name="profile_days_of_30">കഴിഞ്ഞ 30-ൽ ബന്ധമില്ലാത്ത ദിവസങ്ങൾ: %1$d</string>
     <string name="profile_to_next">അടുത്തതുവരെ: %1$d</string>
     <string name="profile_courses">കോഴ്സുകൾ</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s മുതൽ ഇവിടെ</string>
     <string name="roadmap_feel_body">ഇപ്പോൾ വികാരങ്ങളാണ് നയിക്കുന്നത്. അറിയിപ്പുകളും ഓർമ്മകളും നിശ്ശബ്ദതയും യഥാർത്ഥത്തിലുള്ളതിനെക്കാൾ ഉച്ചത്തിൽ കേൾക്കുന്നു. നിന്നിൽ ഒരു തെറ്റുമില്ല — ഇതാണ് ഏറ്റവും കഠിനമായ ഭാഗം, ഇത് കടന്നുപോകും.</string>
     <string name="roadmap_what_helps">ഇപ്പോൾ എന്ത് സഹായിക്കുന്നു</string>
-    <string name="roadmap_tonight_task">ഇന്നത്തെ രാത്രിയിലെ ജോലി · 30 ദിവസത്തെ പദ്ധതി ›</string>
+    <string name="roadmap_tonight_task">ഇന്നത്തെ രാത്രിയിലെ ജോലി · 30 ദിവസത്തെ പദ്ധതി</string>
     <string name="roadmap_the_path">വഴി</string>
     <string name="roadmap_now">ഇപ്പോൾ</string>
     <string name="roadmap_next">അടുത്തത്</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">അടുപ്പത്തിന്റെ കാഴ്ചപ്പാടിൽ</string>
     <string name="roadmap_hypothesis">അനുമാനം</string>
     <string name="roadmap_attachment_body">നിന്റെ ഉത്തരങ്ങൾ ഉത്കണ്ഠയുള്ള തരത്തിലേക്ക് ചായുന്നു: നിശ്ശബ്ദത വരുമ്പോൾ നീ ഉറപ്പ് തേടുന്നു. ഇത് ഒരു ശൈലിയാണ്, തെറ്റല്ല — ഏത് ജോലികൾ ആദ്യം നിർദ്ദേശിക്കണമെന്ന് ഇത് നിർണ്ണയിക്കുന്നു.</string>
-    <string name="roadmap_how_we_read">ഞങ്ങൾ ഇത് എങ്ങനെ വായിക്കുന്നു ›</string>
-    <string name="roadmap_talk_human">ഒരു മനുഷ്യനോട് സംസാരിക്കുക ›</string>
+    <string name="roadmap_how_we_read">ഞങ്ങൾ ഇത് എങ്ങനെ വായിക്കുന്നു</string>
+    <string name="roadmap_talk_human">ഒരു മനുഷ്യനോട് സംസാരിക്കുക</string>
     <string name="milestones_h1">ആകെത്തുകയിൽനിന്ന് എണ്ണുന്നു.</string>
     <plurals name="milestones_lede">
         <item quantity="one">ഇതുവരെ ബന്ധപ്പെടാതെ %1$d ദിവസം. ഒരു വീഴ്ച എണ്ണം ഒരു ദിവസത്തേക്ക് നിർത്തും — അത് നിങ്ങളെ ഒരിക്കലും പൂജ്യത്തിലേക്ക് തിരിച്ചയയ്ക്കില്ല.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · സൗജന്യം, 24/7</string>
     <string name="md_coach">പരിശീലകൻ</string>
     <string name="md_coach_body">പരിശീലകന്റെ ഓർമ്മ മുകളിൽ പറഞ്ഞവയിൽനിന്ന് മാത്രമാണ്. ഒന്നും വിൽക്കുന്നില്ല. ഉത്തരങ്ങൾ ഞങ്ങളുടെ AI ദാതാക്കൾ എഴുതുന്നു, അവർ നിന്റെ വാക്കുകൾ അവരുടെ മോഡലുകൾ പഠിപ്പിക്കാൻ ഉപയോഗിക്കുന്നില്ല.</string>
-    <string name="md_how_ai_works">AI എങ്ങനെ പ്രവർത്തിക്കുന്നു ›</string>
+    <string name="md_how_ai_works">AI എങ്ങനെ പ്രവർത്തിക്കുന്നു</string>
     <string name="md_actions">പ്രവർത്തനങ്ങൾ</string>
     <string name="md_export">എല്ലാം കയറ്റുമതി ചെയ്യുക</string>
     <string name="md_export_sub">വായിക്കാവുന്ന ഒരു ഫയൽ, കുറച്ച് മിനിറ്റിനുള്ളിൽ നിന്റെ ഇമെയിലിലേക്ക്</string>
     <string name="md_delete_all">എന്റെ എല്ലാ ഡാറ്റയും ഇല്ലാതാക്കുക</string>
     <string name="md_delete_all_sub">അക്കൗണ്ടും. രണ്ടുതവണ ചോദിക്കും. തിരികെ കൊണ്ടുവരാനാകില്ല.</string>
     <string name="md_privacy">സ്വകാര്യതാ നയം · %1$s-ന് പുതുക്കി</string>
-    <string name="md_read">വായിക്കുക ›</string>
+    <string name="md_read">വായിക്കുക</string>
     <string name="safety_quick_exit">വേഗം പുറത്തുകടക്കുക</string>
     <string name="safety_h1">ഇന്ന് രാത്രി ഇത് ഒറ്റയ്ക്ക് ചുമക്കേണ്ടതില്ല.</string>
     <string name="safety_lede">Lovence സ്വയം സഹായമാണ്, ചികിത്സയല്ല. ഈ ആളുകൾ യഥാർത്ഥമാണ്, സൗജന്യമാണ്, ഉണർന്നിരിക്കുന്നു.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">രാജ്യം തിരഞ്ഞെടുക്കുക</string>
     <string name="safety_other_country">മറ്റെവിടെയെങ്കിലും</string>
     <string name="safety_friend_draft">ഹായ് — ഇന്നത്തെ രാത്രി ബുദ്ധിമുട്ടാണ്. പറ്റുമ്പോൾ വിളിക്കാമോ അല്ലെങ്കിൽ മെസേജ് ചെയ്യാമോ?</string>
-    <string name="safety_change_country">ഇവിടെയല്ലേ? രാജ്യം മാറ്റുക ›</string>
+    <string name="safety_change_country">ഇവിടെയല്ലേ? രാജ്യം മാറ്റുക</string>
     <string name="safety_someone">നിന്നെ അറിയുന്ന ആരെങ്കിലും</string>
     <string name="safety_text_friend">കൂട്ടുകാരിക്ക് എഴുതുക</string>
     <string name="safety_text_friend_sub">ഞങ്ങൾ ഒരു സത്യസന്ധമായ വരി തയ്യാറാക്കാം — അയയ്ക്കണോ വേണ്ടയോ നിന്റെ ഇഷ്ടം</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">ഈ ആഴ്ച</string>
     <string name="journal_n_entries">കുറിപ്പുകൾ: %1$d</string>
     <string name="journal_entries">കുറിപ്പുകൾ</string>
-    <string name="journal_all_n">എല്ലാം %1$d ›</string>
+    <string name="journal_all_n">എല്ലാം %1$d</string>
     <string name="journal_thought_label">ചിന്ത:</string>
     <string name="journal_reframe_label">പുനർവിചിന്തനം:</string>
     <string name="journal_empty_h">ഇവിടെ ഇതുവരെ ഒന്നുമില്ല — അതുതന്നെയാണ് കാര്യം.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%2$d ദിവസത്തിൽ %1$d</string>
     <string name="pt_mood_empty">ഈ കാലയളവിൽ ഇതുവരെ കുറിപ്പുകളില്ല.</string>
     <string name="pt_thoughts_back">തിരിച്ചുവന്ന ചിന്തകൾ</string>
-    <string name="pt_journal_link">ഡയറി ›</string>
+    <string name="pt_journal_link">ഡയറി</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">ഓരോ തവണയും ലഘൂകരിച്ചു</string>
     <string name="pt_space_kept">കാത്തുസൂക്ഷിച്ച ഇടം</string>
-    <string name="pt_nocontact_link">ബന്ധമില്ലാതെ ›</string>
+    <string name="pt_nocontact_link">ബന്ധമില്ലാതെ</string>
     <string name="pt_contact_free">ബന്ധമില്ലാതെ</string>
     <string name="pt_urges_held">തടഞ്ഞ പ്രേരണകൾ</string>
     <string name="pt_letters_kept">സൂക്ഷിച്ച, അയയ്ക്കാത്ത കത്തുകൾ</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">പ്രിയ 1-ാം ദിവസത്തെ ഞാനേ,</string>
     <string name="cd_start_anywhere">എവിടെനിന്നും തുടങ്ങുക.</string>
     <string name="cd_next_choose">അടുത്തതായി നീ തിരഞ്ഞെടുക്കും: ഒരു ശാന്തമായ സന്ദേശം, കൂടുതൽ ഇടം, അല്ലെങ്കിൽ അവസാനം — പദ്ധതിയുടെ കുറിപ്പുകളോടൊപ്പം.</string>
-    <string name="explore_open_clarity">വ്യക്തതാ പദ്ധതി തുറക്കുക (മാതൃക) ›</string>
+    <string name="explore_open_clarity">വ്യക്തതാ പദ്ധതി തുറക്കുക (മാതൃക)</string>
     <string name="nocontact_start_h1">പിന്തുണയോടെ നിന്റെ ഇടം എടുക്കുക.</string>
     <string name="nocontact_start_lede">നിന്റെ ഇടം കാത്തുസൂക്ഷിച്ച ദിവസങ്ങൾ ഞങ്ങൾ എണ്ണുന്നു — കൂട്ടിച്ചേർത്ത്. ഇടർച്ച രേഖപ്പെടുത്തും, ശിക്ഷിക്കില്ല.</string>
     <string name="nocontact_start_counter_sub">നിന്റെ ആദ്യ ബന്ധമില്ലാത്ത ദിവസം ഇന്ന് രാത്രി തുടങ്ങുന്നു.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">നിന്നെത്തന്നെ മനസ്സിലാക്കുക</string>
     <string name="cat_level_rebuild">നിന്നെത്തന്നെ വീണ്ടും പണിയുക</string>
     <string name="cat_level_forward">മുന്നോട്ട് പോകുക</string>
+    <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
+    <string name="settings_h1">ആപ്പിന്റെ ശാന്തമായ ഭാഗം.</string>
+    <string name="settings_lede">പിന്തുണ, പങ്കിടൽ, നിയമപരമായ കാര്യങ്ങൾ, നിങ്ങളുടെ അക്കൗണ്ട്.</string>
+    <string name="settings_support">പിന്തുണ</string>
+    <string name="settings_legal">നിയമപരം</string>
+    <string name="settings_account">അക്കൗണ്ട്</string>
+    <string name="settings_feedback">പ്രതികരണം</string>
+    <string name="settings_feedback_sub">ഞങ്ങൾക്ക് എഴുതൂ — അത് ഒരു യഥാർഥ വ്യക്തി വായിക്കുന്നു</string>
+    <string name="settings_rate">ഞങ്ങളെ റേറ്റ് ചെയ്യൂ</string>
+    <string name="settings_rate_sub">ഒരു അവലോകനം മറ്റുള്ളവർക്ക് ഞങ്ങളെ കണ്ടെത്താൻ സഹായിക്കുന്നു</string>
+    <string name="settings_share">പങ്കിടുക</string>
+    <string name="settings_share_sub">ആവശ്യമുള്ള ഒരാൾക്ക് Lovence അയയ്ക്കൂ</string>
+    <string name="settings_privacy">സ്വകാര്യതാ നയം</string>
+    <string name="settings_terms">ഉപയോഗ നിബന്ധനകൾ</string>
+    <string name="settings_delete">അക്കൗണ്ട് ഇല്ലാതാക്കുക</string>
+    <string name="settings_delete_sub">നിങ്ങളുടെ ഡാറ്റയും അക്കൗണ്ടും, എന്നെന്നേക്കുമായി</string>
+    <string name="settings_data_note">ഓരോ ഉപകരണവും എന്ത് സൂക്ഷിക്കുന്നു, കയറ്റുമതിയും മായ്ക്കലും “നിങ്ങൾ → എന്റെ ഡാറ്റ”യിലാണ്.</string>
+    <string name="settings_delete_title">അക്കൗണ്ട് ഇല്ലാതാക്കണോ?</string>
+    <string name="settings_delete_body">ഇത് നിങ്ങളുടെ അക്കൗണ്ടും എല്ലാ ഡാറ്റയും എന്നെന്നേക്കുമായി ഇല്ലാതാക്കും — മൂഡ് കുറിപ്പുകൾ, പ്രോഗ്രാമുകൾ, കോഴ്സുകൾ, പുരോഗതി. ഇത് തിരികെ എടുക്കാനാവില്ല.</string>
+    <string name="settings_delete_cta">ഇല്ലാതാക്കുക</string>
+    <string name="settings_delete_keep">റദ്ദാക്കുക</string>
 </resources>

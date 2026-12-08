@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — သူ့ကို စာပို့ချင်နေတယ်</string>
     <string name="tab_profile">ကိုယ်ရေးအချက်အလက်</string>
+    <string name="splash_tagline">သူ့အကြောင်း နည်းနည်း။ သင့်အကြောင်း ပိုများများ။</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">ဦးက ကျွန်ုပ်တို့နှင့်အတူ ခက်ခဲသောညကို ကျော်ဖြတ်ခဲ့သည်</string>
     <string name="welcome_title">Lovence မှ ကြိုဆိုပါတယ်။</string>
     <string name="welcome_lede">လမ်းခွဲပြီးနောက် ရက်သတ္တပတ်များအတွက် တည်ငြိမ်သော နေရာတစ်ခု — ဒီညကို ကျော်ဖြတ်ပါ၊ ပုံစံတွေကို မြင်ပါ၊ ကိုယ့်ဘဝကို ပြန်ရပါ။</string>
     <string name="welcome_scope">ကိုယ့်ကိုယ်ကိုကူညီခြင်းသာ ဖြစ်ပြီး ကုသမှု မဟုတ်ပါ။ ပုံမှန်အားဖြင့် သီးသန့်။ SOS နှင့် လူသားအကူအညီမှာ အမြဲအခမဲ့။</string>
@@ -87,7 +90,7 @@
     <plurals name="sos_kept_days">
         <item quantity="other">အဆက်အသွယ်မရှိသော ရက်များ</item>
     </plurals>
-    <string name="sos_kept_saved_link">သင့် မပို့ရသေးသောစာများ (%1$d) ထဲ သိမ်းပြီး ›</string>
+    <string name="sos_kept_saved_link">သင့် မပို့ရသေးသောစာများ (%1$d) ထဲ သိမ်းပြီး</string>
     <string name="sos_kept_done">ဒီနေ့အတွက် လုံလောက်ပါပြီ</string>
     <string name="sos_kept_write_another">နောက်တစ်စောင် ရေးရန်</string>
     <string name="sos_kept_write_instead">အဲဒီအစား ရေးထားရန်</string>
@@ -116,8 +119,8 @@
     <string name="sos_reasons_add_hint">ရှင်းနေတုန်း ရေးထားပါ။ လေးလံတဲ့ညတွေမှာ ဒီမှာ ပြန်တွေ့ပါလိမ့်မယ်။</string>
     <string name="sos_reasons_add_label">အဆုံးသတ်ခဲ့ရတဲ့ အကြောင်းပြချက်</string>
     <string name="sos_reasons_add_placeholder">မမေ့ချင်တာက…</string>
-    <string name="common_see_more">ပိုမိုကြည့်ရန် ›</string>
-    <string name="common_see_all">အားလုံးကြည့်ရန် ›</string>
+    <string name="common_see_more">ပိုမိုကြည့်ရန်</string>
+    <string name="common_see_all">အားလုံးကြည့်ရန်</string>
     <string name="common_change">ပြောင်းရန်</string>
     <string name="stub_line">ဒီစခရင်ကို နောက်မှ လုပ်ပါမယ်။</string>
     <string name="goal_distance">အကွာအဝေး</string>
@@ -147,7 +150,7 @@
     <string name="home_sub">ဒီနေ့ ကျော်ဖြတ်နိုင်ရုံနဲ့ လုံလောက်ပါတယ်။</string>
     <string name="home_stage">အဆင့် — %1$s</string>
     <string name="home_programs_active">လုပ်ဆောင်နေသော အစီအစဉ် — %1$d</string>
-    <string name="home_roadmap_link">လမ်းကြောင်း ›</string>
+    <string name="home_roadmap_link">လမ်းကြောင်း</string>
     <string name="home_mood_question">ဒီနေ့ သင့်နှလုံးသား ဘယ်လိုလဲ?</string>
     <string name="home_mood_today">ဒီနေ့ သင့်စိတ်ခံစားမှု</string>
     <string name="home_mood_change">ပြောင်းရန်</string>
@@ -195,7 +198,7 @@
     <string name="profile_goal">ပန်းတိုင် — %1$s</string>
     <string name="profile_change_goal">ပန်းတိုင် ပြောင်းရန်</string>
     <string name="profile_patterns">သင့်ပုံစံများ</string>
-    <string name="profile_full_report">အပြည့်အစုံ အစီရင်ခံစာ ›</string>
+    <string name="profile_full_report">အပြည့်အစုံ အစီရင်ခံစာ</string>
     <string name="profile_days_of_30">နောက်ဆုံး ၃၀ အတွင်း အဆက်အသွယ်မရှိသော ရက်များ — %1$d</string>
     <string name="profile_to_next">နောက်တစ်ခုအထိ — %1$d</string>
     <string name="profile_courses">သင်တန်းများ</string>
@@ -265,7 +268,7 @@
     <string name="roadmap_here_since">%1$s ကတည်းက ဒီမှာ</string>
     <string name="roadmap_feel_body">အခု ခံစားချက်က ဦးဆောင်နေတယ်။ အကြောင်းကြားချက်တွေ၊ အမှတ်တရတွေနဲ့ တိတ်ဆိတ်မှုက အမှန်တရားထက် ပိုကျယ်နေတယ်။ သင့်မှာ ဘာမှ မမှားပါဘူး — ဒါက အခက်ဆုံးအပိုင်းဖြစ်ပြီး ကုန်လွန်သွားပါလိမ့်မယ်။</string>
     <string name="roadmap_what_helps">အခု ဘာအထောက်အကူဖြစ်မလဲ</string>
-    <string name="roadmap_tonight_task">ဒီည လုပ်ငန်း · ၃၀ ရက် အစီအစဉ် ›</string>
+    <string name="roadmap_tonight_task">ဒီည လုပ်ငန်း · ၃၀ ရက် အစီအစဉ်</string>
     <string name="roadmap_the_path">လမ်းကြောင်း</string>
     <string name="roadmap_now">အခု</string>
     <string name="roadmap_next">နောက်တစ်ခု</string>
@@ -287,8 +290,8 @@
     <string name="roadmap_attachment">တွယ်တာမှု ရှုထောင့်မှ ကြည့်ခြင်း</string>
     <string name="roadmap_hypothesis">ယူဆချက်</string>
     <string name="roadmap_attachment_body">သင့်အဖြေများက စိုးရိမ်သောပုံစံဘက်သို့ ယိမ်းနေသည် — တိတ်ဆိတ်မှု ရောက်လာတဲ့အခါ အာမခံချက် ရှာတတ်သည်။ ဒါက ပုံစံတစ်ခုဖြစ်ပြီး အမှား မဟုတ်ပါ — ဘယ်လုပ်ငန်းကို အရင် အကြံပြုမလဲ ဆုံးဖြတ်ပေးပါတယ်။</string>
-    <string name="roadmap_how_we_read">ဘယ်လို ဖတ်သလဲ ›</string>
-    <string name="roadmap_talk_human">လူတစ်ယောက်နှင့် စကားပြောရန် ›</string>
+    <string name="roadmap_how_we_read">ဘယ်လို ဖတ်သလဲ</string>
+    <string name="roadmap_talk_human">လူတစ်ယောက်နှင့် စကားပြောရန်</string>
     <string name="milestones_h1">စုစုပေါင်းမှ ရေတွက်သည်။</string>
     <plurals name="milestones_lede">
         <item quantity="other">ယခုအချိန်အထိ အဆက်အသွယ်မရှိဘဲ %1$d ရက်။ တစ်ကြိမ်ချော်လဲသွားရင် ရေတွက်မှုက တစ်ရက်ရပ်သွားတယ် — သုညကို ဘယ်တော့မှ ပြန်မပို့ပါဘူး။</item>
@@ -777,14 +780,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · အခမဲ့၊ 24/7</string>
     <string name="md_coach">နည်းပြ</string>
     <string name="md_coach_body">နည်းပြ၏ မှတ်ဉာဏ်သည် အထက်ဖော်ပြပါတို့မှသာ လာပါသည်။ ဘာမှ ရောင်းချခြင်း မရှိပါ။ အဖြေများကို ကျွန်ုပ်တို့၏ AI ဝန်ဆောင်မှုပေးသူများက ရေးပြီး သူတို့၏ မော်ဒယ်များကို လေ့ကျင့်ရန် သင့်စကားလုံးများကို အသုံးမပြုပါ။</string>
-    <string name="md_how_ai_works">AI ဘယ်လို အလုပ်လုပ်သလဲ ›</string>
+    <string name="md_how_ai_works">AI ဘယ်လို အလုပ်လုပ်သလဲ</string>
     <string name="md_actions">လုပ်ဆောင်ချက်များ</string>
     <string name="md_export">အားလုံး ထုတ်ယူရန်</string>
     <string name="md_export_sub">ဖတ်နိုင်သော ဖိုင်တစ်ခု၊ မိနစ်အနည်းငယ်အတွင်း သင့်အီးမေးလ်သို့ ပို့မည်</string>
     <string name="md_delete_all">ကျွန်ုပ်၏ ဒေတာအားလုံး ဖျက်ရန်</string>
     <string name="md_delete_all_sub">အကောင့်ပါ။ နှစ်ကြိမ် မေးပါမည်။ ပြန်ပြင်၍ မရပါ။</string>
     <string name="md_privacy">ကိုယ်ရေးကိုယ်တာ မူဝါဒ · %1$s တွင် မွမ်းမံထားသည်</string>
-    <string name="md_read">ဖတ်ရန် ›</string>
+    <string name="md_read">ဖတ်ရန်</string>
     <string name="safety_quick_exit">အမြန် ထွက်ရန်</string>
     <string name="safety_h1">ဒီညကို တစ်ယောက်တည်း သယ်စရာ မလိုပါဘူး။</string>
     <string name="safety_lede">Lovence သည် ကိုယ့်ကိုယ်ကိုကူညီခြင်းသာ ဖြစ်ပြီး ကုသမှု မဟုတ်ပါ။ ဒီလူတွေက အစစ်အမှန်၊ အခမဲ့နဲ့ နိုးနေပါတယ်။</string>
@@ -800,7 +803,7 @@
     <string name="safety_choose_country">နိုင်ငံ ရွေးပါ</string>
     <string name="safety_other_country">အခြားနေရာ</string>
     <string name="safety_friend_draft">ဟေး — ဒီည တော်တော် ခက်နေတယ်။ အားတဲ့အချိန် ဖုန်းခေါ် ဒါမှမဟုတ် စာပို့ပေးနိုင်မလား?</string>
-    <string name="safety_change_country">ဒီမှာ မဟုတ်ဘူးလား? နိုင်ငံ ပြောင်းရန် ›</string>
+    <string name="safety_change_country">ဒီမှာ မဟုတ်ဘူးလား? နိုင်ငံ ပြောင်းရန်</string>
     <string name="safety_someone">သင့်ကို သိသူတစ်ယောက်</string>
     <string name="safety_text_friend">သူငယ်ချင်းကို စာပို့ရန်</string>
     <string name="safety_text_friend_sub">ရိုးသားတဲ့ တစ်ကြောင်း ရေးပေးပါမယ် — ပို့မပို့ သင့်သဘော</string>
@@ -816,7 +819,7 @@
     <string name="journal_this_week">ဒီအပတ်</string>
     <string name="journal_n_entries">မှတ်တမ်း %1$d ခု</string>
     <string name="journal_entries">မှတ်တမ်းများ</string>
-    <string name="journal_all_n">အားလုံး %1$d ›</string>
+    <string name="journal_all_n">အားလုံး %1$d</string>
     <string name="journal_thought_label">အတွေး —</string>
     <string name="journal_reframe_label">ပြန်တွေးခြင်း —</string>
     <string name="journal_empty_h">ဒီမှာ ဘာမှ မရှိသေးဘူး — အဲဒါပဲ အဓိကပါ။</string>
@@ -892,11 +895,11 @@
     <string name="pt_checkins">%2$d ရက်အနက် %1$d ရက်</string>
     <string name="pt_mood_empty">ဒီကာလအတွင်း စစ်ဆေးမှု မရှိသေးပါ။</string>
     <string name="pt_thoughts_back">ပြန်လာခဲ့သော အတွေးများ</string>
-    <string name="pt_journal_link">မှတ်တမ်း ›</string>
+    <string name="pt_journal_link">မှတ်တမ်း</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">တစ်ကြိမ်စီ သက်သာခဲ့သည်</string>
     <string name="pt_space_kept">ထိန်းထားသော နေရာ</string>
-    <string name="pt_nocontact_link">အဆက်အသွယ်မရှိ ›</string>
+    <string name="pt_nocontact_link">အဆက်အသွယ်မရှိ</string>
     <string name="pt_contact_free">အဆက်အသွယ်မရှိ</string>
     <string name="pt_urges_held">ထိန်းနိုင်ခဲ့သော စိတ်အလိုဆန္ဒများ</string>
     <string name="pt_letters_kept">သိမ်းထားသော စာများ၊ မပို့ပါ</string>
@@ -992,7 +995,7 @@
     <string name="cd_dear_day1">ပထမနေ့က ငါ့ဆီသို့၊</string>
     <string name="cd_start_anywhere">ဘယ်ကမဆို စပါ။</string>
     <string name="cd_next_choose">နောက်တစ်ခု သင် ရွေးပါမယ် — တည်ငြိမ်သော စာတစ်စောင်၊ ပိုများသော နေရာလွတ် သို့မဟုတ် အဆုံးသတ်ခြင်း — အစီအစဉ်၏ မှတ်စုများ ဘေးမှာရှိစေပြီး။</string>
-    <string name="explore_open_clarity">ရှင်းလင်းမှုအစီအစဉ် ဖွင့်ရန် (ပုံစံငယ်) ›</string>
+    <string name="explore_open_clarity">ရှင်းလင်းမှုအစီအစဉ် ဖွင့်ရန် (ပုံစံငယ်)</string>
     <string name="nocontact_start_h1">ပံ့ပိုးမှုနှင့်အတူ နေရာယူပါ။</string>
     <string name="nocontact_start_lede">သင် ထိန်းထားခဲ့သော ရက်များကို စုပေါင်း ရေတွက်ပါသည်။ ချော်လဲမှုကို မှတ်တမ်းတင်ရုံသာဖြစ်ပြီး အပြစ်မပေးပါ။</string>
     <string name="nocontact_start_counter_sub">သင့်ပထမဆုံး အဆက်အသွယ်မရှိသောနေ့ ဒီညကနေ စပါမယ်။</string>
@@ -1354,4 +1357,25 @@
     <string name="cat_level_understand">ကိုယ့်ကိုယ်ကို နားလည်ပါ</string>
     <string name="cat_level_rebuild">ကိုယ့်ကိုယ်ကို ပြန်တည်ဆောက်ပါ</string>
     <string name="cat_level_forward">ရှေ့ဆက်ပါ</string>
+    <string name="settings_title">ဆက်တင်များ</string>
+    <string name="settings_h1">အက်ပ်၏ တိတ်ဆိတ်သော အပိုင်း။</string>
+    <string name="settings_lede">အကူအညီ၊ မျှဝေခြင်း၊ ဥပဒေဆိုင်ရာ အချက်များနှင့် သင့်အကောင့်။</string>
+    <string name="settings_support">အကူအညီ</string>
+    <string name="settings_legal">ဥပဒေဆိုင်ရာ</string>
+    <string name="settings_account">အကောင့်</string>
+    <string name="settings_feedback">တုံ့ပြန်ချက်</string>
+    <string name="settings_feedback_sub">ကျွန်ုပ်တို့ထံ စာရေးပါ — လူတစ်ဦးက ဖတ်ပါသည်</string>
+    <string name="settings_rate">ကျွန်ုပ်တို့ကို အဆင့်သတ်မှတ်ပါ</string>
+    <string name="settings_rate_sub">သုံးသပ်ချက်သည် အခြားသူများ ကျွန်ုပ်တို့ကို ရှာတွေ့ရန် ကူညီသည်</string>
+    <string name="settings_share">မျှဝေရန်</string>
+    <string name="settings_share_sub">လိုအပ်သူတစ်ဦးထံ Lovence ပို့ပါ</string>
+    <string name="settings_privacy">ကိုယ်ရေးကိုယ်တာ မူဝါဒ</string>
+    <string name="settings_terms">အသုံးပြုမှု စည်းကမ်းများ</string>
+    <string name="settings_delete">အကောင့် ဖျက်ရန်</string>
+    <string name="settings_delete_sub">သင့်ဒေတာနှင့် သင့်အကောင့်၊ အပြီးအပိုင်</string>
+    <string name="settings_data_note">ကိရိယာတစ်ခုစီ ဘာသိမ်းထားသည်၊ ထုတ်ယူခြင်းနှင့် ရှင်းလင်းခြင်းကို “သင် → ကျွန်ုပ်၏ဒေတာ” တွင် တွေ့နိုင်သည်။</string>
+    <string name="settings_delete_title">အကောင့် ဖျက်မလား?</string>
+    <string name="settings_delete_body">ဤသည် သင့်အကောင့်နှင့် ဒေတာအားလုံးကို အပြီးအပိုင် ဖျက်မည် — စိတ်ခံစားမှု မှတ်တမ်းများ၊ အစီအစဉ်များ၊ သင်တန်းများနှင့် တိုးတက်မှု။ ပြန်လည်ရယူ၍ မရပါ။</string>
+    <string name="settings_delete_cta">ဖျက်ရန်</string>
+    <string name="settings_delete_keep">မလုပ်တော့ပါ</string>
 </resources>

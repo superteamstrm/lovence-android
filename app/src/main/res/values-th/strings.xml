@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — ฉันอยากส่งข้อความหาเขา</string>
     <string name="tab_profile">โปรไฟล์</string>
+    <string name="splash_tagline">เรื่องเขาให้น้อยลง เรื่องคุณให้มากขึ้น</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">คนผ่านคืนที่ยากลำบากมากับเรา</string>
     <string name="welcome_title">ยินดีต้อนรับสู่ Lovence</string>
     <string name="welcome_lede">พื้นที่สงบสำหรับช่วงสัปดาห์หลังการเลิกรา: ผ่านคืนนี้ไปให้ได้ เข้าใจรูปแบบ และกลับมาเป็นตัวเองอีกครั้ง</string>
     <string name="welcome_scope">การช่วยเหลือตัวเอง ไม่ใช่การบำบัด เป็นส่วนตัวโดยค่าเริ่มต้น SOS และความช่วยเหลือจากคนจริงใช้ได้ฟรีเสมอ</string>
@@ -87,7 +90,7 @@
     <plurals name="sos_kept_days">
         <item quantity="other">วันที่ไม่ติดต่อ</item>
     </plurals>
-    <string name="sos_kept_saved_link">บันทึกไว้ในจดหมายที่ยังไม่ได้ส่งของคุณ (%1$d) ›</string>
+    <string name="sos_kept_saved_link">บันทึกไว้ในจดหมายที่ยังไม่ได้ส่งของคุณ (%1$d)</string>
     <string name="sos_kept_done">ตอนนี้พอแค่นี้ก่อน</string>
     <string name="sos_kept_write_another">เขียนอีกฉบับ</string>
     <string name="sos_kept_write_instead">เขียนไว้แทน</string>
@@ -116,8 +119,8 @@
     <string name="sos_reasons_add_hint">เขียนไว้ตอนที่ใจยังชัดเจน แล้วคุณจะเจอมันที่นี่ในคืนที่ยากลำบาก</string>
     <string name="sos_reasons_add_label">เหตุผลที่จบ</string>
     <string name="sos_reasons_add_placeholder">สิ่งที่ฉันไม่อยากลืมคือ…</string>
-    <string name="common_see_more">ดูเพิ่ม ›</string>
-    <string name="common_see_all">ดูทั้งหมด ›</string>
+    <string name="common_see_more">ดูเพิ่ม</string>
+    <string name="common_see_all">ดูทั้งหมด</string>
     <string name="common_change">เปลี่ยน</string>
     <string name="stub_line">หน้าจอนี้จะถูกจัดทำในภายหลัง</string>
     <string name="goal_distance">ระยะห่าง</string>
@@ -147,7 +150,7 @@
     <string name="home_sub">คืนนี้ แค่ผ่านมันไปให้ได้ก็พอ</string>
     <string name="home_stage">ระยะ: %1$s</string>
     <string name="home_programs_active">มี %1$d โปรแกรมที่กำลังทำอยู่</string>
-    <string name="home_roadmap_link">เส้นทาง ›</string>
+    <string name="home_roadmap_link">เส้นทาง</string>
     <string name="home_mood_question">วันนี้หัวใจของคุณรู้สึกอย่างไร</string>
     <string name="home_mood_today">หัวใจของคุณวันนี้</string>
     <string name="home_mood_change">เปลี่ยน</string>
@@ -195,7 +198,7 @@
     <string name="profile_goal">เป้าหมาย: %1$s</string>
     <string name="profile_change_goal">เปลี่ยนเป้าหมาย</string>
     <string name="profile_patterns">รูปแบบของคุณ</string>
-    <string name="profile_full_report">รายงานฉบับเต็ม ›</string>
+    <string name="profile_full_report">รายงานฉบับเต็ม</string>
     <string name="profile_days_of_30">%1$d วันที่ไม่ติดต่อ จาก 30 วันล่าสุด</string>
     <string name="profile_to_next">อีก %1$d ถึงหมุดหมายถัดไป</string>
     <string name="profile_courses">คอร์ส</string>
@@ -265,7 +268,7 @@
     <string name="roadmap_here_since">อยู่ที่นี่ตั้งแต่ %1$s</string>
     <string name="roadmap_feel_body">ตอนนี้ความรู้สึกเป็นฝ่ายนำ การแจ้งเตือน ความทรงจำ และความเงียบ ล้วนดังกว่าที่เป็นจริง ไม่มีอะไรผิดปกติกับคุณ — นี่คือช่วงที่หนักที่สุด และมันจะผ่านไป</string>
     <string name="roadmap_what_helps">สิ่งที่ช่วยได้ตอนนี้</string>
-    <string name="roadmap_tonight_task">งานของคืนนี้ · แผน 30 วัน ›</string>
+    <string name="roadmap_tonight_task">งานของคืนนี้ · แผน 30 วัน</string>
     <string name="roadmap_the_path">เส้นทาง</string>
     <string name="roadmap_now">ตอนนี้</string>
     <string name="roadmap_next">ถัดไป</string>
@@ -287,8 +290,8 @@
     <string name="roadmap_attachment">มุมมองความผูกพัน</string>
     <string name="roadmap_hypothesis">สมมติฐาน</string>
     <string name="roadmap_attachment_body">คำตอบของคุณเอนไปทางวิตกกังวล: คุณมองหาความมั่นใจเมื่อทุกอย่างเงียบลง นั่นคือรูปแบบ ไม่ใช่ข้อบกพร่อง — และมันกำหนดว่าเราจะเสนองานไหนก่อน</string>
-    <string name="roadmap_how_we_read">เราอ่านสิ่งนี้อย่างไร ›</string>
-    <string name="roadmap_talk_human">คุยกับคนจริง ๆ ›</string>
+    <string name="roadmap_how_we_read">เราอ่านสิ่งนี้อย่างไร</string>
+    <string name="roadmap_talk_human">คุยกับคนจริง ๆ</string>
     <string name="milestones_h1">นับจากยอดรวม</string>
     <plurals name="milestones_lede">
         <item quantity="other">ไม่ติดต่อมาแล้ว %1$d วัน การพลาดครั้งหนึ่งแค่หยุดนับหนึ่งวัน ไม่เคยพาคุณกลับไปที่ศูนย์</item>
@@ -777,14 +780,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · ฟรี ตลอด 24 ชั่วโมง</string>
     <string name="md_coach">โค้ช</string>
     <string name="md_coach_body">ความทรงจำของโค้ชมาจากสิ่งที่อยู่ข้างบนนี้เท่านั้น ไม่มีอะไรถูกนำไปขาย คำตอบเขียนโดยผู้ให้บริการ AI ของเรา ซึ่งไม่นำคำพูดของคุณไปฝึกโมเดลของพวกเขา</string>
-    <string name="md_how_ai_works">AI ทำงานอย่างไร ›</string>
+    <string name="md_how_ai_works">AI ทำงานอย่างไร</string>
     <string name="md_actions">การดำเนินการ</string>
     <string name="md_export">ส่งออกทั้งหมด</string>
     <string name="md_export_sub">ไฟล์ที่อ่านได้ ส่งไปที่อีเมลของคุณภายในไม่กี่นาที</string>
     <string name="md_delete_all">ลบข้อมูลทั้งหมดของฉัน</string>
     <string name="md_delete_all_sub">รวมถึงบัญชี ถามยืนยันสองครั้ง ย้อนกลับไม่ได้</string>
     <string name="md_privacy">นโยบายความเป็นส่วนตัว · อัปเดตเมื่อ %1$s</string>
-    <string name="md_read">อ่าน ›</string>
+    <string name="md_read">อ่าน</string>
     <string name="safety_quick_exit">ออกทันที</string>
     <string name="safety_h1">คืนนี้คุณไม่ต้องแบกเรื่องนี้ไว้คนเดียว</string>
     <string name="safety_lede">Lovence เป็นเครื่องมือช่วยเหลือตัวเอง ไม่ใช่การบำบัด คนเหล่านี้เป็นคนจริง ให้บริการฟรี และพร้อมรับฟังอยู่</string>
@@ -800,7 +803,7 @@
     <string name="safety_choose_country">เลือกประเทศ</string>
     <string name="safety_other_country">ที่อื่น</string>
     <string name="safety_friend_draft">นี่ — คืนนี้มันหนักมากเลย ว่างเมื่อไหร่โทรหรือทักมาหน่อยได้ไหม</string>
-    <string name="safety_change_country">ไม่ใช่ที่นี่ใช่ไหม เปลี่ยนประเทศ ›</string>
+    <string name="safety_change_country">ไม่ใช่ที่นี่ใช่ไหม เปลี่ยนประเทศ</string>
     <string name="safety_someone">คนที่รู้จักคุณ</string>
     <string name="safety_text_friend">ส่งข้อความหาเพื่อน</string>
     <string name="safety_text_friend_sub">เราจะร่างข้อความจริงใจหนึ่งบรรทัด — คุณจะส่งหรือไม่ก็ได้</string>
@@ -816,7 +819,7 @@
     <string name="journal_this_week">สัปดาห์นี้</string>
     <string name="journal_n_entries">%1$d บันทึก</string>
     <string name="journal_entries">บันทึก</string>
-    <string name="journal_all_n">ทั้งหมด %1$d ›</string>
+    <string name="journal_all_n">ทั้งหมด %1$d</string>
     <string name="journal_thought_label">ความคิด:</string>
     <string name="journal_reframe_label">มองใหม่:</string>
     <string name="journal_empty_h">ยังไม่มีอะไรที่นี่ — และนั่นคือจุดเริ่มต้น</string>
@@ -892,11 +895,11 @@
     <string name="pt_checkins">%1$d จาก %2$d วัน</string>
     <string name="pt_mood_empty">ยังไม่มีการเช็กอินในช่วงนี้</string>
     <string name="pt_thoughts_back">ความคิดที่วนกลับมา</string>
-    <string name="pt_journal_link">ไดอารี่ ›</string>
+    <string name="pt_journal_link">ไดอารี่</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">เบาลงทุกครั้ง</string>
     <string name="pt_space_kept">พื้นที่ที่รักษาไว้</string>
-    <string name="pt_nocontact_link">ไม่ติดต่อ ›</string>
+    <string name="pt_nocontact_link">ไม่ติดต่อ</string>
     <string name="pt_contact_free">ไม่ติดต่อ</string>
     <string name="pt_urges_held">ครั้งที่อดใจไว้ได้</string>
     <string name="pt_letters_kept">จดหมายที่เก็บไว้ ไม่ได้ส่ง</string>
@@ -992,7 +995,7 @@
     <string name="cd_dear_day1">ถึงฉันในวันที่ 1,</string>
     <string name="cd_start_anywhere">เริ่มตรงไหนก็ได้</string>
     <string name="cd_next_choose">ต่อไปคุณจะเลือก: ข้อความที่สงบหนึ่งข้อความ ระยะห่างที่มากขึ้น หรือการปิดฉาก — โดยมีบันทึกของแผนอยู่ข้าง ๆ</string>
-    <string name="explore_open_clarity">เปิดแผนความชัดเจน (ต้นแบบ) ›</string>
+    <string name="explore_open_clarity">เปิดแผนความชัดเจน (ต้นแบบ)</string>
     <string name="nocontact_start_h1">สร้างระยะห่าง โดยมีคนช่วย</string>
     <string name="nocontact_start_lede">เรานับวันที่คุณรักษาระยะห่างไว้ได้ — แบบสะสม การพลาดจะถูกบันทึก ไม่ใช่ถูกลงโทษ</string>
     <string name="nocontact_start_counter_sub">วันแรกที่ไม่ติดต่อของคุณเริ่มคืนนี้</string>
@@ -1354,4 +1357,25 @@
     <string name="cat_level_understand">เข้าใจตัวเอง</string>
     <string name="cat_level_rebuild">สร้างตัวเองขึ้นใหม่</string>
     <string name="cat_level_forward">ก้าวต่อไป</string>
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_h1">มุมเงียบ ๆ ของแอป</string>
+    <string name="settings_lede">การสนับสนุน การแชร์ ข้อกฎหมาย และบัญชีของคุณ</string>
+    <string name="settings_support">การสนับสนุน</string>
+    <string name="settings_legal">ข้อกฎหมาย</string>
+    <string name="settings_account">บัญชี</string>
+    <string name="settings_feedback">ข้อเสนอแนะ</string>
+    <string name="settings_feedback_sub">เขียนถึงเรา — มีคนจริง ๆ อ่าน</string>
+    <string name="settings_rate">ให้คะแนนเรา</string>
+    <string name="settings_rate_sub">รีวิวช่วยให้คนอื่นค้นพบเรา</string>
+    <string name="settings_share">แชร์</string>
+    <string name="settings_share_sub">ส่ง Lovence ให้คนที่ต้องการ</string>
+    <string name="settings_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="settings_terms">ข้อกำหนดการใช้งาน</string>
+    <string name="settings_delete">ลบบัญชี</string>
+    <string name="settings_delete_sub">ข้อมูลและบัญชีของคุณ อย่างถาวร</string>
+    <string name="settings_data_note">สิ่งที่แต่ละเครื่องมือเก็บไว้ การส่งออก และการล้างข้อมูล อยู่ใน คุณ → ข้อมูลของฉัน</string>
+    <string name="settings_delete_title">ลบบัญชีหรือไม่?</string>
+    <string name="settings_delete_body">การดำเนินการนี้จะลบบัญชีและข้อมูลทั้งหมดของคุณอย่างถาวร — บันทึกอารมณ์ เส้นทาง คอร์ส และความคืบหน้า ไม่สามารถย้อนกลับได้</string>
+    <string name="settings_delete_cta">ลบ</string>
+    <string name="settings_delete_keep">ยกเลิก</string>
 </resources>

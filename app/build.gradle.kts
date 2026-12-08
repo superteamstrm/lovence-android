@@ -24,12 +24,13 @@ android {
         applicationId = "com.aleksekhhin.lovence"
         minSdk = 26            // Android 8.0, confirmed 2026-10-02
         targetSdk = 37
-        versionCode = 1
+        versionCode = 2
         versionName = "1.0"
         buildConfigField("String", "SKARB_CLIENT_ID", "\"${secret("SKARB_CLIENT_ID")}\"")
         buildConfigField("String", "APPSFLYER_DEV_KEY", "\"${secret("APPSFLYER_DEV_KEY")}\"")
         buildConfigField("String", "ADAPTY_PUBLIC_KEY", "\"${secret("ADAPTY_PUBLIC_KEY")}\"")
         buildConfigField("String", "MAIL_TOKEN", "\"${secret("MAIL_TOKEN")}\"")
+        buildConfigField("String", "AMPLITUDE_API_KEY", "\"${secret("AMPLITUDE_API_KEY")}\"")
     }
 
     // Upload key for Google Play. The keystore and its passwords live in secrets.properties (git-ignored);
@@ -94,6 +95,7 @@ dependencies {
     implementation(libs.firebase.crashlytics)
     implementation(libs.firebase.auth)   // anonymous sign-in: the AI proxy wants a Firebase ID token
     implementation(libs.appsflyer)
+    implementation(libs.amplitude)
     implementation(libs.installreferrer)
     implementation(libs.skarb)   // no protobuf-javalite exclude: no Firestore in this app
 

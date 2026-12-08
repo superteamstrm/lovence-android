@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — chci jim napsat</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Míň o něm. Víc o tobě.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">lidí s námi zvládlo těžkou noc</string>
     <string name="welcome_title">Vítej v Lovence.</string>
     <string name="welcome_lede">Klidné místo pro týdny po rozchodu: zvládnout dnešní noc, pochopit vzorec a znovu se stát sám/sama sebou.</string>
     <string name="welcome_scope">Svépomoc, ne terapie. Ve výchozím stavu soukromé. SOS a pomoc od lidí jsou vždy zdarma.</string>
@@ -93,7 +96,7 @@
         <item quantity="many">dne bez kontaktu</item>
         <item quantity="other">dní bez kontaktu</item>
     </plurals>
-    <string name="sos_kept_saved_link">Uloženo mezi tvé neodeslané dopisy (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Uloženo mezi tvé neodeslané dopisy (%1$d)</string>
     <string name="sos_kept_done">Prozatím jsem hotov(a)</string>
     <string name="sos_kept_write_another">Napsat další</string>
     <string name="sos_kept_write_instead">Raději to sepsat</string>
@@ -122,8 +125,8 @@
     <string name="sos_reasons_add_hint">Zapiš si to, dokud to vidíš jasně. V těžších nocích to najdeš tady.</string>
     <string name="sos_reasons_add_label">Důvod, proč to skončilo</string>
     <string name="sos_reasons_add_placeholder">Nechci zapomenout, že…</string>
-    <string name="common_see_more">Zobrazit víc ›</string>
-    <string name="common_see_all">Zobrazit vše ›</string>
+    <string name="common_see_more">Zobrazit víc</string>
+    <string name="common_see_all">Zobrazit vše</string>
     <string name="common_change">změnit</string>
     <string name="stub_line">Tahle obrazovka vznikne později.</string>
     <string name="goal_distance">odstup</string>
@@ -153,7 +156,7 @@
     <string name="home_sub">Dnes večer to prostě jen zvládni.</string>
     <string name="home_stage">Fáze: %1$s</string>
     <string name="home_programs_active">Aktivní programy: %1$d</string>
-    <string name="home_roadmap_link">Cesta ›</string>
+    <string name="home_roadmap_link">Cesta</string>
     <string name="home_mood_question">Jak se dnes cítí tvé srdce?</string>
     <string name="home_mood_today">Tvé srdce dnes</string>
     <string name="home_mood_change">změnit</string>
@@ -201,7 +204,7 @@
     <string name="profile_goal">Cíl: %1$s</string>
     <string name="profile_change_goal">změnit cíl</string>
     <string name="profile_patterns">Tvé vzorce</string>
-    <string name="profile_full_report">Celá zpráva ›</string>
+    <string name="profile_full_report">Celá zpráva</string>
     <string name="profile_days_of_30">Dní bez kontaktu z posledních 30: %1$d</string>
     <string name="profile_to_next">Do dalšího: %1$d</string>
     <string name="profile_courses">Kurzy</string>
@@ -271,7 +274,7 @@
     <string name="roadmap_here_since">tady od %1$s</string>
     <string name="roadmap_feel_body">Teď vedou pocity. Oznámení, vzpomínky i ticho zní hlasitěji, než ve skutečnosti jsou. Nic s tebou není špatně — tohle je nejtěžší úsek a přejde.</string>
     <string name="roadmap_what_helps">Co teď pomáhá</string>
-    <string name="roadmap_tonight_task">Dnešní úkol · třicetidenní plán ›</string>
+    <string name="roadmap_tonight_task">Dnešní úkol · třicetidenní plán</string>
     <string name="roadmap_the_path">Cesta</string>
     <string name="roadmap_now">Teď</string>
     <string name="roadmap_next">Další</string>
@@ -293,8 +296,8 @@
     <string name="roadmap_attachment">Pohled vazby</string>
     <string name="roadmap_hypothesis">Hypotéza</string>
     <string name="roadmap_attachment_body">Tvé odpovědi se kloní k úzkosti: když je ticho, hledáš ujištění. To je styl, ne vada — a podle něj vybíráme, jaké úkoly nabídneme první.</string>
-    <string name="roadmap_how_we_read">Jak to čteme ›</string>
-    <string name="roadmap_talk_human">Promluvit si s člověkem ›</string>
+    <string name="roadmap_how_we_read">Jak to čteme</string>
+    <string name="roadmap_talk_human">Promluvit si s člověkem</string>
     <string name="milestones_h1">Počítá se celkový součet.</string>
     <plurals name="milestones_lede">
         <item quantity="one">Zatím %1$d den bez kontaktu. Klopýtnutí zastaví počítání na jeden den — nikdy tě nevrátí na nulu.</item>
@@ -792,14 +795,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · zdarma, nonstop</string>
     <string name="md_coach">Kouč</string>
     <string name="md_coach_body">Paměť kouče pochází jen z toho, co je uvedeno výše. Nic se neprodává. Odpovědi píšou naši poskytovatelé AI, kteří tvá slova nepoužívají k trénování svých modelů.</string>
-    <string name="md_how_ai_works">Jak AI funguje ›</string>
+    <string name="md_how_ai_works">Jak AI funguje</string>
     <string name="md_actions">Akce</string>
     <string name="md_export">Exportovat vše</string>
     <string name="md_export_sub">Čitelný soubor, během pár minut na tvůj e-mail</string>
     <string name="md_delete_all">Smazat všechna moje data</string>
     <string name="md_delete_all_sub">Včetně účtu. Zeptá se dvakrát. Nelze vrátit zpět.</string>
     <string name="md_privacy">Zásady ochrany soukromí · aktualizováno %1$s</string>
-    <string name="md_read">Číst ›</string>
+    <string name="md_read">Číst</string>
     <string name="safety_quick_exit">Rychlý odchod</string>
     <string name="safety_h1">Dnes v noci na to nemusíš být sám/sama.</string>
     <string name="safety_lede">Lovence je svépomoc, ne terapie. Tito lidé jsou skuteční, pomáhají zdarma a jsou vzhůru.</string>
@@ -815,7 +818,7 @@
     <string name="safety_choose_country">Vyber zemi</string>
     <string name="safety_other_country">Jinde</string>
     <string name="safety_friend_draft">Ahoj — dnešek byl těžký. Mohl/a bys mi zavolat nebo napsat, až budeš moct?</string>
-    <string name="safety_change_country">Nejsi tady? Změnit zemi ›</string>
+    <string name="safety_change_country">Nejsi tady? Změnit zemi</string>
     <string name="safety_someone">Někdo, kdo tě zná</string>
     <string name="safety_text_friend">Napiš kamarádovi</string>
     <string name="safety_text_friend_sub">Navrhneme jednu upřímnou větu — pošleš ji, nebo ne</string>
@@ -831,7 +834,7 @@
     <string name="journal_this_week">Tento týden</string>
     <string name="journal_n_entries">Zápisy: %1$d</string>
     <string name="journal_entries">Zápisy</string>
-    <string name="journal_all_n">Všech %1$d ›</string>
+    <string name="journal_all_n">Všech %1$d</string>
     <string name="journal_thought_label">Myšlenka:</string>
     <string name="journal_reframe_label">Přerámování:</string>
     <string name="journal_empty_h">Zatím tu nic není — a o to jde.</string>
@@ -907,11 +910,11 @@
     <string name="pt_checkins">%1$d z %2$d dní</string>
     <string name="pt_mood_empty">V tomto období zatím žádné záznamy nálady.</string>
     <string name="pt_thoughts_back">Myšlenky, které se vracely</string>
-    <string name="pt_journal_link">Deník ›</string>
+    <string name="pt_journal_link">Deník</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">pokaždé povolilo</string>
     <string name="pt_space_kept">Udržený odstup</string>
-    <string name="pt_nocontact_link">Bez kontaktu ›</string>
+    <string name="pt_nocontact_link">Bez kontaktu</string>
     <string name="pt_contact_free">bez kontaktu</string>
     <string name="pt_urges_held">zvládnutá nutkání</string>
     <string name="pt_letters_kept">uchované dopisy, neodeslané</string>
@@ -1007,7 +1010,7 @@
     <string name="cd_dear_day1">Milá já ze dne 1,</string>
     <string name="cd_start_anywhere">Začni kdekoli.</string>
     <string name="cd_next_choose">Pak si vybereš: jedna klidná zpráva, víc prostoru, nebo uzavření — s poznámkami plánu po ruce.</string>
-    <string name="explore_open_clarity">Otevřít plán Jasno (prototyp) ›</string>
+    <string name="explore_open_clarity">Otevřít plán Jasno (prototyp)</string>
     <string name="nocontact_start_h1">Vezmi si prostor, s oporou.</string>
     <string name="nocontact_start_lede">Počítáme dny, kdy sis udržela prostor — kumulativně. Klopýtnutí zapíšeme, netrestáme za něj.</string>
     <string name="nocontact_start_counter_sub">Tvůj první den bez kontaktu začíná dnes večer.</string>
@@ -1381,4 +1384,25 @@
     <string name="cat_level_understand">Porozumět sobě</string>
     <string name="cat_level_rebuild">Znovu se postavit</string>
     <string name="cat_level_forward">Jít dál</string>
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_h1">Klidná část aplikace.</string>
+    <string name="settings_lede">Podpora, sdílení, právní záležitosti a tvůj účet.</string>
+    <string name="settings_support">Podpora</string>
+    <string name="settings_legal">Právní informace</string>
+    <string name="settings_account">Účet</string>
+    <string name="settings_feedback">Zpětná vazba</string>
+    <string name="settings_feedback_sub">Napiš nám — čte to skutečný člověk</string>
+    <string name="settings_rate">Ohodnoťte nás</string>
+    <string name="settings_rate_sub">Recenze pomůže ostatním nás najít</string>
+    <string name="settings_share">Sdílet</string>
+    <string name="settings_share_sub">Pošli Lovence někomu, kdo ji potřebuje</string>
+    <string name="settings_privacy">Zásady ochrany osobních údajů</string>
+    <string name="settings_terms">Podmínky použití</string>
+    <string name="settings_delete">Odstranit účet</string>
+    <string name="settings_delete_sub">Tvá data i tvůj účet, natrvalo</string>
+    <string name="settings_data_note">Co který nástroj uchovává, export a mazání najdeš v Ty → Moje data.</string>
+    <string name="settings_delete_title">Odstranit účet?</string>
+    <string name="settings_delete_body">Tímto se trvale odstraní váš účet a všechna vaše data – záznamy nálad, cesty, kurzy a postup. Tuto akci nelze vzít zpět.</string>
+    <string name="settings_delete_cta">Odstranit</string>
+    <string name="settings_delete_keep">Zrušit</string>
 </resources>

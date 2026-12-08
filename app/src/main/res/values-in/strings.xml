@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — aku ingin mengirim pesan padanya</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Lebih sedikit tentang dia. Lebih banyak tentang kamu.</string>
+    <string name="splash_proof_count">276.000+</string>
+    <string name="splash_proof_line">orang melewati malam yang berat bersama kami</string>
     <string name="welcome_title">Selamat datang di Lovence.</string>
     <string name="welcome_lede">Tempat yang tenang untuk minggu-minggu setelah putus cinta: lewati malam ini, pahami polanya, jadi dirimu lagi.</string>
     <string name="welcome_scope">Bantuan diri, bukan terapi. Pribadi secara default. SOS dan bantuan dari manusia selalu gratis.</string>
@@ -87,7 +90,7 @@
     <plurals name="sos_kept_days">
         <item quantity="other">hari tanpa kontak</item>
     </plurals>
-    <string name="sos_kept_saved_link">Disimpan ke surat-suratmu yang tak terkirim (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Disimpan ke surat-suratmu yang tak terkirim (%1$d)</string>
     <string name="sos_kept_done">Untuk saat ini cukup</string>
     <string name="sos_kept_write_another">Tulis lagi</string>
     <string name="sos_kept_write_instead">Tuliskan saja</string>
@@ -116,8 +119,8 @@
     <string name="sos_reasons_add_hint">Tuliskan selagi pikiranmu jernih. Kamu akan menemukannya di sini di malam-malam yang lebih berat.</string>
     <string name="sos_reasons_add_label">Alasan hubungan ini berakhir</string>
     <string name="sos_reasons_add_placeholder">Yang tidak ingin aku lupakan adalah…</string>
-    <string name="common_see_more">Lihat lainnya ›</string>
-    <string name="common_see_all">Lihat semua ›</string>
+    <string name="common_see_more">Lihat lainnya</string>
+    <string name="common_see_all">Lihat semua</string>
     <string name="common_change">ubah</string>
     <string name="stub_line">Layar ini akan dibuat nanti.</string>
     <string name="goal_distance">jarak</string>
@@ -147,7 +150,7 @@
     <string name="home_sub">Malam ini, cukup lalui saja.</string>
     <string name="home_stage">Tahap: %1$s</string>
     <string name="home_programs_active">%1$d program aktif</string>
-    <string name="home_roadmap_link">Peta jalan ›</string>
+    <string name="home_roadmap_link">Peta jalan</string>
     <string name="home_mood_question">Bagaimana perasaan hatimu hari ini?</string>
     <string name="home_mood_today">Hatimu hari ini</string>
     <string name="home_mood_change">ubah</string>
@@ -195,7 +198,7 @@
     <string name="profile_goal">Tujuan: %1$s</string>
     <string name="profile_change_goal">ubah tujuan</string>
     <string name="profile_patterns">Polamu</string>
-    <string name="profile_full_report">Laporan lengkap ›</string>
+    <string name="profile_full_report">Laporan lengkap</string>
     <string name="profile_days_of_30">%1$d hari tanpa kontak dari 30 hari terakhir</string>
     <string name="profile_to_next">%1$d lagi ke berikutnya</string>
     <string name="profile_courses">Kursus</string>
@@ -265,7 +268,7 @@
     <string name="roadmap_here_since">di sini sejak %1$s</string>
     <string name="roadmap_feel_body">Sekarang perasaanlah yang memimpin. Notifikasi, kenangan, dan keheningan terdengar lebih keras daripada kenyataannya. Tidak ada yang salah denganmu — ini bagian tersulit, dan ia akan lewat.</string>
     <string name="roadmap_what_helps">Apa yang membantu sekarang</string>
-    <string name="roadmap_tonight_task">Tugas malam ini · rencana 30 hari ›</string>
+    <string name="roadmap_tonight_task">Tugas malam ini · rencana 30 hari</string>
     <string name="roadmap_the_path">Jalurnya</string>
     <string name="roadmap_now">Sekarang</string>
     <string name="roadmap_next">Berikutnya</string>
@@ -287,8 +290,8 @@
     <string name="roadmap_attachment">Lensa kelekatan</string>
     <string name="roadmap_hypothesis">Hipotesis</string>
     <string name="roadmap_attachment_body">Jawabanmu condong ke cemas: kamu mencari kepastian ketika suasana jadi sepi. Itu gaya, bukan cacat — dan itu menentukan tugas mana yang kami tawarkan lebih dulu.</string>
-    <string name="roadmap_how_we_read">Cara kami membacanya ›</string>
-    <string name="roadmap_talk_human">Bicara dengan manusia ›</string>
+    <string name="roadmap_how_we_read">Cara kami membacanya</string>
+    <string name="roadmap_talk_human">Bicara dengan manusia</string>
     <string name="milestones_h1">Dihitung dari total.</string>
     <plurals name="milestones_lede">
         <item quantity="other">%1$d hari tanpa kontak sejauh ini. Satu kali tergelincir hanya menjeda hitungan sehari — tidak pernah mengembalikanmu ke nol.</item>
@@ -777,14 +780,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, 24/7</string>
     <string name="md_coach">Pelatih</string>
     <string name="md_coach_body">Ingatan pelatih hanya berasal dari yang tercantum di atas. Tidak ada yang dijual. Jawabannya ditulis oleh penyedia AI kami, yang tidak memakai kata-katamu untuk melatih model mereka.</string>
-    <string name="md_how_ai_works">Cara kerja AI ›</string>
+    <string name="md_how_ai_works">Cara kerja AI</string>
     <string name="md_actions">Tindakan</string>
     <string name="md_export">Ekspor semuanya</string>
     <string name="md_export_sub">Berkas yang bisa dibaca, dikirim ke emailmu dalam beberapa menit</string>
     <string name="md_delete_all">Hapus semua dataku</string>
     <string name="md_delete_all_sub">Termasuk akun. Dikonfirmasi dua kali. Tidak bisa dibatalkan.</string>
     <string name="md_privacy">Kebijakan privasi · diperbarui %1$s</string>
-    <string name="md_read">Baca ›</string>
+    <string name="md_read">Baca</string>
     <string name="safety_quick_exit">Keluar cepat</string>
     <string name="safety_h1">Kamu tidak harus menanggung ini sendirian malam ini.</string>
     <string name="safety_lede">Lovence adalah alat bantuan diri, bukan terapi. Orang-orang ini nyata, gratis, dan siap sekarang.</string>
@@ -800,7 +803,7 @@
     <string name="safety_choose_country">Pilih negara</string>
     <string name="safety_other_country">Tempat lain</string>
     <string name="safety_friend_draft">Hai — malam ini berat buatku. Bisa telepon atau kirim pesan ke aku kalau sempat?</string>
-    <string name="safety_change_country">Bukan di sini? Ganti negara ›</string>
+    <string name="safety_change_country">Bukan di sini? Ganti negara</string>
     <string name="safety_someone">Seseorang yang mengenalmu</string>
     <string name="safety_text_friend">Kirim pesan ke teman</string>
     <string name="safety_text_friend_sub">Kami menyusun satu kalimat jujur — kamu yang mengirimnya, atau tidak</string>
@@ -816,7 +819,7 @@
     <string name="journal_this_week">Minggu ini</string>
     <string name="journal_n_entries">%1$d catatan</string>
     <string name="journal_entries">Catatan</string>
-    <string name="journal_all_n">Semua %1$d ›</string>
+    <string name="journal_all_n">Semua %1$d</string>
     <string name="journal_thought_label">Pikiran:</string>
     <string name="journal_reframe_label">Sudut pandang baru:</string>
     <string name="journal_empty_h">Belum ada apa-apa di sini — memang begitu awalnya.</string>
@@ -892,11 +895,11 @@
     <string name="pt_checkins">%1$d dari %2$d hari</string>
     <string name="pt_mood_empty">Belum ada check-in di rentang ini.</string>
     <string name="pt_thoughts_back">Pikiran yang datang kembali</string>
-    <string name="pt_journal_link">Jurnal ›</string>
+    <string name="pt_journal_link">Jurnal</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">mereda setiap kali</string>
     <string name="pt_space_kept">Jarak yang terjaga</string>
-    <string name="pt_nocontact_link">Tanpa Kontak ›</string>
+    <string name="pt_nocontact_link">Tanpa Kontak</string>
     <string name="pt_contact_free">tanpa kontak</string>
     <string name="pt_urges_held">dorongan tertahan</string>
     <string name="pt_letters_kept">surat disimpan, tidak dikirim</string>
@@ -992,7 +995,7 @@
     <string name="cd_dear_day1">Untuk aku di hari ke-1,</string>
     <string name="cd_start_anywhere">Mulai dari mana saja.</string>
     <string name="cd_next_choose">Berikutnya kamu akan memilih: satu pesan yang tenang, lebih banyak ruang, atau penutupan — dengan catatan rencana di sampingmu.</string>
-    <string name="explore_open_clarity">Buka rencana Kejelasan (prototipe) ›</string>
+    <string name="explore_open_clarity">Buka rencana Kejelasan (prototipe)</string>
     <string name="nocontact_start_h1">Ambil ruang, dengan dukungan.</string>
     <string name="nocontact_start_lede">Kami menghitung hari-hari saat kamu menjaga ruangmu — secara kumulatif. Tergelincir dicatat, bukan dihukum.</string>
     <string name="nocontact_start_counter_sub">Hari tanpa kontak pertamamu dimulai malam ini.</string>
@@ -1354,4 +1357,25 @@
     <string name="cat_level_understand">Memahami diri</string>
     <string name="cat_level_rebuild">Membangun diri kembali</string>
     <string name="cat_level_forward">Melangkah maju</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_h1">Bagian tenang dari aplikasi.</string>
+    <string name="settings_lede">Dukungan, berbagi, urusan hukum, dan akunmu.</string>
+    <string name="settings_support">Dukungan</string>
+    <string name="settings_legal">Hukum</string>
+    <string name="settings_account">Akun</string>
+    <string name="settings_feedback">Masukan</string>
+    <string name="settings_feedback_sub">Tulis kepada kami — seseorang akan membacanya</string>
+    <string name="settings_rate">Beri Kami Nilai</string>
+    <string name="settings_rate_sub">Ulasan membantu orang lain menemukan kami</string>
+    <string name="settings_share">Bagikan</string>
+    <string name="settings_share_sub">Kirim Lovence ke seseorang yang membutuhkannya</string>
+    <string name="settings_privacy">Kebijakan Privasi</string>
+    <string name="settings_terms">Ketentuan Penggunaan</string>
+    <string name="settings_delete">Hapus Akun</string>
+    <string name="settings_delete_sub">Data dan akunmu, selamanya</string>
+    <string name="settings_data_note">Apa yang disimpan setiap alat, ekspor, dan penghapusan ada di Kamu → Dataku.</string>
+    <string name="settings_delete_title">Hapus akun?</string>
+    <string name="settings_delete_body">Ini akan menghapus akun dan semua data Anda secara permanen — entri mood, perjalanan, kursus, dan progres. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="settings_delete_cta">Hapus</string>
+    <string name="settings_delete_keep">Batal</string>
 </resources>

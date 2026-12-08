@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  minSdk is 26, so every device we ship to draws the adaptive icon and the legacy PNGs are never
+  read. The artwork is one flat illustration, so it all lives in the background layer and the
+  foreground is empty: there is nothing to separate without cutting the heart out of the clouds,
+  and a bad cutout costs more than the parallax is worth. A layered source from the designer
+  would upgrade this without touching anything else.
+
+  The source was shifted 29 px left and 85 px down inside its 1024 square so the heart sits in
+  the inner 72 of 108 dp — unshifted, a round launcher clipped its top-right.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@mipmap/ic_launcher_bg" />
+    <foreground android:drawable="@android:color/transparent" />
+</adaptive-icon>

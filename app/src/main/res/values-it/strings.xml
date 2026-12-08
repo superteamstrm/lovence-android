@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — Voglio scrivere all\'ex</string>
     <string name="tab_profile">Profilo</string>
+    <string name="splash_tagline">Meno su di lui. Più su di te.</string>
+    <string name="splash_proof_count">276.000+</string>
+    <string name="splash_proof_line">persone hanno superato una notte difficile con noi</string>
     <string name="welcome_title">Benvenuto in Lovence.</string>
     <string name="welcome_lede">Un luogo tranquillo per le settimane dopo una rottura: supera la notte, capisci lo schema, torna a essere te stesso.</string>
     <string name="welcome_scope">Auto-aiuto, non terapia. Privato per impostazione predefinita. SOS e l\'aiuto di una persona sono sempre gratuiti.</string>
@@ -91,7 +94,7 @@
         <item quantity="many">giorni senza contatti</item>
         <item quantity="other">giorni senza contatti</item>
     </plurals>
-    <string name="sos_kept_saved_link">Salvata nelle tue lettere non inviate (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Salvata nelle tue lettere non inviate (%1$d)</string>
     <string name="sos_kept_done">Per ora ho finito</string>
     <string name="sos_kept_write_another">Scrivine un\'altra</string>
     <string name="sos_kept_write_instead">Scrivilo invece</string>
@@ -120,8 +123,8 @@
     <string name="sos_reasons_add_hint">Scrivila ora che è chiaro. La ritroverai qui nelle notti più difficili.</string>
     <string name="sos_reasons_add_label">Una ragione per cui è finita</string>
     <string name="sos_reasons_add_placeholder">Quello che non voglio dimenticare è…</string>
-    <string name="common_see_more">Vedi altro ›</string>
-    <string name="common_see_all">Vedi tutto ›</string>
+    <string name="common_see_more">Vedi altro</string>
+    <string name="common_see_all">Vedi tutto</string>
     <string name="common_change">cambia</string>
     <string name="stub_line">Questa schermata verrà impaginata più avanti.</string>
     <string name="goal_distance">distanza</string>
@@ -151,7 +154,7 @@
     <string name="home_sub">Stasera, basta arrivare a domani.</string>
     <string name="home_stage">Fase: %1$s</string>
     <string name="home_programs_active">%1$d programmi attivi</string>
-    <string name="home_roadmap_link">Percorso ›</string>
+    <string name="home_roadmap_link">Percorso</string>
     <string name="home_mood_question">Come sta il tuo cuore oggi?</string>
     <string name="home_mood_today">Il tuo cuore oggi</string>
     <string name="home_mood_change">cambia</string>
@@ -199,7 +202,7 @@
     <string name="profile_goal">Obiettivo: %1$s</string>
     <string name="profile_change_goal">cambia obiettivo</string>
     <string name="profile_patterns">I tuoi schemi</string>
-    <string name="profile_full_report">Report completo ›</string>
+    <string name="profile_full_report">Report completo</string>
     <string name="profile_days_of_30">%1$d giorni senza contatto negli ultimi 30</string>
     <string name="profile_to_next">%1$d al prossimo</string>
     <string name="profile_courses">Corsi</string>
@@ -269,7 +272,7 @@
     <string name="roadmap_here_since">qui dal %1$s</string>
     <string name="roadmap_feel_body">In questo momento comandano le emozioni. Le notifiche, i ricordi e il silenzio suonano più forte di quanto siano. Non c’è niente che non va in te: questo è il tratto più duro, e passa.</string>
     <string name="roadmap_what_helps">Cosa aiuta ora</string>
-    <string name="roadmap_tonight_task">Compito di stasera · piano d’azione di 30 giorni ›</string>
+    <string name="roadmap_tonight_task">Compito di stasera · piano d’azione di 30 giorni</string>
     <string name="roadmap_the_path">Il percorso</string>
     <string name="roadmap_now">Ora</string>
     <string name="roadmap_next">Avanti</string>
@@ -291,8 +294,8 @@
     <string name="roadmap_attachment">Lente dell\'attaccamento</string>
     <string name="roadmap_hypothesis">Ipotesi</string>
     <string name="roadmap_attachment_body">Le tue risposte tendono all’ansia: cerchi rassicurazione quando c’è silenzio. È uno stile, non un difetto, e decide quali compiti ti proponiamo per primi.</string>
-    <string name="roadmap_how_we_read">Come lo leggiamo ›</string>
-    <string name="roadmap_talk_human">Parlare con una persona ›</string>
+    <string name="roadmap_how_we_read">Come lo leggiamo</string>
+    <string name="roadmap_talk_human">Parlare con una persona</string>
     <string name="milestones_h1">Contati sul totale.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d giorno senza contatti finora. Una ricaduta mette in pausa il conteggio per un giorno — non ti riporta mai a zero.</item>
@@ -787,14 +790,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratuito, 24/7</string>
     <string name="md_coach">Il coach</string>
     <string name="md_coach_body">La memoria del coach viene solo da ciò che è elencato sopra. Niente viene venduto. Le risposte le scrivono i nostri fornitori di IA, che non usano le tue parole per addestrare i loro modelli.</string>
-    <string name="md_how_ai_works">Come funziona l’IA ›</string>
+    <string name="md_how_ai_works">Come funziona l’IA</string>
     <string name="md_actions">Azioni</string>
     <string name="md_export">Esporta tutto</string>
     <string name="md_export_sub">Un file leggibile, inviato alla tua email in pochi minuti</string>
     <string name="md_delete_all">Elimina tutti i miei dati</string>
     <string name="md_delete_all_sub">Anche l\'account. Chiede conferma due volte. Non si può annullare.</string>
     <string name="md_privacy">Informativa sulla privacy · aggiornata il %1$s</string>
-    <string name="md_read">Leggi ›</string>
+    <string name="md_read">Leggi</string>
     <string name="safety_quick_exit">Uscita rapida</string>
     <string name="safety_h1">Stasera non devi portare tutto questo da solo.</string>
     <string name="safety_lede">Lovence è uno strumento di auto-aiuto, non una terapia. Queste persone sono reali, gratuite e disponibili adesso.</string>
@@ -810,7 +813,7 @@
     <string name="safety_choose_country">Scegli un Paese</string>
     <string name="safety_other_country">Altrove</string>
     <string name="safety_friend_draft">Ciao — stasera è stata dura. Potresti chiamarmi o scrivermi quando puoi?</string>
-    <string name="safety_change_country">Non sei qui? Cambia paese ›</string>
+    <string name="safety_change_country">Non sei qui? Cambia paese</string>
     <string name="safety_someone">Qualcuno che ti conosce</string>
     <string name="safety_text_friend">Scrivi a un amico</string>
     <string name="safety_text_friend_sub">Scriviamo una riga sincera: la mandi tu, oppure no</string>
@@ -826,7 +829,7 @@
     <string name="journal_this_week">Questa settimana</string>
     <string name="journal_n_entries">%1$d voci</string>
     <string name="journal_entries">Voci</string>
-    <string name="journal_all_n">Tutte e %1$d ›</string>
+    <string name="journal_all_n">Tutte e %1$d</string>
     <string name="journal_thought_label">Pensiero:</string>
     <string name="journal_reframe_label">Nuova prospettiva:</string>
     <string name="journal_empty_h">Ancora niente qui — ed è proprio questo il punto.</string>
@@ -902,11 +905,11 @@
     <string name="pt_checkins">%1$d giorni su %2$d</string>
     <string name="pt_mood_empty">Ancora nessun check-in in questo periodo.</string>
     <string name="pt_thoughts_back">Pensieri che sono tornati</string>
-    <string name="pt_journal_link">Diario ›</string>
+    <string name="pt_journal_link">Diario</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">attenuato ogni volta</string>
     <string name="pt_space_kept">Spazio mantenuto</string>
-    <string name="pt_nocontact_link">Senza contatto ›</string>
+    <string name="pt_nocontact_link">Senza contatto</string>
     <string name="pt_contact_free">senza contatti</string>
     <string name="pt_urges_held">impulsi trattenuti</string>
     <string name="pt_letters_kept">lettere conservate, non inviate</string>
@@ -1002,7 +1005,7 @@
     <string name="cd_dear_day1">Cara me del giorno 1,</string>
     <string name="cd_start_anywhere">Inizia da dove vuoi.</string>
     <string name="cd_next_choose">Poi sceglierai: un messaggio calmo, più spazio o una chiusura, con le note del piano accanto.</string>
-    <string name="explore_open_clarity">Apri il piano Chiarezza (prototipo) ›</string>
+    <string name="explore_open_clarity">Apri il piano Chiarezza (prototipo)</string>
     <string name="nocontact_start_h1">Prendi spazio, con supporto.</string>
     <string name="nocontact_start_lede">Contiamo i giorni in cui hai mantenuto il tuo spazio, in modo cumulativo. Una ricaduta si registra, non si punisce.</string>
     <string name="nocontact_start_counter_sub">Il tuo primo giorno senza contatto inizia stasera.</string>
@@ -1372,4 +1375,25 @@
     <string name="cat_level_understand">Capirti</string>
     <string name="cat_level_rebuild">Ricostruirti</string>
     <string name="cat_level_forward">Andare avanti</string>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_h1">La parte tranquilla dell\'app.</string>
+    <string name="settings_lede">Supporto, condivisione, note legali e il tuo account.</string>
+    <string name="settings_support">Supporto</string>
+    <string name="settings_legal">Note legali</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_sub">Scrivici — ti legge una persona vera</string>
+    <string name="settings_rate">Valutaci</string>
+    <string name="settings_rate_sub">Una recensione aiuta altri a trovarci</string>
+    <string name="settings_share">Condividi</string>
+    <string name="settings_share_sub">Invia Lovence a chi ne ha bisogno</string>
+    <string name="settings_privacy">Informativa sulla privacy</string>
+    <string name="settings_terms">Termini d\'uso</string>
+    <string name="settings_delete">Elimina account</string>
+    <string name="settings_delete_sub">I tuoi dati e il tuo account, per sempre</string>
+    <string name="settings_data_note">Cosa conserva ogni strumento, l\'esportazione e la cancellazione si trovano in Tu → I miei dati.</string>
+    <string name="settings_delete_title">Eliminare l\'account?</string>
+    <string name="settings_delete_body">Questa azione elimina definitivamente il tuo account e tutti i tuoi dati: voci dell\'umore, percorsi, corsi e progressi. Non può essere annullata.</string>
+    <string name="settings_delete_cta">Elimina</string>
+    <string name="settings_delete_keep">Annulla</string>
 </resources>

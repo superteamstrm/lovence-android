@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — मलाई उसलाई लेख्न मन छ</string>
     <string name="tab_profile">प्रोफाइल</string>
+    <string name="splash_tagline">उसको बारेमा कम। तिम्रो बारेमा धेरै।</string>
+    <string name="splash_proof_count">2,76,000+</string>
+    <string name="splash_proof_line">जना हामीसँगै कठिन रात पार गरे</string>
     <string name="welcome_title">Lovence मा स्वागत छ।</string>
     <string name="welcome_lede">सम्बन्ध टुटेपछिका हप्ताहरूका लागि एउटा शान्त ठाउँ: आजको रात काट्ने, ढाँचा बुझ्ने, फेरि आफू बन्ने।</string>
     <string name="welcome_scope">आत्म-सहायता, उपचार होइन। पूर्वनिर्धारित रूपमा निजी। SOS र मानवीय सहायता सधैँ निःशुल्क।</string>
@@ -89,7 +92,7 @@
         <item quantity="one">सम्पर्कविहीन दिन</item>
         <item quantity="other">सम्पर्कविहीन दिन</item>
     </plurals>
-    <string name="sos_kept_saved_link">तिम्रा नपठाइएका पत्रहरूमा सुरक्षित (%1$d) ›</string>
+    <string name="sos_kept_saved_link">तिम्रा नपठाइएका पत्रहरूमा सुरक्षित (%1$d)</string>
     <string name="sos_kept_done">आजलाई पुग्यो</string>
     <string name="sos_kept_write_another">अर्को एउटा लेख</string>
     <string name="sos_kept_write_instead">बरु लेखेर राख</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">स्पष्ट हुँदै लेखेर राख। गह्रौँ रातहरूमा यहीँ भेट्नेछौ।</string>
     <string name="sos_reasons_add_label">सकिनुको कारण</string>
     <string name="sos_reasons_add_placeholder">मैले बिर्सन नचाहेको कुरा…</string>
-    <string name="common_see_more">थप हेर्नुहोस् ›</string>
-    <string name="common_see_all">सबै हेर्नुहोस् ›</string>
+    <string name="common_see_more">थप हेर्नुहोस्</string>
+    <string name="common_see_all">सबै हेर्नुहोस्</string>
     <string name="common_change">बदल्नुहोस्</string>
     <string name="stub_line">यो स्क्रिन पछि बनाइनेछ।</string>
     <string name="goal_distance">दूरी</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">आज बस काटिदिए पुग्छ।</string>
     <string name="home_stage">चरण: %1$s</string>
     <string name="home_programs_active">सक्रिय कार्यक्रम: %1$d</string>
-    <string name="home_roadmap_link">बाटो ›</string>
+    <string name="home_roadmap_link">बाटो</string>
     <string name="home_mood_question">आज तिम्रो मन कस्तो छ?</string>
     <string name="home_mood_today">आज तिम्रो मन</string>
     <string name="home_mood_change">बदल्नुहोस्</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">लक्ष्य: %1$s</string>
     <string name="profile_change_goal">लक्ष्य बदल्नुहोस्</string>
     <string name="profile_patterns">तिम्रा ढाँचाहरू</string>
-    <string name="profile_full_report">पूर्ण प्रतिवेदन ›</string>
+    <string name="profile_full_report">पूर्ण प्रतिवेदन</string>
     <string name="profile_days_of_30">पछिल्ला 30 मध्ये सम्पर्कविहीन दिन: %1$d</string>
     <string name="profile_to_next">अर्कोसम्म: %1$d</string>
     <string name="profile_courses">पाठ्यक्रमहरू</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s देखि यहाँ</string>
     <string name="roadmap_feel_body">अहिले भावनाहरूले डोर्‍याइरहेका छन्। सूचनाहरू, सम्झनाहरू र मौनता वास्तविकभन्दा चर्को सुनिन्छन्। तिमीमा केही गलत छैन — यो नै सबैभन्दा कठिन भाग हो र यो बित्नेछ।</string>
     <string name="roadmap_what_helps">अहिले के सहयोग गर्छ</string>
-    <string name="roadmap_tonight_task">आजको रातको काम · 30 दिने योजना ›</string>
+    <string name="roadmap_tonight_task">आजको रातको काम · 30 दिने योजना</string>
     <string name="roadmap_the_path">बाटो</string>
     <string name="roadmap_now">अहिले</string>
     <string name="roadmap_next">अर्को</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">आसक्तिको नजरबाट</string>
     <string name="roadmap_hypothesis">परिकल्पना</string>
     <string name="roadmap_attachment_body">तिम्रा जवाफहरू चिन्तित किसिमतिर ढल्किन्छन्: मौनता आउँदा तिमी आश्वासन खोज्छौ। यो एक शैली हो, गल्ती होइन — र यसैले कुन कामहरू पहिले सुझाउने भन्ने तय गर्छ।</string>
-    <string name="roadmap_how_we_read">हामी यसलाई कसरी पढ्छौँ ›</string>
-    <string name="roadmap_talk_human">कुनै मान्छेसँग कुरा गर ›</string>
+    <string name="roadmap_how_we_read">हामी यसलाई कसरी पढ्छौँ</string>
+    <string name="roadmap_talk_human">कुनै मान्छेसँग कुरा गर</string>
     <string name="milestones_h1">कुल जोडबाट गनिन्छ।</string>
     <plurals name="milestones_lede">
         <item quantity="one">अहिलेसम्म %1$d दिन सम्पर्कविहीन। एक पटक चिप्लिँदा गिन्ती एक दिनलाई रोकिन्छ — शून्यमा फर्काउँदैन।</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · निःशुल्क, 24/7</string>
     <string name="md_coach">प्रशिक्षक</string>
     <string name="md_coach_body">प्रशिक्षकको स्मृति माथि सूचीबद्ध कुराहरूबाट मात्र आउँछ। केही बेचिँदैन। जवाफहरू हाम्रा AI प्रदायकहरूले लेख्छन्, जसले तिम्रा शब्दहरू आफ्ना मोडेल सिकाउन प्रयोग गर्दैनन्।</string>
-    <string name="md_how_ai_works">AI कसरी काम गर्छ ›</string>
+    <string name="md_how_ai_works">AI कसरी काम गर्छ</string>
     <string name="md_actions">कार्यहरू</string>
     <string name="md_export">सबै निर्यात गर्नुहोस्</string>
     <string name="md_export_sub">पढ्न मिल्ने फाइल, केही मिनेटमै तिम्रो इमेलमा</string>
     <string name="md_delete_all">मेरो सबै डेटा हटाउनुहोस्</string>
     <string name="md_delete_all_sub">खाता पनि। दुई पटक सोध्छ। फिर्ता ल्याउन सकिँदैन।</string>
     <string name="md_privacy">गोपनीयता नीति · %1$s मा अद्यावधिक</string>
-    <string name="md_read">पढ्नुहोस् ›</string>
+    <string name="md_read">पढ्नुहोस्</string>
     <string name="safety_quick_exit">छिटो निकास</string>
     <string name="safety_h1">आज राति यो एक्लै बोक्नुपर्दैन।</string>
     <string name="safety_lede">Lovence आत्म-सहायता हो, उपचार होइन। यी मान्छेहरू वास्तविक छन्, निःशुल्क छन् र जागै छन्।</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">देश छान्नुहोस्</string>
     <string name="safety_other_country">अन्त कतै</string>
     <string name="safety_friend_draft">हे — आजको रात गाह्रो छ। सक्दा फोन वा सन्देश गर्छौ?</string>
-    <string name="safety_change_country">यहाँ होइन? देश बदल ›</string>
+    <string name="safety_change_country">यहाँ होइन? देश बदल</string>
     <string name="safety_someone">तिमीलाई चिन्ने कोही</string>
     <string name="safety_text_friend">साथीलाई लेख</string>
     <string name="safety_text_friend_sub">हामी एउटा इमानदार लाइन तयार गर्नेछौँ — पठाउने नपठाउने तिम्रो इच्छा</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">यो हप्ता</string>
     <string name="journal_n_entries">प्रविष्टिहरू: %1$d</string>
     <string name="journal_entries">प्रविष्टिहरू</string>
-    <string name="journal_all_n">सबै %1$d ›</string>
+    <string name="journal_all_n">सबै %1$d</string>
     <string name="journal_thought_label">विचार:</string>
     <string name="journal_reframe_label">नयाँ दृष्टि:</string>
     <string name="journal_empty_h">यहाँ अझै केही छैन — कुरा नै यही हो।</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%2$d दिनमध्ये %1$d</string>
     <string name="pt_mood_empty">यो अवधिमा अझै टिपोट छैन।</string>
     <string name="pt_thoughts_back">फर्केर आएका विचार</string>
-    <string name="pt_journal_link">डायरी ›</string>
+    <string name="pt_journal_link">डायरी</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">हरेक पटक हल्का भयो</string>
     <string name="pt_space_kept">जोगाइएको ठाउँ</string>
-    <string name="pt_nocontact_link">सम्पर्कविहीन ›</string>
+    <string name="pt_nocontact_link">सम्पर्कविहीन</string>
     <string name="pt_contact_free">सम्पर्कविहीन</string>
     <string name="pt_urges_held">रोकिएका तीव्र इच्छा</string>
     <string name="pt_letters_kept">राखिएका, नपठाइएका पत्र</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">प्रिय दिन 1 की म,</string>
     <string name="cd_start_anywhere">जहाँबाट पनि सुरु गर।</string>
     <string name="cd_next_choose">त्यसपछि तिमी छान्नेछौ: एउटा शान्त सन्देश, बढी ठाउँ, वा अन्त्य — योजनाका टिपोटसहित।</string>
-    <string name="explore_open_clarity">स्पष्टता योजना खोल (नमुना) ›</string>
+    <string name="explore_open_clarity">स्पष्टता योजना खोल (नमुना)</string>
     <string name="nocontact_start_h1">सहयोगसहित आफ्नो ठाउँ लिऊ।</string>
     <string name="nocontact_start_lede">तिमीले आफ्नो ठाउँ जोगाएका दिनहरू हामी गन्छौँ — जोडेर। ठेस टिपिन्छ, सजाय दिइँदैन।</string>
     <string name="nocontact_start_counter_sub">तिम्रो पहिलो सम्पर्कविहीन दिन आज राति सुरु हुन्छ।</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">आफैँलाई बुझ</string>
     <string name="cat_level_rebuild">आफैँलाई पुनर्निर्माण गर</string>
     <string name="cat_level_forward">अगाडि बढ</string>
+    <string name="settings_title">सेटिङहरू</string>
+    <string name="settings_h1">एपको शान्त भाग।</string>
+    <string name="settings_lede">सहयोग, साझेदारी, कानुनी कुरा र तपाईंको खाता।</string>
+    <string name="settings_support">सहयोग</string>
+    <string name="settings_legal">कानुनी</string>
+    <string name="settings_account">खाता</string>
+    <string name="settings_feedback">प्रतिक्रिया</string>
+    <string name="settings_feedback_sub">हामीलाई लेख्नुहोस् — यो साँच्चैको मान्छेले पढ्छ</string>
+    <string name="settings_rate">हामीलाई मूल्याङ्कन गर्नुहोस्</string>
+    <string name="settings_rate_sub">समीक्षाले अरूलाई हामीलाई भेट्टाउन मद्दत गर्छ</string>
+    <string name="settings_share">साझेदारी</string>
+    <string name="settings_share_sub">जसलाई चाहिन्छ उसलाई Lovence पठाउनुहोस्</string>
+    <string name="settings_privacy">गोपनीयता नीति</string>
+    <string name="settings_terms">प्रयोगका सर्तहरू</string>
+    <string name="settings_delete">खाता मेट्नुहोस्</string>
+    <string name="settings_delete_sub">तपाईंको डेटा र तपाईंको खाता, सधैंका लागि</string>
+    <string name="settings_data_note">प्रत्येक उपकरणले के राख्छ, निर्यात र सफाइ “तपाईं → मेरो डेटा” मा छन्।</string>
+    <string name="settings_delete_title">खाता मेट्ने?</string>
+    <string name="settings_delete_body">यसले तपाईंको खाता र सबै डेटा सधैंका लागि मेट्छ — मुडका नोटहरू, कार्यक्रम, पाठ्यक्रम र प्रगति। यसलाई फिर्ता गर्न मिल्दैन।</string>
+    <string name="settings_delete_cta">मेट्नुहोस्</string>
+    <string name="settings_delete_keep">रद्द गर्नुहोस्</string>
 </resources>

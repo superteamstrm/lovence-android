@@ -15,6 +15,15 @@ import java.util.Locale
 interface DataActions {
     suspend fun exportText(): String
     suspend fun deleteAll()
+
+    /**
+     * Settings → Delete Account. Same local wipe as [deleteAll], but the user is sent back to
+     * Welcome instead of staying in the app — iOS does the same (`AccountDeletionService`, PHASE 4
+     * hands off to onboarding). The server step iOS runs first is skipped: it only applies to web
+     * accounts (`guard let webUserId`), and Android has no web identity yet. Adapty is not logged
+     * out either — nothing to unlink while the app has no purchases on Play.
+     */
+    suspend fun deleteAccount()
 }
 
 class DataActionsImpl(
@@ -41,8 +50,14 @@ class DataActionsImpl(
     }
 
     override suspend fun deleteAll() {
+        wipe()
+        prefs.setHasSeenWelcome(true)
+    }
+
+    override suspend fun deleteAccount() = wipe()
+
+    private suspend fun wipe() {
         db.clearAllTables()
         prefs.clearAll()
-        prefs.setHasSeenWelcome(true)
     }
 }

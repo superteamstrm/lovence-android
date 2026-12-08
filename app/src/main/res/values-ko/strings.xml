@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — 그 사람에게 연락하고 싶어요</string>
     <string name="tab_profile">프로필</string>
+    <string name="splash_tagline">그 사람보다, 당신에 대해 더.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">명이 우리와 함께 힘든 밤을 지나왔습니다</string>
     <string name="welcome_title">Lovence에 오신 걸 환영해요.</string>
     <string name="welcome_lede">이별 후의 몇 주를 위한 차분한 공간이에요. 오늘 밤을 넘기고, 패턴을 이해하고, 다시 나다워져요.</string>
     <string name="welcome_scope">치료가 아닌 셀프케어예요. 기본적으로 비공개예요. SOS와 사람의 도움은 언제나 무료예요.</string>
@@ -87,7 +90,7 @@
     <plurals name="sos_kept_days">
         <item quantity="other">연락 없는 날</item>
     </plurals>
-    <string name="sos_kept_saved_link">보내지 않은 편지에 저장했어요 (%1$d) ›</string>
+    <string name="sos_kept_saved_link">보내지 않은 편지에 저장했어요 (%1$d)</string>
     <string name="sos_kept_done">지금은 여기까지 할게요</string>
     <string name="sos_kept_write_another">하나 더 쓰기</string>
     <string name="sos_kept_write_instead">대신 적어 보기</string>
@@ -116,8 +119,8 @@
     <string name="sos_reasons_add_hint">마음이 맑을 때 적어 두세요. 힘든 밤에 여기서 찾을 수 있어요.</string>
     <string name="sos_reasons_add_label">끝난 이유</string>
     <string name="sos_reasons_add_placeholder">잊고 싶지 않은 건…</string>
-    <string name="common_see_more">더 보기 ›</string>
-    <string name="common_see_all">모두 보기 ›</string>
+    <string name="common_see_more">더 보기</string>
+    <string name="common_see_all">모두 보기</string>
     <string name="common_change">변경</string>
     <string name="stub_line">이 화면은 나중에 만들 예정이에요.</string>
     <string name="goal_distance">거리 두기</string>
@@ -147,7 +150,7 @@
     <string name="home_sub">오늘 밤은 그냥 잘 넘기기만 해도 돼요.</string>
     <string name="home_stage">단계: %1$s</string>
     <string name="home_programs_active">진행 중인 프로그램 %1$d개</string>
-    <string name="home_roadmap_link">로드맵 ›</string>
+    <string name="home_roadmap_link">로드맵</string>
     <string name="home_mood_question">오늘 마음은 어떤가요?</string>
     <string name="home_mood_today">오늘의 마음</string>
     <string name="home_mood_change">변경</string>
@@ -195,7 +198,7 @@
     <string name="profile_goal">목표: %1$s</string>
     <string name="profile_change_goal">목표 바꾸기</string>
     <string name="profile_patterns">나의 패턴</string>
-    <string name="profile_full_report">전체 리포트 ›</string>
+    <string name="profile_full_report">전체 리포트</string>
     <string name="profile_days_of_30">최근 30일 중 %1$d일 연락 없음</string>
     <string name="profile_to_next">다음까지 %1$d</string>
     <string name="profile_courses">코스</string>
@@ -265,7 +268,7 @@
     <string name="roadmap_here_since">%1$s부터 여기</string>
     <string name="roadmap_feel_body">지금은 감정이 앞서는 때예요. 알림도, 기억도, 침묵도 실제보다 크게 들립니다. 당신에게 잘못된 점은 없어요. 여기가 가장 힘든 구간이고, 지나갑니다.</string>
     <string name="roadmap_what_helps">지금 도움이 되는 것</string>
-    <string name="roadmap_tonight_task">오늘 밤의 과제 · 30일 플랜 ›</string>
+    <string name="roadmap_tonight_task">오늘 밤의 과제 · 30일 플랜</string>
     <string name="roadmap_the_path">가는 길</string>
     <string name="roadmap_now">지금</string>
     <string name="roadmap_next">다음</string>
@@ -287,8 +290,8 @@
     <string name="roadmap_attachment">애착 렌즈</string>
     <string name="roadmap_hypothesis">가설</string>
     <string name="roadmap_attachment_body">답변이 불안 쪽으로 기울어 있어요. 조용해지면 확인받고 싶어지죠. 그건 유형이지 결함이 아니고, 어떤 과제를 먼저 권할지를 정해 줍니다.</string>
-    <string name="roadmap_how_we_read">이걸 어떻게 읽는지 ›</string>
-    <string name="roadmap_talk_human">사람과 이야기하기 ›</string>
+    <string name="roadmap_how_we_read">이걸 어떻게 읽는지</string>
+    <string name="roadmap_talk_human">사람과 이야기하기</string>
     <string name="milestones_h1">누적으로 세요.</string>
     <plurals name="milestones_lede">
         <item quantity="other">지금까지 연락 없는 날 %1$d일. 한 번 흔들려도 하루 멈출 뿐, 절대 처음으로 되돌리지 않아요.</item>
@@ -777,14 +780,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · 무료, 24시간</string>
     <string name="md_coach">코치</string>
     <string name="md_coach_body">코치의 기억은 위에 적힌 것에서만 옵니다. 어떤 것도 판매되지 않아요. 답변은 저희 AI 제공업체가 작성하며, 그들은 당신의 말을 모델 학습에 쓰지 않습니다.</string>
-    <string name="md_how_ai_works">AI가 어떻게 작동하는지 ›</string>
+    <string name="md_how_ai_works">AI가 어떻게 작동하는지</string>
     <string name="md_actions">작업</string>
     <string name="md_export">모두 내보내기</string>
     <string name="md_export_sub">읽을 수 있는 파일을 몇 분 안에 이메일로 보내드려요</string>
     <string name="md_delete_all">내 데이터 모두 삭제</string>
     <string name="md_delete_all_sub">계정도 삭제돼요. 두 번 확인해요. 되돌릴 수 없어요.</string>
     <string name="md_privacy">개인정보 처리방침 · %1$s 업데이트</string>
-    <string name="md_read">읽기 ›</string>
+    <string name="md_read">읽기</string>
     <string name="safety_quick_exit">빠른 나가기</string>
     <string name="safety_h1">오늘 밤, 혼자 견디지 않아도 돼요.</string>
     <string name="safety_lede">Lovence는 치료가 아닌 셀프케어예요. 이분들은 실제 사람이고, 무료이며, 지금 깨어 있어요.</string>
@@ -800,7 +803,7 @@
     <string name="safety_choose_country">국가 선택</string>
     <string name="safety_other_country">다른 국가</string>
     <string name="safety_friend_draft">있잖아 — 오늘 밤이 좀 힘들어. 시간 될 때 전화나 문자 해 줄 수 있어?</string>
-    <string name="safety_change_country">여기가 아닌가요? 국가 바꾸기 ›</string>
+    <string name="safety_change_country">여기가 아닌가요? 국가 바꾸기</string>
     <string name="safety_someone">나를 아는 사람</string>
     <string name="safety_text_friend">친구에게 문자하기</string>
     <string name="safety_text_friend_sub">솔직한 한 줄을 적어 드려요. 보낼지는 당신이 정하세요</string>
@@ -816,7 +819,7 @@
     <string name="journal_this_week">이번 주</string>
     <string name="journal_n_entries">기록 %1$d개</string>
     <string name="journal_entries">기록</string>
-    <string name="journal_all_n">전체 %1$d개 ›</string>
+    <string name="journal_all_n">전체 %1$d개</string>
     <string name="journal_thought_label">생각:</string>
     <string name="journal_reframe_label">다시 보기:</string>
     <string name="journal_empty_h">아직 비어 있어요 — 그래도 괜찮아요.</string>
@@ -892,11 +895,11 @@
     <string name="pt_checkins">%1$d / %2$d일</string>
     <string name="pt_mood_empty">이 기간에는 아직 기분 기록이 없어요.</string>
     <string name="pt_thoughts_back">다시 찾아온 생각</string>
-    <string name="pt_journal_link">일기 ›</string>
+    <string name="pt_journal_link">일기</string>
     <string name="pt_thought_meta">%1$s · %2$d회</string>
     <string name="pt_eased_tag">매번 누그러짐</string>
     <string name="pt_space_kept">지켜 낸 거리</string>
-    <string name="pt_nocontact_link">연락하지 않기 ›</string>
+    <string name="pt_nocontact_link">연락하지 않기</string>
     <string name="pt_contact_free">연락 없음</string>
     <string name="pt_urges_held">참아 낸 충동</string>
     <string name="pt_letters_kept">보내지 않고 간직한 편지</string>
@@ -992,7 +995,7 @@
     <string name="cd_dear_day1">1일차의 나에게,</string>
     <string name="cd_start_anywhere">어디서 시작해도 괜찮아요.</string>
     <string name="cd_next_choose">다음에는 고르게 됩니다: 차분한 메시지 하나, 더 많은 거리, 아니면 마무리. 플랜의 메모를 옆에 두고요.</string>
-    <string name="explore_open_clarity">명확함 플랜 열기 (시제품) ›</string>
+    <string name="explore_open_clarity">명확함 플랜 열기 (시제품)</string>
     <string name="nocontact_start_h1">도움을 받으며 거리를 두세요.</string>
     <string name="nocontact_start_lede">거리를 지킨 날들을 누적으로 셉니다. 흔들린 날은 기록할 뿐 벌하지 않아요.</string>
     <string name="nocontact_start_counter_sub">연락 없는 첫날은 오늘 밤부터 시작돼요.</string>
@@ -1354,4 +1357,25 @@
     <string name="cat_level_understand">나를 이해하기</string>
     <string name="cat_level_rebuild">나를 다시 세우기</string>
     <string name="cat_level_forward">앞으로 나아가기</string>
+    <string name="settings_title">설정</string>
+    <string name="settings_h1">앱의 조용한 공간.</string>
+    <string name="settings_lede">지원, 공유, 법적 고지, 그리고 계정.</string>
+    <string name="settings_support">지원</string>
+    <string name="settings_legal">법적 고지</string>
+    <string name="settings_account">계정</string>
+    <string name="settings_feedback">피드백</string>
+    <string name="settings_feedback_sub">의견을 보내 주세요 — 사람이 직접 읽어요</string>
+    <string name="settings_rate">평가하기</string>
+    <string name="settings_rate_sub">리뷰는 다른 사람들이 저희를 찾는 데 도움이 돼요</string>
+    <string name="settings_share">공유</string>
+    <string name="settings_share_sub">필요한 사람에게 Lovence 보내기</string>
+    <string name="settings_privacy">개인정보 처리방침</string>
+    <string name="settings_terms">이용 약관</string>
+    <string name="settings_delete">계정 삭제</string>
+    <string name="settings_delete_sub">내 데이터와 계정을 영구 삭제</string>
+    <string name="settings_data_note">도구별 저장 내용, 내보내기, 지우기는 나 → 내 데이터에 있어요.</string>
+    <string name="settings_delete_title">계정을 삭제하시겠습니까?</string>
+    <string name="settings_delete_body">이 작업은 계정과 모든 데이터(기분 기록, 여정, 코스, 진행 상황)를 영구적으로 삭제합니다. 되돌릴 수 없습니다.</string>
+    <string name="settings_delete_cta">삭제</string>
+    <string name="settings_delete_keep">취소</string>
 </resources>

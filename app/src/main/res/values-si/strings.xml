@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — මට ඔහුට ලියන්න ඕනේ</string>
     <string name="tab_profile">පැතිකඩ</string>
+    <string name="splash_tagline">ඔහු ගැන අඩුවෙන්. ඔබ ගැන වැඩියෙන්.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">දෙනෙක් අප සමඟ අමාරු රාත්‍රියක් පසු කළා</string>
     <string name="welcome_title">Lovence වෙත සාදරයෙන් පිළිගනිමු.</string>
     <string name="welcome_lede">වෙන්වීමෙන් පසු සති කිහිපයට සන්සුන් තැනක්: අද රාත්‍රිය ගෙවා දැමීම, රටාව තේරුම් ගැනීම, යළිත් ඔබ වීම.</string>
     <string name="welcome_scope">ස්වයං-උපකාරය, ප්‍රතිකාරයක් නොවේ. පෙරනිමියෙන් පෞද්ගලිකයි. SOS සහ මිනිස් උපකාරය සැමවිටම නොමිලේ.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">සම්බන්ධයක් නැති දිනය</item>
         <item quantity="other">සම්බන්ධයක් නැති දින</item>
     </plurals>
-    <string name="sos_kept_saved_link">ඔබේ නොයැවූ ලිපි තුළ සුරැකිණි (%1$d) ›</string>
+    <string name="sos_kept_saved_link">ඔබේ නොයැවූ ලිපි තුළ සුරැකිණි (%1$d)</string>
     <string name="sos_kept_done">අදට ඇති</string>
     <string name="sos_kept_write_another">තව එකක් ලියන්න</string>
     <string name="sos_kept_write_instead">ඒ වෙනුවට ලියා තබන්න</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">පැහැදිලිව තියෙද්දී ලියා තබන්න. බරපතළ රාත්‍රීවලදී එය මෙතැනින් හමුවේවි.</string>
     <string name="sos_reasons_add_label">අවසන් වීමට හේතුව</string>
     <string name="sos_reasons_add_placeholder">මට අමතක කරන්න ඕනෑ නැති දේ…</string>
-    <string name="common_see_more">තව බලන්න ›</string>
-    <string name="common_see_all">සියල්ල බලන්න ›</string>
+    <string name="common_see_more">තව බලන්න</string>
+    <string name="common_see_all">සියල්ල බලන්න</string>
     <string name="common_change">වෙනස් කරන්න</string>
     <string name="stub_line">මෙම තිරය පසුව සාදනු ලැබේ.</string>
     <string name="goal_distance">දුර</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">අද හුදෙක් ගෙවා දැමීම ප්‍රමාණවත්.</string>
     <string name="home_stage">අදියර: %1$s</string>
     <string name="home_programs_active">ක්‍රියාත්මක වැඩසටහන්: %1$d</string>
-    <string name="home_roadmap_link">මාර්ගය ›</string>
+    <string name="home_roadmap_link">මාර්ගය</string>
     <string name="home_mood_question">අද ඔබේ හදවත කොහොමද?</string>
     <string name="home_mood_today">අද ඔබේ හදවත</string>
     <string name="home_mood_change">වෙනස් කරන්න</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">ඉලක්කය: %1$s</string>
     <string name="profile_change_goal">ඉලක්කය වෙනස් කරන්න</string>
     <string name="profile_patterns">ඔබේ රටා</string>
-    <string name="profile_full_report">සම්පූර්ණ වාර්තාව ›</string>
+    <string name="profile_full_report">සම්පූර්ණ වාර්තාව</string>
     <string name="profile_days_of_30">පසුගිය 30න් සම්බන්ධයක් නැති දින: %1$d</string>
     <string name="profile_to_next">ඊළඟ එක දක්වා: %1$d</string>
     <string name="profile_courses">පාඨමාලා</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s සිට මෙතැන</string>
     <string name="roadmap_feel_body">දැන් හැඟීම් ඉදිරියෙන්. දැනුම්දීම්, මතකයන් සහ නිහඬතාව ඇත්තටම තියෙන එකට වඩා හයියෙන් ඇසෙනවා. ඔබේ වැරැද්දක් නැහැ — මේක තමයි දුෂ්කරම කොටස, ඒක ගෙවී යාවි.</string>
     <string name="roadmap_what_helps">දැන් උදව් වන්නේ කුමක්ද</string>
-    <string name="roadmap_tonight_task">අද රෑ කාර්යය · දින 30 සැලැස්ම ›</string>
+    <string name="roadmap_tonight_task">අද රෑ කාර්යය · දින 30 සැලැස්ම</string>
     <string name="roadmap_the_path">මාර්ගය</string>
     <string name="roadmap_now">දැන්</string>
     <string name="roadmap_next">ඊළඟ</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">බැඳීම හරහා බැලීමක්</string>
     <string name="roadmap_hypothesis">උපකල්පනය</string>
     <string name="roadmap_attachment_body">ඔබේ පිළිතුරු කනස්සල්ල සහිත වර්ගයට නැඹුරුයි: නිහඬතාව එනවිට ඔබ සහතිකයක් සොයනවා. මේක විලාසයක්, වැරැද්දක් නොවේ — කුමන කාර්යයන් මුලින්ම යෝජනා කරනවාද යන්න එය තීරණය කරනවා.</string>
-    <string name="roadmap_how_we_read">අපි මෙය කියවන්නේ කෙසේද ›</string>
-    <string name="roadmap_talk_human">කෙනෙකු සමඟ කතා කරන්න ›</string>
+    <string name="roadmap_how_we_read">අපි මෙය කියවන්නේ කෙසේද</string>
+    <string name="roadmap_talk_human">කෙනෙකු සමඟ කතා කරන්න</string>
     <string name="milestones_h1">මුළු එකතුවෙන් ගණන් කෙරේ.</string>
     <plurals name="milestones_lede">
         <item quantity="one">මේ වන විට සම්බන්ධයක් නැතිව දින %1$d. ලිස්සා යාමකින් ගණන් කිරීම දිනක් නතර වෙනවා — එය කිසිදා ඔබව බිංදුවට ආපසු යවන්නේ නැහැ.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · නොමිලේ, පැය 24/7</string>
     <string name="md_coach">පුහුණුකරු</string>
     <string name="md_coach_body">පුහුණුකරුගේ මතකය ඉහත සඳහන් දෙයින් පමණක් එනවා. කිසිවක් විකුණන්නේ නැහැ. පිළිතුරු ලියන්නේ අපගේ AI සපයන්නන් වන අතර ඔවුන් ඔබේ වචන ඔවුන්ගේ ආකෘති පුහුණු කිරීමට භාවිත කරන්නේ නැහැ.</string>
-    <string name="md_how_ai_works">AI ක්‍රියා කරන්නේ කෙසේද ›</string>
+    <string name="md_how_ai_works">AI ක්‍රියා කරන්නේ කෙසේද</string>
     <string name="md_actions">ක්‍රියා</string>
     <string name="md_export">සියල්ල අපනයනය කරන්න</string>
     <string name="md_export_sub">කියවිය හැකි ගොනුවක්, මිනිත්තු කිහිපයකින් ඔබේ ඊමේල් වෙත</string>
     <string name="md_delete_all">මගේ සියලු දත්ත මකන්න</string>
     <string name="md_delete_all_sub">ගිණුමත්. දෙවතාවක් අහනවා. ආපසු ගන්න බැහැ.</string>
     <string name="md_privacy">රහස්‍යතා ප්‍රතිපත්තිය · %1$s දින යාවත්කාලීන කළා</string>
-    <string name="md_read">කියවන්න ›</string>
+    <string name="md_read">කියවන්න</string>
     <string name="safety_quick_exit">ඉක්මන් පිටවීම</string>
     <string name="safety_h1">අද රෑ මේක තනියම උහුලන්න ඕනේ නැහැ.</string>
     <string name="safety_lede">Lovence යනු ස්වයං-උපකාරයකි, ප්‍රතිකාරයක් නොවේ. මේ අය සැබෑයි, නොමිලේ, අවදියෙන්.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">රටක් තෝරන්න</string>
     <string name="safety_other_country">වෙන කොහේ හරි</string>
     <string name="safety_friend_draft">හායි — අද රෑ අමාරුයි. පුළුවන් වෙලාවක කතා කරන්නද මැසේජ් එකක් දාන්නද?</string>
-    <string name="safety_change_country">මෙතැන නෙවෙයිද? රට වෙනස් කරන්න ›</string>
+    <string name="safety_change_country">මෙතැන නෙවෙයිද? රට වෙනස් කරන්න</string>
     <string name="safety_someone">ඔබව දන්නා කෙනෙක්</string>
     <string name="safety_text_friend">යාළුවෙකුට ලියන්න</string>
     <string name="safety_text_friend_sub">අපි අවංක පේළියක් හදනවා — යවනවාද නැද්ද ඔබේ කැමැත්ත</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">මේ සතියේ</string>
     <string name="journal_n_entries">සටහන්: %1$d</string>
     <string name="journal_entries">සටහන්</string>
-    <string name="journal_all_n">සියලු %1$d ›</string>
+    <string name="journal_all_n">සියලු %1$d</string>
     <string name="journal_thought_label">සිතුවිල්ල:</string>
     <string name="journal_reframe_label">නව දැක්ම:</string>
     <string name="journal_empty_h">මෙතැන තවම කිසිවක් නැහැ — කාරණය ඒකමයි.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">දින %2$dන් %1$d</string>
     <string name="pt_mood_empty">මෙම කාලයේ තවම සටහන් නැහැ.</string>
     <string name="pt_thoughts_back">ආපසු ආ සිතුවිලි</string>
-    <string name="pt_journal_link">දිනපොත ›</string>
+    <string name="pt_journal_link">දිනපොත</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">හැම වතාවෙම සැහැල්ලු වුණා</string>
     <string name="pt_space_kept">රැක ගත් ඉඩ</string>
-    <string name="pt_nocontact_link">සම්බන්ධයක් නැතිව ›</string>
+    <string name="pt_nocontact_link">සම්බන්ධයක් නැතිව</string>
     <string name="pt_contact_free">සම්බන්ධයක් නැතිව</string>
     <string name="pt_urges_held">රඳවාගත් ආවේග</string>
     <string name="pt_letters_kept">තබාගත්, නොයැවූ ලිපි</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">ආදරණීය දින 1 මම,</string>
     <string name="cd_start_anywhere">කොහෙන් හරි අරඹන්න.</string>
     <string name="cd_next_choose">ඊළඟට ඔබ තෝරනවා: එක සන්සුන් පණිවිඩයක්, වැඩි ඉඩක්, නැත්නම් අවසානයක් — සැලැස්මේ සටහන් ඔබ ළඟ තියාගෙන.</string>
-    <string name="explore_open_clarity">පැහැදිලිකම සැලැස්ම විවෘත කරන්න (මූලාකෘතිය) ›</string>
+    <string name="explore_open_clarity">පැහැදිලිකම සැලැස්ම විවෘත කරන්න (මූලාකෘතිය)</string>
     <string name="nocontact_start_h1">සහය ඇතිව ඔබේ ඉඩ ගන්න.</string>
     <string name="nocontact_start_lede">ඔබ ඔබේ ඉඩ රැක ගත් දවස් අපි ගණන් කරනවා — එකතු කරමින්. පැකිළීමක් සටහන් වෙනවා, දඬුවම් කරන්නේ නැහැ.</string>
     <string name="nocontact_start_counter_sub">ඔබේ පළමු සම්බන්ධයක් නැති දවස අද රෑ පටන් ගන්නවා.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">ඔබවම තේරුම් ගන්න</string>
     <string name="cat_level_rebuild">ඔබවම යළි ගොඩනඟන්න</string>
     <string name="cat_level_forward">ඉදිරියට යන්න</string>
+    <string name="settings_title">සැකසීම්</string>
+    <string name="settings_h1">යෙදුමේ නිහඬ කොටස.</string>
+    <string name="settings_lede">සහාය, බෙදාගැනීම, නීතිමය කරුණු සහ ඔබේ ගිණුම.</string>
+    <string name="settings_support">සහාය</string>
+    <string name="settings_legal">නීතිමය</string>
+    <string name="settings_account">ගිණුම</string>
+    <string name="settings_feedback">ප්‍රතිපෝෂණ</string>
+    <string name="settings_feedback_sub">අපට ලියන්න — එය කියවන්නේ සැබෑ පුද්ගලයෙක්</string>
+    <string name="settings_rate">අපට ශ්‍රේණිගත කරන්න</string>
+    <string name="settings_rate_sub">සමාලෝචනයක් අන් අයට අප සොයාගැනීමට උදව් කරයි</string>
+    <string name="settings_share">බෙදාගන්න</string>
+    <string name="settings_share_sub">එය අවශ්‍ය කෙනෙකුට Lovence යවන්න</string>
+    <string name="settings_privacy">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</string>
+    <string name="settings_terms">භාවිත නියම</string>
+    <string name="settings_delete">ගිණුම මකන්න</string>
+    <string name="settings_delete_sub">ඔබේ දත්ත සහ ඔබේ ගිණුම, සදහටම</string>
+    <string name="settings_data_note">එක් එක් මෙවලම රඳවන දේ, අපනයනය සහ හිස් කිරීම “ඔබ → මගේ දත්ත” තුළ ඇත.</string>
+    <string name="settings_delete_title">ගිණුම මකන්නද?</string>
+    <string name="settings_delete_body">මෙය ඔබේ ගිණුම සහ ඔබේ සියලු දත්ත සදහටම මකයි — මනෝභාව සටහන්, වැඩසටහන්, පාඨමාලා සහ ප්‍රගතිය. මෙය පසුපසට හැරවිය නොහැක.</string>
+    <string name="settings_delete_cta">මකන්න</string>
+    <string name="settings_delete_keep">අවලංගු කරන්න</string>
 </resources>

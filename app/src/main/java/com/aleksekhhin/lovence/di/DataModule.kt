@@ -20,7 +20,7 @@ import org.koin.dsl.module
 val dataModule = module {
     single { androidContext().getSharedPreferences(androidContext().packageName, Context.MODE_PRIVATE) }
     single { PreferencesRepositoryImpl(prefs = get()) } bind PreferencesRepository::class
-    single { AnalyticsRepository(Firebase.analytics) }
+    single { AnalyticsRepository(Firebase.analytics, get()) }
     single { FirebaseAuthTokenProvider(FirebaseAuth.getInstance()) } bind AuthTokenProvider::class   // FirebaseAuth is not a Koin definition (same reason as FirebaseAnalytics)
     single { ProxyClientImpl(get()) } bind ProxyClient::class   // FirebaseAnalytics itself is not a Koin definition: verify() cannot reflect its internal ctor
     single { Room.databaseBuilder(androidContext(), AppDatabase::class.java, "lovence.db").addMigrations(com.aleksekhhin.lovence.data.MIGRATION_1_2).build() }

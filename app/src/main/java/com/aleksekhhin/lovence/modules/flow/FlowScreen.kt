@@ -45,7 +45,7 @@ fun FlowScreen(placement: Placement, afterOnboarding: Boolean = false, vm: FlowV
             override fun onRestoreSuccess(profile: AdaptyProfile, context: Context) = vm.onRestored(profile.isSubscribed())
             override fun onError(error: AdaptyError, context: Context) = vm.onError()
             /** System back never leaves the user stuck: it means "close" for a paywall and nothing for the onboarding. */
-            override fun onBackPressed(context: Context): Boolean { if (placement == Placement.Main) vm.onClose(); return true }
+            override fun onBackPressed(context: Context): Boolean { if (placement != Placement.Onboarding) vm.onClose(); return true }
         }
     }
     Box(Modifier.fillMaxSize().background(bg)) {

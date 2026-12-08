@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — jag vill skriva till hen</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Mindre om honom. Mer om dig.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">människor har tagit sig genom en svår natt med oss</string>
     <string name="welcome_title">Välkommen till Lovence.</string>
     <string name="welcome_lede">En lugn plats för veckorna efter ett uppbrott: ta dig igenom kvällen, förstå mönstret, bli dig själv igen.</string>
     <string name="welcome_scope">Självhjälp, inte terapi. Privat som standard. SOS och mänsklig hjälp är alltid gratis.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">kontaktfri dag</item>
         <item quantity="other">kontaktfria dagar</item>
     </plurals>
-    <string name="sos_kept_saved_link">Sparat bland dina oskickade brev (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Sparat bland dina oskickade brev (%1$d)</string>
     <string name="sos_kept_done">Jag är klar för nu</string>
     <string name="sos_kept_write_another">Skriv ett till</string>
     <string name="sos_kept_write_instead">Skriv ner det i stället</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Skriv det medan det känns klart. Du hittar det här de tyngre kvällarna.</string>
     <string name="sos_reasons_add_label">Ett skäl till att det tog slut</string>
     <string name="sos_reasons_add_placeholder">Det jag inte vill glömma är…</string>
-    <string name="common_see_more">Se mer ›</string>
-    <string name="common_see_all">Se alla ›</string>
+    <string name="common_see_more">Se mer</string>
+    <string name="common_see_all">Se alla</string>
     <string name="common_change">ändra</string>
     <string name="stub_line">Den här skärmen görs senare.</string>
     <string name="goal_distance">avstånd</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">I kväll räcker det att ta sig igenom.</string>
     <string name="home_stage">Fas: %1$s</string>
     <string name="home_programs_active">%1$d program aktiva</string>
-    <string name="home_roadmap_link">Vägkarta ›</string>
+    <string name="home_roadmap_link">Vägkarta</string>
     <string name="home_mood_question">Hur känns ditt hjärta idag?</string>
     <string name="home_mood_today">Ditt hjärta idag</string>
     <string name="home_mood_change">ändra</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Mål: %1$s</string>
     <string name="profile_change_goal">byt mål</string>
     <string name="profile_patterns">Dina mönster</string>
-    <string name="profile_full_report">Hela rapporten ›</string>
+    <string name="profile_full_report">Hela rapporten</string>
     <string name="profile_days_of_30">%1$d kontaktfria dagar av de senaste 30</string>
     <string name="profile_to_next">%1$d till nästa</string>
     <string name="profile_courses">Kurser</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">här sedan %1$s</string>
     <string name="roadmap_feel_body">Just nu är det känslorna som styr. Aviseringar, minnen och tystnad låter starkare än de är. Det är inget fel på dig — det här är den tyngsta sträckan, och den går över.</string>
     <string name="roadmap_what_helps">Det som hjälper nu</string>
-    <string name="roadmap_tonight_task">Kvällens uppgift · 30-dagarsplanen ›</string>
+    <string name="roadmap_tonight_task">Kvällens uppgift · 30-dagarsplanen</string>
     <string name="roadmap_the_path">Vägen</string>
     <string name="roadmap_now">Nu</string>
     <string name="roadmap_next">Nästa</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Anknytningsperspektiv</string>
     <string name="roadmap_hypothesis">Hypotes</string>
     <string name="roadmap_attachment_body">Dina svar lutar åt det ängsliga: du söker bekräftelse när det blir tyst. Det är en stil, inte ett fel — och den avgör vilka uppgifter vi föreslår först.</string>
-    <string name="roadmap_how_we_read">Så läser vi det här ›</string>
-    <string name="roadmap_talk_human">Prata med en människa ›</string>
+    <string name="roadmap_how_we_read">Så läser vi det här</string>
+    <string name="roadmap_talk_human">Prata med en människa</string>
     <string name="milestones_h1">Räknas på totalen.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d kontaktfri dag hittills. Ett snedsteg pausar räkningen en dag — det skickar dig aldrig tillbaka till noll.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, dygnet runt</string>
     <string name="md_coach">Coachen</string>
     <string name="md_coach_body">Coachens minne kommer bara från det som står ovanför. Inget säljs. Svaren skrivs av våra AI-leverantörer, som inte använder dina ord för att träna sina modeller.</string>
-    <string name="md_how_ai_works">Så fungerar AI:n ›</string>
+    <string name="md_how_ai_works">Så fungerar AI:n</string>
     <string name="md_actions">Åtgärder</string>
     <string name="md_export">Exportera allt</string>
     <string name="md_export_sub">En läsbar fil, skickad till din e-post om några minuter</string>
     <string name="md_delete_all">Radera alla mina data</string>
     <string name="md_delete_all_sub">Även kontot. Frågar två gånger. Kan inte ångras.</string>
     <string name="md_privacy">Integritetspolicy · uppdaterad %1$s</string>
-    <string name="md_read">Läs ›</string>
+    <string name="md_read">Läs</string>
     <string name="safety_quick_exit">Snabb utgång</string>
     <string name="safety_h1">Du behöver inte bära det här ensam i kväll.</string>
     <string name="safety_lede">Lovence är självhjälp, inte terapi. De här människorna är verkliga, gratis och vakna.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Välj ett land</string>
     <string name="safety_other_country">Någon annanstans</string>
     <string name="safety_friend_draft">Hej — i kväll har varit tung. Kan du ringa eller sms:a mig när du har möjlighet?</string>
-    <string name="safety_change_country">Inte här? Byt land ›</string>
+    <string name="safety_change_country">Inte här? Byt land</string>
     <string name="safety_someone">Någon som känner dig</string>
     <string name="safety_text_friend">Sms:a en vän</string>
     <string name="safety_text_friend_sub">Vi skriver en ärlig rad — du skickar den, eller inte</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Den här veckan</string>
     <string name="journal_n_entries">%1$d anteckningar</string>
     <string name="journal_entries">Anteckningar</string>
-    <string name="journal_all_n">Alla %1$d ›</string>
+    <string name="journal_all_n">Alla %1$d</string>
     <string name="journal_thought_label">Tanke:</string>
     <string name="journal_reframe_label">Omformulering:</string>
     <string name="journal_empty_h">Inget här än — det är meningen.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d av %2$d dagar</string>
     <string name="pt_mood_empty">Inga incheckningar under den här perioden än.</string>
     <string name="pt_thoughts_back">Tankar som kom tillbaka</string>
-    <string name="pt_journal_link">Dagbok ›</string>
+    <string name="pt_journal_link">Dagbok</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">lättade varje gång</string>
     <string name="pt_space_kept">Avstånd du höll</string>
-    <string name="pt_nocontact_link">Ingen kontakt ›</string>
+    <string name="pt_nocontact_link">Ingen kontakt</string>
     <string name="pt_contact_free">kontaktfritt</string>
     <string name="pt_urges_held">impulser motstådda</string>
     <string name="pt_letters_kept">brev sparade, inte skickade</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Kära jag från dag 1,</string>
     <string name="cd_start_anywhere">Börja var du vill.</string>
     <string name="cd_next_choose">Sedan väljer du: ett lugnt meddelande, mer utrymme, eller ett avslut — med planens anteckningar bredvid dig.</string>
-    <string name="explore_open_clarity">Öppna Klarhetsplanen (prototyp) ›</string>
+    <string name="explore_open_clarity">Öppna Klarhetsplanen (prototyp)</string>
     <string name="nocontact_start_h1">Ta utrymme, med stöd.</string>
     <string name="nocontact_start_lede">Vi räknar de dagar du höll ditt utrymme — sammanlagt. Ett snedsteg noteras, det bestraffas inte.</string>
     <string name="nocontact_start_counter_sub">Din första kontaktfria dag börjar i kväll.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Förstå dig själv</string>
     <string name="cat_level_rebuild">Bygga upp dig själv</string>
     <string name="cat_level_forward">Gå vidare</string>
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_h1">Den lugna delen av appen.</string>
+    <string name="settings_lede">Support, delning, det juridiska och ditt konto.</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_legal">Juridiskt</string>
+    <string name="settings_account">Konto</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_sub">Skriv till oss — en människa läser det</string>
+    <string name="settings_rate">Betygsätt oss</string>
+    <string name="settings_rate_sub">Ett omdöme hjälper andra att hitta oss</string>
+    <string name="settings_share">Dela</string>
+    <string name="settings_share_sub">Skicka Lovence till någon som behöver det</string>
+    <string name="settings_privacy">Integritetspolicy</string>
+    <string name="settings_terms">Användarvillkor</string>
+    <string name="settings_delete">Radera konto</string>
+    <string name="settings_delete_sub">Dina data och ditt konto, för gott</string>
+    <string name="settings_data_note">Vad varje verktyg sparar, export och rensning finns under Du → Mina data.</string>
+    <string name="settings_delete_title">Radera kontot?</string>
+    <string name="settings_delete_body">Detta raderar permanent ditt konto och all din data – humörinlägg, resor, kurser och framsteg. Detta kan inte ångras.</string>
+    <string name="settings_delete_cta">Radera</string>
+    <string name="settings_delete_keep">Avbryt</string>
 </resources>

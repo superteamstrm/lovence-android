@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — írni akarok neki</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Kevesebb róla. Több rólad.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">ember vészelt át velünk egy nehéz éjszakát</string>
     <string name="welcome_title">Üdv a Lovence-ben.</string>
     <string name="welcome_lede">Nyugodt hely a szakítás utáni hetekre: vészeld át a mai estét, értsd meg a mintázatot, légy újra önmagad.</string>
     <string name="welcome_scope">Önsegítés, nem terápia. Alapértelmezetten privát. Az SOS és az emberi segítség mindig ingyenes.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">kapcsolatmentes nap</item>
         <item quantity="other">kapcsolatmentes nap</item>
     </plurals>
-    <string name="sos_kept_saved_link">Elmentve az el nem küldött leveleid közé (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Elmentve az el nem küldött leveleid közé (%1$d)</string>
     <string name="sos_kept_done">Egyelőre ennyi</string>
     <string name="sos_kept_write_another">Írok még egyet</string>
     <string name="sos_kept_write_instead">Inkább leírom</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Írd le, amíg tisztán látod. A nehezebb éjszakákon itt megtalálod.</string>
     <string name="sos_reasons_add_label">Egy ok, amiért vége lett</string>
     <string name="sos_reasons_add_placeholder">Amit nem akarok elfelejteni, az…</string>
-    <string name="common_see_more">Több ›</string>
-    <string name="common_see_all">Összes ›</string>
+    <string name="common_see_more">Több</string>
+    <string name="common_see_all">Összes</string>
     <string name="common_change">módosítás</string>
     <string name="stub_line">Ez a képernyő később készül el.</string>
     <string name="goal_distance">távolság</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Ma este elég, ha átvészeled.</string>
     <string name="home_stage">Szakasz: %1$s</string>
     <string name="home_programs_active">%1$d aktív program</string>
-    <string name="home_roadmap_link">Útiterv ›</string>
+    <string name="home_roadmap_link">Útiterv</string>
     <string name="home_mood_question">Hogy érzi magát ma a szíved?</string>
     <string name="home_mood_today">A szíved ma</string>
     <string name="home_mood_change">módosítás</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Cél: %1$s</string>
     <string name="profile_change_goal">cél módosítása</string>
     <string name="profile_patterns">A mintázataid</string>
-    <string name="profile_full_report">Teljes jelentés ›</string>
+    <string name="profile_full_report">Teljes jelentés</string>
     <string name="profile_days_of_30">%1$d kapcsolatmentes nap az utóbbi 30-ból</string>
     <string name="profile_to_next">Még %1$d a következőig</string>
     <string name="profile_courses">Kurzusok</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">itt vagy %1$s óta</string>
     <string name="roadmap_feel_body">Most az érzések vezetnek. Az értesítések, az emlékek és a csend hangosabbnak hallatszanak, mint amilyenek. Nincs veled semmi baj — ez a legnehezebb szakasz, és elmúlik.</string>
     <string name="roadmap_what_helps">Ami most segít</string>
-    <string name="roadmap_tonight_task">A ma esti feladat · 30 napos terv ›</string>
+    <string name="roadmap_tonight_task">A ma esti feladat · 30 napos terv</string>
     <string name="roadmap_the_path">Az út</string>
     <string name="roadmap_now">Most</string>
     <string name="roadmap_next">Tovább</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Kötődési nézőpont</string>
     <string name="roadmap_hypothesis">Feltevés</string>
     <string name="roadmap_attachment_body">A válaszaid a szorongó felé húznak: megnyugtatást keresel, amikor elcsendesedik. Ez stílus, nem hiba — és ez dönti el, mely feladatokat ajánljuk először.</string>
-    <string name="roadmap_how_we_read">Hogyan olvassuk ezt ›</string>
-    <string name="roadmap_talk_human">Beszélj egy emberrel ›</string>
+    <string name="roadmap_how_we_read">Hogyan olvassuk ezt</string>
+    <string name="roadmap_talk_human">Beszélj egy emberrel</string>
     <string name="milestones_h1">Az összesítés számít.</string>
     <plurals name="milestones_lede">
         <item quantity="one">Eddig %1$d kapcsolatmentes nap. Egy megbotlás egy napra megállítja a számlálást — soha nem küld vissza a nullára.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · ingyenes, éjjel-nappal</string>
     <string name="md_coach">A coach</string>
     <string name="md_coach_body">A coach emlékezete csak abból táplálkozik, ami fent szerepel. Semmit nem adunk el. A válaszokat az AI-szolgáltatóink írják, akik nem használják a szavaidat a modelljeik tanítására.</string>
-    <string name="md_how_ai_works">Hogyan működik az AI ›</string>
+    <string name="md_how_ai_works">Hogyan működik az AI</string>
     <string name="md_actions">Műveletek</string>
     <string name="md_export">Minden exportálása</string>
     <string name="md_export_sub">Olvasható fájl, pár percen belül az e-mail-címedre</string>
     <string name="md_delete_all">Összes adatom törlése</string>
     <string name="md_delete_all_sub">A fiókot is. Kétszer rákérdezünk. Nem vonható vissza.</string>
     <string name="md_privacy">Adatvédelmi tájékoztató · frissítve: %1$s</string>
-    <string name="md_read">Elolvasom ›</string>
+    <string name="md_read">Elolvasom</string>
     <string name="safety_quick_exit">Gyors kilépés</string>
     <string name="safety_h1">Ma este nem kell egyedül cipelned ezt.</string>
     <string name="safety_lede">A Lovence önsegítés, nem terápia. Ezek az emberek valódiak, ingyenesek és ébren vannak.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Válassz országot</string>
     <string name="safety_other_country">Máshol</string>
     <string name="safety_friend_draft">Szia — nehéz estém volt. Felhívnál vagy írnál, amikor tudsz?</string>
-    <string name="safety_change_country">Nem itt? Ország módosítása ›</string>
+    <string name="safety_change_country">Nem itt? Ország módosítása</string>
     <string name="safety_someone">Valaki, aki ismer téged</string>
     <string name="safety_text_friend">Írj egy barátodnak</string>
     <string name="safety_text_friend_sub">Megírunk egy őszinte sort — te elküldöd, vagy nem</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Ezen a héten</string>
     <string name="journal_n_entries">%1$d bejegyzés</string>
     <string name="journal_entries">Bejegyzések</string>
-    <string name="journal_all_n">Mind a %1$d ›</string>
+    <string name="journal_all_n">Mind a %1$d</string>
     <string name="journal_thought_label">Gondolat:</string>
     <string name="journal_reframe_label">Átkeretezés:</string>
     <string name="journal_empty_h">Még nincs itt semmi — és épp ez a lényeg.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d / %2$d nap</string>
     <string name="pt_mood_empty">Ebben az időszakban még nincs check-in.</string>
     <string name="pt_thoughts_back">Visszatérő gondolatok</string>
-    <string name="pt_journal_link">Napló ›</string>
+    <string name="pt_journal_link">Napló</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">minden alkalommal enyhült</string>
     <string name="pt_space_kept">Megtartott távolság</string>
-    <string name="pt_nocontact_link">Kapcsolat nélkül ›</string>
+    <string name="pt_nocontact_link">Kapcsolat nélkül</string>
     <string name="pt_contact_free">kapcsolatmentes</string>
     <string name="pt_urges_held">legyőzött késztetés</string>
     <string name="pt_letters_kept">megtartott, el nem küldött levél</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Kedves 1. napi önmagam,</string>
     <string name="cd_start_anywhere">Kezdd bárhol.</string>
     <string name="cd_next_choose">Utána választasz: egy nyugodt üzenet, több tér, vagy lezárás — a terv jegyzeteivel magad mellett.</string>
-    <string name="explore_open_clarity">Tisztánlátás terv megnyitása (prototípus) ›</string>
+    <string name="explore_open_clarity">Tisztánlátás terv megnyitása (prototípus)</string>
     <string name="nocontact_start_h1">Vegyél teret, támogatással.</string>
     <string name="nocontact_start_lede">Azokat a napokat számoljuk, amikor megtartottad a teredet — összesítve. A megcsúszást feljegyezzük, nem büntetjük.</string>
     <string name="nocontact_start_counter_sub">Az első kapcsolatmentes napod ma este kezdődik.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Megérteni magad</string>
     <string name="cat_level_rebuild">Újraépíteni magad</string>
     <string name="cat_level_forward">Továbblépni</string>
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_h1">Az alkalmazás csendes része.</string>
+    <string name="settings_lede">Támogatás, megosztás, jogi tudnivalók és a fiókod.</string>
+    <string name="settings_support">Támogatás</string>
+    <string name="settings_legal">Jogi információk</string>
+    <string name="settings_account">Fiók</string>
+    <string name="settings_feedback">Visszajelzés</string>
+    <string name="settings_feedback_sub">Írj nekünk — egy ember olvassa el</string>
+    <string name="settings_rate">Értékelj minket</string>
+    <string name="settings_rate_sub">Egy értékelés segít másoknak ránk találni</string>
+    <string name="settings_share">Megosztás</string>
+    <string name="settings_share_sub">Küldd el a Lovence-t valakinek, akinek szüksége van rá</string>
+    <string name="settings_privacy">Adatvédelmi irányelvek</string>
+    <string name="settings_terms">Felhasználási feltételek</string>
+    <string name="settings_delete">Fiók törlése</string>
+    <string name="settings_delete_sub">Az adataid és a fiókod, véglegesen</string>
+    <string name="settings_data_note">Hogy mit tárol az egyes eszközök, valamint az exportálás és törlés a Te → Adataim menüben található.</string>
+    <string name="settings_delete_title">Törli a fiókot?</string>
+    <string name="settings_delete_body">Ez véglegesen törli a fiókodat és minden adatodat — hangulatbejegyzéseket, utakat, kurzusokat és haladást. Ez nem vonható vissza.</string>
+    <string name="settings_delete_cta">Törlés</string>
+    <string name="settings_delete_keep">Mégse</string>
 </resources>

@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — ಅವನಿಗೆ ಬರೆಯಬೇಕು</string>
     <string name="tab_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="splash_tagline">ಅವನ ಬಗ್ಗೆ ಕಡಿಮೆ. ನಿನ್ನ ಬಗ್ಗೆ ಹೆಚ್ಚು.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">ಜನ ನಮ್ಮೊಂದಿಗೆ ಕಷ್ಟದ ರಾತ್ರಿಯನ್ನು ದಾಟಿದ್ದಾರೆ</string>
     <string name="welcome_title">Lovence ಗೆ ಸ್ವಾಗತ.</string>
     <string name="welcome_lede">ಬೇರ್ಪಟ್ಟ ನಂತರದ ವಾರಗಳಿಗೆ ಒಂದು ಶಾಂತ ಸ್ಥಳ: ಇಂದಿನ ರಾತ್ರಿಯನ್ನು ದಾಟುವುದು, ಮಾದರಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು, ಮತ್ತೆ ನೀನಾಗುವುದು.</string>
     <string name="welcome_scope">ಸ್ವಸಹಾಯ, ಚಿಕಿತ್ಸೆ ಅಲ್ಲ. ಪೂರ್ವನಿಯೋಜಿತವಾಗಿ ಖಾಸಗಿ. SOS ಮತ್ತು ಮನುಷ್ಯನ ಸಹಾಯ ಯಾವಾಗಲೂ ಉಚಿತ.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">ಸಂಪರ್ಕವಿಲ್ಲದ ದಿನ</item>
         <item quantity="other">ಸಂಪರ್ಕವಿಲ್ಲದ ದಿನಗಳು</item>
     </plurals>
-    <string name="sos_kept_saved_link">ನಿನ್ನ ಕಳುಹಿಸದ ಪತ್ರಗಳಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ (%1$d) ›</string>
+    <string name="sos_kept_saved_link">ನಿನ್ನ ಕಳುಹಿಸದ ಪತ್ರಗಳಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ (%1$d)</string>
     <string name="sos_kept_done">ಇಂದಿಗೆ ಸಾಕು</string>
     <string name="sos_kept_write_another">ಇನ್ನೊಂದು ಬರೆ</string>
     <string name="sos_kept_write_instead">ಬದಲಿಗೆ ಬರೆದಿಡು</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">ಸ್ಪಷ್ಟವಾಗಿರುವಾಗಲೇ ಬರೆದಿಡು. ಭಾರವಾದ ರಾತ್ರಿಗಳಲ್ಲಿ ಇಲ್ಲಿ ಸಿಗುತ್ತದೆ.</string>
     <string name="sos_reasons_add_label">ಮುಗಿಯಲು ಕಾರಣ</string>
     <string name="sos_reasons_add_placeholder">ನಾನು ಮರೆಯಲು ಬಯಸದ್ದು…</string>
-    <string name="common_see_more">ಇನ್ನಷ್ಟು ನೋಡು ›</string>
-    <string name="common_see_all">ಎಲ್ಲವನ್ನೂ ನೋಡು ›</string>
+    <string name="common_see_more">ಇನ್ನಷ್ಟು ನೋಡು</string>
+    <string name="common_see_all">ಎಲ್ಲವನ್ನೂ ನೋಡು</string>
     <string name="common_change">ಬದಲಾಯಿಸು</string>
     <string name="stub_line">ಈ ಪರದೆ ನಂತರ ತಯಾರಾಗುತ್ತದೆ.</string>
     <string name="goal_distance">ಅಂತರ</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">ಇಂದು ಕೇವಲ ದಾಟಿದರೆ ಸಾಕು.</string>
     <string name="home_stage">ಹಂತ: %1$s</string>
     <string name="home_programs_active">ಸಕ್ರಿಯ ಕಾರ್ಯಕ್ರಮಗಳು: %1$d</string>
-    <string name="home_roadmap_link">ದಾರಿ ›</string>
+    <string name="home_roadmap_link">ದಾರಿ</string>
     <string name="home_mood_question">ಇಂದು ನಿನ್ನ ಮನಸ್ಸು ಹೇಗಿದೆ?</string>
     <string name="home_mood_today">ಇಂದು ನಿನ್ನ ಮನಸ್ಸು</string>
     <string name="home_mood_change">ಬದಲಾಯಿಸು</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">ಗುರಿ: %1$s</string>
     <string name="profile_change_goal">ಗುರಿ ಬದಲಾಯಿಸು</string>
     <string name="profile_patterns">ನಿನ್ನ ಮಾದರಿಗಳು</string>
-    <string name="profile_full_report">ಪೂರ್ಣ ವರದಿ ›</string>
+    <string name="profile_full_report">ಪೂರ್ಣ ವರದಿ</string>
     <string name="profile_days_of_30">ಕಳೆದ 30 ರಲ್ಲಿ ಸಂಪರ್ಕವಿಲ್ಲದ ದಿನಗಳು: %1$d</string>
     <string name="profile_to_next">ಮುಂದಿನದರವರೆಗೆ: %1$d</string>
     <string name="profile_courses">ಕೋರ್ಸ್‌ಗಳು</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s ರಿಂದ ಇಲ್ಲಿ</string>
     <string name="roadmap_feel_body">ಈಗ ಭಾವನೆಗಳೇ ಮುನ್ನಡೆಸುತ್ತಿವೆ. ಅಧಿಸೂಚನೆಗಳು, ನೆನಪುಗಳು, ಮೌನ — ಇವು ನಿಜಕ್ಕಿಂತ ಜೋರಾಗಿ ಕೇಳಿಸುತ್ತವೆ. ನಿನ್ನಲ್ಲಿ ಯಾವ ತಪ್ಪೂ ಇಲ್ಲ — ಇದೇ ಅತ್ಯಂತ ಕಷ್ಟದ ಭಾಗ ಮತ್ತು ಇದು ಕಳೆದುಹೋಗುತ್ತದೆ.</string>
     <string name="roadmap_what_helps">ಈಗ ಏನು ಸಹಾಯ ಮಾಡುತ್ತದೆ</string>
-    <string name="roadmap_tonight_task">ಇಂದಿನ ರಾತ್ರಿಯ ಕೆಲಸ · 30 ದಿನಗಳ ಯೋಜನೆ ›</string>
+    <string name="roadmap_tonight_task">ಇಂದಿನ ರಾತ್ರಿಯ ಕೆಲಸ · 30 ದಿನಗಳ ಯೋಜನೆ</string>
     <string name="roadmap_the_path">ದಾರಿ</string>
     <string name="roadmap_now">ಈಗ</string>
     <string name="roadmap_next">ಮುಂದೆ</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">ಬಾಂಧವ್ಯದ ದೃಷ್ಟಿಯಿಂದ</string>
     <string name="roadmap_hypothesis">ಊಹೆ</string>
     <string name="roadmap_attachment_body">ನಿನ್ನ ಉತ್ತರಗಳು ಆತಂಕದ ಬಗೆಯತ್ತ ವಾಲುತ್ತಿವೆ: ಮೌನ ಬಂದಾಗ ನೀನು ಭರವಸೆ ಹುಡುಕುತ್ತೀಯ. ಇದು ಒಂದು ಶೈಲಿ, ತಪ್ಪಲ್ಲ — ಯಾವ ಕೆಲಸಗಳನ್ನು ಮೊದಲು ಸೂಚಿಸಬೇಕೆಂದು ಇದು ನಿರ್ಧರಿಸುತ್ತದೆ.</string>
-    <string name="roadmap_how_we_read">ನಾವು ಇದನ್ನು ಹೇಗೆ ಓದುತ್ತೇವೆ ›</string>
-    <string name="roadmap_talk_human">ಒಬ್ಬ ಮನುಷ್ಯನೊಂದಿಗೆ ಮಾತನಾಡು ›</string>
+    <string name="roadmap_how_we_read">ನಾವು ಇದನ್ನು ಹೇಗೆ ಓದುತ್ತೇವೆ</string>
+    <string name="roadmap_talk_human">ಒಬ್ಬ ಮನುಷ್ಯನೊಂದಿಗೆ ಮಾತನಾಡು</string>
     <string name="milestones_h1">ಒಟ್ಟು ಮೊತ್ತದಿಂದ ಎಣಿಸಲ್ಪಡುತ್ತದೆ.</string>
     <plurals name="milestones_lede">
         <item quantity="one">ಇಲ್ಲಿಯವರೆಗೆ %1$d ದಿನ ಸಂಪರ್ಕವಿಲ್ಲದೆ. ಒಮ್ಮೆ ಜಾರಿದರೆ ಎಣಿಕೆ ಒಂದು ದಿನ ನಿಲ್ಲುತ್ತದೆ — ಅದು ನಿಮ್ಮನ್ನು ಎಂದಿಗೂ ಸೊನ್ನೆಗೆ ಹಿಂದಿರುಗಿಸುವುದಿಲ್ಲ.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · ಉಚಿತ, 24/7</string>
     <string name="md_coach">ತರಬೇತುದಾರ</string>
     <string name="md_coach_body">ತರಬೇತುದಾರನ ನೆನಪು ಮೇಲೆ ಪಟ್ಟಿ ಮಾಡಿದ್ದರಿಂದ ಮಾತ್ರ ಬರುತ್ತದೆ. ಯಾವುದೂ ಮಾರಾಟವಾಗುವುದಿಲ್ಲ. ಉತ್ತರಗಳನ್ನು ನಮ್ಮ AI ಪೂರೈಕೆದಾರರು ಬರೆಯುತ್ತಾರೆ, ಅವರು ನಿನ್ನ ಮಾತುಗಳನ್ನು ತಮ್ಮ ಮಾದರಿಗಳಿಗೆ ತರಬೇತಿ ನೀಡಲು ಬಳಸುವುದಿಲ್ಲ.</string>
-    <string name="md_how_ai_works">AI ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ›</string>
+    <string name="md_how_ai_works">AI ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ</string>
     <string name="md_actions">ಕ್ರಿಯೆಗಳು</string>
     <string name="md_export">ಎಲ್ಲವನ್ನೂ ರಫ್ತು ಮಾಡು</string>
     <string name="md_export_sub">ಓದಬಹುದಾದ ಕಡತ, ಕೆಲವು ನಿಮಿಷಗಳಲ್ಲಿ ನಿನ್ನ ಇಮೇಲ್‌ಗೆ</string>
     <string name="md_delete_all">ನನ್ನ ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸು</string>
     <string name="md_delete_all_sub">ಖಾತೆಯೂ ಸೇರಿ. ಎರಡು ಬಾರಿ ಕೇಳುತ್ತದೆ. ಹಿಂತಿರುಗಿಸಲಾಗದು.</string>
     <string name="md_privacy">ಗೌಪ್ಯತಾ ನೀತಿ · %1$s ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ</string>
-    <string name="md_read">ಓದು ›</string>
+    <string name="md_read">ಓದು</string>
     <string name="safety_quick_exit">ತ್ವರಿತ ನಿರ್ಗಮನ</string>
     <string name="safety_h1">ಇಂದಿನ ರಾತ್ರಿ ಇದನ್ನು ಒಬ್ಬಂಟಿಯಾಗಿ ಹೊರಬೇಕಾಗಿಲ್ಲ.</string>
     <string name="safety_lede">Lovence ಸ್ವಸಹಾಯ, ಚಿಕಿತ್ಸೆ ಅಲ್ಲ. ಈ ಜನ ನಿಜವಾದವರು, ಉಚಿತ, ಎಚ್ಚರವಾಗಿದ್ದಾರೆ.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">ದೇಶ ಆಯ್ಕೆ ಮಾಡು</string>
     <string name="safety_other_country">ಬೇರೆಲ್ಲೋ</string>
     <string name="safety_friend_draft">ಹೇ — ಇಂದಿನ ರಾತ್ರಿ ಕಷ್ಟವಾಗುತ್ತಿದೆ. ಆಗುವಾಗ ಕರೆ ಅಥವಾ ಸಂದೇಶ ಮಾಡುತ್ತೀಯಾ?</string>
-    <string name="safety_change_country">ಇಲ್ಲಿ ಅಲ್ಲವೇ? ದೇಶ ಬದಲಾಯಿಸು ›</string>
+    <string name="safety_change_country">ಇಲ್ಲಿ ಅಲ್ಲವೇ? ದೇಶ ಬದಲಾಯಿಸು</string>
     <string name="safety_someone">ನಿನ್ನನ್ನು ತಿಳಿದ ಯಾರಾದರೂ</string>
     <string name="safety_text_friend">ಗೆಳತಿಗೆ ಬರೆ</string>
     <string name="safety_text_friend_sub">ನಾವು ಒಂದು ಪ್ರಾಮಾಣಿಕ ಸಾಲು ಸಿದ್ಧಪಡಿಸುತ್ತೇವೆ — ಕಳುಹಿಸುವುದು ನಿನ್ನ ಇಚ್ಛೆ</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">ಈ ವಾರ</string>
     <string name="journal_n_entries">ನಮೂದುಗಳು: %1$d</string>
     <string name="journal_entries">ನಮೂದುಗಳು</string>
-    <string name="journal_all_n">ಎಲ್ಲಾ %1$d ›</string>
+    <string name="journal_all_n">ಎಲ್ಲಾ %1$d</string>
     <string name="journal_thought_label">ಆಲೋಚನೆ:</string>
     <string name="journal_reframe_label">ಹೊಸ ದೃಷ್ಟಿ:</string>
     <string name="journal_empty_h">ಇಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಇಲ್ಲ — ಅದೇ ಅಸಲಿ ವಿಷಯ.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%2$d ದಿನಗಳಲ್ಲಿ %1$d</string>
     <string name="pt_mood_empty">ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ನಮೂದುಗಳಿಲ್ಲ.</string>
     <string name="pt_thoughts_back">ಮರಳಿ ಬಂದ ಆಲೋಚನೆಗಳು</string>
-    <string name="pt_journal_link">ದಿನಚರಿ ›</string>
+    <string name="pt_journal_link">ದಿನಚರಿ</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">ಪ್ರತಿ ಬಾರಿ ಹಗುರವಾಯಿತು</string>
     <string name="pt_space_kept">ಕಾಪಾಡಿದ ಜಾಗ</string>
-    <string name="pt_nocontact_link">ಸಂಪರ್ಕವಿಲ್ಲದೆ ›</string>
+    <string name="pt_nocontact_link">ಸಂಪರ್ಕವಿಲ್ಲದೆ</string>
     <string name="pt_contact_free">ಸಂಪರ್ಕವಿಲ್ಲದೆ</string>
     <string name="pt_urges_held">ತಡೆದ ಒತ್ತಡಗಳು</string>
     <string name="pt_letters_kept">ಇಟ್ಟುಕೊಂಡ, ಕಳುಹಿಸದ ಪತ್ರಗಳು</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">ಪ್ರಿಯ 1ನೇ ದಿನದ ನಾನೇ,</string>
     <string name="cd_start_anywhere">ಎಲ್ಲಿಂದಾದರೂ ಆರಂಭಿಸು.</string>
     <string name="cd_next_choose">ಮುಂದೆ ನೀನು ಆರಿಸುತ್ತೀಯ: ಒಂದು ಶಾಂತ ಸಂದೇಶ, ಹೆಚ್ಚು ಜಾಗ, ಅಥವಾ ಕೊನೆ — ಯೋಜನೆಯ ಟಿಪ್ಪಣಿಗಳೊಂದಿಗೆ.</string>
-    <string name="explore_open_clarity">ಸ್ಪಷ್ಟತೆ ಯೋಜನೆ ತೆರೆ (ಮಾದರಿ) ›</string>
+    <string name="explore_open_clarity">ಸ್ಪಷ್ಟತೆ ಯೋಜನೆ ತೆರೆ (ಮಾದರಿ)</string>
     <string name="nocontact_start_h1">ಬೆಂಬಲದೊಂದಿಗೆ ನಿನ್ನ ಜಾಗ ತೆಗೆದುಕೋ.</string>
     <string name="nocontact_start_lede">ನಿನ್ನ ಜಾಗವನ್ನು ಕಾಪಾಡಿಕೊಂಡ ದಿನಗಳನ್ನು ನಾವು ಎಣಿಸುತ್ತೇವೆ — ಸೇರಿಸಿ. ಎಡವಿಕೆ ದಾಖಲಾಗುತ್ತದೆ, ಶಿಕ್ಷೆ ಅಲ್ಲ.</string>
     <string name="nocontact_start_counter_sub">ನಿನ್ನ ಮೊದಲ ಸಂಪರ್ಕವಿಲ್ಲದ ದಿನ ಇಂದಿನ ರಾತ್ರಿ ಆರಂಭವಾಗುತ್ತದೆ.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">ನಿನ್ನನ್ನು ಅರ್ಥಮಾಡಿಕೋ</string>
     <string name="cat_level_rebuild">ನಿನ್ನನ್ನು ಮತ್ತೆ ಕಟ್ಟಿಕೋ</string>
     <string name="cat_level_forward">ಮುಂದೆ ಸಾಗು</string>
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_h1">ಆ್ಯಪ್‌ನ ಶಾಂತ ಭಾಗ.</string>
+    <string name="settings_lede">ಬೆಂಬಲ, ಹಂಚಿಕೆ, ಕಾನೂನು ವಿಷಯಗಳು ಮತ್ತು ನಿಮ್ಮ ಖಾತೆ.</string>
+    <string name="settings_support">ಬೆಂಬಲ</string>
+    <string name="settings_legal">ಕಾನೂನು</string>
+    <string name="settings_account">ಖಾತೆ</string>
+    <string name="settings_feedback">ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="settings_feedback_sub">ನಮಗೆ ಬರೆಯಿರಿ — ಅದನ್ನು ನಿಜವಾದ ವ್ಯಕ್ತಿ ಓದುತ್ತಾರೆ</string>
+    <string name="settings_rate">ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಿ</string>
+    <string name="settings_rate_sub">ವಿಮರ್ಶೆಯು ಇತರರಿಗೆ ನಮ್ಮನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ</string>
+    <string name="settings_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="settings_share_sub">ಅಗತ್ಯವಿರುವವರಿಗೆ Lovence ಕಳುಹಿಸಿ</string>
+    <string name="settings_privacy">ಗೌಪ್ಯತಾ ನೀತಿ</string>
+    <string name="settings_terms">ಬಳಕೆಯ ನಿಯಮಗಳು</string>
+    <string name="settings_delete">ಖಾತೆ ಅಳಿಸಿ</string>
+    <string name="settings_delete_sub">ನಿಮ್ಮ ಡೇಟಾ ಮತ್ತು ನಿಮ್ಮ ಖಾತೆ, ಶಾಶ್ವತವಾಗಿ</string>
+    <string name="settings_data_note">ಪ್ರತಿ ಸಾಧನ ಏನನ್ನು ಇರಿಸಿಕೊಳ್ಳುತ್ತದೆ, ರಫ್ತು ಮತ್ತು ಅಳಿಸುವಿಕೆ “ನೀವು → ನನ್ನ ಡೇಟಾ”ದಲ್ಲಿವೆ.</string>
+    <string name="settings_delete_title">ಖಾತೆ ಅಳಿಸಬೇಕೇ?</string>
+    <string name="settings_delete_body">ಇದು ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ನಿಮ್ಮ ಎಲ್ಲ ಡೇಟಾವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ — ಮನಸ್ಥಿತಿ ದಾಖಲೆಗಳು, ಕಾರ್ಯಕ್ರಮಗಳು, ಕೋರ್ಸ್‌ಗಳು ಮತ್ತು ಪ್ರಗತಿ. ಇದನ್ನು ಹಿಂಪಡೆಯಲಾಗದು.</string>
+    <string name="settings_delete_cta">ಅಳಿಸಿ</string>
+    <string name="settings_delete_keep">ರದ್ದುಮಾಡಿ</string>
 </resources>

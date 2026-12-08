@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — unga yozmoqchiman</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">U haqida kamroq. Sen haqingda ko‘proq.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">kishi biz bilan og‘ir kechadan o‘tdi</string>
     <string name="welcome_title">Lovence’ga xush kelibsiz.</string>
     <string name="welcome_lede">Ajralishdan keyingi haftalar uchun tinch joy: bu kechani o‘tkazish, qolipni tushunish, yana o‘zing bo‘lish.</string>
     <string name="welcome_scope">O‘z-o‘ziga yordam, terapiya emas. Sukut bo‘yicha maxfiy. SOS va inson yordami doim bepul.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">aloqasiz kun</item>
         <item quantity="other">aloqasiz kun</item>
     </plurals>
-    <string name="sos_kept_saved_link">Yuborilmagan xatlaringga saqlandi (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Yuborilmagan xatlaringga saqlandi (%1$d)</string>
     <string name="sos_kept_done">Bugunga yetadi</string>
     <string name="sos_kept_write_another">Yana bittasini yoz</string>
     <string name="sos_kept_write_instead">Yaxshisi, yozib qo‘y</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Tiniq ekan, yozib qo‘y. Og‘irroq kechalarda buni shu yerdan topasan.</string>
     <string name="sos_reasons_add_label">Nega tugaganining sababi</string>
     <string name="sos_reasons_add_placeholder">Unutmaslikni istagan narsam…</string>
-    <string name="common_see_more">Ko‘proq ko‘rish ›</string>
-    <string name="common_see_all">Hammasini ko‘rish ›</string>
+    <string name="common_see_more">Ko‘proq ko‘rish</string>
+    <string name="common_see_all">Hammasini ko‘rish</string>
     <string name="common_change">o‘zgartirish</string>
     <string name="stub_line">Bu ekran keyinroq tayyorlanadi.</string>
     <string name="goal_distance">masofa</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Bugun shunchaki o‘tkazishning o‘zi yetarli.</string>
     <string name="home_stage">Bosqich: %1$s</string>
     <string name="home_programs_active">Faol dasturlar: %1$d</string>
-    <string name="home_roadmap_link">Yo‘l ›</string>
+    <string name="home_roadmap_link">Yo‘l</string>
     <string name="home_mood_question">Bugun yuraging qanday?</string>
     <string name="home_mood_today">Bugun yuraging</string>
     <string name="home_mood_change">o‘zgartirish</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Maqsad: %1$s</string>
     <string name="profile_change_goal">maqsadni o‘zgartirish</string>
     <string name="profile_patterns">Sening qoliplaring</string>
-    <string name="profile_full_report">To‘liq hisobot ›</string>
+    <string name="profile_full_report">To‘liq hisobot</string>
     <string name="profile_days_of_30">Oxirgi 30 kundan aloqasiz kunlar: %1$d</string>
     <string name="profile_to_next">Keyingisigacha: %1$d</string>
     <string name="profile_courses">Kurslar</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s dan beri shu yerda</string>
     <string name="roadmap_feel_body">Hozir his-tuyg‘ular yetakchi. Bildirishnomalar, xotiralar va sukunat aslidagidan balandroq yangraydi. Sen bilan hech narsa noto‘g‘ri emas — bu eng og‘ir qism va u o‘tib ketadi.</string>
     <string name="roadmap_what_helps">Hozir nima yordam beradi</string>
-    <string name="roadmap_tonight_task">Bu kechaning topshirig‘i · 30 kunlik reja ›</string>
+    <string name="roadmap_tonight_task">Bu kechaning topshirig‘i · 30 kunlik reja</string>
     <string name="roadmap_the_path">Yo‘l</string>
     <string name="roadmap_now">Hozir</string>
     <string name="roadmap_next">Keyingisi</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Bog‘lanish orqali qarash</string>
     <string name="roadmap_hypothesis">Faraz</string>
     <string name="roadmap_attachment_body">Javoblaring xavotirli turga moyil: sukunat tushganda ishonch qidirasan. Bu uslub, xato emas — va qaysi topshiriqlarni birinchi taklif qilishimizni belgilaydi.</string>
-    <string name="roadmap_how_we_read">Buni qanday o‘qiymiz ›</string>
-    <string name="roadmap_talk_human">Inson bilan gaplash ›</string>
+    <string name="roadmap_how_we_read">Buni qanday o‘qiymiz</string>
+    <string name="roadmap_talk_human">Inson bilan gaplash</string>
     <string name="milestones_h1">Umumiy yig‘indidan sanaladi.</string>
     <plurals name="milestones_lede">
         <item quantity="one">Hozirgacha %1$d kun aloqasiz o\'tdi. Bir marta yiqilish hisobni bir kunga to\'xtatadi — seni hech qachon noldan boshlatmaydi.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · bepul, 24/7</string>
     <string name="md_coach">Murabbiy</string>
     <string name="md_coach_body">Murabbiyning xotirasi faqat yuqorida sanab o‘tilganlardan iborat. Hech narsa sotilmaydi. Javoblarni bizning sun’iy intellekt provayderlarimiz yozadi, ular sening so‘zlaringni o‘z modellarini o‘qitish uchun ishlatmaydi.</string>
-    <string name="md_how_ai_works">Sun’iy intellekt qanday ishlaydi ›</string>
+    <string name="md_how_ai_works">Sun’iy intellekt qanday ishlaydi</string>
     <string name="md_actions">Amallar</string>
     <string name="md_export">Hammasini eksport qilish</string>
     <string name="md_export_sub">O‘qiladigan fayl, bir necha daqiqada e-pochtangga</string>
     <string name="md_delete_all">Barcha ma’lumotlarimni o‘chirish</string>
     <string name="md_delete_all_sub">Hisob ham. Ikki marta so‘raydi. Qaytarib bo‘lmaydi.</string>
     <string name="md_privacy">Maxfiylik siyosati · %1$s da yangilangan</string>
-    <string name="md_read">O‘qish ›</string>
+    <string name="md_read">O‘qish</string>
     <string name="safety_quick_exit">Tez chiqish</string>
     <string name="safety_h1">Bugun kechasi buni yolg‘iz ko‘tarishing shart emas.</string>
     <string name="safety_lede">Lovence — o‘z-o‘ziga yordam vositasi, terapiya emas. Bu odamlar haqiqiy, bepul va uyg‘oq.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Mamlakatni tanla</string>
     <string name="safety_other_country">Boshqa joyda</string>
     <string name="safety_friend_draft">Salom — bugun kechasi og‘ir kechyapti. Imkoning bo‘lganda qo‘ng‘iroq qila olasanmi yoki yoza olasanmi?</string>
-    <string name="safety_change_country">Bu yerda emasmisan? Mamlakatni o‘zgartir ›</string>
+    <string name="safety_change_country">Bu yerda emasmisan? Mamlakatni o‘zgartir</string>
     <string name="safety_someone">Seni biladigan kimdir</string>
     <string name="safety_text_friend">Dugonangga yoz</string>
     <string name="safety_text_friend_sub">Bitta samimiy qator tayyorlaymiz — uni sen yuborasan yoki yo‘q</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Shu hafta</string>
     <string name="journal_n_entries">Yozuvlar: %1$d</string>
     <string name="journal_entries">Yozuvlar</string>
-    <string name="journal_all_n">Barcha %1$d ›</string>
+    <string name="journal_all_n">Barcha %1$d</string>
     <string name="journal_thought_label">Fikr:</string>
     <string name="journal_reframe_label">Qayta ifodalash:</string>
     <string name="journal_empty_h">Bu yerda hali hech narsa yo‘q — gap ham shunda.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%2$d kundan %1$d</string>
     <string name="pt_mood_empty">Bu davrda hali belgilanishlar yo‘q.</string>
     <string name="pt_thoughts_back">Qaytib kelgan fikrlar</string>
-    <string name="pt_journal_link">Kundalik ›</string>
+    <string name="pt_journal_link">Kundalik</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">har safar yengillashdi</string>
     <string name="pt_space_kept">Saqlangan makon</string>
-    <string name="pt_nocontact_link">Aloqasiz ›</string>
+    <string name="pt_nocontact_link">Aloqasiz</string>
     <string name="pt_contact_free">aloqasiz</string>
     <string name="pt_urges_held">tiyilgan istak</string>
     <string name="pt_letters_kept">saqlangan, yuborilmagan xat</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Aziz 1-kundagi men,</string>
     <string name="cd_start_anywhere">Istalgan joydan boshla.</string>
     <string name="cd_next_choose">Keyin tanlaysan: bitta tinch xabar, ko‘proq makon yoki yakun — reja yozuvlari yoningda.</string>
-    <string name="explore_open_clarity">Tiniqlik rejasini ochish (prototip) ›</string>
+    <string name="explore_open_clarity">Tiniqlik rejasini ochish (prototip)</string>
     <string name="nocontact_start_h1">O‘zingga makon ol, qo‘llab-quvvatlash bilan.</string>
     <string name="nocontact_start_lede">Makoningni saqlagan kunlaringni sanaymiz — jamlab. Qoqilish belgilanadi, jazolanmaydi.</string>
     <string name="nocontact_start_counter_sub">Birinchi aloqasiz kuning bugun kechqurun boshlanadi.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">O‘zingni tushun</string>
     <string name="cat_level_rebuild">O‘zingni qayta qur</string>
     <string name="cat_level_forward">Oldinga siljish</string>
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_h1">Ilovaning jim qismi.</string>
+    <string name="settings_lede">Yordam, ulashish, huquqiy jihatlar va hisobingiz.</string>
+    <string name="settings_support">Yordam</string>
+    <string name="settings_legal">Huquqiy</string>
+    <string name="settings_account">Hisob</string>
+    <string name="settings_feedback">Fikr-mulohaza</string>
+    <string name="settings_feedback_sub">Bizga yozing — buni tirik odam o‘qiydi</string>
+    <string name="settings_rate">Baho bering</string>
+    <string name="settings_rate_sub">Sharh boshqalarga bizni topishga yordam beradi</string>
+    <string name="settings_share">Ulashish</string>
+    <string name="settings_share_sub">Lovence’ni unga muhtoj odamga yuboring</string>
+    <string name="settings_privacy">Maxfiylik siyosati</string>
+    <string name="settings_terms">Foydalanish shartlari</string>
+    <string name="settings_delete">Hisobni o‘chirish</string>
+    <string name="settings_delete_sub">Ma’lumotlaringiz va hisobingiz — butunlay</string>
+    <string name="settings_data_note">Har bir vosita nimani saqlashi, eksport va tozalash «Siz → Mening ma’lumotlarim» bo‘limida.</string>
+    <string name="settings_delete_title">Hisob o‘chirilsinmi?</string>
+    <string name="settings_delete_body">Bu hisobingizni va barcha ma’lumotlaringizni — kayfiyat yozuvlari, dasturlar, kurslar va yutuqlarni butunlay o‘chiradi. Buni qaytarib bo‘lmaydi.</string>
+    <string name="settings_delete_cta">O‘chirish</string>
+    <string name="settings_delete_keep">Bekor qilish</string>
 </resources>

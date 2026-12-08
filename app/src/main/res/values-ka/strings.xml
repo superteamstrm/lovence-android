@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — მინდა მივწერო</string>
     <string name="tab_profile">პროფილი</string>
+    <string name="splash_tagline">ნაკლები მასზე. მეტი შენზე.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">ადამიანმა ჩვენთან ერთად გაიარა მძიმე ღამე</string>
     <string name="welcome_title">კეთილი იყოს შენი მობრძანება Lovence-ში.</string>
     <string name="welcome_lede">მშვიდი ადგილი განშორების შემდგომი კვირებისთვის: გადაიტანო ეს საღამო, გაიგო ნიმუში, კვლავ გახდე შენი თავი.</string>
     <string name="welcome_scope">თვითდახმარება, არა თერაპია. ნაგულისხმევად პირადი. SOS და ადამიანური დახმარება ყოველთვის უფასოა.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">დღე კონტაქტის გარეშე</item>
         <item quantity="other">დღე კონტაქტის გარეშე</item>
     </plurals>
-    <string name="sos_kept_saved_link">შენახულია შენს გაუგზავნელ წერილებში (%1$d) ›</string>
+    <string name="sos_kept_saved_link">შენახულია შენს გაუგზავნელ წერილებში (%1$d)</string>
     <string name="sos_kept_done">დღესთვის საკმარისია</string>
     <string name="sos_kept_write_another">დაწერე კიდევ ერთი</string>
     <string name="sos_kept_write_instead">სჯობს ჩაიწერო</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">ჩაიწერე, სანამ ნათელია. იპოვი აქ უფრო მძიმე საღამოებში.</string>
     <string name="sos_reasons_add_label">მიზეზი, რატომ დასრულდა</string>
     <string name="sos_reasons_add_placeholder">ის, რისი დავიწყებაც არ მინდა, არის…</string>
-    <string name="common_see_more">მეტის ნახვა ›</string>
-    <string name="common_see_all">ყველას ნახვა ›</string>
+    <string name="common_see_more">მეტის ნახვა</string>
+    <string name="common_see_all">ყველას ნახვა</string>
     <string name="common_change">შეცვლა</string>
     <string name="stub_line">ეს ეკრანი მოგვიანებით შეიქმნება.</string>
     <string name="goal_distance">დისტანცია</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">დღეს საკმარისია უბრალოდ გადაიტანო.</string>
     <string name="home_stage">ეტაპი: %1$s</string>
     <string name="home_programs_active">აქტიური პროგრამები: %1$d</string>
-    <string name="home_roadmap_link">გზა ›</string>
+    <string name="home_roadmap_link">გზა</string>
     <string name="home_mood_question">როგორაა დღეს შენი გული?</string>
     <string name="home_mood_today">შენი გული დღეს</string>
     <string name="home_mood_change">შეცვლა</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">მიზანი: %1$s</string>
     <string name="profile_change_goal">მიზნის შეცვლა</string>
     <string name="profile_patterns">შენი ნიმუშები</string>
-    <string name="profile_full_report">სრული ანგარიში ›</string>
+    <string name="profile_full_report">სრული ანგარიში</string>
     <string name="profile_days_of_30">უკონტაქტო დღეები ბოლო 30-დან: %1$d</string>
     <string name="profile_to_next">შემდეგამდე: %1$d</string>
     <string name="profile_courses">კურსები</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">აქ %1$s-დან</string>
     <string name="roadmap_feel_body">ახლა გრძნობები წინ არიან. შეტყობინებები, მოგონებები და სიჩუმე უფრო ხმამაღლა ჟღერს, ვიდრე სინამდვილეშია. შენთან არაფერია ცუდად — ეს ყველაზე რთული მონაკვეთია და ის გაივლის.</string>
     <string name="roadmap_what_helps">რა ეხმარება ახლა</string>
-    <string name="roadmap_tonight_task">ამ საღამოს დავალება · 30-დღიანი გეგმა ›</string>
+    <string name="roadmap_tonight_task">ამ საღამოს დავალება · 30-დღიანი გეგმა</string>
     <string name="roadmap_the_path">გზა</string>
     <string name="roadmap_now">ახლა</string>
     <string name="roadmap_next">შემდეგი</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">მიჯაჭვულობის პრიზმით</string>
     <string name="roadmap_hypothesis">ჰიპოთეზა</string>
     <string name="roadmap_attachment_body">შენი პასუხები შფოთიანისკენ იხრება: როცა სიჩუმე ჩამოდგება, დარწმუნებას ეძებ. ეს სტილია, არა შეცდომა — და განსაზღვრავს, რომელ დავალებებს შემოგთავაზებთ პირველად.</string>
-    <string name="roadmap_how_we_read">როგორ ვკითხულობთ ამას ›</string>
-    <string name="roadmap_talk_human">ესაუბრე ადამიანს ›</string>
+    <string name="roadmap_how_we_read">როგორ ვკითხულობთ ამას</string>
+    <string name="roadmap_talk_human">ესაუბრე ადამიანს</string>
     <string name="milestones_h1">ითვლება საერთო ჯამიდან.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d დღე კონტაქტის გარეშე. წაბორძიკება ათვლას ერთი დღით აჩერებს — ნულზე არასდროს გაბრუნებს.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · უფასო, 24/7</string>
     <string name="md_coach">მწვრთნელი</string>
     <string name="md_coach_body">მწვრთნელის მეხსიერება მხოლოდ ზემოთ ჩამოთვლილიდან მოდის. არაფერი იყიდება. პასუხებს წერენ ჩვენი AI მომწოდებლები, რომლებიც შენს სიტყვებს არ იყენებენ თავიანთი მოდელების სასწავლად.</string>
-    <string name="md_how_ai_works">როგორ მუშაობს AI ›</string>
+    <string name="md_how_ai_works">როგორ მუშაობს AI</string>
     <string name="md_actions">მოქმედებები</string>
     <string name="md_export">ყველაფრის ექსპორტი</string>
     <string name="md_export_sub">წაკითხვადი ფაილი, რამდენიმე წუთში შენს ელფოსტაზე</string>
     <string name="md_delete_all">ჩემი ყველა მონაცემის წაშლა</string>
     <string name="md_delete_all_sub">ანგარიშიც. ორჯერ ეკითხება. ვერ დაბრუნდება.</string>
     <string name="md_privacy">კონფიდენციალურობის პოლიტიკა · განახლდა %1$s</string>
-    <string name="md_read">წაკითხვა ›</string>
+    <string name="md_read">წაკითხვა</string>
     <string name="safety_quick_exit">სწრაფი გასვლა</string>
     <string name="safety_h1">ამ საღამოს ეს მარტო არ უნდა ატარო.</string>
     <string name="safety_lede">Lovence თვითდახმარებაა, არა თერაპია. ეს ადამიანები რეალურები არიან, უფასოები და ფხიზლები.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">აირჩიე ქვეყანა</string>
     <string name="safety_other_country">სხვაგან</string>
     <string name="safety_friend_draft">ჰეი — ეს საღამო მძიმეა. შეგიძლია დამირეკო ან მომწერო, როცა შეძლებ?</string>
-    <string name="safety_change_country">აქ არ ხარ? შეცვალე ქვეყანა ›</string>
+    <string name="safety_change_country">აქ არ ხარ? შეცვალე ქვეყანა</string>
     <string name="safety_someone">ვინმე, ვინც გიცნობს</string>
     <string name="safety_text_friend">მისწერე მეგობარს</string>
     <string name="safety_text_friend_sub">მოვამზადებთ ერთ გულწრფელ ხაზს — შენ გაგზავნი, ან არა</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">ამ კვირაში</string>
     <string name="journal_n_entries">ჩანაწერები: %1$d</string>
     <string name="journal_entries">ჩანაწერები</string>
-    <string name="journal_all_n">ყველა %1$d ›</string>
+    <string name="journal_all_n">ყველა %1$d</string>
     <string name="journal_thought_label">ფიქრი:</string>
     <string name="journal_reframe_label">გადააზრება:</string>
     <string name="journal_empty_h">აქ ჯერ არაფერია — სწორედ ეს არის აზრი.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d %2$d დღიდან</string>
     <string name="pt_mood_empty">ამ პერიოდში ჯერ ჩანიშვნები არაა.</string>
     <string name="pt_thoughts_back">ფიქრები, რომლებიც დაბრუნდნენ</string>
-    <string name="pt_journal_link">დღიური ›</string>
+    <string name="pt_journal_link">დღიური</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">ყოველ ჯერზე შეუმსუბუქდა</string>
     <string name="pt_space_kept">შენარჩუნებული სივრცე</string>
-    <string name="pt_nocontact_link">კონტაქტის გარეშე ›</string>
+    <string name="pt_nocontact_link">კონტაქტის გარეშე</string>
     <string name="pt_contact_free">კონტაქტის გარეშე</string>
     <string name="pt_urges_held">შეკავებული სურვილი</string>
     <string name="pt_letters_kept">წერილი შენახული, გაუგზავნელი</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">ძვირფასო 1-ელი დღის მე,</string>
     <string name="cd_start_anywhere">დაიწყე ნებისმიერი ადგილიდან.</string>
     <string name="cd_next_choose">შემდეგ აირჩევ: ერთი მშვიდი შეტყობინება, მეტი სივრცე ან დასასრული — გეგმის ჩანაწერებით გვერდით.</string>
-    <string name="explore_open_clarity">გახსენი სიცხადის გეგმა (პროტოტიპი) ›</string>
+    <string name="explore_open_clarity">გახსენი სიცხადის გეგმა (პროტოტიპი)</string>
     <string name="nocontact_start_h1">აიღე სივრცე, მხარდაჭერით.</string>
     <string name="nocontact_start_lede">ვითვლით იმ დღეებს, როცა შეინარჩუნე შენი სივრცე — დაგროვებით. წაბორძიკება ჩაინიშნება, არ ისჯება.</string>
     <string name="nocontact_start_counter_sub">შენი პირველი უკონტაქტო დღე ამ საღამოს იწყება.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">გაიგე საკუთარი თავი</string>
     <string name="cat_level_rebuild">ხელახლა ააშენე თავი</string>
     <string name="cat_level_forward">წინ წადი</string>
+    <string name="settings_title">პარამეტრები</string>
+    <string name="settings_h1">აპლიკაციის ჩუმი ნაწილი.</string>
+    <string name="settings_lede">მხარდაჭერა, გაზიარება, სამართლებრივი ნაწილი და თქვენი ანგარიში.</string>
+    <string name="settings_support">მხარდაჭერა</string>
+    <string name="settings_legal">სამართლებრივი</string>
+    <string name="settings_account">ანგარიში</string>
+    <string name="settings_feedback">უკუკავშირი</string>
+    <string name="settings_feedback_sub">მოგვწერეთ — კითხულობს ნამდვილი ადამიანი</string>
+    <string name="settings_rate">შეგვაფასეთ</string>
+    <string name="settings_rate_sub">შეფასება ეხმარება სხვებს ჩვენს პოვნაში</string>
+    <string name="settings_share">გაზიარება</string>
+    <string name="settings_share_sub">გაუგზავნეთ Lovence მას, ვისაც სჭირდება</string>
+    <string name="settings_privacy">კონფიდენციალურობის პოლიტიკა</string>
+    <string name="settings_terms">გამოყენების პირობები</string>
+    <string name="settings_delete">ანგარიშის წაშლა</string>
+    <string name="settings_delete_sub">თქვენი მონაცემები და თქვენი ანგარიში — სამუდამოდ</string>
+    <string name="settings_data_note">რას ინახავს თითოეული ხელსაწყო, ექსპორტი და გასუფთავება — განყოფილებაში „თქვენ → ჩემი მონაცემები“.</string>
+    <string name="settings_delete_title">წაიშალოს ანგარიში?</string>
+    <string name="settings_delete_body">ეს სამუდამოდ წაშლის თქვენს ანგარიშს და ყველა მონაცემს — განწყობის ჩანაწერებს, პროგრამებს, კურსებს და პროგრესს. ამის დაბრუნება შეუძლებელია.</string>
+    <string name="settings_delete_cta">წაშლა</string>
+    <string name="settings_delete_keep">გაუქმება</string>
 </resources>

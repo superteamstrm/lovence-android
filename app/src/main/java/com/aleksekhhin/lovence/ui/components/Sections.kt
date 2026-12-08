@@ -11,8 +11,9 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -66,16 +67,26 @@ fun SectionNote(text: String) {
     )
 }
 
-/** `.link`: accent text, 44 dp hit area, optional chevron. */
+/**
+ * `.link`: accent text, 44 dp hit area, chevron.
+ *
+ * The chevron is on by default and is drawn, not written. It used to be three different things:
+ * this icon at two call sites, a literal `›` inside fifteen translatable strings, and nothing
+ * anywhere else. A `›` in a string is lost the moment a translator retypes the line, and it points
+ * the wrong way in Arabic, Hebrew, Farsi and Urdu — `AutoMirrored` flips the icon instead.
+ * Figma puts a chevron on every link it draws, actions included ("Close ›", "Skip ›", "Sign out ›"),
+ * which is why the default is `true` rather than opt-in.
+ */
 @Composable
-fun TextLink(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, chevron: Boolean = false, small: Boolean = false) {
+fun TextLink(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, chevron: Boolean = true, small: Boolean = false) {
     val c = LovenceTheme.colors
     Row(
         modifier.heightIn(min = AppSpacing.hit).clip(AppShapes.sm).clickableWithHaptics(useDefaultIndication = false, onClick = onClick).padding(horizontal = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(2.dp),
     ) {
         Text(text, style = (if (small) LovenceTheme.type.footnote else LovenceTheme.type.subhead).copy(fontWeight = FontWeight.SemiBold), color = c.accentText)
-        if (chevron) Icon(Icons.Default.KeyboardArrowRight, null, tint = c.accentText, modifier = Modifier.padding(start = 0.dp))
+        // Material's own 24 dp box dwarfs a 13 sp label; the glyph has to read as part of the word.
+        if (chevron) Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.accentText, modifier = Modifier.size(if (small) 16.dp else 20.dp))
     }
 }
 

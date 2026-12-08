@@ -45,20 +45,17 @@ fun AppNavHost(navigationManager: NavigationManager = koinInject(), prefs: Prefe
                 NavigationCommand.Back -> if (nav.previousBackStackEntry != null) nav.popBackStack()   // never pop the last entry into a blank host
                 NavigationCommand.PopToShell -> nav.navigate(Route.Shell) { popUpTo(0) { inclusive = true }; launchSingleTop = true }
                 NavigationCommand.RestartSos -> nav.navigate(Route.Sos) { popUpTo<Route.Sos> { inclusive = true }; launchSingleTop = true }
+                is NavigationCommand.Replace -> nav.navigate(cmd.route) { popUpTo(0) { inclusive = true }; launchSingleTop = true }
             }
         }
     }
-    val profile: com.aleksekhhin.lovence.domain.profile.ProfileRepository = org.koin.compose.koinInject()
-    val start: Route = when {
-        !prefs.hasSeenWelcome() -> Route.Welcome
-        !profile.answers.value.isComplete -> Route.Onboarding   // native by default; the screen swaps to the Adapty onboarding if its remote config says so
-        !prefs.hasFinishedOnboarding() -> Route.Flow(com.aleksekhhin.lovence.domain.adapty.Placement.Onboarding.name, afterOnboarding = true)
-        else -> Route.Shell
-    }
+    // Which screen comes first is decided by SplashViewModel, once it has waited for what that
+    // screen needs — picking it here meant reading a placement that had not been fetched yet.
     NavHost(
-        nav, startDestination = start,
+        nav, startDestination = Route.Splash,
         enterTransition = enterSlide, exitTransition = exitSlide, popEnterTransition = popEnterSlide, popExitTransition = popExitSlide,
     ) {
+        composable<Route.Splash> { com.aleksekhhin.lovence.modules.splash.SplashScreen() }
         composable<Route.Welcome> { WelcomeScreen() }
         composable<Route.SignIn> { com.aleksekhhin.lovence.modules.signin.SignInScreen() }
         composable<Route.Onboarding>(enterTransition = fadeEnter, exitTransition = fadeExit, popEnterTransition = fadeEnter, popExitTransition = fadeExit) { com.aleksekhhin.lovence.modules.onboarding.OnboardingScreen() }
@@ -91,6 +88,7 @@ fun AppNavHost(navigationManager: NavigationManager = koinInject(), prefs: Prefe
         composable<Route.Patterns> { PatternsScreen() }
         composable<Route.Notifications> { NotificationsScreen() }
         composable<Route.MyData> { MyDataScreen() }
+        composable<Route.Settings> { com.aleksekhhin.lovence.modules.settings.SettingsScreen() }
         composable<Route.ClaritySafety> { ClaritySafetyScreen() }
         composable<Route.ClarityQuiz> { ClarityQuizScreen() }
         composable<Route.ClarityResult> { e -> ClarityResultScreen(e.toRoute<Route.ClarityResult>().kind) }

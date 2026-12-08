@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — ուզում եմ գրել նրան</string>
     <string name="tab_profile">Պրոֆիլ</string>
+    <string name="splash_tagline">Ավելի քիչ նրա մասին։ Ավելի շատ քո մասին։</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">մարդ մեզ հետ անցել է ծանր գիշերով</string>
     <string name="welcome_title">Բարի գալուստ Lovence։</string>
     <string name="welcome_lede">Հանգիստ տեղ բաժանումից հետո եկող շաբաթների համար՝ անցկացնել այս երեկոն, հասկանալ օրինաչափությունը, նորից դառնալ ինքդ քեզ։</string>
     <string name="welcome_scope">Ինքնօգնություն, ոչ թերապիա։ Լռելյայն՝ անձնական։ SOS-ը և մարդկային օգնությունը միշտ անվճար են։</string>
@@ -89,7 +92,7 @@
         <item quantity="one">օր առանց կապի</item>
         <item quantity="other">օր առանց կապի</item>
     </plurals>
-    <string name="sos_kept_saved_link">Պահպանվել է քո չուղարկված նամակներում (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Պահպանվել է քո չուղարկված նամակներում (%1$d)</string>
     <string name="sos_kept_done">Այսօրվա համար բավական է</string>
     <string name="sos_kept_write_another">Գրիր ևս մեկը</string>
     <string name="sos_kept_write_instead">Ավելի լավ է գրիր</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Գրիր, քանի դեռ պարզ է։ Կգտնես այն այստեղ ավելի ծանր երեկոներին։</string>
     <string name="sos_reasons_add_label">Պատճառը, թե ինչու ավարտվեց</string>
     <string name="sos_reasons_add_placeholder">Այն, ինչ չեմ ուզում մոռանալ, այն է, որ…</string>
-    <string name="common_see_more">Տեսնել ավելին ›</string>
-    <string name="common_see_all">Տեսնել բոլորը ›</string>
+    <string name="common_see_more">Տեսնել ավելին</string>
+    <string name="common_see_all">Տեսնել բոլորը</string>
     <string name="common_change">փոխել</string>
     <string name="stub_line">Այս էկրանը կստեղծվի ավելի ուշ։</string>
     <string name="goal_distance">հեռավորություն</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Այսօր բավական է պարզապես անցկացնել այն։</string>
     <string name="home_stage">Փուլ՝ %1$s</string>
     <string name="home_programs_active">Ակտիվ ծրագրեր՝ %1$d</string>
-    <string name="home_roadmap_link">Ճանապարհ ›</string>
+    <string name="home_roadmap_link">Ճանապարհ</string>
     <string name="home_mood_question">Ինչպե՞ս է այսօր սիրտդ։</string>
     <string name="home_mood_today">Քո սիրտը այսօր</string>
     <string name="home_mood_change">փոխել</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Նպատակ՝ %1$s</string>
     <string name="profile_change_goal">փոխել նպատակը</string>
     <string name="profile_patterns">Քո օրինաչափությունները</string>
-    <string name="profile_full_report">Ամբողջական հաշվետվություն ›</string>
+    <string name="profile_full_report">Ամբողջական հաշվետվություն</string>
     <string name="profile_days_of_30">Առանց կապի օրեր վերջին 30-ից՝ %1$d</string>
     <string name="profile_to_next">Մինչև հաջորդը՝ %1$d</string>
     <string name="profile_courses">Դասընթացներ</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">այստեղ %1$s-ից</string>
     <string name="roadmap_feel_body">Հիմա զգացմունքներն են առաջնորդում։ Ծանուցումները, հիշողությունները և լռությունը հնչում են ավելի բարձր, քան իրականում են։ Քո հետ ոչինչ այնպես չէ — սա ամենադժվար հատվածն է և այն կանցնի։</string>
     <string name="roadmap_what_helps">Ինչն է հիմա օգնում</string>
-    <string name="roadmap_tonight_task">Այս երեկոյի առաջադրանքը · 30-օրյա պլան ›</string>
+    <string name="roadmap_tonight_task">Այս երեկոյի առաջադրանքը · 30-օրյա պլան</string>
     <string name="roadmap_the_path">Ճանապարհ</string>
     <string name="roadmap_now">Հիմա</string>
     <string name="roadmap_next">Հաջորդը</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Հայացք կապվածության միջոցով</string>
     <string name="roadmap_hypothesis">Վարկած</string>
     <string name="roadmap_attachment_body">Քո պատասխանները հակվում են անհանգիստ տեսակին՝ երբ լռություն է իջնում, փնտրում ես հանգստացում։ Սա ոճ է, ոչ սխալ — և որոշում է, թե որ առաջադրանքներն առաջինը կառաջարկենք։</string>
-    <string name="roadmap_how_we_read">Ինչպես ենք սա կարդում ›</string>
-    <string name="roadmap_talk_human">Խոսիր մարդու հետ ›</string>
+    <string name="roadmap_how_we_read">Ինչպես ենք սա կարդում</string>
+    <string name="roadmap_talk_human">Խոսիր մարդու հետ</string>
     <string name="milestones_h1">Հաշվվում է ընդհանուր գումարից։</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d օր առանց կապի՝ մինչ այժմ։ Սայթաքումը մեկ օրով կանգնեցնում է հաշվարկը — այն երբեք քեզ զրոյի չի վերադարձնում։</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · անվճար, շուրջօրյա</string>
     <string name="md_coach">Մարզիչը</string>
     <string name="md_coach_body">Մարզչի հիշողությունը գալիս է միայն վերևում թվարկվածից։ Ոչինչ չի վաճառվում։ Պատասխանները գրում են մեր AI մատակարարները, ովքեր քո խոսքերը չեն օգտագործում իրենց մոդելները սովորեցնելու համար։</string>
-    <string name="md_how_ai_works">Ինչպես է աշխատում AI-ն ›</string>
+    <string name="md_how_ai_works">Ինչպես է աշխատում AI-ն</string>
     <string name="md_actions">Գործողություններ</string>
     <string name="md_export">Արտահանել ամեն ինչ</string>
     <string name="md_export_sub">Ընթեռնելի ֆայլ, մի քանի րոպեից՝ քո էլ. փոստին</string>
     <string name="md_delete_all">Ջնջել իմ բոլոր տվյալները</string>
     <string name="md_delete_all_sub">Նաև հաշիվը։ Հարցնում է երկու անգամ։ Չի կարելի հետարկել։</string>
     <string name="md_privacy">Գաղտնիության քաղաքականություն · թարմացվել է %1$s</string>
-    <string name="md_read">Կարդալ ›</string>
+    <string name="md_read">Կարդալ</string>
     <string name="safety_quick_exit">Արագ ելք</string>
     <string name="safety_h1">Այս երեկո պետք չէ սա միայնակ կրել։</string>
     <string name="safety_lede">Lovence-ը ինքնօգնություն է, ոչ թերապիա։ Այս մարդիկ իրական են, անվճար և արթուն։</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Ընտրիր երկիր</string>
     <string name="safety_other_country">Մեկ այլ տեղ</string>
     <string name="safety_friend_draft">Բարև — այս երեկոն ծանր է։ Կկարողանա՞ս զանգել կամ գրել, երբ հնարավորություն ունենաս։</string>
-    <string name="safety_change_country">Այստեղ չե՞ս։ Փոխիր երկիրը ›</string>
+    <string name="safety_change_country">Այստեղ չե՞ս։ Փոխիր երկիրը</string>
     <string name="safety_someone">Մեկը, ով քեզ ճանաչում է</string>
     <string name="safety_text_friend">Գրիր ընկերուհուդ</string>
     <string name="safety_text_friend_sub">Կպատրաստենք մեկ անկեղծ տող — դու ես ուղարկում, կամ ոչ</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Այս շաբաթ</string>
     <string name="journal_n_entries">Գրառումներ՝ %1$d</string>
     <string name="journal_entries">Գրառումներ</string>
-    <string name="journal_all_n">Բոլոր %1$d ›</string>
+    <string name="journal_all_n">Բոլոր %1$d</string>
     <string name="journal_thought_label">Միտք՝</string>
     <string name="journal_reframe_label">Վերաձևակերպում՝</string>
     <string name="journal_empty_h">Այստեղ դեռ ոչինչ չկա — հենց դա է իմաստը։</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d %2$d օրից</string>
     <string name="pt_mood_empty">Այս ժամանակահատվածում դեռ նշումներ չկան։</string>
     <string name="pt_thoughts_back">Մտքեր, որոնք վերադարձան</string>
-    <string name="pt_journal_link">Օրագիր ›</string>
+    <string name="pt_journal_link">Օրագիր</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">ամեն անգամ թեթևանում էր</string>
     <string name="pt_space_kept">Պահված տարածք</string>
-    <string name="pt_nocontact_link">Առանց կապի ›</string>
+    <string name="pt_nocontact_link">Առանց կապի</string>
     <string name="pt_contact_free">առանց կապի</string>
     <string name="pt_urges_held">զսպված ազդակ</string>
     <string name="pt_letters_kept">նամակ պահված, չուղարկված</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Սիրելի 1-ին օրվա ես,</string>
     <string name="cd_start_anywhere">Սկսիր ցանկացած տեղից։</string>
     <string name="cd_next_choose">Հաջորդը կընտրես՝ մեկ հանգիստ հաղորդագրություն, ավելի շատ տարածք կամ ավարտ — պլանի նշումները քո կողքին։</string>
-    <string name="explore_open_clarity">Բացել պարզության պլանը (նախատիպ) ›</string>
+    <string name="explore_open_clarity">Բացել պարզության պլանը (նախատիպ)</string>
     <string name="nocontact_start_h1">Վերցրու տարածք՝ աջակցությամբ։</string>
     <string name="nocontact_start_lede">Հաշվում ենք այն օրերը, երբ պահել ես քո տարածքը՝ կուտակային։ Սայթաքումը գրանցվում է, չի պատժվում։</string>
     <string name="nocontact_start_counter_sub">Քո առաջին առանց կապի օրը սկսվում է այս երեկո։</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Հասկանալ ինքդ քեզ</string>
     <string name="cat_level_rebuild">Վերակառուցել ինքդ քեզ</string>
     <string name="cat_level_forward">Առաջ շարժվել</string>
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="settings_h1">Հավելվածի հանգիստ մասը։</string>
+    <string name="settings_lede">Աջակցություն, կիսվելը, իրավական մասը և ձեր հաշիվը։</string>
+    <string name="settings_support">Աջակցություն</string>
+    <string name="settings_legal">Իրավական</string>
+    <string name="settings_account">Հաշիվ</string>
+    <string name="settings_feedback">Հետադարձ կապ</string>
+    <string name="settings_feedback_sub">Գրեք մեզ — կարդում է իրական մարդ</string>
+    <string name="settings_rate">Գնահատեք մեզ</string>
+    <string name="settings_rate_sub">Կարծիքը օգնում է մյուսներին գտնել մեզ</string>
+    <string name="settings_share">Կիսվել</string>
+    <string name="settings_share_sub">Ուղարկեք Lovence-ը նրան, ում պետք է</string>
+    <string name="settings_privacy">Գաղտնիության քաղաքականություն</string>
+    <string name="settings_terms">Օգտագործման պայմաններ</string>
+    <string name="settings_delete">Ջնջել հաշիվը</string>
+    <string name="settings_delete_sub">Ձեր տվյալները և ձեր հաշիվը՝ ընդմիշտ</string>
+    <string name="settings_data_note">Թե ինչ է պահում յուրաքանչյուր գործիք, արտահանումը և մաքրումը՝ «Դուք → Իմ տվյալները» բաժնում։</string>
+    <string name="settings_delete_title">Ջնջե՞լ հաշիվը</string>
+    <string name="settings_delete_body">Սա ընդմիշտ կջնջի ձեր հաշիվը և ձեր բոլոր տվյալները՝ տրամադրության գրառումները, ծրագրերը, դասընթացները և առաջընթացը։ Դա հետ վերադարձնել հնարավոր չէ։</string>
+    <string name="settings_delete_cta">Ջնջել</string>
+    <string name="settings_delete_keep">Չեղարկել</string>
 </resources>

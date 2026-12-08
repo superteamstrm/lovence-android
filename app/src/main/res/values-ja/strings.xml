@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — 相手にメッセージしたい</string>
     <string name="tab_profile">プロフィール</string>
+    <string name="splash_tagline">あの人のことは少なく。あなたのことをもっと。</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">人がつらい夜を私たちと乗り越えました</string>
     <string name="welcome_title">Lovenceへようこそ。</string>
     <string name="welcome_lede">別れのあとの日々を過ごすための、穏やかな場所です。今夜を乗り切り、パターンを理解し、また自分らしさを取り戻しましょう。</string>
     <string name="welcome_scope">セルフケアであり、治療ではありません。初期設定で非公開です。SOSと人によるサポートはいつでも無料です。</string>
@@ -87,7 +90,7 @@
     <plurals name="sos_kept_days">
         <item quantity="other">連絡なしの日数</item>
     </plurals>
-    <string name="sos_kept_saved_link">送らなかった手紙に保存しました（%1$d）›</string>
+    <string name="sos_kept_saved_link">送らなかった手紙に保存しました（%1$d）</string>
     <string name="sos_kept_done">今はここまでにする</string>
     <string name="sos_kept_write_another">もう1通書く</string>
     <string name="sos_kept_write_instead">代わりに書き出す</string>
@@ -116,8 +119,8 @@
     <string name="sos_reasons_add_hint">冷静なうちに書いておきましょう。つらい夜に、ここで見つけられます。</string>
     <string name="sos_reasons_add_label">別れた理由</string>
     <string name="sos_reasons_add_placeholder">忘れたくないのは…</string>
-    <string name="common_see_more">もっと見る ›</string>
-    <string name="common_see_all">すべて見る ›</string>
+    <string name="common_see_more">もっと見る</string>
+    <string name="common_see_all">すべて見る</string>
     <string name="common_change">変更</string>
     <string name="stub_line">この画面は後の工程でつくります。</string>
     <string name="goal_distance">距離を置くこと</string>
@@ -147,7 +150,7 @@
     <string name="home_sub">今夜は、乗り切れればそれで十分です。</string>
     <string name="home_stage">ステージ：%1$s</string>
     <string name="home_programs_active">進行中のプログラム %1$d 件</string>
-    <string name="home_roadmap_link">ロードマップ ›</string>
+    <string name="home_roadmap_link">ロードマップ</string>
     <string name="home_mood_question">今日の心の調子はどうですか？</string>
     <string name="home_mood_today">今日の心</string>
     <string name="home_mood_change">変更</string>
@@ -195,7 +198,7 @@
     <string name="profile_goal">目標：%1$s</string>
     <string name="profile_change_goal">目標を変える</string>
     <string name="profile_patterns">あなたのパターン</string>
-    <string name="profile_full_report">詳しいレポート ›</string>
+    <string name="profile_full_report">詳しいレポート</string>
     <string name="profile_days_of_30">直近30日のうち %1$d 日が連絡なし</string>
     <string name="profile_to_next">次まであと%1$d</string>
     <string name="profile_courses">コース</string>
@@ -265,7 +268,7 @@
     <string name="roadmap_here_since">%1$sから</string>
     <string name="roadmap_feel_body">いまは感情が先に立っています。通知も、思い出も、静けさも、実際より大きく響きます。あなたがおかしいわけではありません。ここがいちばんつらい区間で、必ず過ぎていきます。</string>
     <string name="roadmap_what_helps">今役立つこと</string>
-    <string name="roadmap_tonight_task">今夜の課題 · 30日間のプラン ›</string>
+    <string name="roadmap_tonight_task">今夜の課題 · 30日間のプラン</string>
     <string name="roadmap_the_path">道のり</string>
     <string name="roadmap_now">今</string>
     <string name="roadmap_next">次へ</string>
@@ -287,8 +290,8 @@
     <string name="roadmap_attachment">愛着のレンズ</string>
     <string name="roadmap_hypothesis">仮説</string>
     <string name="roadmap_attachment_body">あなたの答えは不安寄りです。静かになると安心を求めたくなる。それは型であって欠点ではありません。そして、どの課題を先に出すかを決めています。</string>
-    <string name="roadmap_how_we_read">これをどう読んでいるか ›</string>
-    <string name="roadmap_talk_human">人に相談する ›</string>
+    <string name="roadmap_how_we_read">これをどう読んでいるか</string>
+    <string name="roadmap_talk_human">人に相談する</string>
     <string name="milestones_h1">通算でカウント。</string>
     <plurals name="milestones_lede">
         <item quantity="other">これまでに連絡なしの日が %1$d 日。つまずいた日はカウントが一日止まるだけで、ゼロには戻りません。</item>
@@ -777,14 +780,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · 無料、24 時間</string>
     <string name="md_coach">コーチ</string>
     <string name="md_coach_body">コーチが覚えているのは上に挙げたものだけです。何も販売されません。返答を書いているのは当社の AI 提供事業者で、あなたの言葉をモデルの学習には使いません。</string>
-    <string name="md_how_ai_works">AI のしくみ ›</string>
+    <string name="md_how_ai_works">AI のしくみ</string>
     <string name="md_actions">操作</string>
     <string name="md_export">すべて書き出す</string>
     <string name="md_export_sub">読める形式のファイルを、数分でメールに送ります</string>
     <string name="md_delete_all">すべてのデータを削除</string>
     <string name="md_delete_all_sub">アカウントも削除されます。2回確認します。元に戻せません。</string>
     <string name="md_privacy">プライバシーポリシー · %1$s 更新</string>
-    <string name="md_read">読む ›</string>
+    <string name="md_read">読む</string>
     <string name="safety_quick_exit">すぐに閉じる</string>
     <string name="safety_h1">今夜、ひとりで抱えこまなくていいのです。</string>
     <string name="safety_lede">Lovenceはセルフケアのためのもので、治療ではありません。ここにいるのは実在の人たちで、無料で、今も対応しています。</string>
@@ -800,7 +803,7 @@
     <string name="safety_choose_country">国を選ぶ</string>
     <string name="safety_other_country">その他の国</string>
     <string name="safety_friend_draft">ねえ — 今夜はちょっとつらくて。都合のいいときに電話かメッセージもらえる？</string>
-    <string name="safety_change_country">ここではない？ 国を変える ›</string>
+    <string name="safety_change_country">ここではない？ 国を変える</string>
     <string name="safety_someone">あなたを知っている人</string>
     <string name="safety_text_friend">友人にメッセージする</string>
     <string name="safety_text_friend_sub">正直な一文を下書きします。送るかどうかはあなた次第</string>
@@ -816,7 +819,7 @@
     <string name="journal_this_week">今週</string>
     <string name="journal_n_entries">%1$d件の記録</string>
     <string name="journal_entries">記録</string>
-    <string name="journal_all_n">%1$d 件すべて ›</string>
+    <string name="journal_all_n">%1$d 件すべて</string>
     <string name="journal_thought_label">考え：</string>
     <string name="journal_reframe_label">捉え直し：</string>
     <string name="journal_empty_h">まだ何もありません — それでいいのです。</string>
@@ -892,11 +895,11 @@
     <string name="pt_checkins">%1$d / %2$d日</string>
     <string name="pt_mood_empty">この期間の気分の記録はまだありません。</string>
     <string name="pt_thoughts_back">繰り返し浮かんだ考え</string>
-    <string name="pt_journal_link">ジャーナル ›</string>
+    <string name="pt_journal_link">ジャーナル</string>
     <string name="pt_thought_meta">%1$s · %2$d回</string>
     <string name="pt_eased_tag">毎回和らいだ</string>
     <string name="pt_space_kept">守れた距離</string>
-    <string name="pt_nocontact_link">連絡しない ›</string>
+    <string name="pt_nocontact_link">連絡しない</string>
     <string name="pt_contact_free">連絡なし</string>
     <string name="pt_urges_held">こらえた衝動</string>
     <string name="pt_letters_kept">送らずに残した手紙</string>
@@ -992,7 +995,7 @@
     <string name="cd_dear_day1">1日目のわたしへ、</string>
     <string name="cd_start_anywhere">どこから始めても大丈夫。</string>
     <string name="cd_next_choose">次に選びます：落ち着いたメッセージを1通、もっと距離を取る、あるいは区切りをつける。プランのメモを横に置きながら。</string>
-    <string name="explore_open_clarity">「はっきりさせる」プランを開く（試作）›</string>
+    <string name="explore_open_clarity">「はっきりさせる」プランを開く（試作）</string>
     <string name="nocontact_start_h1">支えを受けながら、距離を取る。</string>
     <string name="nocontact_start_lede">距離を保てた日を数えます。合計で積み上がります。つまずきは記録しますが、罰にはしません。</string>
     <string name="nocontact_start_counter_sub">連絡なしの初日は今夜から始まります。</string>
@@ -1354,4 +1357,25 @@
     <string name="cat_level_understand">自分を理解する</string>
     <string name="cat_level_rebuild">自分を立て直す</string>
     <string name="cat_level_forward">前へ進む</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_h1">アプリの静かな場所。</string>
+    <string name="settings_lede">サポート、シェア、規約、そしてアカウント。</string>
+    <string name="settings_support">サポート</string>
+    <string name="settings_legal">規約</string>
+    <string name="settings_account">アカウント</string>
+    <string name="settings_feedback">フィードバック</string>
+    <string name="settings_feedback_sub">メッセージを送る — スタッフが読みます</string>
+    <string name="settings_rate">評価する</string>
+    <string name="settings_rate_sub">レビューが、ほかの人がアプリを見つける助けになります</string>
+    <string name="settings_share">シェア</string>
+    <string name="settings_share_sub">必要としている人にLovenceを送る</string>
+    <string name="settings_privacy">プライバシーポリシー</string>
+    <string name="settings_terms">利用規約</string>
+    <string name="settings_delete">アカウントを削除</string>
+    <string name="settings_delete_sub">データとアカウントを完全に削除</string>
+    <string name="settings_data_note">各ツールが保存するもの、書き出し、消去は「あなた → マイデータ」にあります。</string>
+    <string name="settings_delete_title">アカウントを削除しますか?</string>
+    <string name="settings_delete_body">この操作は、アカウントとすべてのデータ(気分の記録、ジャーニー、コース、進捗)を完全に削除します。この操作は元に戻せません。</string>
+    <string name="settings_delete_cta">削除</string>
+    <string name="settings_delete_keep">キャンセル</string>
 </resources>

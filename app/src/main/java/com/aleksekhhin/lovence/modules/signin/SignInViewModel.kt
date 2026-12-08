@@ -7,6 +7,7 @@ import com.aleksekhhin.lovence.data.Event
 import com.aleksekhhin.lovence.domain.adapty.AdaptyClient
 import com.aleksekhhin.lovence.domain.adapty.hasWebPlan
 import com.aleksekhhin.lovence.domain.auth.MailCodeService
+import com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository
 import com.aleksekhhin.lovence.navigation.NavigationManager
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -39,6 +40,7 @@ class SignInViewModel(
     private val adapty: AdaptyClient,
     private val analytics: AnalyticsRepository,
     private val nav: NavigationManager,
+    private val webFunnel: WebFunnelRepository,
 ) : ViewModel() {
     private val _state = MutableStateFlow(SignInState())
     val state = _state.asStateFlow()
@@ -81,6 +83,13 @@ class SignInViewModel(
             adapty.identify(email)
                 .onSuccess {
                     val plan = adapty.getProfile().getOrNull()?.hasWebPlan() == true
+                    // Remember the buyer as a web user, so Settings offers the FunnelFox
+                    // cancellation funnel instead of Google Play, and so the unlock survives the
+                    // profile being reloaded. Only on a real plan: `isWebUser` opens the paywall
+                    // gate by itself, so marking an email that bought nothing would hand the app
+                    // out to anyone who types one. The identity is the email because that is what
+                    // `identify` just matched the profile by.
+                    if (plan) webFunnel.link(mapOf("ffkey" to email, "email" to email), source = "sign_in")
                     analytics.logEvent(Event.sign_in_finished, mapOf("plan" to plan))
                     _state.update { it.copy(busy = false, step = SignInStep.Done, foundPlan = plan) }
                 }

@@ -30,6 +30,29 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!--
+              web2app: the URI scheme the FunnelFox OneLink falls back to, which is how a tap
+              re-opens an app that is already installed. The deferred route — the one a buyer
+              coming off the web funnel actually takes — needs none of this: the identity rides in
+              the install's conversion data. This filter is only the resolved route.
+
+              `lovence` is the scheme of the Android OneLink built under LOVAN-26
+              (`lovence.onelink.me/cvPi`, `af_dp=lovence://`). The funnel keeps its existing
+              iOS button and gains a second, Android-only one pointing at that link, so the two
+              platforms never share a scheme and the iOS app's own (`moodtracker`) is not ours to
+              answer for.
+
+              Launch mode is left at the default on purpose. AppsFlyer 7.0.1 has no
+              `performOnDeepLinking`, so Unified Deep Linking reads the intent that started the
+              Activity; under singleTask/singleTop a warm tap would arrive at `onNewIntent`, which
+              there is no SDK call to forward it from, and the link would be silently dropped.
+            -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="lovence" />
+            </intent-filter>
         </activity>
     </application>
 </manifest>

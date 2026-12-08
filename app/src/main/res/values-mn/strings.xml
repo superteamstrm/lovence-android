@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — би түүнд бичихийг хүсэж байна</string>
     <string name="tab_profile">Профайл</string>
+    <string name="splash_tagline">Түүний тухай бага. Чиний тухай их.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">хүн бидэнтэй хамт хүнд шөнийг даван туулсан</string>
     <string name="welcome_title">Lovence-д тавтай морил.</string>
     <string name="welcome_lede">Салсны дараах долоо хоногуудад зориулсан тайван орон зай: өнөө орой даван гарах, хэв шинжийг ойлгох, дахин өөрөө болох.</string>
     <string name="welcome_scope">Өөртөө туслах арга, эмчилгээ биш. Өгөгдмөл байдлаар хувийн. SOS болон хүний тусламж үргэлж үнэгүй.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">харилцаагүй өдөр</item>
         <item quantity="other">харилцаагүй өдөр</item>
     </plurals>
-    <string name="sos_kept_saved_link">Илгээгээгүй захидлуудад чинь хадгалагдлаа (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Илгээгээгүй захидлуудад чинь хадгалагдлаа (%1$d)</string>
     <string name="sos_kept_done">Өнөөдрийн хувьд хангалттай</string>
     <string name="sos_kept_write_another">Дахиад нэгийг бич</string>
     <string name="sos_kept_write_instead">Бичиж тавьсан нь дээр</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Тодорхой байхад нь бичиж ав. Илүү хүнд оройнуудад эндээс олно.</string>
     <string name="sos_reasons_add_label">Яагаад дууссаны шалтгаан</string>
     <string name="sos_reasons_add_placeholder">Мартмааргүй байгаа зүйл бол…</string>
-    <string name="common_see_more">Дэлгэрэнгүй ›</string>
-    <string name="common_see_all">Бүгдийг харах ›</string>
+    <string name="common_see_more">Дэлгэрэнгүй</string>
+    <string name="common_see_all">Бүгдийг харах</string>
     <string name="common_change">өөрчлөх</string>
     <string name="stub_line">Энэ дэлгэцийг дараа нь хийнэ.</string>
     <string name="goal_distance">зай</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Өнөөдөр зүгээр л даван гарах нь хангалттай.</string>
     <string name="home_stage">Үе шат: %1$s</string>
     <string name="home_programs_active">Идэвхтэй хөтөлбөр: %1$d</string>
-    <string name="home_roadmap_link">Зам ›</string>
+    <string name="home_roadmap_link">Зам</string>
     <string name="home_mood_question">Өнөөдөр зүрх чинь ямар байна?</string>
     <string name="home_mood_today">Өнөөдөр чиний зүрх</string>
     <string name="home_mood_change">өөрчлөх</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Зорилго: %1$s</string>
     <string name="profile_change_goal">зорилго өөрчлөх</string>
     <string name="profile_patterns">Чиний хэв шинж</string>
-    <string name="profile_full_report">Бүрэн тайлан ›</string>
+    <string name="profile_full_report">Бүрэн тайлан</string>
     <string name="profile_days_of_30">Сүүлийн 30-аас харилцаагүй өдөр: %1$d</string>
     <string name="profile_to_next">Дараагийнх хүртэл: %1$d</string>
     <string name="profile_courses">Сургалтууд</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">%1$s-наас энд</string>
     <string name="roadmap_feel_body">Одоо мэдрэмж тэргүүлж байна. Мэдэгдэл, дурсамж, чимээгүй байдал бодит байдлаасаа чанга сонсогддог. Чамд ямар ч буруу зүйл байхгүй — энэ бол хамгийн хүнд хэсэг бөгөөд энэ нь өнгөрнө.</string>
     <string name="roadmap_what_helps">Одоо юу тусалдаг вэ</string>
-    <string name="roadmap_tonight_task">Өнөө оройн даалгавар · 30 хоногийн төлөвлөгөө ›</string>
+    <string name="roadmap_tonight_task">Өнөө оройн даалгавар · 30 хоногийн төлөвлөгөө</string>
     <string name="roadmap_the_path">Зам</string>
     <string name="roadmap_now">Одоо</string>
     <string name="roadmap_next">Дараагийнх</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Хавсралтын өнцгөөс харах нь</string>
     <string name="roadmap_hypothesis">Таамаглал</string>
     <string name="roadmap_attachment_body">Чиний хариултууд түгшүүртэй төрөл рүү хандаж байна: чимээгүй болоход чи баталгаа хайдаг. Энэ бол хэв маяг, алдаа биш — мөн аль даалгаврыг эхэлж санал болгохыг тодорхойлдог.</string>
-    <string name="roadmap_how_we_read">Үүнийг бид яаж уншдаг вэ ›</string>
-    <string name="roadmap_talk_human">Хүнтэй ярь ›</string>
+    <string name="roadmap_how_we_read">Үүнийг бид яаж уншдаг вэ</string>
+    <string name="roadmap_talk_human">Хүнтэй ярь</string>
     <string name="milestones_h1">Нийт дүнгээс тоологдоно.</string>
     <plurals name="milestones_lede">
         <item quantity="one">Одоогоор холбоогүй %1$d өдөр. Нэг удаа тэвчихгүй бол тоолол нэг өдөр зогсох ба тэг рүү хэзээ ч буцаахгүй.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · үнэгүй, 24/7</string>
     <string name="md_coach">Дасгалжуулагч</string>
     <string name="md_coach_body">Дасгалжуулагчийн санах ой зөвхөн дээр жагсаасан зүйлсээс бүрддэг. Юу ч зарагддаггүй. Хариултуудыг бидний AI нийлүүлэгчид бичдэг бөгөөд тэд чиний үгсийг загвараа сургахад ашигладаггүй.</string>
-    <string name="md_how_ai_works">AI яаж ажилладаг вэ ›</string>
+    <string name="md_how_ai_works">AI яаж ажилладаг вэ</string>
     <string name="md_actions">Үйлдлүүд</string>
     <string name="md_export">Бүгдийг экспортлох</string>
     <string name="md_export_sub">Уншигдах файл, хэдэн минутын дараа и-мэйл рүү чинь</string>
     <string name="md_delete_all">Миний бүх өгөгдлийг устгах</string>
     <string name="md_delete_all_sub">Бүртгэлийг ч бас. Хоёр удаа асууна. Буцаах боломжгүй.</string>
     <string name="md_privacy">Нууцлалын бодлого · %1$s-нд шинэчилсэн</string>
-    <string name="md_read">Унших ›</string>
+    <string name="md_read">Унших</string>
     <string name="safety_quick_exit">Хурдан гарах</string>
     <string name="safety_h1">Өнөө орой үүнийг ганцаараа үүрэх шаардлагагүй.</string>
     <string name="safety_lede">Lovence бол өөртөө туслах арга, эмчилгээ биш. Эдгээр хүмүүс бодитой, үнэгүй, сэрүүн байна.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Улс сонго</string>
     <string name="safety_other_country">Өөр газар</string>
     <string name="safety_friend_draft">Сайн уу — өнөө орой хүнд байна. Боломжтой үедээ залгаж эсвэл бичиж чадах уу?</string>
-    <string name="safety_change_country">Энд биш үү? Улсаа солих ›</string>
+    <string name="safety_change_country">Энд биш үү? Улсаа солих</string>
     <string name="safety_someone">Чамайг мэддэг хэн нэгэн</string>
     <string name="safety_text_friend">Найздаа бич</string>
     <string name="safety_text_friend_sub">Бид нэг чин сэтгэлийн мөр бэлдэнэ — чи илгээнэ, эсвэл үгүй</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Энэ долоо хоногт</string>
     <string name="journal_n_entries">Бичлэг: %1$d</string>
     <string name="journal_entries">Бичлэгүүд</string>
-    <string name="journal_all_n">Бүгд %1$d ›</string>
+    <string name="journal_all_n">Бүгд %1$d</string>
     <string name="journal_thought_label">Бодол:</string>
     <string name="journal_reframe_label">Дахин томьёолол:</string>
     <string name="journal_empty_h">Энд одоохондоо юу ч байхгүй — яг л тэр нь гол санаа.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%2$d өдрөөс %1$d</string>
     <string name="pt_mood_empty">Энэ үед одоохондоо тэмдэглэл алга.</string>
     <string name="pt_thoughts_back">Эргэж ирсэн бодлууд</string>
-    <string name="pt_journal_link">Тэмдэглэл ›</string>
+    <string name="pt_journal_link">Тэмдэглэл</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">удаа бүр хөнгөрсөн</string>
     <string name="pt_space_kept">Хадгалсан орон зай</string>
-    <string name="pt_nocontact_link">Харилцаагүй ›</string>
+    <string name="pt_nocontact_link">Харилцаагүй</string>
     <string name="pt_contact_free">харилцаагүй</string>
     <string name="pt_urges_held">барьсан хүсэл</string>
     <string name="pt_letters_kept">захидал үлдээсэн, илгээгээгүй</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Эрхэм 1 дэх өдрийн минийхөө,</string>
     <string name="cd_start_anywhere">Хаанаас ч эхэл.</string>
     <string name="cd_next_choose">Дараа нь чи сонгоно: нэг тайван мессеж, илүү их орон зай эсвэл төгсгөл — төлөвлөгөөний тэмдэглэлүүдтэй хамт.</string>
-    <string name="explore_open_clarity">Тодруулах төлөвлөгөөг нээх (загвар) ›</string>
+    <string name="explore_open_clarity">Тодруулах төлөвлөгөөг нээх (загвар)</string>
     <string name="nocontact_start_h1">Дэмжлэгтэйгээр орон зай ав.</string>
     <string name="nocontact_start_lede">Бид чиний орон зайгаа хадгалсан өдрүүдийг тоолно — хуримтлуулан. Бүдрэлт тэмдэглэгдэнэ, шийтгэгдэхгүй.</string>
     <string name="nocontact_start_counter_sub">Чиний эхний харилцаагүй өдөр өнөө орой эхэлнэ.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Өөрийгөө ойлго</string>
     <string name="cat_level_rebuild">Өөрийгөө дахин босго</string>
     <string name="cat_level_forward">Урагшил</string>
+    <string name="settings_title">Тохиргоо</string>
+    <string name="settings_h1">Аппын чимээгүй хэсэг.</string>
+    <string name="settings_lede">Дэмжлэг, хуваалцах, хуулийн зүйлс болон таны бүртгэл.</string>
+    <string name="settings_support">Дэмжлэг</string>
+    <string name="settings_legal">Хуулийн мэдээлэл</string>
+    <string name="settings_account">Бүртгэл</string>
+    <string name="settings_feedback">Санал хүсэлт</string>
+    <string name="settings_feedback_sub">Бидэнд бичээрэй — үүнийг жинхэнэ хүн уншина</string>
+    <string name="settings_rate">Үнэлэх</string>
+    <string name="settings_rate_sub">Сэтгэгдэл бусдад биднийг олоход тусална</string>
+    <string name="settings_share">Хуваалцах</string>
+    <string name="settings_share_sub">Lovence-г хэрэгтэй хүнд нь илгээгээрэй</string>
+    <string name="settings_privacy">Нууцлалын бодлого</string>
+    <string name="settings_terms">Үйлчилгээний нөхцөл</string>
+    <string name="settings_delete">Бүртгэл устгах</string>
+    <string name="settings_delete_sub">Таны өгөгдөл болон таны бүртгэл — бүрмөсөн</string>
+    <string name="settings_data_note">Хэрэглүүр тус бүр юу хадгалдаг, экспорт болон цэвэрлэх нь «Та → Миний өгөгдөл» хэсэгт байна.</string>
+    <string name="settings_delete_title">Бүртгэлээ устгах уу?</string>
+    <string name="settings_delete_body">Энэ нь таны бүртгэл болон бүх өгөгдлийг — сэтгэл санааны тэмдэглэл, хөтөлбөр, сургалт, ахицыг бүрмөсөн устгана. Үүнийг буцаах боломжгүй.</string>
+    <string name="settings_delete_cta">Устгах</string>
+    <string name="settings_delete_keep">Цуцлах</string>
 </resources>

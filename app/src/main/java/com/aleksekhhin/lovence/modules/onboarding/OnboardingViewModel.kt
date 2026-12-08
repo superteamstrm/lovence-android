@@ -31,6 +31,8 @@ class OnboardingViewModel(
     private val cache: FlowCache,
     private val nav: NavigationManager,
     private val analytics: AnalyticsRepository,
+    private val prefs: com.aleksekhhin.lovence.data.PreferencesRepository,
+    private val gate: com.aleksekhhin.lovence.domain.adapty.PaywallGate,
 ) : ViewModel() {
     /** 0–5 = questions, 6 = result. */
     val step = MutableStateFlow(0)
@@ -58,9 +60,23 @@ class OnboardingViewModel(
     }
     fun back() { if (step.value > 0) step.update { it - 1 } else nav.goBack() }
 
-    /** Result CTA: on to the paywall of the onboarding flow; FlowViewModel marks the onboarding finished when it leaves. */
+    /**
+     * Result CTA: on to the paywall of the onboarding flow; FlowViewModel marks the onboarding
+     * finished when it leaves.
+     *
+     * Unless there is nothing left to sell — a subscriber, a web2app buyer or the review audience
+     * goes straight into the app, and the onboarding is marked finished here instead, since the
+     * paywall screen that would normally do it is never opened. Same condition as the splash and
+     * the feature gate, so the three cannot drift apart.
+     */
     fun finish(startTonight: Boolean) {
         analytics.logEvent(Event.onboarding_result_action, mapOf("action" to if (startTonight) "start" else "skip"))
+        if (gate.isEntitled()) {
+            prefs.setHasFinishedOnboarding(true)
+            analytics.logEvent(Event.onboarding_finished)
+            nav.popToShell()
+            return
+        }
         nav.navigate(Route.Flow(Placement.Onboarding.name, afterOnboarding = true))
     }
 

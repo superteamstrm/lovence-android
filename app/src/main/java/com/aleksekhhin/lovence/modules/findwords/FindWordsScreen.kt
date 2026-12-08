@@ -135,7 +135,7 @@ fun FindWordsScreen(vm: FindWordsViewModel = koinViewModel()) {
                 WordsStep.Start -> AppButton(stringResource(R.string.fw_add_message), vm::toInput, state = if (mode != null) ButtonState.Default else ButtonState.Waiting)
                 WordsStep.Input -> AppButton(stringResource(if (shots.isEmpty()) R.string.fw_cta_waiting else R.string.fw_cta), vm::find, state = if (shots.isNotEmpty()) ButtonState.Default else ButtonState.Waiting)
                 WordsStep.Loading -> Unit
-                is WordsStep.Error -> { if (!s.unreadable) AppButton(stringResource(R.string.common_try_again), vm::find); AppButton(stringResource(R.string.common_back), vm::back, variant = if (s.unreadable) ButtonVariant.Primary else ButtonVariant.Quiet) }
+                is WordsStep.Error -> { if (!s.unreadable) AppButton(stringResource(R.string.common_try_again), vm::request); AppButton(stringResource(R.string.common_back), vm::back, variant = if (s.unreadable) ButtonVariant.Primary else ButtonVariant.Quiet) }
                 is WordsStep.Result -> { AppButton(stringResource(R.string.fw_dont_reply), { vm.dontReply(s.replies.first()) }, variant = ButtonVariant.Secondary); AppButton(stringResource(R.string.fw_find_something), vm::newRequest, variant = ButtonVariant.Quiet) }
             }
         }

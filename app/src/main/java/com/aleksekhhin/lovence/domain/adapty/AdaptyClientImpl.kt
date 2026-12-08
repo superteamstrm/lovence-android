@@ -4,6 +4,7 @@ import com.adapty.Adapty
 import com.adapty.models.AdaptyExternalAttributionProvider
 import com.adapty.models.AdaptyFlow
 import com.adapty.models.AdaptyIntegrationIdentifier
+import com.adapty.models.AdaptyPlacementFetchPolicy
 import com.adapty.models.AdaptyProfileParameters
 import com.adapty.models.AdaptyProfile
 import com.adapty.ui.AdaptyUI
@@ -15,8 +16,9 @@ import java.util.Locale
 import kotlin.coroutines.resume
 
 class AdaptyClientImpl : AdaptyClient {
-    override suspend fun getFlow(placement: Placement): Result<AdaptyFlow> = suspendCancellableCoroutine { cont ->
-        Adapty.getFlow(placement.id, loadTimeout = LOAD_TIMEOUT) { cont.resume(it.toResult()) }
+    override suspend fun getFlow(placement: Placement, revalidate: Boolean): Result<AdaptyFlow> = suspendCancellableCoroutine { cont ->
+        val policy = if (revalidate) AdaptyPlacementFetchPolicy.ReloadRevalidatingCacheData else AdaptyPlacementFetchPolicy.Default
+        Adapty.getFlow(placement.id, policy, loadTimeout = LOAD_TIMEOUT) { cont.resume(it.toResult()) }
     }
 
     /** Language code only ("ru", not "ru_BY"): the SDK matches the localization key exactly. */
@@ -31,6 +33,9 @@ class AdaptyClientImpl : AdaptyClient {
     override suspend fun identify(userId: String): Result<Unit> = suspendCancellableCoroutine { cont ->
         Adapty.identify(userId) { error -> cont.resume(if (error == null) Result.success(Unit) else Result.failure(error)) }
     }
+
+    override suspend fun funnelFoxProfileId(attributeOverride: String?): String? =
+        getProfile().getOrNull()?.funnelFoxProfileId(attributeOverride)
 
     override fun logShowFlow(flow: AdaptyFlow) = Adapty.logShowFlow(flow)
 
@@ -55,3 +60,19 @@ internal fun AdaptyProfile.isSubscribed() = accessLevels[ACCESS_PREMIUM]?.isActi
 internal fun AdaptyProfile.hasWebPlan() = accessLevels[ACCESS_PREMIUM_WEB]?.isActive == true
 private const val ACCESS_PREMIUM = "premium"
 private const val ACCESS_PREMIUM_WEB = "premium_web"
+
+/**
+ * The FunnelFox profile id (`fpid`) the cancellation funnel identifies the buyer by. The
+ * integration docs do not fix the attribute's name, so the remote-config override is tried first
+ * and then the names seen in the field — same list as iOS `WebFunnelManager`.
+ */
+internal fun AdaptyProfile.funnelFoxProfileId(attributeOverride: String?): String? {
+    val keys = listOfNotNull(attributeOverride?.trim()?.takeIf { it.isNotEmpty() }) + FPID_ATTRIBUTES
+    return keys.firstNotNullOfOrNull { key ->
+        customAttributes[key]?.toString()?.trim()?.takeIf { value -> value.isNotEmpty() }
+    }
+}
+
+private val FPID_ATTRIBUTES = listOf(
+    "fnlfx_profile_id", "fpid", "ff_profile_id", "funnelfox_profile_id", "funnelfox_id", "profile_id",
+)

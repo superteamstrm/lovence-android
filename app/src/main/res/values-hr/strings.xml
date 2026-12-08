@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — želim mu pisati</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Manje o njemu. Više o tebi.</string>
+    <string name="splash_proof_count">276.000+</string>
+    <string name="splash_proof_line">ljudi prošlo je tešku noć s nama</string>
     <string name="welcome_title">Dobro došla u Lovence.</string>
     <string name="welcome_lede">Mirno mjesto za tjedne nakon prekida: preživjeti večeras, razumjeti obrazac, opet postati svoja.</string>
     <string name="welcome_scope">Samopomoć, ne terapija. Privatno po zadanom. SOS i pomoć ljudi uvijek su besplatni.</string>
@@ -91,7 +94,7 @@
         <item quantity="few">dana bez kontakta</item>
         <item quantity="other">dana bez kontakta</item>
     </plurals>
-    <string name="sos_kept_saved_link">Spremljeno u tvoja neposlana pisma (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Spremljeno u tvoja neposlana pisma (%1$d)</string>
     <string name="sos_kept_done">Dosta za sada</string>
     <string name="sos_kept_write_another">Napiši još jedno</string>
     <string name="sos_kept_write_instead">Radije to zapiši</string>
@@ -120,8 +123,8 @@
     <string name="sos_reasons_add_hint">Napiši dok ti je jasno. Naći ćeš to ovdje u teže večeri.</string>
     <string name="sos_reasons_add_label">Razlog zašto je završilo</string>
     <string name="sos_reasons_add_placeholder">Ono što ne želim zaboraviti jest…</string>
-    <string name="common_see_more">Vidi više ›</string>
-    <string name="common_see_all">Vidi sve ›</string>
+    <string name="common_see_more">Vidi više</string>
+    <string name="common_see_all">Vidi sve</string>
     <string name="common_change">promijeni</string>
     <string name="stub_line">Ovaj će se zaslon napraviti kasnije.</string>
     <string name="goal_distance">razmak</string>
@@ -151,7 +154,7 @@
     <string name="home_sub">Večeras je dovoljno samo je preživjeti.</string>
     <string name="home_stage">Faza: %1$s</string>
     <string name="home_programs_active">Aktivnih programa: %1$d</string>
-    <string name="home_roadmap_link">Putokaz ›</string>
+    <string name="home_roadmap_link">Putokaz</string>
     <string name="home_mood_question">Kako ti je danas na srcu?</string>
     <string name="home_mood_today">Tvoje srce danas</string>
     <string name="home_mood_change">promijeni</string>
@@ -199,7 +202,7 @@
     <string name="profile_goal">Cilj: %1$s</string>
     <string name="profile_change_goal">promijeni cilj</string>
     <string name="profile_patterns">Tvoji obrasci</string>
-    <string name="profile_full_report">Cijelo izvješće ›</string>
+    <string name="profile_full_report">Cijelo izvješće</string>
     <string name="profile_days_of_30">Dana bez kontakta u zadnjih 30: %1$d</string>
     <string name="profile_to_next">Do sljedeće: %1$d</string>
     <string name="profile_courses">Tečajevi</string>
@@ -269,7 +272,7 @@
     <string name="roadmap_here_since">ovdje od %1$s</string>
     <string name="roadmap_feel_body">Sada vode osjećaji. Obavijesti, sjećanja i tišina zvuče glasnije nego što jesu. S tobom nije ništa u redu — ovo je najteža dionica i ona prolazi.</string>
     <string name="roadmap_what_helps">Što sada pomaže</string>
-    <string name="roadmap_tonight_task">Večerašnji zadatak · 30-dnevni plan ›</string>
+    <string name="roadmap_tonight_task">Večerašnji zadatak · 30-dnevni plan</string>
     <string name="roadmap_the_path">Put</string>
     <string name="roadmap_now">Sada</string>
     <string name="roadmap_next">Sljedeće</string>
@@ -291,8 +294,8 @@
     <string name="roadmap_attachment">Pogled kroz privrženost</string>
     <string name="roadmap_hypothesis">Pretpostavka</string>
     <string name="roadmap_attachment_body">Tvoji odgovori naginju tjeskobnom: tražiš potvrdu kad nastupi tišina. To je stil, ne mana — i on određuje koje zadatke predlažemo prve.</string>
-    <string name="roadmap_how_we_read">Kako to čitamo ›</string>
-    <string name="roadmap_talk_human">Razgovaraj s čovjekom ›</string>
+    <string name="roadmap_how_we_read">Kako to čitamo</string>
+    <string name="roadmap_talk_human">Razgovaraj s čovjekom</string>
     <string name="milestones_h1">Broji se od ukupnog zbroja.</string>
     <plurals name="milestones_lede">
         <item quantity="one">Zasad %1$d dan bez kontakta. Posrtaj zaustavlja brojanje na jedan dan — nikad te ne vraća na nulu.</item>
@@ -787,14 +790,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · besplatno, 0–24</string>
     <string name="md_coach">Trener</string>
     <string name="md_coach_body">Trenerovo pamćenje dolazi samo iz onoga što je navedeno gore. Ništa se ne prodaje. Odgovore pišu naši pružatelji umjetne inteligencije koji tvoje riječi ne koriste za treniranje svojih modela.</string>
-    <string name="md_how_ai_works">Kako radi umjetna inteligencija ›</string>
+    <string name="md_how_ai_works">Kako radi umjetna inteligencija</string>
     <string name="md_actions">Radnje</string>
     <string name="md_export">Izvezi sve</string>
     <string name="md_export_sub">Čitljiva datoteka, na tvoj e-mail za nekoliko minuta</string>
     <string name="md_delete_all">Izbriši sve moje podatke</string>
     <string name="md_delete_all_sub">I račun. Pitamo dvaput. Ne može se poništiti.</string>
     <string name="md_privacy">Pravila privatnosti · ažurirano %1$s</string>
-    <string name="md_read">Pročitaj ›</string>
+    <string name="md_read">Pročitaj</string>
     <string name="safety_quick_exit">Brzi izlaz</string>
     <string name="safety_h1">Večeras ovo ne moraš nositi sama.</string>
     <string name="safety_lede">Lovence je samopomoć, ne terapija. Ovi ljudi su stvarni, besplatni i budni.</string>
@@ -810,7 +813,7 @@
     <string name="safety_choose_country">Odaberi zemlju</string>
     <string name="safety_other_country">Negdje drugdje</string>
     <string name="safety_friend_draft">Hej — večer je bila teška. Možeš li me nazvati ili mi pisati kad stigneš?</string>
-    <string name="safety_change_country">Nisi ovdje? Promijeni zemlju ›</string>
+    <string name="safety_change_country">Nisi ovdje? Promijeni zemlju</string>
     <string name="safety_someone">Netko tko te poznaje</string>
     <string name="safety_text_friend">Piši prijatelju</string>
     <string name="safety_text_friend_sub">Mi napišemo jedan iskren redak — ti ga pošalješ ili ne</string>
@@ -826,7 +829,7 @@
     <string name="journal_this_week">Ovaj tjedan</string>
     <string name="journal_n_entries">Zapisa: %1$d</string>
     <string name="journal_entries">Zapisi</string>
-    <string name="journal_all_n">Svih %1$d ›</string>
+    <string name="journal_all_n">Svih %1$d</string>
     <string name="journal_thought_label">Misao:</string>
     <string name="journal_reframe_label">Preokvirivanje:</string>
     <string name="journal_empty_h">Ovdje još nema ničega — u tome je i poanta.</string>
@@ -902,11 +905,11 @@
     <string name="pt_checkins">%1$d od %2$d dana</string>
     <string name="pt_mood_empty">U ovom razdoblju još nema prijava.</string>
     <string name="pt_thoughts_back">Misli koje su se vraćale</string>
-    <string name="pt_journal_link">Dnevnik ›</string>
+    <string name="pt_journal_link">Dnevnik</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">svaki put je popustilo</string>
     <string name="pt_space_kept">Zadržani prostor</string>
-    <string name="pt_nocontact_link">Bez kontakta ›</string>
+    <string name="pt_nocontact_link">Bez kontakta</string>
     <string name="pt_contact_free">bez kontakta</string>
     <string name="pt_urges_held">poriva zadržano</string>
     <string name="pt_letters_kept">pisama zadržano, nije poslano</string>
@@ -1002,7 +1005,7 @@
     <string name="cd_dear_day1">Draga ja iz prvog dana,</string>
     <string name="cd_start_anywhere">Počni gdje god želiš.</string>
     <string name="cd_next_choose">Zatim ćeš birati: jedna mirna poruka, više prostora ili zatvaranje — uz bilješke plana pokraj sebe.</string>
-    <string name="explore_open_clarity">Otvori plan jasnoće (prototip) ›</string>
+    <string name="explore_open_clarity">Otvori plan jasnoće (prototip)</string>
     <string name="nocontact_start_h1">Uzmi prostor, uz podršku.</string>
     <string name="nocontact_start_lede">Brojimo dane u kojima si zadržala svoj prostor — kumulativno. Posrtaj se bilježi, ne kažnjava.</string>
     <string name="nocontact_start_counter_sub">Tvoj prvi dan bez kontakta počinje večeras.</string>
@@ -1372,4 +1375,25 @@
     <string name="cat_level_understand">Razumjeti sebe</string>
     <string name="cat_level_rebuild">Ponovno izgraditi sebe</string>
     <string name="cat_level_forward">Krenuti dalje</string>
+    <string name="settings_title">Postavke</string>
+    <string name="settings_h1">Tihi dio aplikacije.</string>
+    <string name="settings_lede">Podrška, dijeljenje, pravne stvari i vaš račun.</string>
+    <string name="settings_support">Podrška</string>
+    <string name="settings_legal">Pravne informacije</string>
+    <string name="settings_account">Račun</string>
+    <string name="settings_feedback">Povratne informacije</string>
+    <string name="settings_feedback_sub">Pišite nam — čita ih prava osoba</string>
+    <string name="settings_rate">Ocijenite nas</string>
+    <string name="settings_rate_sub">Recenzija pomaže drugima da nas pronađu</string>
+    <string name="settings_share">Podijeli</string>
+    <string name="settings_share_sub">Pošaljite Lovence nekome kome treba</string>
+    <string name="settings_privacy">Pravila privatnosti</string>
+    <string name="settings_terms">Uvjeti korištenja</string>
+    <string name="settings_delete">Izbriši račun</string>
+    <string name="settings_delete_sub">Vaši podaci i vaš račun, zauvijek</string>
+    <string name="settings_data_note">Što svaki alat čuva, izvoz i brisanje nalaze se u „Vi → Moji podaci“.</string>
+    <string name="settings_delete_title">Izbrisati račun?</string>
+    <string name="settings_delete_body">Ovo trajno briše vaš račun i sve vaše podatke — zapise o raspoloženju, programe, tečajeve i napredak. Ovo se ne može poništiti.</string>
+    <string name="settings_delete_cta">Izbriši</string>
+    <string name="settings_delete_keep">Odustani</string>
 </resources>

@@ -9,6 +9,7 @@ import com.aleksekhhin.lovence.modules.signin.SignInViewModel
 import com.aleksekhhin.lovence.modules.welcome.WelcomeViewModel
 import com.aleksekhhin.lovence.modules.onboarding.OnboardingViewModel
 import com.aleksekhhin.lovence.modules.palm.LovePalmViewModel
+import com.aleksekhhin.lovence.modules.splash.SplashViewModel
 import com.aleksekhhin.lovence.modules.portrait.PortraitViewModel
 import com.aleksekhhin.lovence.modules.findwords.FindWordsViewModel
 import com.aleksekhhin.lovence.modules.nocontact.NoContactViewModel
@@ -25,6 +26,7 @@ val viewModelModule = module {
     viewModelOf(::WelcomeViewModel)
     viewModelOf(::SignInViewModel)
     viewModelOf(::OnboardingViewModel)
+    viewModelOf(::SplashViewModel)
     viewModelOf(::LovePalmViewModel)
     viewModelOf(::PortraitViewModel)
     viewModelOf(::FindWordsViewModel)

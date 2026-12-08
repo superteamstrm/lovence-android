@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — أريد مراسلته</string>
     <string name="tab_profile">الملف الشخصي</string>
+    <string name="splash_tagline">أقل عنه. أكثر عنكِ.</string>
+    <string name="splash_proof_count">276,000+</string>
+    <string name="splash_proof_line">شخص تجاوزوا ليلة صعبة معنا</string>
     <string name="welcome_title">مرحبًا بك في Lovence.</string>
     <string name="welcome_lede">مكان هادئ للأسابيع التي تلي الانفصال: تجاوز الليلة، وافهم النمط، وعُد إلى نفسك من جديد.</string>
     <string name="welcome_scope">مساعدة ذاتية، لا علاج نفسي. خاص افتراضيًا. SOS والمساعدة البشرية مجانية دائمًا.</string>
@@ -97,7 +100,7 @@
         <item quantity="many">يوماً بدون تواصل</item>
         <item quantity="other">يوم بدون تواصل</item>
     </plurals>
-    <string name="sos_kept_saved_link">حُفظت في رسائلك غير المُرسَلة (%1$d) ›</string>
+    <string name="sos_kept_saved_link">حُفظت في رسائلك غير المُرسَلة (%1$d)</string>
     <string name="sos_kept_done">انتهيت في الوقت الحالي</string>
     <string name="sos_kept_write_another">اكتب رسالة أخرى</string>
     <string name="sos_kept_write_instead">اكتبها بدلًا من ذلك</string>
@@ -126,8 +129,8 @@
     <string name="sos_reasons_add_hint">اكتبه ما دامت الرؤية واضحة. ستجده هنا في الليالي الأصعب.</string>
     <string name="sos_reasons_add_label">سبب لانتهاء العلاقة</string>
     <string name="sos_reasons_add_placeholder">ما لا أريد أن أنساه هو…</string>
-    <string name="common_see_more">عرض المزيد ›</string>
-    <string name="common_see_all">عرض الكل ›</string>
+    <string name="common_see_more">عرض المزيد</string>
+    <string name="common_see_all">عرض الكل</string>
     <string name="common_change">تغيير</string>
     <string name="stub_line">هذه الشاشة ستُنجَز لاحقاً.</string>
     <string name="goal_distance">المسافة</string>
@@ -157,7 +160,7 @@
     <string name="home_sub">الليلة، يكفي أن تجتازها فحسب.</string>
     <string name="home_stage">المرحلة: %1$s</string>
     <string name="home_programs_active">%1$d برامج نشطة</string>
-    <string name="home_roadmap_link">خارطة الطريق ›</string>
+    <string name="home_roadmap_link">خارطة الطريق</string>
     <string name="home_mood_question">كيف يشعر قلبك اليوم؟</string>
     <string name="home_mood_today">قلبك اليوم</string>
     <string name="home_mood_change">تغيير</string>
@@ -205,7 +208,7 @@
     <string name="profile_goal">الهدف: %1$s</string>
     <string name="profile_change_goal">تغيير الهدف</string>
     <string name="profile_patterns">أنماطك</string>
-    <string name="profile_full_report">التقرير الكامل ›</string>
+    <string name="profile_full_report">التقرير الكامل</string>
     <string name="profile_days_of_30">%1$d يوماً دون تواصل من آخر 30 يوماً</string>
     <string name="profile_to_next">%1$d حتى التالي</string>
     <string name="profile_courses">الدورات</string>
@@ -275,7 +278,7 @@
     <string name="roadmap_here_since">هنا منذ %1$s</string>
     <string name="roadmap_feel_body">المشاعر هي التي تقود الآن. الإشعارات والذكريات والصمت كلها تبدو أعلى صوتاً مما هي عليه. لا شيء خاطئاً فيك — هذا أصعب جزء، وهو يمرّ.</string>
     <string name="roadmap_what_helps">ما يساعدك الآن</string>
-    <string name="roadmap_tonight_task">مهمة الليلة · خطة الثلاثين يوماً ›</string>
+    <string name="roadmap_tonight_task">مهمة الليلة · خطة الثلاثين يوماً</string>
     <string name="roadmap_the_path">المسار</string>
     <string name="roadmap_now">الآن</string>
     <string name="roadmap_next">التالي</string>
@@ -297,8 +300,8 @@
     <string name="roadmap_attachment">عدسة التعلّق</string>
     <string name="roadmap_hypothesis">فرضية</string>
     <string name="roadmap_attachment_body">إجاباتك تميل إلى القلق: تبحثين عن الطمأنة حين يحلّ الصمت. هذا أسلوب لا عيب، وهو يحدّد أي المهام نقترحها أولاً.</string>
-    <string name="roadmap_how_we_read">كيف نقرأ هذا ›</string>
-    <string name="roadmap_talk_human">تحدّثي مع إنسان ›</string>
+    <string name="roadmap_how_we_read">كيف نقرأ هذا</string>
+    <string name="roadmap_talk_human">تحدّثي مع إنسان</string>
     <string name="milestones_h1">تُحتسب من المجموع.</string>
     <plurals name="milestones_lede">
         <item quantity="zero">%1$d أيام بدون تواصل حتى الآن. الزلّة توقف العدّ يوماً واحداً — ولا تعيدكِ أبداً إلى الصفر.</item>
@@ -802,14 +805,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · مجاناً، على مدار الساعة</string>
     <string name="md_coach">المدرّب</string>
     <string name="md_coach_body">ذاكرة المدرّب تأتي فقط مما هو مذكور أعلاه. لا شيء يُباع. الردود يكتبها مزوّدو الذكاء الاصطناعي لدينا، وهم لا يستخدمون كلماتك لتدريب نماذجهم.</string>
-    <string name="md_how_ai_works">كيف يعمل الذكاء الاصطناعي ›</string>
+    <string name="md_how_ai_works">كيف يعمل الذكاء الاصطناعي</string>
     <string name="md_actions">الإجراءات</string>
     <string name="md_export">تصدير كل شيء</string>
     <string name="md_export_sub">ملف قابل للقراءة، يصل إلى بريدك خلال دقائق</string>
     <string name="md_delete_all">حذف كل بياناتي</string>
     <string name="md_delete_all_sub">والحساب أيضًا. يُطلب التأكيد مرتين. لا يمكن التراجع عنه.</string>
     <string name="md_privacy">سياسة الخصوصية · حُدِّثت في %1$s</string>
-    <string name="md_read">اقرئي ›</string>
+    <string name="md_read">اقرئي</string>
     <string name="safety_quick_exit">خروج سريع</string>
     <string name="safety_h1">لست مضطرًا لأن تحمل هذا وحدك الليلة.</string>
     <string name="safety_lede">Lovence أداة للمساعدة الذاتية، وليست علاجًا نفسيًا. هؤلاء أشخاص حقيقيون، وخدمتهم مجانية، وهم متاحون الآن.</string>
@@ -825,7 +828,7 @@
     <string name="safety_choose_country">اختر بلدًا</string>
     <string name="safety_other_country">مكان آخر</string>
     <string name="safety_friend_draft">مرحبًا — كانت الليلة صعبة. هل يمكنك الاتصال بي أو مراسلتي عندما تستطيع؟</string>
-    <string name="safety_change_country">لستِ هنا؟ غيّري البلد ›</string>
+    <string name="safety_change_country">لستِ هنا؟ غيّري البلد</string>
     <string name="safety_someone">شخص يعرفك</string>
     <string name="safety_text_friend">راسل صديقًا</string>
     <string name="safety_text_friend_sub">نكتب لكِ سطراً صادقاً — ترسلينه أو لا</string>
@@ -841,7 +844,7 @@
     <string name="journal_this_week">هذا الأسبوع</string>
     <string name="journal_n_entries">%1$d تدوينات</string>
     <string name="journal_entries">التدوينات</string>
-    <string name="journal_all_n">الكل (%1$d) ›</string>
+    <string name="journal_all_n">الكل (%1$d)</string>
     <string name="journal_thought_label">الفكرة:</string>
     <string name="journal_reframe_label">إعادة الصياغة:</string>
     <string name="journal_empty_h">لا شيء هنا بعد — وهذا هو المقصود.</string>
@@ -917,11 +920,11 @@
     <string name="pt_checkins">%1$d من %2$d أيام</string>
     <string name="pt_mood_empty">لا توجد تسجيلات حالة في هذه الفترة بعد.</string>
     <string name="pt_thoughts_back">أفكار عادت</string>
-    <string name="pt_journal_link">اليوميات ›</string>
+    <string name="pt_journal_link">اليوميات</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">خفّت في كل مرة</string>
     <string name="pt_space_kept">المساحة التي حافظت عليها</string>
-    <string name="pt_nocontact_link">دون تواصل ›</string>
+    <string name="pt_nocontact_link">دون تواصل</string>
     <string name="pt_contact_free">بدون تواصل</string>
     <string name="pt_urges_held">رغبات قاومتها</string>
     <string name="pt_letters_kept">رسائل محفوظة، لم تُرسَل</string>
@@ -1017,7 +1020,7 @@
     <string name="cd_dear_day1">إلى أنا في اليوم الأول،</string>
     <string name="cd_start_anywhere">ابدئي من أي مكان.</string>
     <string name="cd_next_choose">بعد ذلك ستختارين: رسالة هادئة واحدة، أو مزيداً من المسافة، أو إغلاقاً — وملاحظات الخطة إلى جانبك.</string>
-    <string name="explore_open_clarity">افتحي خطة الوضوح (نموذج أولي) ›</string>
+    <string name="explore_open_clarity">افتحي خطة الوضوح (نموذج أولي)</string>
     <string name="nocontact_start_h1">خذي مساحتك، بمساندة.</string>
     <string name="nocontact_start_lede">نعدّ الأيام التي حافظتِ فيها على مساحتك — بشكل تراكمي. الزلّة تُسجَّل ولا يُعاقَب عليها.</string>
     <string name="nocontact_start_counter_sub">أول يوم لك دون تواصل يبدأ الليلة.</string>
@@ -1399,4 +1402,25 @@
     <string name="cat_level_understand">فهم نفسك</string>
     <string name="cat_level_rebuild">إعادة بناء نفسك</string>
     <string name="cat_level_forward">المضي قدماً</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_h1">الجزء الهادئ من التطبيق.</string>
+    <string name="settings_lede">الدعم، والمشاركة، والأمور القانونية، وحسابك.</string>
+    <string name="settings_support">الدعم</string>
+    <string name="settings_legal">قانوني</string>
+    <string name="settings_account">الحساب</string>
+    <string name="settings_feedback">الملاحظات</string>
+    <string name="settings_feedback_sub">راسلنا — سيقرأ رسالتك إنسان</string>
+    <string name="settings_rate">قيّمنا</string>
+    <string name="settings_rate_sub">تقييمك يساعد الآخرين على العثور علينا</string>
+    <string name="settings_share">مشاركة</string>
+    <string name="settings_share_sub">أرسل Lovence إلى شخص يحتاجه</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_terms">شروط الاستخدام</string>
+    <string name="settings_delete">حذف الحساب</string>
+    <string name="settings_delete_sub">بياناتك وحسابك، نهائيًا</string>
+    <string name="settings_data_note">ما تحتفظ به كل أداة، والتصدير، والمسح موجودة في أنت → بياناتي.</string>
+    <string name="settings_delete_title">حذف الحساب؟</string>
+    <string name="settings_delete_body">سيؤدي هذا إلى حذف حسابك وجميع بياناتك بشكل نهائي — سجلات المزاج، والمسارات، والدورات، والتقدم. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="settings_delete_cta">حذف</string>
+    <string name="settings_delete_keep">إلغاء</string>
 </resources>

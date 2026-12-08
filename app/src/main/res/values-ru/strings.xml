@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — хочу ему написать</string>
     <string name="tab_profile">Профиль</string>
+    <string name="splash_tagline">Меньше о нём. Больше о тебе.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">человек прошли с нами через тяжёлую ночь</string>
     <string name="welcome_title">Добро пожаловать в Lovence.</string>
     <string name="welcome_lede">Спокойное место на недели после расставания: пережить сегодняшний вечер, понять, что происходит, снова стать собой.</string>
     <string name="welcome_scope">Самопомощь, не терапия. По умолчанию приватно. SOS и помощь живых людей всегда бесплатны.</string>
@@ -93,7 +96,7 @@
         <item quantity="many">дней без контакта</item>
         <item quantity="other">дня без контакта</item>
     </plurals>
-    <string name="sos_kept_saved_link">Сохранено в ваши неотправленные письма (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Сохранено в ваши неотправленные письма (%1$d)</string>
     <string name="sos_kept_done">На сегодня хватит</string>
     <string name="sos_kept_write_another">Написать ещё</string>
     <string name="sos_kept_write_instead">Лучше записать</string>
@@ -122,8 +125,8 @@
     <string name="sos_reasons_add_hint">Напишите, пока всё ясно. В трудный вечер вы найдёте это здесь.</string>
     <string name="sos_reasons_add_label">Причина, по которой всё закончилось</string>
     <string name="sos_reasons_add_placeholder">Я не хочу забыть, что…</string>
-    <string name="common_see_more">Ещё ›</string>
-    <string name="common_see_all">Все ›</string>
+    <string name="common_see_more">Ещё</string>
+    <string name="common_see_all">Все</string>
     <string name="common_change">изменить</string>
     <string name="stub_line">Этот экран сделаем позже.</string>
     <string name="goal_distance">дистанция</string>
@@ -153,7 +156,7 @@
     <string name="home_sub">Сегодня достаточно просто дожить до утра.</string>
     <string name="home_stage">Этап: %1$s</string>
     <string name="home_programs_active">Активных программ: %1$d</string>
-    <string name="home_roadmap_link">Маршрут ›</string>
+    <string name="home_roadmap_link">Маршрут</string>
     <string name="home_mood_question">Что сегодня на сердце?</string>
     <string name="home_mood_today">Ваше сердце сегодня</string>
     <string name="home_mood_change">изменить</string>
@@ -201,7 +204,7 @@
     <string name="profile_goal">Цель: %1$s</string>
     <string name="profile_change_goal">изменить цель</string>
     <string name="profile_patterns">Ваши закономерности</string>
-    <string name="profile_full_report">Полный отчёт ›</string>
+    <string name="profile_full_report">Полный отчёт</string>
     <string name="profile_days_of_30">Дней без контакта за последние 30: %1$d</string>
     <string name="profile_to_next">До следующей: %1$d</string>
     <string name="profile_courses">Курсы</string>
@@ -271,7 +274,7 @@
     <string name="roadmap_here_since">здесь с %1$s</string>
     <string name="roadmap_feel_body">Сейчас ведут чувства. Уведомления, воспоминания и тишина звучат громче, чем есть на самом деле. С вами всё в порядке — это самый тяжёлый участок, и он проходит.</string>
     <string name="roadmap_what_helps">Что помогает сейчас</string>
-    <string name="roadmap_tonight_task">Задача на вечер · 30-дневный план ›</string>
+    <string name="roadmap_tonight_task">Задача на вечер · 30-дневный план</string>
     <string name="roadmap_the_path">Путь</string>
     <string name="roadmap_now">Сейчас</string>
     <string name="roadmap_next">Дальше</string>
@@ -293,8 +296,8 @@
     <string name="roadmap_attachment">Взгляд через привязанность</string>
     <string name="roadmap_hypothesis">Гипотеза</string>
     <string name="roadmap_attachment_body">Ваши ответы склоняются к тревожному типу: когда наступает тишина, вы ищете подтверждения. Это стиль, а не изъян — и он определяет, какие задачи мы предложим первыми.</string>
-    <string name="roadmap_how_we_read">Как мы это читаем ›</string>
-    <string name="roadmap_talk_human">Поговорить с человеком ›</string>
+    <string name="roadmap_how_we_read">Как мы это читаем</string>
+    <string name="roadmap_talk_human">Поговорить с человеком</string>
     <string name="milestones_h1">Считается от общей суммы.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d день без контакта. Срыв останавливает счёт на день — он никогда не возвращает вас к нулю.</item>
@@ -792,14 +795,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · бесплатно, круглосуточно</string>
     <string name="md_coach">Коуч</string>
     <string name="md_coach_body">Память коуча складывается только из перечисленного выше. Ничего не продаётся. Ответы пишут наши поставщики ИИ, и они не используют ваши слова для обучения своих моделей.</string>
-    <string name="md_how_ai_works">Как работает ИИ ›</string>
+    <string name="md_how_ai_works">Как работает ИИ</string>
     <string name="md_actions">Действия</string>
     <string name="md_export">Экспортировать всё</string>
     <string name="md_export_sub">Читаемый файл придёт на вашу почту через несколько минут</string>
     <string name="md_delete_all">Удалить все мои данные</string>
     <string name="md_delete_all_sub">Вместе с аккаунтом. Спросим дважды. Отменить нельзя.</string>
     <string name="md_privacy">Политика конфиденциальности · обновлена %1$s</string>
-    <string name="md_read">Читать ›</string>
+    <string name="md_read">Читать</string>
     <string name="safety_quick_exit">Быстрый выход</string>
     <string name="safety_h1">Сегодня необязательно нести это в одиночку.</string>
     <string name="safety_lede">Lovence — это самопомощь, не терапия. Эти люди настоящие, бесплатные и не спят.</string>
@@ -815,7 +818,7 @@
     <string name="safety_choose_country">Выберите страну</string>
     <string name="safety_other_country">Другая страна</string>
     <string name="safety_friend_draft">Привет, вечер выдался тяжёлым. Позвонишь или напишешь, когда сможешь?</string>
-    <string name="safety_change_country">Не здесь? Сменить страну ›</string>
+    <string name="safety_change_country">Не здесь? Сменить страну</string>
     <string name="safety_someone">Кто-то, кто вас знает</string>
     <string name="safety_text_friend">Написать другу</string>
     <string name="safety_text_friend_sub">Мы набросаем одну честную строку — отправлять или нет, решаете вы</string>
@@ -831,7 +834,7 @@
     <string name="journal_this_week">На этой неделе</string>
     <string name="journal_n_entries">Записей: %1$d</string>
     <string name="journal_entries">Записи</string>
-    <string name="journal_all_n">Все %1$d ›</string>
+    <string name="journal_all_n">Все %1$d</string>
     <string name="journal_thought_label">Мысль:</string>
     <string name="journal_reframe_label">Переформулировка:</string>
     <string name="journal_empty_h">Здесь пока пусто — так и задумано.</string>
@@ -907,11 +910,11 @@
     <string name="pt_checkins">%1$d из %2$d дней</string>
     <string name="pt_mood_empty">За этот отрезок отметок ещё нет.</string>
     <string name="pt_thoughts_back">Мысли, которые возвращались</string>
-    <string name="pt_journal_link">Дневник ›</string>
+    <string name="pt_journal_link">Дневник</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">каждый раз отпускало</string>
     <string name="pt_space_kept">Сохранённая дистанция</string>
-    <string name="pt_nocontact_link">Без контакта ›</string>
+    <string name="pt_nocontact_link">Без контакта</string>
     <string name="pt_contact_free">без контакта</string>
     <string name="pt_urges_held">порывов удержано</string>
     <string name="pt_letters_kept">писем сохранено, не отправлено</string>
@@ -1007,7 +1010,7 @@
     <string name="cd_dear_day1">Дорогая я из первого дня,</string>
     <string name="cd_start_anywhere">Начните откуда угодно.</string>
     <string name="cd_next_choose">Дальше вы выберете: одно спокойное сообщение, больше дистанции или завершение — с заметками плана рядом.</string>
-    <string name="explore_open_clarity">Открыть план ясности (прототип) ›</string>
+    <string name="explore_open_clarity">Открыть план ясности (прототип)</string>
     <string name="nocontact_start_h1">Возьмите дистанцию, с поддержкой.</string>
     <string name="nocontact_start_lede">Мы считаем дни, когда вы сохранили дистанцию — накопительно. Срыв отмечается, но не наказывается.</string>
     <string name="nocontact_start_counter_sub">Ваш первый день без контакта начинается сегодня вечером.</string>
@@ -1381,4 +1384,25 @@
     <string name="cat_level_understand">Понять себя</string>
     <string name="cat_level_rebuild">Собрать себя заново</string>
     <string name="cat_level_forward">Идти дальше</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_h1">Тихая часть приложения.</string>
+    <string name="settings_lede">Поддержка, то, чем можно поделиться, правовая информация и ваш аккаунт.</string>
+    <string name="settings_support">Поддержка</string>
+    <string name="settings_legal">Правовая информация</string>
+    <string name="settings_account">Аккаунт</string>
+    <string name="settings_feedback">Обратная связь</string>
+    <string name="settings_feedback_sub">Напишите нам — это читает живой человек</string>
+    <string name="settings_rate">Оценить</string>
+    <string name="settings_rate_sub">Отзыв помогает другим нас найти</string>
+    <string name="settings_share">Поделиться</string>
+    <string name="settings_share_sub">Отправьте Lovence тому, кому это нужно</string>
+    <string name="settings_privacy">Политика конфиденциальности</string>
+    <string name="settings_terms">Условия использования</string>
+    <string name="settings_delete">Удалить аккаунт</string>
+    <string name="settings_delete_sub">Ваши данные и ваш аккаунт — навсегда</string>
+    <string name="settings_data_note">Что хранит каждый инструмент, экспорт и очистка — в разделе «Вы → Мои данные».</string>
+    <string name="settings_delete_title">Удалить аккаунт?</string>
+    <string name="settings_delete_body">Это навсегда удалит ваш аккаунт и все ваши данные — отметки настроения, программы, курсы и прогресс. Отменить это нельзя.</string>
+    <string name="settings_delete_cta">Удалить</string>
+    <string name="settings_delete_keep">Отмена</string>
 </resources>

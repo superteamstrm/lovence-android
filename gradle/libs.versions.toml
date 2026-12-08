@@ -23,6 +23,7 @@ crashlyticsPlugin = "3.0.8"
 appsflyer = "7.0.1"
 installreferrer = "2.2"
 skarb = "2.2.10"
+amplitude = "1.21.3"
 
 [libraries]
 compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
@@ -59,6 +60,7 @@ firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics
 firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
 firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
 appsflyer = { group = "com.appsflyer", name = "af-android-sdk", version.ref = "appsflyer" }
+amplitude = { group = "com.amplitude", name = "analytics-android", version.ref = "amplitude" }
 installreferrer = { group = "com.android.installreferrer", name = "installreferrer", version.ref = "installreferrer" }
 skarb = { group = "com.bitlica.skarbsdk", name = "skarb", version.ref = "skarb" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }

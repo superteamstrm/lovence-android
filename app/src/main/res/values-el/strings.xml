@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — θέλω να του στείλω μήνυμα</string>
     <string name="tab_profile">Προφίλ</string>
+    <string name="splash_tagline">Λιγότερα για εκείνον. Περισσότερα για σένα.</string>
+    <string name="splash_proof_count">276.000+</string>
+    <string name="splash_proof_line">άνθρωποι πέρασαν μια δύσκολη νύχτα μαζί μας</string>
     <string name="welcome_title">Καλώς ήρθες στο Lovence.</string>
     <string name="welcome_lede">Ένας ήρεμος χώρος για τις εβδομάδες μετά τον χωρισμό: να περάσεις το αποψινό βράδυ, να καταλάβεις το μοτίβο, να ξαναγίνεις ο εαυτός σου.</string>
     <string name="welcome_scope">Αυτοβοήθεια, όχι θεραπεία. Ιδιωτικό εξ ορισμού. Το SOS και η ανθρώπινη βοήθεια είναι πάντα δωρεάν.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">μέρα χωρίς επαφή</item>
         <item quantity="other">μέρες χωρίς επαφή</item>
     </plurals>
-    <string name="sos_kept_saved_link">Αποθηκεύτηκε στα μη απεσταλμένα γράμματά σου (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Αποθηκεύτηκε στα μη απεσταλμένα γράμματά σου (%1$d)</string>
     <string name="sos_kept_done">Αρκετά για τώρα</string>
     <string name="sos_kept_write_another">Γράψε κι άλλο</string>
     <string name="sos_kept_write_instead">Καλύτερα γράψ\' το</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Γράψ\' το όσο είναι καθαρό. Θα το βρεις εδώ τις πιο δύσκολες νύχτες.</string>
     <string name="sos_reasons_add_label">Ένας λόγος που τελείωσε</string>
     <string name="sos_reasons_add_placeholder">Αυτό που δεν θέλω να ξεχάσω είναι…</string>
-    <string name="common_see_more">Δες περισσότερα ›</string>
-    <string name="common_see_all">Δες όλα ›</string>
+    <string name="common_see_more">Δες περισσότερα</string>
+    <string name="common_see_all">Δες όλα</string>
     <string name="common_change">αλλαγή</string>
     <string name="stub_line">Αυτή η οθόνη θα φτιαχτεί αργότερα.</string>
     <string name="goal_distance">απόσταση</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Απόψε, αρκεί να το περάσεις.</string>
     <string name="home_stage">Στάδιο: %1$s</string>
     <string name="home_programs_active">%1$d προγράμματα ενεργά</string>
-    <string name="home_roadmap_link">Χάρτης πορείας ›</string>
+    <string name="home_roadmap_link">Χάρτης πορείας</string>
     <string name="home_mood_question">Πώς νιώθει η καρδιά σου σήμερα;</string>
     <string name="home_mood_today">Η καρδιά σου σήμερα</string>
     <string name="home_mood_change">αλλαγή</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Στόχος: %1$s</string>
     <string name="profile_change_goal">αλλαγή στόχου</string>
     <string name="profile_patterns">Τα μοτίβα σου</string>
-    <string name="profile_full_report">Πλήρης αναφορά ›</string>
+    <string name="profile_full_report">Πλήρης αναφορά</string>
     <string name="profile_days_of_30">%1$d μέρες χωρίς επαφή από τις τελευταίες 30</string>
     <string name="profile_to_next">%1$d για το επόμενο</string>
     <string name="profile_courses">Μαθήματα</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">εδώ από %1$s</string>
     <string name="roadmap_feel_body">Τώρα οδηγούν τα συναισθήματα. Οι ειδοποιήσεις, οι αναμνήσεις και η σιωπή ακούγονται όλα πιο δυνατά απ\' ό,τι είναι. Δεν υπάρχει τίποτα λάθος μ\' εσένα — αυτό είναι το πιο δύσκολο κομμάτι, και περνάει.</string>
     <string name="roadmap_what_helps">Τι βοηθά τώρα</string>
-    <string name="roadmap_tonight_task">Η αποψινή εργασία · σχέδιο 30 ημερών ›</string>
+    <string name="roadmap_tonight_task">Η αποψινή εργασία · σχέδιο 30 ημερών</string>
     <string name="roadmap_the_path">Η διαδρομή</string>
     <string name="roadmap_now">Τώρα</string>
     <string name="roadmap_next">Επόμενο</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Ματιά μέσα από τον δεσμό</string>
     <string name="roadmap_hypothesis">Υπόθεση</string>
     <string name="roadmap_attachment_body">Οι απαντήσεις σου γέρνουν προς το αγχώδες: ψάχνεις καθησύχαση όταν πέφτει σιωπή. Αυτό είναι στιλ, όχι ελάττωμα — και καθορίζει ποιες εργασίες προτείνουμε πρώτες.</string>
-    <string name="roadmap_how_we_read">Πώς το διαβάζουμε αυτό ›</string>
-    <string name="roadmap_talk_human">Μίλα σε άνθρωπο ›</string>
+    <string name="roadmap_how_we_read">Πώς το διαβάζουμε αυτό</string>
+    <string name="roadmap_talk_human">Μίλα σε άνθρωπο</string>
     <string name="milestones_h1">Μετράει στο σύνολο.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d μέρα χωρίς επαφή μέχρι τώρα. Μια ολίσθηση παγώνει τη μέτρηση για μία μέρα — δεν σε γυρίζει ποτέ στο μηδέν.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · δωρεάν, 24/7</string>
     <string name="md_coach">Ο προπονητής</string>
     <string name="md_coach_body">Η μνήμη του προπονητή προέρχεται μόνο από όσα αναφέρονται παραπάνω. Τίποτα δεν πωλείται. Τις απαντήσεις τις γράφουν οι πάροχοι τεχνητής νοημοσύνης μας, που δεν χρησιμοποιούν τα λόγια σου για να εκπαιδεύσουν τα μοντέλα τους.</string>
-    <string name="md_how_ai_works">Πώς λειτουργεί η τεχνητή νοημοσύνη ›</string>
+    <string name="md_how_ai_works">Πώς λειτουργεί η τεχνητή νοημοσύνη</string>
     <string name="md_actions">Ενέργειες</string>
     <string name="md_export">Εξαγωγή όλων</string>
     <string name="md_export_sub">Ένα αναγνώσιμο αρχείο, στο email σου σε λίγα λεπτά</string>
     <string name="md_delete_all">Διαγραφή όλων των δεδομένων μου</string>
     <string name="md_delete_all_sub">Και του λογαριασμού. Ρωτάμε δύο φορές. Δεν αναιρείται.</string>
     <string name="md_privacy">Πολιτική απορρήτου · ενημερώθηκε %1$s</string>
-    <string name="md_read">Διάβασε ›</string>
+    <string name="md_read">Διάβασε</string>
     <string name="safety_quick_exit">Γρήγορη έξοδος</string>
     <string name="safety_h1">Δεν χρειάζεται να το κουβαλήσεις μόνη σου απόψε.</string>
     <string name="safety_lede">Το Lovence είναι αυτοβοήθεια, όχι θεραπεία. Αυτοί οι άνθρωποι είναι αληθινοί, δωρεάν και ξύπνιοι.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Διάλεξε χώρα</string>
     <string name="safety_other_country">Κάπου αλλού</string>
     <string name="safety_friend_draft">Γεια — το βράδυ ήταν δύσκολο. Μπορείς να με πάρεις ή να μου γράψεις όταν μπορέσεις;</string>
-    <string name="safety_change_country">Όχι εδώ; Άλλαξε χώρα ›</string>
+    <string name="safety_change_country">Όχι εδώ; Άλλαξε χώρα</string>
     <string name="safety_someone">Κάποιος που σε ξέρει</string>
     <string name="safety_text_friend">Γράψε σε έναν φίλο</string>
     <string name="safety_text_friend_sub">Εμείς γράφουμε μια ειλικρινή γραμμή — εσύ τη στέλνεις ή όχι</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Αυτή την εβδομάδα</string>
     <string name="journal_n_entries">%1$d καταχωρίσεις</string>
     <string name="journal_entries">Καταχωρίσεις</string>
-    <string name="journal_all_n">Και οι %1$d ›</string>
+    <string name="journal_all_n">Και οι %1$d</string>
     <string name="journal_thought_label">Σκέψη:</string>
     <string name="journal_reframe_label">Αναπλαισίωση:</string>
     <string name="journal_empty_h">Τίποτα εδώ ακόμα — αυτό είναι το νόημα.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d από %2$d μέρες</string>
     <string name="pt_mood_empty">Δεν υπάρχουν ακόμα καταγραφές σ\' αυτό το διάστημα.</string>
     <string name="pt_thoughts_back">Σκέψεις που επέστρεψαν</string>
-    <string name="pt_journal_link">Ημερολόγιο ›</string>
+    <string name="pt_journal_link">Ημερολόγιο</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">ελάφρυνε κάθε φορά</string>
     <string name="pt_space_kept">Χώρος που κρατήθηκε</string>
-    <string name="pt_nocontact_link">Χωρίς επαφή ›</string>
+    <string name="pt_nocontact_link">Χωρίς επαφή</string>
     <string name="pt_contact_free">χωρίς επαφή</string>
     <string name="pt_urges_held">παρορμήσεις συγκρατήθηκαν</string>
     <string name="pt_letters_kept">γράμματα κρατημένα, όχι απεσταλμένα</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Αγαπητή μου της μέρας 1,</string>
     <string name="cd_start_anywhere">Ξεκίνα από όπου θέλεις.</string>
     <string name="cd_next_choose">Μετά θα διαλέξεις: ένα ήρεμο μήνυμα, περισσότερο χώρο, ή ένα κλείσιμο — με τις σημειώσεις του σχεδίου δίπλα σου.</string>
-    <string name="explore_open_clarity">Άνοιξε το σχέδιο διαύγειας (πρωτότυπο) ›</string>
+    <string name="explore_open_clarity">Άνοιξε το σχέδιο διαύγειας (πρωτότυπο)</string>
     <string name="nocontact_start_h1">Πάρε χώρο, με στήριξη.</string>
     <string name="nocontact_start_lede">Μετράμε τις μέρες που κράτησες τον χώρο σου — αθροιστικά. Μια ολίσθηση καταγράφεται, δεν τιμωρείται.</string>
     <string name="nocontact_start_counter_sub">Η πρώτη σου μέρα χωρίς επαφή ξεκινά απόψε.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Να καταλάβεις τον εαυτό σου</string>
     <string name="cat_level_rebuild">Να ξαναχτίσεις τον εαυτό σου</string>
     <string name="cat_level_forward">Να προχωρήσεις</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_h1">Το ήσυχο κομμάτι της εφαρμογής.</string>
+    <string name="settings_lede">Υποστήριξη, κοινοποίηση, τα νομικά και ο λογαριασμός σου.</string>
+    <string name="settings_support">Υποστήριξη</string>
+    <string name="settings_legal">Νομικά</string>
+    <string name="settings_account">Λογαριασμός</string>
+    <string name="settings_feedback">Σχόλια</string>
+    <string name="settings_feedback_sub">Γράψε μας — το διαβάζει άνθρωπος</string>
+    <string name="settings_rate">Αξιολόγησέ μας</string>
+    <string name="settings_rate_sub">Μια κριτική βοηθά άλλους να μας βρουν</string>
+    <string name="settings_share">Κοινοποίηση</string>
+    <string name="settings_share_sub">Στείλε το Lovence σε κάποιον που το χρειάζεται</string>
+    <string name="settings_privacy">Πολιτική απορρήτου</string>
+    <string name="settings_terms">Όροι χρήσης</string>
+    <string name="settings_delete">Διαγραφή λογαριασμού</string>
+    <string name="settings_delete_sub">Τα δεδομένα σου και ο λογαριασμός σου, οριστικά</string>
+    <string name="settings_data_note">Τι κρατά κάθε εργαλείο, η εξαγωγή και η εκκαθάριση βρίσκονται στο «Εσύ → Τα δεδομένα μου».</string>
+    <string name="settings_delete_title">Διαγραφή λογαριασμού;</string>
+    <string name="settings_delete_body">Αυτό διαγράφει οριστικά τον λογαριασμό σου και όλα τα δεδομένα σου — καταγραφές διάθεσης, προγράμματα, μαθήματα και πρόοδο. Δεν μπορεί να αναιρεθεί.</string>
+    <string name="settings_delete_cta">Διαγραφή</string>
+    <string name="settings_delete_keep">Άκυρο</string>
 </resources>

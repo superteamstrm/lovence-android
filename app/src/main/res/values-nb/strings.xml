@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — jeg har lyst til å skrive til ham</string>
     <string name="tab_profile">Profil</string>
+    <string name="splash_tagline">Mindre om ham. Mer om deg.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">mennesker har kommet gjennom en vanskelig natt med oss</string>
     <string name="welcome_title">Velkommen til Lovence.</string>
     <string name="welcome_lede">Et rolig sted for ukene etter et brudd: kom deg gjennom kvelden, forstå mønsteret, bli deg selv igjen.</string>
     <string name="welcome_scope">Selvhjelp, ikke terapi. Privat som standard. SOS og hjelp fra mennesker er alltid gratis.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">kontaktfri dag</item>
         <item quantity="other">kontaktfrie dager</item>
     </plurals>
-    <string name="sos_kept_saved_link">Lagret i de usendte brevene dine (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Lagret i de usendte brevene dine (%1$d)</string>
     <string name="sos_kept_done">Jeg er ferdig for nå</string>
     <string name="sos_kept_write_another">Skriv et til</string>
     <string name="sos_kept_write_instead">Skriv det ned i stedet</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Skriv det mens det er klart. Du finner det her på de tyngre kveldene.</string>
     <string name="sos_reasons_add_label">En grunn til at det tok slutt</string>
     <string name="sos_reasons_add_placeholder">Det jeg ikke vil glemme, er…</string>
-    <string name="common_see_more">Se mer ›</string>
-    <string name="common_see_all">Se alle ›</string>
+    <string name="common_see_more">Se mer</string>
+    <string name="common_see_all">Se alle</string>
     <string name="common_change">endre</string>
     <string name="stub_line">Denne skjermen lages senere.</string>
     <string name="goal_distance">avstand</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">I kveld holder det å komme seg gjennom den.</string>
     <string name="home_stage">Fase: %1$s</string>
     <string name="home_programs_active">%1$d programmer aktive</string>
-    <string name="home_roadmap_link">Veikart ›</string>
+    <string name="home_roadmap_link">Veikart</string>
     <string name="home_mood_question">Hvordan har hjertet ditt det i dag?</string>
     <string name="home_mood_today">Hjertet ditt i dag</string>
     <string name="home_mood_change">endre</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Mål: %1$s</string>
     <string name="profile_change_goal">endre mål</string>
     <string name="profile_patterns">Mønstrene dine</string>
-    <string name="profile_full_report">Hele rapporten ›</string>
+    <string name="profile_full_report">Hele rapporten</string>
     <string name="profile_days_of_30">%1$d kontaktfrie dager av de siste 30</string>
     <string name="profile_to_next">%1$d til neste</string>
     <string name="profile_courses">Kurs</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">her siden %1$s</string>
     <string name="roadmap_feel_body">Følelsene leder akkurat nå. Varsler, minner og stillhet høres alle høyere ut enn de er. Det er ingenting galt med deg — dette er den tyngste strekningen, og den går over.</string>
     <string name="roadmap_what_helps">Hva som hjelper nå</string>
-    <string name="roadmap_tonight_task">Kveldens oppgave · 30-dagersplanen ›</string>
+    <string name="roadmap_tonight_task">Kveldens oppgave · 30-dagersplanen</string>
     <string name="roadmap_the_path">Veien</string>
     <string name="roadmap_now">Nå</string>
     <string name="roadmap_next">Neste</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Tilknytningsblikk</string>
     <string name="roadmap_hypothesis">Hypotese</string>
     <string name="roadmap_attachment_body">Svarene dine heller mot det engstelige: du søker bekreftelse når det blir stille. Det er en stil, ikke en feil — og den former hvilke oppgaver vi foreslår først.</string>
-    <string name="roadmap_how_we_read">Slik leser vi dette ›</string>
-    <string name="roadmap_talk_human">Snakk med et menneske ›</string>
+    <string name="roadmap_how_we_read">Slik leser vi dette</string>
+    <string name="roadmap_talk_human">Snakk med et menneske</string>
     <string name="milestones_h1">Telles på totalen.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d kontaktfri dag så langt. Et feilsteg setter tellingen på pause én dag — det sender deg aldri tilbake til null.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · gratis, døgnet rundt</string>
     <string name="md_coach">Coachen</string>
     <string name="md_coach_body">Coachens hukommelse kommer bare fra det som står ovenfor. Ingenting selges. Svarene skrives av KI-leverandørene våre, som ikke bruker ordene dine til å trene modellene sine.</string>
-    <string name="md_how_ai_works">Slik fungerer KI-en ›</string>
+    <string name="md_how_ai_works">Slik fungerer KI-en</string>
     <string name="md_actions">Handlinger</string>
     <string name="md_export">Eksporter alt</string>
     <string name="md_export_sub">En lesbar fil, sendt til e-posten din om noen minutter</string>
     <string name="md_delete_all">Slett alle dataene mine</string>
     <string name="md_delete_all_sub">Kontoen også. Spør to ganger. Kan ikke angres.</string>
     <string name="md_privacy">Personvernerklæring · oppdatert %1$s</string>
-    <string name="md_read">Les ›</string>
+    <string name="md_read">Les</string>
     <string name="safety_quick_exit">Rask utgang</string>
     <string name="safety_h1">Du må ikke bære dette alene i kveld.</string>
     <string name="safety_lede">Lovence er selvhjelp, ikke terapi. Disse menneskene er ekte, gratis og våkne.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Velg land</string>
     <string name="safety_other_country">Et annet sted</string>
     <string name="safety_friend_draft">Hei — kvelden har vært tung. Kan du ringe eller skrive når du har mulighet?</string>
-    <string name="safety_change_country">Ikke her? Bytt land ›</string>
+    <string name="safety_change_country">Ikke her? Bytt land</string>
     <string name="safety_someone">Noen som kjenner deg</string>
     <string name="safety_text_friend">Skriv til en venn</string>
     <string name="safety_text_friend_sub">Vi skriver én ærlig linje — du sender den, eller lar være</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Denne uken</string>
     <string name="journal_n_entries">%1$d notater</string>
     <string name="journal_entries">Notater</string>
-    <string name="journal_all_n">Alle %1$d ›</string>
+    <string name="journal_all_n">Alle %1$d</string>
     <string name="journal_thought_label">Tanke:</string>
     <string name="journal_reframe_label">Omformulering:</string>
     <string name="journal_empty_h">Ingenting her ennå — det er hele poenget.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d av %2$d dager</string>
     <string name="pt_mood_empty">Ingen innsjekkinger i denne perioden ennå.</string>
     <string name="pt_thoughts_back">Tanker som kom tilbake</string>
-    <string name="pt_journal_link">Dagbok ›</string>
+    <string name="pt_journal_link">Dagbok</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">lettet hver gang</string>
     <string name="pt_space_kept">Plass bevart</string>
-    <string name="pt_nocontact_link">Ingen kontakt ›</string>
+    <string name="pt_nocontact_link">Ingen kontakt</string>
     <string name="pt_contact_free">kontaktfrie</string>
     <string name="pt_urges_held">trang holdt igjen</string>
     <string name="pt_letters_kept">brev beholdt, ikke sendt</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">Kjære meg fra dag 1,</string>
     <string name="cd_start_anywhere">Start hvor du vil.</string>
     <string name="cd_next_choose">Deretter velger du: én rolig melding, mer rom, eller en avslutning — med notatene fra planen ved siden av deg.</string>
-    <string name="explore_open_clarity">Åpne klarhetsplanen (prototype) ›</string>
+    <string name="explore_open_clarity">Åpne klarhetsplanen (prototype)</string>
     <string name="nocontact_start_h1">Ta plass, med støtte.</string>
     <string name="nocontact_start_lede">Vi teller dagene du holdt på plassen din — kumulativt. Et sprekk registreres, det straffes ikke.</string>
     <string name="nocontact_start_counter_sub">Din første kontaktfrie dag begynner i kveld.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Forstå deg selv</string>
     <string name="cat_level_rebuild">Bygge deg opp igjen</string>
     <string name="cat_level_forward">Gå videre</string>
+    <string name="settings_title">Innstillinger</string>
+    <string name="settings_h1">Den stille delen av appen.</string>
+    <string name="settings_lede">Støtte, deling, det juridiske og kontoen din.</string>
+    <string name="settings_support">Støtte</string>
+    <string name="settings_legal">Juridisk</string>
+    <string name="settings_account">Konto</string>
+    <string name="settings_feedback">Tilbakemelding</string>
+    <string name="settings_feedback_sub">Skriv til oss — et ekte menneske leser det</string>
+    <string name="settings_rate">Vurder oss</string>
+    <string name="settings_rate_sub">En anmeldelse hjelper andre å finne oss</string>
+    <string name="settings_share">Del</string>
+    <string name="settings_share_sub">Send Lovence til noen som trenger det</string>
+    <string name="settings_privacy">Personvernerklæring</string>
+    <string name="settings_terms">Bruksvilkår</string>
+    <string name="settings_delete">Slett konto</string>
+    <string name="settings_delete_sub">Dataene dine og kontoen din, for godt</string>
+    <string name="settings_data_note">Hva hvert verktøy beholder, eksport og tømming finner du under «Deg → Mine data».</string>
+    <string name="settings_delete_title">Slette konto?</string>
+    <string name="settings_delete_body">Dette sletter kontoen din og alle dataene dine for godt — humørnotater, programmer, kurs og fremgang. Det kan ikke angres.</string>
+    <string name="settings_delete_cta">Slett</string>
+    <string name="settings_delete_keep">Avbryt</string>
 </resources>

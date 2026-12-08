@@ -80,7 +80,7 @@ fun HomeScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.love
                 Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
                         Text(stringResource(R.string.home_tonight), style = t.displayM.copy(fontSize = 15.ssp, lineHeight = 20.ssp), color = c.text)
-                        TextLink(stringResource(R.string.home_all_programs), { nav.navigate(Route.Programs) }, chevron = true, small = true)
+                        TextLink(stringResource(R.string.home_all_programs), { nav.navigate(Route.Programs) }, small = true)
                     }
                     Column {
                         val list = (programs ?: emptyList()).filter { !it.program.exploreOnly }

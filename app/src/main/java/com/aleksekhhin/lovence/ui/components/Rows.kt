@@ -17,7 +17,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -55,7 +55,7 @@ fun SupportRow(title: String, subtitle: String, stickerRes: Int, onClick: () -> 
                 Text(title, style = LovenceTheme.type.subhead.copy(fontWeight = FontWeight.SemiBold), color = c.text)
                 Text(subtitle, style = LovenceTheme.type.footnote, color = c.textMuted, modifier = Modifier.padding(top = 1.dp))
             }
-            Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
         }
     }
 }
@@ -140,7 +140,7 @@ fun TaskRow(program: String, text: String, meta: String, state: TaskState, onCli
                 )
                 Text(meta, style = LovenceTheme.type.caption.copy(fontWeight = FontWeight.Normal), color = c.textMuted, modifier = Modifier.padding(top = 4.dp))
             }
-            Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.padding(top = 6.dp).size(18.dp))
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.padding(top = 6.dp).size(18.dp))
         }
     }
 }
@@ -164,7 +164,7 @@ fun SettingsRow(title: String, icon: ImageVector, onClick: () -> Unit, subtitle:
             }
             if (value != null) Text(value, style = LovenceTheme.type.subhead, color = c.textMuted)
             if (trailing != null) trailing()
-            if (chevron) Icon(Icons.Default.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
+            if (chevron) Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = c.textMuted, modifier = Modifier.size(18.dp))
         }
     }
 }

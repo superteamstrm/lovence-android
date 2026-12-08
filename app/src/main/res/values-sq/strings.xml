@@ -14,6 +14,9 @@
     <string name="tab_sos">SOS</string>
     <string name="tab_sos_a11y">SOS — dua t\'i shkruaj</string>
     <string name="tab_profile">Profili</string>
+    <string name="splash_tagline">Më pak për të. Më shumë për ty.</string>
+    <string name="splash_proof_count">276 000+</string>
+    <string name="splash_proof_line">njerëz kaluan një natë të vështirë me ne</string>
     <string name="welcome_title">Mirë se erdhe në Lovence.</string>
     <string name="welcome_lede">Një vend i qetë për javët pas ndarjes: ta kalosh këtë mbrëmje, ta kuptosh modelin, të bëhesh sërish vetvetja.</string>
     <string name="welcome_scope">Vetëndihmë, jo terapi. Private si parazgjedhje. SOS dhe ndihma njerëzore janë gjithmonë falas.</string>
@@ -89,7 +92,7 @@
         <item quantity="one">ditë pa kontakt</item>
         <item quantity="other">ditë pa kontakt</item>
     </plurals>
-    <string name="sos_kept_saved_link">Ruajtur te letrat e tua të padërguara (%1$d) ›</string>
+    <string name="sos_kept_saved_link">Ruajtur te letrat e tua të padërguara (%1$d)</string>
     <string name="sos_kept_done">Mjafton për sot</string>
     <string name="sos_kept_write_another">Shkruaj një tjetër</string>
     <string name="sos_kept_write_instead">Më mirë shkruaje</string>
@@ -118,8 +121,8 @@
     <string name="sos_reasons_add_hint">Shkruaje, sa është e qartë. Do ta gjesh këtu në mbrëmjet më të rënda.</string>
     <string name="sos_reasons_add_label">Arsyeja pse mbaroi</string>
     <string name="sos_reasons_add_placeholder">Ajo që nuk dua të harroj është…</string>
-    <string name="common_see_more">Shih më shumë ›</string>
-    <string name="common_see_all">Shih të gjitha ›</string>
+    <string name="common_see_more">Shih më shumë</string>
+    <string name="common_see_all">Shih të gjitha</string>
     <string name="common_change">ndrysho</string>
     <string name="stub_line">Ky ekran do të bëhet më vonë.</string>
     <string name="goal_distance">distancë</string>
@@ -149,7 +152,7 @@
     <string name="home_sub">Sot mjafton thjesht ta kalosh.</string>
     <string name="home_stage">Faza: %1$s</string>
     <string name="home_programs_active">Programe aktive: %1$d</string>
-    <string name="home_roadmap_link">Rruga ›</string>
+    <string name="home_roadmap_link">Rruga</string>
     <string name="home_mood_question">Si është zemra jote sot?</string>
     <string name="home_mood_today">Zemra jote sot</string>
     <string name="home_mood_change">ndrysho</string>
@@ -197,7 +200,7 @@
     <string name="profile_goal">Qëllimi: %1$s</string>
     <string name="profile_change_goal">ndrysho qëllimin</string>
     <string name="profile_patterns">Modelet e tua</string>
-    <string name="profile_full_report">Raporti i plotë ›</string>
+    <string name="profile_full_report">Raporti i plotë</string>
     <string name="profile_days_of_30">Ditë pa kontakt nga 30 të fundit: %1$d</string>
     <string name="profile_to_next">Deri te tjetra: %1$d</string>
     <string name="profile_courses">Kurse</string>
@@ -267,7 +270,7 @@
     <string name="roadmap_here_since">këtu që prej %1$s</string>
     <string name="roadmap_feel_body">Tani udhëheqin ndjenjat. Njoftimet, kujtimet dhe heshtja tingëllojnë më fort se ç\'janë në të vërtetë. Asgjë nuk ka ti — kjo është pjesa më e vështirë dhe do të kalojë.</string>
     <string name="roadmap_what_helps">Çfarë ndihmon tani</string>
-    <string name="roadmap_tonight_task">Detyra e sonte · plani 30-ditor ›</string>
+    <string name="roadmap_tonight_task">Detyra e sonte · plani 30-ditor</string>
     <string name="roadmap_the_path">Rruga</string>
     <string name="roadmap_now">Tani</string>
     <string name="roadmap_next">Tjetra</string>
@@ -289,8 +292,8 @@
     <string name="roadmap_attachment">Një vështrim përmes lidhjes emocionale</string>
     <string name="roadmap_hypothesis">Hipotezë</string>
     <string name="roadmap_attachment_body">Përgjigjet e tua anojnë nga ankthi: kur bie heshtja, kërkon siguri. Kjo është një stil, jo një gabim — dhe përcakton se cilat detyra propozojmë të parat.</string>
-    <string name="roadmap_how_we_read">Si e lexojmë këtë ›</string>
-    <string name="roadmap_talk_human">Fol me një njeri ›</string>
+    <string name="roadmap_how_we_read">Si e lexojmë këtë</string>
+    <string name="roadmap_talk_human">Fol me një njeri</string>
     <string name="milestones_h1">Numërohet nga totali.</string>
     <plurals name="milestones_lede">
         <item quantity="one">%1$d ditë pa kontakt deri tani. Një rrëshqitje e ndalon numërimin për një ditë — nuk të kthen kurrë në zero.</item>
@@ -782,14 +785,14 @@
     <string name="safety_detail_de_telefonseelsorge">0800 111 0 111 · falas, 24/7</string>
     <string name="md_coach">Trajneri</string>
     <string name="md_coach_body">Kujtesa e trajnerit vjen vetëm nga ajo që është renditur më sipër. Asgjë nuk shitet. Përgjigjet i shkruajnë ofruesit tanë të IA-së, të cilët nuk i përdorin fjalët e tua për të trajnuar modelet e tyre.</string>
-    <string name="md_how_ai_works">Si funksionon IA ›</string>
+    <string name="md_how_ai_works">Si funksionon IA</string>
     <string name="md_actions">Veprime</string>
     <string name="md_export">Eksporto gjithçka</string>
     <string name="md_export_sub">Një skedar i lexueshëm, në email-in tënd brenda pak minutash</string>
     <string name="md_delete_all">Fshi të gjitha të dhënat e mia</string>
     <string name="md_delete_all_sub">Edhe llogarinë. Pyet dy herë. Nuk kthehet mbrapsht.</string>
     <string name="md_privacy">Politika e privatësisë · përditësuar më %1$s</string>
-    <string name="md_read">Lexo ›</string>
+    <string name="md_read">Lexo</string>
     <string name="safety_quick_exit">Dalje e shpejtë</string>
     <string name="safety_h1">Nuk ke pse ta mbash vetëm këtë sonte.</string>
     <string name="safety_lede">Lovence është vetëndihmë, jo terapi. Këta njerëz janë të vërtetë, falas dhe zgjuar.</string>
@@ -805,7 +808,7 @@
     <string name="safety_choose_country">Zgjidh një shtet</string>
     <string name="safety_other_country">Diku tjetër</string>
     <string name="safety_friend_draft">Hej — kjo mbrëmje ka qenë e vështirë. A mund të më marrësh në telefon ose të më shkruash kur të mundesh?</string>
-    <string name="safety_change_country">Nuk je këtu? Ndrysho shtetin ›</string>
+    <string name="safety_change_country">Nuk je këtu? Ndrysho shtetin</string>
     <string name="safety_someone">Dikush që të njeh</string>
     <string name="safety_text_friend">Shkruaji një shoqeje</string>
     <string name="safety_text_friend_sub">Do të hartojmë një rresht të sinqertë — ti e dërgon, ose jo</string>
@@ -821,7 +824,7 @@
     <string name="journal_this_week">Këtë javë</string>
     <string name="journal_n_entries">Shënime: %1$d</string>
     <string name="journal_entries">Shënime</string>
-    <string name="journal_all_n">Të gjitha %1$d ›</string>
+    <string name="journal_all_n">Të gjitha %1$d</string>
     <string name="journal_thought_label">Mendim:</string>
     <string name="journal_reframe_label">Riformulim:</string>
     <string name="journal_empty_h">Ende s\'ka asgjë këtu — pikërisht ky është qëllimi.</string>
@@ -897,11 +900,11 @@
     <string name="pt_checkins">%1$d nga %2$d ditë</string>
     <string name="pt_mood_empty">Ende asnjë shënim në këtë periudhë.</string>
     <string name="pt_thoughts_back">Mendime që u kthyen</string>
-    <string name="pt_journal_link">Ditari ›</string>
+    <string name="pt_journal_link">Ditari</string>
     <string name="pt_thought_meta">%1$s · %2$d×</string>
     <string name="pt_eased_tag">lehtësohej çdo herë</string>
     <string name="pt_space_kept">Hapësira e mbajtur</string>
-    <string name="pt_nocontact_link">Pa kontakt ›</string>
+    <string name="pt_nocontact_link">Pa kontakt</string>
     <string name="pt_contact_free">pa kontakt</string>
     <string name="pt_urges_held">nxitje të përmbajtura</string>
     <string name="pt_letters_kept">letra të mbajtura, të padërguara</string>
@@ -997,7 +1000,7 @@
     <string name="cd_dear_day1">E dashur unë e ditës 1,</string>
     <string name="cd_start_anywhere">Fillo nga kudo.</string>
     <string name="cd_next_choose">Më pas do të zgjedhësh: një mesazh të qetë, më shumë hapësirë, ose mbyllje — me shënimet e planit pranë teje.</string>
-    <string name="explore_open_clarity">Hap planin e qartësisë (prototip) ›</string>
+    <string name="explore_open_clarity">Hap planin e qartësisë (prototip)</string>
     <string name="nocontact_start_h1">Merr hapësirë, me mbështetje.</string>
     <string name="nocontact_start_lede">Numërojmë ditët kur e mbajte hapësirën tënde — në mënyrë kumulative. Një rrëshqitje shënohet, nuk ndëshkohet.</string>
     <string name="nocontact_start_counter_sub">Dita jote e parë pa kontakt fillon sonte.</string>
@@ -1363,4 +1366,25 @@
     <string name="cat_level_understand">Kupto veten</string>
     <string name="cat_level_rebuild">Rindërto veten</string>
     <string name="cat_level_forward">Ec përpara</string>
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_h1">Pjesa e qetë e aplikacionit.</string>
+    <string name="settings_lede">Mbështetja, shpërndarja, çështjet ligjore dhe llogaria jote.</string>
+    <string name="settings_support">Mbështetje</string>
+    <string name="settings_legal">Ligjore</string>
+    <string name="settings_account">Llogaria</string>
+    <string name="settings_feedback">Komente</string>
+    <string name="settings_feedback_sub">Na shkruaj — e lexon një person i vërtetë</string>
+    <string name="settings_rate">Na vlerëso</string>
+    <string name="settings_rate_sub">Një vlerësim i ndihmon të tjerët të na gjejnë</string>
+    <string name="settings_share">Shpërnda</string>
+    <string name="settings_share_sub">Dërgoja Lovence dikujt që ka nevojë</string>
+    <string name="settings_privacy">Politika e privatësisë</string>
+    <string name="settings_terms">Kushtet e përdorimit</string>
+    <string name="settings_delete">Fshi llogarinë</string>
+    <string name="settings_delete_sub">Të dhënat e tua dhe llogaria jote, përgjithmonë</string>
+    <string name="settings_data_note">Çfarë ruan secili mjet, eksportimi dhe pastrimi ndodhen te «Ti → Të dhënat e mia».</string>
+    <string name="settings_delete_title">Të fshihet llogaria?</string>
+    <string name="settings_delete_body">Kjo fshin përgjithmonë llogarinë tënde dhe të gjitha të dhënat — shënimet e humorit, programet, kurset dhe përparimin. Nuk mund të zhbëhet.</string>
+    <string name="settings_delete_cta">Fshi</string>
+    <string name="settings_delete_keep">Anulo</string>
 </resources>
