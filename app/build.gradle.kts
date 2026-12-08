@@ -24,8 +24,8 @@ android {
         applicationId = "com.aleksekhhin.lovence"
         minSdk = 26            // Android 8.0, confirmed 2026-10-02
         targetSdk = 37
-        versionCode = 2
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.1"
         buildConfigField("String", "SKARB_CLIENT_ID", "\"${secret("SKARB_CLIENT_ID")}\"")
         buildConfigField("String", "APPSFLYER_DEV_KEY", "\"${secret("APPSFLYER_DEV_KEY")}\"")
         buildConfigField("String", "ADAPTY_PUBLIC_KEY", "\"${secret("ADAPTY_PUBLIC_KEY")}\"")
