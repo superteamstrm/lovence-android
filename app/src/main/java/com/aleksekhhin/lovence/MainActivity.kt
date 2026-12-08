@@ -35,7 +35,12 @@ class MainActivity : ComponentActivity() {
         // parameters are still sitting on the `lovence://` URI the OneLink falls back to
         // (`af_dp`), and reading them is the difference between a paying buyer and a paywall.
         // iOS reads the opened URL the same way.
-        intent?.data?.let { uri ->
+        //
+        // Only on a fresh start, never on a recreation: the Activity keeps the intent it was
+        // opened with, so a theme, font-size or locale change would replay the same link — and a
+        // replayed `uri` link reads as the person tapping it again, which undoes Delete Account
+        // (reproduced on the emulator with `cmd uimode night yes`, 2026-12-08).
+        if (savedInstanceState == null) intent?.data?.let { uri ->
             val params = runCatching { uri.queryParameterNames.associateWith { uri.getQueryParameter(it) } }.getOrNull()
             if (!params.isNullOrEmpty() &&
                 (WebFunnelPayload.isWebFunnelClick(params) || WebFunnelPayload.from(params) != null)
@@ -62,7 +67,7 @@ class MainActivity : ComponentActivity() {
         // carries, so it exercises the same parser and the same identify:
         //   am start … --es ff '{"user_id":"ff-test-1","email":"qa@example.com"}'
         // (iOS does this with the WEB_FUNNEL_DEBUG_PAYLOAD scheme variable.)
-        if (BuildConfig.DEBUG) intent.getStringExtra("ff")?.let { raw ->
+        if (BuildConfig.DEBUG && savedInstanceState == null) intent.getStringExtra("ff")?.let { raw ->
             get<com.aleksekhhin.lovence.domain.webfunnel.WebFunnelRepository>()
                 .link(mapOf("pid" to "fnlfx", "deep_link_value" to raw), source = "debug")
         }

@@ -6,7 +6,9 @@ import com.aleksekhhin.lovence.domain.journal.JournalRepository
 import com.aleksekhhin.lovence.domain.nocontact.NoContactRepository
 import com.aleksekhhin.lovence.domain.sos.ReasonsRepository
 import com.aleksekhhin.lovence.domain.sos.UnsentLettersRepository
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -51,17 +53,22 @@ class DataActionsImpl(
         }
     }
 
-    override suspend fun deleteAll() {
+    override suspend fun deleteAll() = withContext(Dispatchers.IO) {
         wipe()
         prefs.setHasSeenWelcome(true)
     }
 
-    override suspend fun deleteAccount() {
+    override suspend fun deleteAccount() = withContext(Dispatchers.IO) {
         webFunnel.unlink()
         wipe()
     }
 
-    private suspend fun wipe() {
+    /**
+     * Off the main thread, always: both callers launch from a Compose scope, and Room refuses
+     * `clearAllTables` there by throwing — which crashed both Delete Account and "delete my data"
+     * on the confirming tap (found on the emulator, 2026-12-08).
+     */
+    private fun wipe() {
         db.clearAllTables()
         prefs.clearAll()
     }

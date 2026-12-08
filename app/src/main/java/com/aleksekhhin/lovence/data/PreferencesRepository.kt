@@ -77,10 +77,17 @@ class PreferencesRepositoryImpl(
         putString(Keys.WEB_FUNNEL_USER_ID, userId)
         if (email == null) remove(Keys.WEB_FUNNEL_EMAIL) else putString(Keys.WEB_FUNNEL_EMAIL, email)
     }
-    override fun clearWebFunnelIdentity() = prefs.edit { remove(Keys.WEB_FUNNEL_USER_ID); remove(Keys.WEB_FUNNEL_EMAIL) }
+    /**
+     * `commit`, not `apply`, here and for the marker below: an account deletion that is still
+     * sitting in the write queue when the process dies has not happened, and the buyer comes back
+     * on the next launch. Both run off the main thread (`DataActions.deleteAccount`).
+     */
+    override fun clearWebFunnelIdentity() { prefs.edit(commit = true) { remove(Keys.WEB_FUNNEL_USER_ID); remove(Keys.WEB_FUNNEL_EMAIL) } }
     override fun deletedWebFunnelUserId(): String? = prefs.getString(Keys.WEB_FUNNEL_DELETED_USER_ID, null)?.takeIf { it.isNotBlank() }
-    override fun setDeletedWebFunnelUserId(id: String?) = prefs.edit {
-        if (id == null) remove(Keys.WEB_FUNNEL_DELETED_USER_ID) else putString(Keys.WEB_FUNNEL_DELETED_USER_ID, id)
+    override fun setDeletedWebFunnelUserId(id: String?) {
+        prefs.edit(commit = id != null) {
+            if (id == null) remove(Keys.WEB_FUNNEL_DELETED_USER_ID) else putString(Keys.WEB_FUNNEL_DELETED_USER_ID, id)
+        }
     }
 
     override fun firstLaunchAt(): Long {
