@@ -27,11 +27,6 @@ class PaywallGate(
     private val webFunnel: WebFunnelRepository,
 ) {
     /**
-     * The placement whose paywall should be shown before [placement]'s feature runs, or `null`
-     * when the feature may run now — either the user is entitled, or neither the placement nor
-     * its fallback exists in the dashboard and there is no paywall to show.
-     */
-    /**
      * Whether this user is past every paywall already — a subscriber, a web2app buyer, or the
      * review audience. Exposed because the first run asks the same question outside this gate:
      * the paywall after the onboarding is skipped for exactly these people (iOS
@@ -40,10 +35,32 @@ class PaywallGate(
     fun isEntitled(): Boolean =
         subscription.state.value.isSubscribed || subscription.config.value.freeAccess || webFunnel.isWebUser.value
 
-    suspend fun paywallFor(placement: Placement): Placement? {
-        if (isEntitled()) return null
-        if (flows.isAvailable(placement)) return placement
-        val fallback = placement.fallback ?: return null
-        return if (flows.isAvailable(fallback)) fallback else null
+    /**
+     * What the feature behind [placement] may do right now.
+     *
+     * [Admission.Closed] is the answer when the user is not entitled and neither the feature's
+     * placement nor its fallback could be loaded — offline at launch, an Adapty outage, a
+     * dashboard mistake. Every gated feature here spends money per use, so "no paywall to show"
+     * must never turn into "free": the request simply does not run, as on iOS
+     * (`requiresSubscription`). This used to answer "run it", and a launch without network handed
+     * out paid requests (found in review, 2026-12-08).
+     */
+    suspend fun admit(placement: Placement): Admission {
+        if (isEntitled()) return Admission.Open
+        if (flows.isAvailable(placement)) return Admission.Paywall(placement)
+        val fallback = placement.fallback ?: return Admission.Closed
+        return if (flows.isAvailable(fallback)) Admission.Paywall(fallback) else Admission.Closed
     }
+}
+
+/** [PaywallGate.admit]'s answer. */
+sealed interface Admission {
+    /** Entitled: run the request. */
+    data object Open : Admission
+
+    /** Show this placement's paywall first; the request runs once the purchase lands. */
+    data class Paywall(val placement: Placement) : Admission
+
+    /** Not entitled and nothing to sell with: the paid request does not run. */
+    data object Closed : Admission
 }

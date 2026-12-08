@@ -2,6 +2,7 @@ package com.aleksekhhin.lovence.domain
 
 import com.adapty.models.AdaptyFlow
 import com.aleksekhhin.lovence.domain.adapty.FlowCache
+import com.aleksekhhin.lovence.domain.adapty.Admission
 import com.aleksekhhin.lovence.domain.adapty.PaywallGate
 import com.aleksekhhin.lovence.domain.adapty.Placement
 import com.aleksekhhin.lovence.domain.adapty.SubscriptionState
@@ -53,26 +54,26 @@ class PaywallGateTest {
 
     @Test fun `a subscriber never meets the paywall`() = runTest {
         val g = gate(subscribed = true, available = setOf(Placement.LovePalm, Placement.Main))
-        assertNull(g.paywallFor(Placement.LovePalm))
-        assertNull(g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Open, g.admit(Placement.LovePalm))
+        assertEquals(Admission.Open, g.admit(Placement.FlirtOne))
     }
 
     @Test fun `a free user meets the feature's own placement when it exists`() = runTest {
         val g = gate(subscribed = false, available = setOf(Placement.LovePalm, Placement.FlirtOne, Placement.Main))
-        assertEquals(Placement.LovePalm, g.paywallFor(Placement.LovePalm))
-        assertEquals(Placement.FlirtOne, g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Paywall(Placement.LovePalm), g.admit(Placement.LovePalm))
+        assertEquals(Admission.Paywall(Placement.FlirtOne), g.admit(Placement.FlirtOne))
     }
 
     @Test fun `a missing feature placement falls back rather than opening for free`() = runTest {
         val g = gate(subscribed = false, available = setOf(Placement.Main))
-        assertEquals(Placement.Main, g.paywallFor(Placement.LovePalm))
-        assertEquals(Placement.Main, g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Paywall(Placement.Main), g.admit(Placement.LovePalm))
+        assertEquals(Admission.Paywall(Placement.Main), g.admit(Placement.FlirtOne))
     }
 
     @Test fun `the review audience's free access skips the paywall without a subscription`() = runTest {
         val g = gate(subscribed = false, available = setOf(Placement.LovePalm, Placement.Main), free = true)
-        assertNull(g.paywallFor(Placement.LovePalm))
-        assertNull(g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Open, g.admit(Placement.LovePalm))
+        assertEquals(Admission.Open, g.admit(Placement.FlirtOne))
     }
 
     @Test fun `a web2app buyer skips the paywall before Adapty has confirmed anything`() = runTest {
@@ -80,8 +81,8 @@ class PaywallGateTest {
         // premium_web landing on the profile, and the window that never closes when the product
         // in billing carries no custom access level.
         val g = gate(subscribed = false, available = setOf(Placement.LovePalm, Placement.Main), webUser = true)
-        assertNull(g.paywallFor(Placement.LovePalm))
-        assertNull(g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Open, g.admit(Placement.LovePalm))
+        assertEquals(Admission.Open, g.admit(Placement.FlirtOne))
     }
 
     @Test fun `ff_config is read with iOS's key names, and its show flags default to on`() {
@@ -121,9 +122,21 @@ class PaywallGateTest {
         assertEquals(GeneralConfig(), parseGeneralConfig("""{"review":{"free_access":"yes"}}"""))
     }
 
-    @Test fun `with no placement at all the feature runs - there is no paywall to show`() = runTest {
+    @Test fun `with no paywall to show a paid request does not run`() = runTest {
+        // Neither the feature's placement nor its fallback could be loaded (offline at launch, a
+        // dashboard mistake). Every gated feature spends money per use, so "nothing to sell with"
+        // must not turn into "free" — iOS refuses the same way (`requiresSubscription`).
         val g = gate(subscribed = false, available = emptySet())
-        assertNull(g.paywallFor(Placement.LovePalm))
-        assertNull(g.paywallFor(Placement.FlirtOne))
+        assertEquals(Admission.Closed, g.admit(Placement.LovePalm))
+        assertEquals(Admission.Closed, g.admit(Placement.FlirtOne))
+        assertEquals(Admission.Closed, g.admit(Placement.Portrait))
+    }
+
+    @Test fun `the sketch is gated like the other paid requests`() = runTest {
+        assertEquals(Admission.Paywall(Placement.Portrait), gate(subscribed = false, available = setOf(Placement.Portrait, Placement.Main)).admit(Placement.Portrait))
+        // `portrait` is not in the dashboard yet: the main paywall stands in.
+        assertEquals(Admission.Paywall(Placement.Main), gate(subscribed = false, available = setOf(Placement.Main)).admit(Placement.Portrait))
+        assertEquals(Admission.Open, gate(subscribed = true, available = emptySet()).admit(Placement.Portrait))
+        assertEquals(Admission.Open, gate(subscribed = false, available = emptySet(), webUser = true).admit(Placement.Portrait))
     }
 }

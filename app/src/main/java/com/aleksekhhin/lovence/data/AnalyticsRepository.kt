@@ -5,7 +5,7 @@ import com.google.firebase.analytics.FirebaseAnalytics
 
 /** Event names are the wire format Firebase ingests: lowercase snake_case, under 40 chars. */
 @Suppress("EnumEntryName")
-enum class Event { onboarding_flow_shown, onboarding_finished, paywall_shown, paywall_closed, purchase_success, onboarding_question_answered, onboarding_result_view, onboarding_result_action, goal_changed, portrait_completed, portrait_unlock, web_funnel_linked, web_funnel_identified, web_funnel_cancel_opened, web2app_open }
+enum class Event { onboarding_flow_shown, onboarding_finished, paywall_shown, paywall_closed, purchase_success, onboarding_question_answered, onboarding_result_view, onboarding_result_action, goal_changed, portrait_completed, portrait_paywall_shown, portrait_sketch_drawn, portrait_sketch_failed, portrait_sketch_retry, portrait_saved, portrait_shared, web_funnel_linked, web_funnel_identified, web_funnel_cancel_opened, web2app_open }
 
 /**
  * A second analytics destination alongside Firebase, kept behind an interface so the SDK itself

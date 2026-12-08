@@ -69,7 +69,7 @@ class FlowViewModel(
         // After the native onboarding the paywall is this flow's own layout (screenType adaptyFlow); with no flow there is nothing to sell yet → app.
         Placement.Onboarding -> if (afterOnboarding) onClose() else onCustomAction(ACTION_OPEN_MAIN_PAYWALL)
         // GeneralConfig is config-only and never routed to; closing is the harmless answer if it ever is.
-        Placement.Main, Placement.LovePalm, Placement.FlirtOne, Placement.GeneralConfig -> onClose()
+        Placement.Main, Placement.LovePalm, Placement.FlirtOne, Placement.Portrait, Placement.GeneralConfig -> onClose()
     }
 
     /**

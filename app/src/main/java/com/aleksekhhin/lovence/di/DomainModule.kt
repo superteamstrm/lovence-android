@@ -46,5 +46,6 @@ val domainModule = module {
     single { ProgramsRepositoryImpl(get()) } bind ProgramsRepository::class
     single { CheckInRepositoryImpl(get()) } bind CheckInRepository::class
     single { com.aleksekhhin.lovence.domain.patterns.PatternsReportBuilder(get(), get(), get(), get(), get()) }
+    single { com.aleksekhhin.lovence.domain.portrait.PortraitSketchServiceImpl(get()) } bind com.aleksekhhin.lovence.domain.portrait.PortraitSketchService::class
     single { DataActionsImpl(get(), get(), get(), get(), get(), get(), get()) } bind DataActions::class
 }

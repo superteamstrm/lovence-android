@@ -12,6 +12,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.border
+import androidx.compose.ui.draw.clip
+import com.aleksekhhin.lovence.ui.components.clickableWithHaptics
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -73,6 +76,7 @@ fun HomeScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.love
                 TextLink(stringResource(R.string.home_roadmap_link), { nav.navigate(Route.Roadmap) }, small = true)
             }
         }
+        PortraitBanner { nav.navigate(Route.Portrait) }
         MoodSection(mood, tabs::setMood)
         SurfaceCard(kind = SurfaceKind.Sage, padding = false) {
             Box {
@@ -117,11 +121,41 @@ fun HomeScreen(nav: NavigationManager = koinInject(), tabs: com.aleksekhhin.love
             Box(Modifier.fillMaxWidth().padding(top = 16.dp).height(AppSpacing.hairline).background(c.divider))
             Text(stringResource(R.string.explore_optional), style = t.footnote.copy(fontWeight = FontWeight.SemiBold, letterSpacing = androidx.compose.ui.unit.TextUnit(0.3f, androidx.compose.ui.unit.TextUnitType.Sp)), color = c.accentText, modifier = Modifier.padding(top = 16.dp, bottom = 8.dp))
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                SupportRow(stringResource(R.string.tool_portrait), stringResource(R.string.tool_portrait_sub), R.drawable.fig_portrait, { nav.navigate(Route.Portrait) })
                 SupportRow(stringResource(R.string.tool_findwords), stringResource(R.string.tool_findwords_sub), R.drawable.fig_find_the_words, { nav.navigate(Route.FindWords) })
             }
         }
         Tail(stringResource(R.string.home_tail)) { Image(painterResource(R.drawable.sprig_olive_small), null, Modifier.size(40.dp, 31.dp).alpha(0.9f)) }
         Spacer(Modifier.height(AppSpacing.lg))
+    }
+}
+
+/**
+ * Home's promo for Portrait of Your Future Love (iOS `RDPortraitBanner`, MT-113): what you get and
+ * one button at the start, the two pencil portraits at the end. The whole card is the button — the
+ * pill is its label, so the touch target is the card, not a 24 dp capsule. The row it replaces in
+ * "More · Optional" is gone from Home so the tool is not listed twice; Explore keeps its own.
+ */
+@Composable
+private fun PortraitBanner(onClick: () -> Unit) {
+    val c = LovenceTheme.colors
+    val t = LovenceTheme.type
+    Row(
+        Modifier.fillMaxWidth().clip(com.aleksekhhin.lovence.ui.theme.AppShapes.lg)
+            .background(androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(c.tint, c.tint2)))
+            .border(AppSpacing.hairline, c.tintStrong, com.aleksekhhin.lovence.ui.theme.AppShapes.lg)
+            .clickableWithHaptics(onClick = onClick)
+            .padding(start = 16.dp, end = 6.dp, top = 14.dp, bottom = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(stringResource(R.string.home_portrait_tag), style = t.caption.copy(fontWeight = FontWeight.SemiBold), color = c.accentText)
+            Text(stringResource(R.string.tool_portrait), style = t.headline, color = c.text)
+            Text(stringResource(R.string.home_portrait_sub), style = t.footnote.copy(fontWeight = FontWeight.Normal), color = c.text2)
+            Box(Modifier.padding(top = 6.dp).clip(com.aleksekhhin.lovence.ui.theme.AppShapes.pill).background(c.accent).padding(horizontal = 14.dp, vertical = 7.dp)) {
+                Text(stringResource(R.string.home_portrait_cta), style = t.footnote.copy(fontWeight = FontWeight.SemiBold), color = c.onAccent, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            }
+        }
+        Image(painterResource(R.drawable.portrait_banner), null, Modifier.size(88.sdp))
     }
 }

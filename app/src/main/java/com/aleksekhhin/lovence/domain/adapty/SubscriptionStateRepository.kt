@@ -28,6 +28,8 @@ data class GeneralConfig(
     val freeAccess: Boolean = false,
     /** web2app (`ff_config`) — everything a FunnelFox buyer's Settings rows need. */
     val ff: FfConfig = FfConfig(),
+    /** `portrait_model` — the image model that draws the Future Love sketch. Blank means the built-in default. */
+    val portraitModel: String = "",
 )
 
 /**
@@ -101,6 +103,7 @@ internal fun parseGeneralConfig(json: String): GeneralConfig = runCatching {
             showManageSubscription = ff.flag("web_show_manage_sub", default = true),
             fpidAttribute = ff.text("ff_fpid_attribute"),
         ),
+        portraitModel = root.text("portrait_model"),
     )
 }.getOrDefault(GeneralConfig())
 

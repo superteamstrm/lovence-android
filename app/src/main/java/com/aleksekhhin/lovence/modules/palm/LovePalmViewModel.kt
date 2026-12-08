@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aleksekhhin.lovence.data.network.BackendException
 import com.aleksekhhin.lovence.data.network.ImageEncoder
+import com.aleksekhhin.lovence.domain.adapty.Admission
 import com.aleksekhhin.lovence.domain.adapty.PaywallGate
 import com.aleksekhhin.lovence.domain.adapty.Placement
 import com.aleksekhhin.lovence.domain.adapty.SubscriptionStateRepository
@@ -74,11 +75,15 @@ class LovePalmViewModel(
     fun usePhoto(photo: Bitmap) {
         stopWaitingForPurchase()
         waitingForPurchase = viewModelScope.launch {
-            val paywall = gate.paywallFor(Placement.LovePalm)
-            if (paywall == null) { read(photo); return@launch }
-            nav.navigate(Route.Flow(paywall.name))
-            subscription.state.first { it.isSubscribed }
-            if (step.value is PalmStep.Review) read(photo)
+            when (val admission = gate.admit(Placement.LovePalm)) {
+                Admission.Open -> read(photo)
+                Admission.Closed -> Unit   // no paywall could be loaded: a paid reading is not handed out for free
+                is Admission.Paywall -> {
+                    nav.navigate(Route.Flow(admission.placement.name))
+                    subscription.state.first { it.isSubscribed }
+                    if (step.value is PalmStep.Review) read(photo)
+                }
+            }
         }
     }
 
